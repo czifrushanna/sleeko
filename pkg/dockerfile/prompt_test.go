@@ -51,3 +51,11 @@ func TestDefaultPrompt_LeavesRoomForScanReport(t *testing.T) {
 	require.Greater(t, got, minScanReportChars*4,
 		"default prompt leaves too little room for the condensed scan report")
 }
+
+// TestDefaultPrompt_AsksForExplanations guards the per-change comments the
+// owner reviews a proposal by: the model is asked to mark each one, so a
+// reader can tell them from the original's own comments.
+func TestDefaultPrompt_AsksForExplanations(t *testing.T) {
+	require.Contains(t, DefaultPrompt, `"# Change:"`)
+	require.NotContains(t, DefaultPrompt, "no explanations")
+}

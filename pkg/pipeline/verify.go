@@ -121,6 +121,7 @@ func RepairMessage(r verify.Result) string {
 			b.WriteString("- " + f.Message + "\n")
 		}
 	}
-	b.WriteString("\nReturn the complete corrected Dockerfile and nothing else. Keep the improvements that were not part of these problems.\n")
+	b.WriteString("\nReturn the complete corrected Dockerfile and nothing else. Keep the improvements that were not part of these problems, ")
+	b.WriteString("keep a \"# Change:\" comment above each change, and update the comments of the instructions you fix now.\n")
 	return b.String()
 }

@@ -189,7 +189,8 @@ func TestRepairMessage(t *testing.T) {
 		"- line 1: the base image python:3.99 does not exist\n"+
 		"\nAlso check these; keep them only if they were intended:\n"+
 		"- the original's RUN at line 5 is gone: make\n"+
-		"\nReturn the complete corrected Dockerfile and nothing else. Keep the improvements that were not part of these problems.\n", msg)
+		"\nReturn the complete corrected Dockerfile and nothing else. Keep the improvements that were not part of these problems, "+
+		"keep a \"# Change:\" comment above each change, and update the comments of the instructions you fix now.\n", msg)
 }
 
 // TestSampling: every LLM call of an optimization, repairs included, sends

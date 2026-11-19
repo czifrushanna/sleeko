@@ -19,10 +19,12 @@ import _ "embed"
 // DefaultPrompt is the instruction text prepended to the Dockerfile when a
 // deployment does not supply its own via OPTIMIZER_PROMPT /
 // sleeko.optimizerPrompt. It matches the exact format pkg/scanreport renders
-// the condensed vulnerability summary in, and guards against the pipeline's
+// the condensed vulnerability summary in, guards against the pipeline's
 // known failure modes (hallucinated fix versions, invented COPY paths the
 // build context does not have, deleting the odd RUN line of a
-// history-reconstructed Dockerfile).
+// history-reconstructed Dockerfile), and asks the model to explain each
+// change in a "# Change:" comment above it, for the owner who reviews the
+// proposal. The explanations are the model's own and are not checked.
 //
 //go:embed prompt.txt
 var DefaultPrompt string

@@ -32,8 +32,19 @@ Rewrite the Dockerfile to:
   deleting it.
 - Do not invent base images, package names, or versions that don't plausibly exist.
 
-Output ONLY the complete rewritten Dockerfile — no explanations, no markdown code fences,
-no commentary before or after.
+Explain your changes to the image's owner, who reviews them before using the Dockerfile:
+- Directly above every instruction you change, add or move, put a comment line starting
+  with "# Change:" that says in one line what changed and why, for example which
+  vulnerabilities a base image upgrade fixes or what merging two layers saves.
+- Where you remove an instruction, leave a "# Change:" comment saying what was removed
+  and why.
+- Put each comment on its own line between instructions, never inside a multi-line RUN or
+  a heredoc, and never above a parser directive such as "# syntax=", which must stay
+  first. Do not comment instructions you leave as they are, and keep the original's own
+  comments.
+
+Output ONLY the complete rewritten Dockerfile with these comments: no markdown code fences,
+no text before or after it.
 
 Dockerfile:
 
