@@ -125,6 +125,34 @@ func TestVerify_RepairedAndConverges(t *testing.T) {
 	require.Len(t, st.Messages, 4)
 }
 
+// Every repair request resends the whole conversation unchanged: the first
+// request exactly as generate sent it, then each reply as the gateway
+// returned it (code fences included) and each repair message, ending with
+// the new one. The gateway keeps no state between calls, so whatever is not
+// resent the model never sees.
+func TestVerify_RepairResendsTheWholeConversation(t *testing.T) {
+	first := "```dockerfile\n" + twoBad + "```"
+	st, gw := runVerify(t, 2, first, invented, good)
+	require.Len(t, gw.sent, 3)
+
+	prompt := dockerfile.BuildPromptWith("optimize:\n", verifyOriginal, `{"vulnerabilities": []}`, dockerfile.Budget{}, "")
+	require.Equal(t, []dockerfile.Message{{Role: "user", Content: prompt}}, gw.sent[0])
+
+	// Chat trims the joined reply; the conversation keeps it otherwise as is.
+	replies := []string{strings.TrimSpace(first), strings.TrimSpace(invented)}
+	for k := 1; k < len(gw.sent); k++ {
+		prev, req := gw.sent[k-1], gw.sent[k]
+		require.Len(t, req, len(prev)+2, "request %d", k)
+		require.Equal(t, prev, req[:len(prev)], "request %d must start with request %d unchanged", k, k-1)
+		require.Equal(t, dockerfile.Message{Role: "assistant", Content: replies[k-1]}, req[len(prev)], "request %d", k)
+		require.Equal(t, dockerfile.Message{Role: "user", Content: RepairMessage(st.Verification[k-1].Result)}, req[len(prev)+1], "request %d", k)
+	}
+
+	// The state keeps the last request and its reply, for a later stage.
+	want := append(append([]dockerfile.Message{}, gw.sent[2]...), dockerfile.Message{Role: "assistant", Content: strings.TrimSpace(good)})
+	require.Equal(t, want, st.Messages)
+}
+
 func TestVerify_NeverConvergesKeepsTheBest(t *testing.T) {
 	// Round 0 fails two checks, round 1 one, round 2 does not parse: the
 	// round-1 candidate, with the fewest failures, is returned.
