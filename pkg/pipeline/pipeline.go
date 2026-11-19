@@ -54,6 +54,10 @@ type State struct {
 	Diagnostics []Diagnostic
 	// LLMRounds counts the gateway calls made for this optimization.
 	LLMRounds int
+	// Usage is the token usage of each gateway call, in call order, one entry
+	// per round: nil where the gateway did not report it, or the call
+	// failed before it could.
+	Usage []*dockerfile.Usage
 	// Messages is the conversation with the gateway so far, for stages that
 	// follow up on it (a repair round).
 	Messages []dockerfile.Message

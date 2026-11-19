@@ -31,6 +31,7 @@ import (
 	"github.com/stretchr/testify/require"
 
 	"github.com/czifrushanna/sleeko/pkg/dfparse"
+	"github.com/czifrushanna/sleeko/pkg/dockerfile"
 	"github.com/czifrushanna/sleeko/pkg/score"
 	"github.com/czifrushanna/sleeko/pkg/verify"
 )
@@ -191,7 +192,8 @@ func (f *fakeOptimizer) Optimize(_ context.Context, in OptimizeInput) (OptimizeO
 	if !strings.Contains(in.ScanReport, `"vulnerabilities"`) {
 		return OptimizeOutput{}, errors.New("optimizer did not get a Harbor-shape report")
 	}
-	return OptimizeOutput{Candidate: f.candidate, LLMRounds: 1, Diagnostics: []string{"generate: note"}}, f.err
+	return OptimizeOutput{Candidate: f.candidate, LLMRounds: 1, Usage: []*dockerfile.Usage{{PromptTokens: 1500, CompletionTokens: 200}},
+		Diagnostics: []string{"generate: note"}}, f.err
 }
 
 const originalDockerfile = `FROM python:3.11-slim
@@ -305,6 +307,7 @@ func TestRun_SuccessfulAttempt(t *testing.T) {
 	require.Equal(t, ptr(false), rec.Candidate.EOSL)
 	require.Contains(t, rec.CandidateDockerfile, "FROM python:3.12-slim")
 	require.Equal(t, 1, rec.LLMRounds)
+	require.Equal(t, []*dockerfile.Usage{{PromptTokens: 1500, CompletionTokens: 200}}, rec.Usage)
 	require.Equal(t, []string{"generate: note"}, rec.Diagnostics)
 	require.Equal(t, "test-model", rec.Model)
 	require.Equal(t, "abc123", rec.PromptHash)

@@ -98,6 +98,7 @@ func (s *Server) run(ctx context.Context, req *v1.OptimizeRequest) *v1.Optimizat
 	for _, d := range st.Diagnostics {
 		log.Printf("%s: %s", d.Stage, d.Message)
 	}
+	log.Print(usageSummary(st))
 
 	return &v1.OptimizationReport{
 		Status:                    v1.ReportStatusSuccess,
@@ -107,6 +108,25 @@ func (s *Server) run(ctx context.Context, req *v1.OptimizeRequest) *v1.Optimizat
 		StatementDigest:           result.StatementDigest,
 		Generated:                 result.Generated,
 	}
+}
+
+// usageSummary is the log line with the model calls and tokens one
+// optimization cost, as the gateway reported them.
+func usageSummary(st *pipeline.State) string {
+	prompt, completion, missing := 0, 0, 0
+	for _, u := range st.Usage {
+		if u == nil {
+			missing++
+			continue
+		}
+		prompt += u.PromptTokens
+		completion += u.CompletionTokens
+	}
+	line := fmt.Sprintf("model calls: %d, tokens: %d prompt, %d completion", st.LLMRounds, prompt, completion)
+	if missing > 0 {
+		line += fmt.Sprintf(" (%d of the calls reported no usage)", missing)
+	}
+	return line
 }
 
 func failedReport(code, message string) *v1.OptimizationReport {

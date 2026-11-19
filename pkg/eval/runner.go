@@ -370,6 +370,7 @@ func (r *Runner) attempt(ctx context.Context, it Item, src string, oFile *dfpars
 	out, err := r.Optimizer.Optimize(ctx, OptimizeInput{Dockerfile: original, ScanReport: report, Repetition: rec.Repetition})
 	rec.LatencyMS = r.now().Sub(start).Milliseconds()
 	rec.LLMRounds = out.LLMRounds
+	rec.Usage = out.Usage
 	rec.Diagnostics = out.Diagnostics
 	rec.Verification = out.Verification
 	if out.GatewayUnreachable || dockerfile.Unreachable(err) {

@@ -34,7 +34,9 @@ import (
 const verifyOriginal = "FROM alpine:3.20\nCOPY app /app\nCMD [\"/app\"]\n"
 
 // scriptedGateway answers each request with the next reply, recording the
-// conversations it was sent; a reply of "ERROR" answers 500.
+// conversations it was sent; a reply of "ERROR" answers 500. Each answer
+// reports 100 prompt tokens per message sent and one completion token per
+// byte of the reply.
 type scriptedGateway struct {
 	mu      sync.Mutex
 	replies []string
@@ -57,7 +59,9 @@ func (g *scriptedGateway) serve(t *testing.T) *httptest.Server {
 			return
 		}
 		payload, _ := json.Marshal(map[string]any{"choices": []map[string]any{{"delta": map[string]string{"content": reply}}}})
-		fmt.Fprintf(w, "data: %s\ndata: [DONE]\n", payload)
+		usage, _ := json.Marshal(map[string]any{"choices": []any{},
+			"usage": map[string]int{"prompt_tokens": 100 * len(req.Messages), "completion_tokens": len(reply)}})
+		fmt.Fprintf(w, "data: %s\ndata: %s\ndata: [DONE]\n", payload, usage)
 	}))
 	t.Cleanup(srv.Close)
 	return srv
@@ -154,6 +158,19 @@ func TestVerify_FailedRepairCallKeepsTheCandidate(t *testing.T) {
 	require.Equal(t, invented, st.Candidate)
 	require.Equal(t, 2, st.LLMRounds, "the failed call still counts")
 	require.Contains(t, st.Diagnostics[0].Message, "repair round 1 failed")
+}
+
+// Every call's usage is kept in call order, a failed call's as nil, so the
+// list lines up with LLMRounds.
+func TestVerify_RecordsUsagePerCall(t *testing.T) {
+	st, _ := runVerify(t, 2, invented, "ERROR")
+	require.Equal(t, []*dockerfile.Usage{{PromptTokens: 100, CompletionTokens: len(invented)}, nil}, st.Usage)
+
+	st, _ = runVerify(t, 2, invented, good)
+	require.Equal(t, []*dockerfile.Usage{
+		{PromptTokens: 100, CompletionTokens: len(invented)},
+		{PromptTokens: 300, CompletionTokens: len(good)},
+	}, st.Usage)
 }
 
 func TestVerify_NeedsACandidateAndAVerifier(t *testing.T) {

@@ -149,7 +149,11 @@ the run info and O′'s saved scan, with the code and settings of the run;
 (requirements: `eval/plots/requirements-tokens.txt`) and adds the latency
 and number of calls from the records. The first request and the final answer
 of an attempt are exact; a repair request resends the conversation with the
-final answer standing in for the earlier ones.
+final answer standing in for the earlier ones. Runs after the paper's record
+the gateway's own count instead: each record's `usage` lists the prompt and
+completion tokens of every model call, in order, and is `null` for a call the
+gateway reported none for. The pipeline asks for it with the
+chat-completions `stream_options.include_usage` field.
 
 ## 6. Recreate the paper's results
 
