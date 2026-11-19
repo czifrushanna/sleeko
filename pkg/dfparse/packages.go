@@ -28,7 +28,8 @@ const (
 
 // PackageInstall is one package named on an apt or pip install command line.
 type PackageInstall struct {
-	// Manager is ManagerApt or ManagerPip.
+	// Manager is ManagerApt or ManagerPip; Pins also returns the other
+	// managers it knows.
 	Manager string
 	// Stage is the index of the stage the RUN is in.
 	Stage int

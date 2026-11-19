@@ -365,33 +365,21 @@ func (v *Verifier) checkPins(ctx context.Context, res *Result, in Input, o, c *d
 		res.skip(CheckPipVersion, "no lookups configured")
 		return
 	}
-	aptExtra := extraAptSource.MatchString(in.Candidate)
-	pipExtra := extraPipSource.MatchString(in.Candidate)
-	refs, err := c.FromRefs(nil)
+	pc, err := newPinContext(in, o, c)
 	if err != nil {
 		res.skip(CheckAptVersion, err.Error())
 		return
-	}
-	var oRefs []dfparse.FromRef
-	if o != nil {
-		oRefs, _ = o.FromRefs(nil)
 	}
 
 	for _, p := range pins {
 		if p.Version == "" {
 			continue
 		}
-		switch p.Manager {
-		case dfparse.ManagerApt:
-			if aptExtra {
-				res.skip(CheckAptVersion, "the Dockerfile adds apt sources besides the distribution's archive")
-				continue
-			}
-			rel, ok := releaseFor(p.Stage, refs, oRefs, in.Scan)
-			if !ok {
-				res.skip(CheckAptVersion, fmt.Sprintf("the Debian/Ubuntu release of stage %d's base image is not known", p.Stage))
-				continue
-			}
+		rel, why := pc.skip(p)
+		switch {
+		case why != "":
+			res.skip(checkFor(p.Manager), why)
+		case p.Manager == dfparse.ManagerApt:
 			has, err := v.Lookups.AptHas(ctx, rel, p.Name, p.Version)
 			switch {
 			case err != nil:
@@ -399,11 +387,7 @@ func (v *Verifier) checkPins(ctx context.Context, res *Result, in Input, o, c *d
 			case !has:
 				res.add(CheckAptVersion, Fail, p.Line, "apt cannot install %s=%s: that version is not in %s %s (or its -updates/-security); pin a version the archive has, or leave the version out", p.Name, p.Version, rel.Distro, rel.Suite)
 			}
-		case dfparse.ManagerPip:
-			if pipExtra {
-				res.skip(CheckPipVersion, "the Dockerfile installs from package indexes besides PyPI")
-				continue
-			}
+		case p.Manager == dfparse.ManagerPip:
 			has, err := v.Lookups.PipHas(ctx, p.Name, p.Version)
 			switch {
 			case err != nil:
@@ -413,6 +397,102 @@ func (v *Verifier) checkPins(ctx context.Context, res *Result, in Input, o, c *d
 			}
 		}
 	}
+}
+
+// checkFor is the check that looks up a package manager's pins.
+func checkFor(manager string) string {
+	if manager == dfparse.ManagerPip {
+		return CheckPipVersion
+	}
+	return CheckAptVersion
+}
+
+// pinContext is what decides whether a pin can be looked up: the extra
+// package sources the candidate adds, and the base images of its stages and
+// the original's.
+type pinContext struct {
+	in                 Input
+	refs, oRefs        []dfparse.FromRef
+	aptExtra, pipExtra bool
+}
+
+func newPinContext(in Input, o, c *dfparse.File) (*pinContext, error) {
+	refs, err := c.FromRefs(nil)
+	if err != nil {
+		return nil, err
+	}
+	pc := &pinContext{in: in, refs: refs,
+		aptExtra: extraAptSource.MatchString(in.Candidate), pipExtra: extraPipSource.MatchString(in.Candidate)}
+	if o != nil {
+		pc.oRefs, _ = o.FromRefs(nil)
+	}
+	return pc, nil
+}
+
+// skip says why an apt or pip pin cannot be looked up, or returns the
+// release an apt pin installs from.
+func (pc *pinContext) skip(p dfparse.PackageInstall) (lookup.Release, string) {
+	switch p.Manager {
+	case dfparse.ManagerApt:
+		if pc.aptExtra {
+			return lookup.Release{}, "the Dockerfile adds apt sources besides the distribution's archive"
+		}
+		rel, ok := releaseFor(p.Stage, pc.refs, pc.oRefs, pc.in.Scan)
+		if !ok {
+			return lookup.Release{}, fmt.Sprintf("the Debian/Ubuntu release of stage %d's base image is not known", p.Stage)
+		}
+		return rel, ""
+	case dfparse.ManagerPip:
+		if pc.pipExtra {
+			return lookup.Release{}, "the Dockerfile installs from package indexes besides PyPI"
+		}
+		return lookup.Release{}, ""
+	}
+	return lookup.Release{}, fmt.Sprintf("%s pins are not checked", p.Manager)
+}
+
+// PinCoverage is one exact version pin of a candidate and whether the
+// existence checks (G3) look it up.
+type PinCoverage struct {
+	dfparse.PackageInstall
+	// Checked: the pin is looked up, given lookups that answer.
+	Checked bool `json:"checked"`
+	// Why is why it is not: a pin of a manager no check covers, or one
+	// whose package source is not known.
+	Why string `json:"why,omitempty"`
+}
+
+// Coverage lists the exact version pins of the candidate (dfparse's Pins)
+// and which of them the existence checks look up. It makes no lookup: a pin
+// counts as checked when it would be looked up, so a lookup that errors at
+// run time is not seen here. A candidate that does not parse has no pins.
+func Coverage(in Input) []PinCoverage {
+	c, err := dfparse.Parse(in.Candidate)
+	if err != nil {
+		return nil
+	}
+	o, err := dfparse.Parse(in.Original)
+	if err != nil {
+		o = nil
+	}
+	pins := c.Pins()
+	pc, refErr := newPinContext(in, o, c)
+	out := make([]PinCoverage, 0, len(pins))
+	for _, p := range pins {
+		cov := PinCoverage{PackageInstall: p}
+		switch {
+		case refErr != nil && (p.Manager == dfparse.ManagerApt || p.Manager == dfparse.ManagerPip):
+			// checkPins then looks up no pin at all.
+			cov.Why = refErr.Error()
+		case refErr != nil:
+			cov.Why = fmt.Sprintf("%s pins are not checked", p.Manager)
+		default:
+			_, cov.Why = pc.skip(p)
+			cov.Checked = cov.Why == ""
+		}
+		out = append(out, cov)
+	}
+	return out
 }
 
 // checkFixVersions fails pins below the version that fixes a vulnerability

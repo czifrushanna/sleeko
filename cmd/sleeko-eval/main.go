@@ -65,6 +65,7 @@ const usage = `usage:
   sleeko-eval compare [flags] RESULTS.jsonl...  McNemar and Wilcoxon of pipeline B against A
   sleeko-eval analyze [flags] RESULTS.jsonl...  S9 analyses: other success definitions, G7 lint, G3, G5 audit
   sleeko-eval visibility [flags] RESULTS.jsonl...  G6 failures split by what the scanner could see in O′ (scans in RESULTS-scans/)
+  sleeko-eval ecosystems [flags] RESULTS.jsonl...  success, G3 coverage and base image tables by language and distro family
   sleeko-eval inventory [flags]               rebuild O′ of chosen items and list every package in it, for visibility -inventory
   sleeko-eval prompts [flags] RESULTS.jsonl...  reconstruct every model call of the attempts, for eval/plots/tokens.py
 
@@ -99,6 +100,8 @@ func main() {
 		err = runAnalyze(ctx, os.Args[2:])
 	case "visibility":
 		err = runVisibility(os.Args[2:])
+	case "ecosystems":
+		err = runEcosystems(os.Args[2:])
 	case "inventory":
 		err = runInventory(ctx, os.Args[2:])
 	case "prompts":
@@ -766,21 +769,9 @@ func runVisibility(args []string) error {
 			return err
 		}
 	}
-	var records []eval.Record
-	scanDirs := map[string]string{}
-	for _, file := range fs.Args() {
-		recs, err := eval.ReadRecords(file)
-		if err != nil {
-			return fmt.Errorf("%s: %w", file, err)
-		}
-		dir := strings.TrimSuffix(file, filepath.Ext(file)) + "-scans"
-		for _, r := range recs {
-			if prev, ok := scanDirs[r.Pipeline]; ok && prev != dir {
-				return fmt.Errorf("pipeline %s appears in two results files", r.Pipeline)
-			}
-			scanDirs[r.Pipeline] = dir
-		}
-		records = append(records, recs...)
+	records, scanDirs, err := readWithScans(fs.Args())
+	if err != nil {
+		return err
 	}
 	va, err := eval.Visibility(records, strings.Split(*order, ","), scanDirs, inventories, *tolerance)
 	if err != nil {
@@ -796,6 +787,63 @@ func runVisibility(args []string) error {
 		w = f
 	}
 	return eval.WriteVisibility(w, va)
+}
+
+// readWithScans reads results files and finds each pipeline's saved scans,
+// in RESULTS-scans/ next to RESULTS.jsonl.
+func readWithScans(files []string) ([]eval.Record, map[string]string, error) {
+	var records []eval.Record
+	scanDirs := map[string]string{}
+	for _, file := range files {
+		recs, err := eval.ReadRecords(file)
+		if err != nil {
+			return nil, nil, fmt.Errorf("%s: %w", file, err)
+		}
+		dir := strings.TrimSuffix(file, filepath.Ext(file)) + "-scans"
+		for _, r := range recs {
+			if prev, ok := scanDirs[r.Pipeline]; ok && prev != dir {
+				return nil, nil, fmt.Errorf("pipeline %s appears in two results files", r.Pipeline)
+			}
+			scanDirs[r.Pipeline] = dir
+		}
+		records = append(records, recs...)
+	}
+	return records, scanDirs, nil
+}
+
+// runEcosystems splits success, G3's coverage of the pins and the base
+// image tables by language and distro family, from the records alone.
+func runEcosystems(args []string) error {
+	fs := flag.NewFlagSet("ecosystems", flag.ExitOnError)
+	out := fs.String("out", "", "write the markdown here instead of stdout")
+	order := fs.String("pipelines", "W0,W0+W1,W0+W1+W2", "pipelines to analyse, in order")
+	manifest := fs.String("manifest", "eval/benchmark/v1.yaml", "benchmark manifest, for each project's language and distro family")
+	fs.Parse(args)
+	if fs.NArg() == 0 {
+		return errors.New("give at least one results file")
+	}
+	m, err := eval.LoadManifest(*manifest)
+	if err != nil {
+		return err
+	}
+	records, scanDirs, err := readWithScans(fs.Args())
+	if err != nil {
+		return err
+	}
+	ea, err := eval.Ecosystems(records, strings.Split(*order, ","), m.Items, scanDirs)
+	if err != nil {
+		return err
+	}
+	var w io.Writer = os.Stdout
+	if *out != "" {
+		f, err := os.Create(*out)
+		if err != nil {
+			return err
+		}
+		defer f.Close()
+		w = f
+	}
+	return eval.WriteEcosystems(w, ea)
 }
 
 // runInventory rebuilds O′ of the given items, as the runner builds it, and
