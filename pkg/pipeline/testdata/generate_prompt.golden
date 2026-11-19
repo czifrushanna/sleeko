@@ -31,6 +31,8 @@ Rewrite the Dockerfile to:
   contain unusual RUN lines; preserve anything you do not understand rather than
   deleting it.
 - Do not invent base images, package names, or versions that don't plausibly exist.
+- __REDACTED__ stands for a secret value that was removed before you were given the
+  Dockerfile. Keep every __REDACTED__ exactly as it is, and do not invent a value for it.
 
 Explain your changes to the image's owner, who reviews them before using the Dockerfile:
 - Directly above every instruction you change, add or move, put a comment line starting

@@ -13,6 +13,7 @@ produced, and how to recreate the outputs from it, is in
 | `visibility.md`, `visibility-baseline.md` | G6 failures split by what the scanner could see in O′, with the inventories |
 | `visibility-without-inventory.md` | The same, bounded from the study's scans alone |
 | `cost.md` | Latency, model calls and tokens of a proposal per pipeline |
+| `secrets.md` | Which projects' original Dockerfiles have values the pipeline removes as likely secrets (after the paper) |
 
 In each run directory:
 

@@ -66,6 +66,7 @@ const usage = `usage:
   sleeko-eval analyze [flags] RESULTS.jsonl...  S9 analyses: other success definitions, G7 lint, G3, G5 audit
   sleeko-eval visibility [flags] RESULTS.jsonl...  G6 failures split by what the scanner could see in O′ (scans in RESULTS-scans/)
   sleeko-eval ecosystems [flags] RESULTS.jsonl...  success, G3 coverage and base image tables by language and distro family
+  sleeko-eval secrets [flags] RESULTS.jsonl...  which projects' original Dockerfiles have values the pipeline removes as secrets
   sleeko-eval inventory [flags]               rebuild O′ of chosen items and list every package in it, for visibility -inventory
   sleeko-eval prompts [flags] RESULTS.jsonl...  reconstruct every model call of the attempts, for eval/plots/tokens.py
 
@@ -102,6 +103,8 @@ func main() {
 		err = runVisibility(os.Args[2:])
 	case "ecosystems":
 		err = runEcosystems(os.Args[2:])
+	case "secrets":
+		err = runSecrets(os.Args[2:])
 	case "inventory":
 		err = runInventory(ctx, os.Args[2:])
 	case "prompts":
@@ -844,6 +847,35 @@ func runEcosystems(args []string) error {
 		w = f
 	}
 	return eval.WriteEcosystems(w, ea)
+}
+
+// runSecrets lists the values the pipeline would remove as secrets from
+// each project's original Dockerfile, without the values.
+func runSecrets(args []string) error {
+	fs := flag.NewFlagSet("secrets", flag.ExitOnError)
+	out := fs.String("out", "", "write the markdown here instead of stdout")
+	fs.Parse(args)
+	if fs.NArg() == 0 {
+		return errors.New("give at least one results file")
+	}
+	var records []eval.Record
+	for _, file := range fs.Args() {
+		recs, err := eval.ReadRecords(file)
+		if err != nil {
+			return fmt.Errorf("%s: %w", file, err)
+		}
+		records = append(records, recs...)
+	}
+	var w io.Writer = os.Stdout
+	if *out != "" {
+		f, err := os.Create(*out)
+		if err != nil {
+			return err
+		}
+		defer f.Close()
+		w = f
+	}
+	return eval.WriteSecrets(w, eval.Secrets(records))
 }
 
 // runInventory rebuilds O′ of the given items, as the runner builds it, and

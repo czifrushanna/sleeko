@@ -31,7 +31,15 @@ For each request the adapter:
    edit would touch, unfixable ones collapsed into a single counted line —
    and fits it into the configured context-window budget, dropping the
    lowest-severity packages last and stating how many were dropped.
-5. **Calls an OpenAI-compatible LLM gateway** (chat-completions API) with the
+5. **Removes likely secrets.** `pkg/secrets` replaces likely secrets with
+   `__REDACTED__` before any of the Dockerfile reaches the model: the values
+   of `ENV` and `ARG` names that hold one (`*_TOKEN`, `*_PASSWORD`, `*_KEY`,
+   ...), and anything shaped like a known key or token, or a password in a
+   URL. A Dockerfile rebuilt from image history carries every value baked into
+   the image. The values are not stored, so the proposal cannot restore them.
+   Instead it opens with a comment listing each removed value by name and
+   line, for the owner to set again.
+6. **Calls an OpenAI-compatible LLM gateway** (chat-completions API) with the
    instruction prompt, the recovered Dockerfile, and the condensed report, and
    returns the optimized Dockerfile in the report.
 
