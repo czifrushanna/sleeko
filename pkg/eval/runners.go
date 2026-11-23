@@ -18,6 +18,7 @@ import (
 	"context"
 
 	"github.com/czifrushanna/sleeko/pkg/baseimage"
+	"github.com/czifrushanna/sleeko/pkg/dockerfile"
 	"github.com/czifrushanna/sleeko/pkg/pipeline"
 	"github.com/czifrushanna/sleeko/pkg/score"
 	"github.com/czifrushanna/sleeko/pkg/verify"
@@ -104,8 +105,10 @@ type OptimizeInput struct {
 
 // OptimizeOutput is one pipeline run's result.
 type OptimizeOutput struct {
-	Candidate   string
-	LLMRounds   int
+	Candidate string
+	LLMRounds int
+	// Usage is the token usage of each model call, as pipeline.State has it.
+	Usage       []*dockerfile.Usage
 	Diagnostics []string
 	// Verification is the verify stage's rounds, when the pipeline has one.
 	Verification []pipeline.VerifyRound

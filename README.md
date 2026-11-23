@@ -31,9 +31,19 @@ For each request the adapter:
    edit would touch, unfixable ones collapsed into a single counted line —
    and fits it into the configured context-window budget, dropping the
    lowest-severity packages last and stating how many were dropped.
-5. **Calls an OpenAI-compatible LLM gateway** (chat-completions API) with the
+5. **Removes likely secrets.** `pkg/secrets` replaces likely secrets with
+   `__REDACTED__` before any of the Dockerfile reaches the model: the values
+   of `ENV` and `ARG` names that hold one (`*_TOKEN`, `*_PASSWORD`, `*_KEY`,
+   ...), and anything shaped like a known key or token, or a password in a
+   URL. A Dockerfile rebuilt from image history carries every value baked into
+   the image. The values are not stored, so the proposal cannot restore them.
+   Instead it opens with a comment listing each removed value by name and
+   line, for the owner to set again.
+6. **Calls an OpenAI-compatible LLM gateway** (chat-completions API) with the
    instruction prompt, the recovered Dockerfile, and the condensed report, and
-   returns the optimized Dockerfile in the report.
+   returns the optimized Dockerfile in the report. A parser directive of the
+   original (`# syntax=...`) that the answer lost or moved below a comment is
+   put back at the top, once.
 
 Which gateway and model are used is entirely deploy-time configuration —
 nothing about them is committed to this repository. The instruction prompt
@@ -87,7 +97,11 @@ left unset, the adapter falls back to the prompt embedded from
 format `pkg/scanreport` renders the condensed summary in, and guards against
 the pipeline's known failure modes (hallucinated fix versions, invented
 `COPY` paths the build context does not have, deleting the odd `RUN` line of
-a history-reconstructed Dockerfile). Setting `OPTIMIZER_PROMPT` replaces this
+a history-reconstructed Dockerfile). It also asks the model to explain each
+change in a `# Change:` comment above it, so the owner can review the
+proposal line by line. The model writes these explanations and nothing
+checks them: they make the diff easier to read, but they do not prove that
+a change does what its comment says. Setting `OPTIMIZER_PROMPT` replaces this
 text entirely rather than appending to it — start from a copy of
 `pkg/dockerfile/prompt.txt` if you just want to tweak it.
 

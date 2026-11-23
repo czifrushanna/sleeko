@@ -19,6 +19,8 @@ import (
 	"testing"
 
 	"github.com/stretchr/testify/require"
+
+	"github.com/czifrushanna/sleeko/pkg/secrets"
 )
 
 // TestDefaultPrompt_MatchesScanReportFormat guards against the default prompt
@@ -50,4 +52,18 @@ func TestDefaultPrompt_LeavesRoomForScanReport(t *testing.T) {
 	got := budget.scanReportBudget(DefaultPrompt, "FROM scratch\n")
 	require.Greater(t, got, minScanReportChars*4,
 		"default prompt leaves too little room for the condensed scan report")
+}
+
+// TestDefaultPrompt_AsksForExplanations guards the per-change comments the
+// owner reviews a proposal by: the model is asked to mark each one, so a
+// reader can tell them from the original's own comments.
+func TestDefaultPrompt_AsksForExplanations(t *testing.T) {
+	require.Contains(t, DefaultPrompt, `"# Change:"`)
+	require.NotContains(t, DefaultPrompt, "no explanations")
+}
+
+// TestDefaultPrompt_KeepsThePlaceholder guards the instruction to keep the
+// placeholder pkg/secrets puts where a secret was removed.
+func TestDefaultPrompt_KeepsThePlaceholder(t *testing.T) {
+	require.Contains(t, DefaultPrompt, "Keep every "+secrets.Placeholder+" exactly as it is")
 }

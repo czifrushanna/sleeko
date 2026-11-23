@@ -20,6 +20,9 @@ import (
 	"testing"
 
 	"github.com/stretchr/testify/require"
+
+	"github.com/czifrushanna/sleeko/pkg/secrets"
+	"github.com/czifrushanna/sleeko/pkg/verify"
 )
 
 // recordingStage appends its name to a shared log and to the candidate, so a
@@ -124,4 +127,45 @@ func TestNew(t *testing.T) {
 
 func TestKnownNames(t *testing.T) {
 	require.Equal(t, []string{BaseImageStageName, GenerateStageName, RebaseStageName, VerifyStageName}, KnownNames())
+}
+
+// A secret in the original never reaches the gateway, in the first request
+// or a repair, and the candidate opens with the note naming it.
+func TestPipeline_RemovesSecretsBeforeTheModel(t *testing.T) {
+	const original = "FROM alpine:3.20\nENV DB_PASSWORD=hunter2-secret\nCOPY app /app\nCMD [\"/app\"]\n"
+	// The first answer invents a COPY source, so verify asks for a repair.
+	first := "FROM alpine:3.21\nENV DB_PASSWORD=__REDACTED__\nCOPY app /app\nCOPY x /x\nCMD [\"/app\"]\n"
+	fixed := "FROM alpine:3.21\nENV DB_PASSWORD=__REDACTED__\nCOPY app /app\nCMD [\"/app\"]\n"
+	gw := &scriptedGateway{replies: []string{first, fixed}}
+	srv := gw.serve(t)
+	p, err := New([]string{GenerateStageName, VerifyStageName}, Deps{
+		LLM:             LLM{APIBaseURL: srv.URL, APIKey: "k", Model: "m", Prompt: "optimize:\n"},
+		Verifier:        &verify.Verifier{},
+		MaxRepairRounds: 1,
+	})
+	require.NoError(t, err)
+	st := &State{Original: original, ScanReport: `{"vulnerabilities": []}`}
+	require.NoError(t, p.Run(context.Background(), st))
+
+	require.Len(t, gw.sent, 2)
+	for _, conversation := range gw.sent {
+		for _, m := range conversation {
+			require.NotContains(t, m.Content, "hunter2")
+		}
+	}
+	require.Contains(t, gw.sent[0][0].Content, "ENV DB_PASSWORD=__REDACTED__")
+	require.Equal(t, []secrets.Redaction{{Line: 2, What: "ENV DB_PASSWORD"}}, st.Redactions)
+	require.Equal(t, secrets.Annotate(fixed, st.Redactions), st.Candidate)
+	require.Contains(t, st.Diagnostics, Diagnostic{Stage: RedactStageName, Message: "removed the value of ENV DB_PASSWORD (line 2)"})
+}
+
+// Without secrets nothing changes: no note, no diagnostic.
+func TestPipeline_NoSecretsNoNote(t *testing.T) {
+	var log []string
+	st := &State{Original: "FROM alpine\nENV PORT=8080\n"}
+	require.NoError(t, NewPipeline(&recordingStage{name: "a", log: &log}).Run(context.Background(), st))
+	require.Equal(t, "FROM alpine\nENV PORT=8080\n", st.Original)
+	require.Equal(t, "a;", st.Candidate)
+	require.Empty(t, st.Redactions)
+	require.Empty(t, st.Diagnostics)
 }

@@ -26,6 +26,7 @@ import (
 	"time"
 
 	"github.com/czifrushanna/sleeko/pkg/baseimage"
+	"github.com/czifrushanna/sleeko/pkg/dockerfile"
 	"github.com/czifrushanna/sleeko/pkg/pipeline"
 	"github.com/czifrushanna/sleeko/pkg/score"
 )
@@ -75,6 +76,11 @@ type Record struct {
 	// candidate, round n the n-th repair. Empty for pipelines without verify.
 	Verification []pipeline.VerifyRound `json:"verification,omitempty"`
 	LLMRounds    int                    `json:"llm_rounds"`
+	// Usage is the token usage of each model call as the gateway reported
+	// it, one entry per round, null where it reported none. Absent in records
+	// written before it was recorded, whose token counts eval/plots/tokens.py
+	// reconstructs.
+	Usage []*dockerfile.Usage `json:"usage,omitempty"`
 	// BaseImage is W2's base image table and what the candidate chose;
 	// absent when no table was offered.
 	BaseImage *BaseChoice `json:"base_image,omitempty"`

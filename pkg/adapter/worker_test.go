@@ -15,6 +15,8 @@ import (
 	"github.com/stretchr/testify/require"
 
 	v1 "github.com/czifrushanna/sleeko/pkg/api/v1"
+	"github.com/czifrushanna/sleeko/pkg/dockerfile"
+	"github.com/czifrushanna/sleeko/pkg/pipeline"
 	"github.com/czifrushanna/sleeko/pkg/registry"
 )
 
@@ -68,6 +70,14 @@ func sampleOptimizeRequest() *v1.OptimizeRequest {
 		Artifact:   &v1.Artifact{Repository: "library/photon", Digest: "sha256:artifact"},
 		ScanReport: `{"vulnerabilities":[]}`,
 	}
+}
+
+func TestUsageSummary(t *testing.T) {
+	st := &pipeline.State{LLMRounds: 3, Usage: []*dockerfile.Usage{
+		{PromptTokens: 1000, CompletionTokens: 200}, nil, {PromptTokens: 1500, CompletionTokens: 250},
+	}}
+	require.Equal(t, "model calls: 3, tokens: 2500 prompt, 450 completion (1 of the calls reported no usage)", usageSummary(st))
+	require.Equal(t, "model calls: 0, tokens: 0 prompt, 0 completion", usageSummary(&pipeline.State{}))
 }
 
 func TestFailedReport(t *testing.T) {

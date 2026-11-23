@@ -34,7 +34,9 @@ import (
 const verifyOriginal = "FROM alpine:3.20\nCOPY app /app\nCMD [\"/app\"]\n"
 
 // scriptedGateway answers each request with the next reply, recording the
-// conversations it was sent; a reply of "ERROR" answers 500.
+// conversations it was sent; a reply of "ERROR" answers 500. Each answer
+// reports 100 prompt tokens per message sent and one completion token per
+// byte of the reply.
 type scriptedGateway struct {
 	mu      sync.Mutex
 	replies []string
@@ -57,7 +59,9 @@ func (g *scriptedGateway) serve(t *testing.T) *httptest.Server {
 			return
 		}
 		payload, _ := json.Marshal(map[string]any{"choices": []map[string]any{{"delta": map[string]string{"content": reply}}}})
-		fmt.Fprintf(w, "data: %s\ndata: [DONE]\n", payload)
+		usage, _ := json.Marshal(map[string]any{"choices": []any{},
+			"usage": map[string]int{"prompt_tokens": 100 * len(req.Messages), "completion_tokens": len(reply)}})
+		fmt.Fprintf(w, "data: %s\ndata: %s\ndata: [DONE]\n", payload, usage)
 	}))
 	t.Cleanup(srv.Close)
 	return srv
@@ -121,6 +125,34 @@ func TestVerify_RepairedAndConverges(t *testing.T) {
 	require.Len(t, st.Messages, 4)
 }
 
+// Every repair request resends the whole conversation unchanged: the first
+// request exactly as generate sent it, then each reply as the gateway
+// returned it (code fences included) and each repair message, ending with
+// the new one. The gateway keeps no state between calls, so whatever is not
+// resent the model never sees.
+func TestVerify_RepairResendsTheWholeConversation(t *testing.T) {
+	first := "```dockerfile\n" + twoBad + "```"
+	st, gw := runVerify(t, 2, first, invented, good)
+	require.Len(t, gw.sent, 3)
+
+	prompt := dockerfile.BuildPromptWith("optimize:\n", verifyOriginal, `{"vulnerabilities": []}`, dockerfile.Budget{}, "")
+	require.Equal(t, []dockerfile.Message{{Role: "user", Content: prompt}}, gw.sent[0])
+
+	// Chat trims the joined reply; the conversation keeps it otherwise as is.
+	replies := []string{strings.TrimSpace(first), strings.TrimSpace(invented)}
+	for k := 1; k < len(gw.sent); k++ {
+		prev, req := gw.sent[k-1], gw.sent[k]
+		require.Len(t, req, len(prev)+2, "request %d", k)
+		require.Equal(t, prev, req[:len(prev)], "request %d must start with request %d unchanged", k, k-1)
+		require.Equal(t, dockerfile.Message{Role: "assistant", Content: replies[k-1]}, req[len(prev)], "request %d", k)
+		require.Equal(t, dockerfile.Message{Role: "user", Content: RepairMessage(st.Verification[k-1].Result)}, req[len(prev)+1], "request %d", k)
+	}
+
+	// The state keeps the last request and its reply, for a later stage.
+	want := append(append([]dockerfile.Message{}, gw.sent[2]...), dockerfile.Message{Role: "assistant", Content: strings.TrimSpace(good)})
+	require.Equal(t, want, st.Messages)
+}
+
 func TestVerify_NeverConvergesKeepsTheBest(t *testing.T) {
 	// Round 0 fails two checks, round 1 one, round 2 does not parse: the
 	// round-1 candidate, with the fewest failures, is returned.
@@ -156,6 +188,19 @@ func TestVerify_FailedRepairCallKeepsTheCandidate(t *testing.T) {
 	require.Contains(t, st.Diagnostics[0].Message, "repair round 1 failed")
 }
 
+// Every call's usage is kept in call order, a failed call's as nil, so the
+// list lines up with LLMRounds.
+func TestVerify_RecordsUsagePerCall(t *testing.T) {
+	st, _ := runVerify(t, 2, invented, "ERROR")
+	require.Equal(t, []*dockerfile.Usage{{PromptTokens: 100, CompletionTokens: len(invented)}, nil}, st.Usage)
+
+	st, _ = runVerify(t, 2, invented, good)
+	require.Equal(t, []*dockerfile.Usage{
+		{PromptTokens: 100, CompletionTokens: len(invented)},
+		{PromptTokens: 300, CompletionTokens: len(good)},
+	}, st.Usage)
+}
+
 func TestVerify_NeedsACandidateAndAVerifier(t *testing.T) {
 	v := &Verify{verifier: &verify.Verifier{}}
 	require.ErrorContains(t, v.Run(context.Background(), &State{}), "run generate first")
@@ -172,7 +217,8 @@ func TestRepairMessage(t *testing.T) {
 		"- line 1: the base image python:3.99 does not exist\n"+
 		"\nAlso check these; keep them only if they were intended:\n"+
 		"- the original's RUN at line 5 is gone: make\n"+
-		"\nReturn the complete corrected Dockerfile and nothing else. Keep the improvements that were not part of these problems.\n", msg)
+		"\nReturn the complete corrected Dockerfile and nothing else. Keep the improvements that were not part of these problems, "+
+		"keep a \"# Change:\" comment above each change, and update the comments of the instructions you fix now.\n", msg)
 }
 
 // TestSampling: every LLM call of an optimization, repairs included, sends

@@ -17,6 +17,7 @@ package verify
 import (
 	"context"
 	"errors"
+	"fmt"
 	"strings"
 	"testing"
 
@@ -320,4 +321,36 @@ func TestExistence(t *testing.T) {
 
 	r = (&Verifier{}).Existence(context.Background(), Input{Original: original, Candidate: original})
 	require.Equal(t, "no lookups configured", r.Skipped[CheckBaseTag])
+}
+
+func TestCoverage(t *testing.T) {
+	c := candidate(map[string]string{
+		"FROM python:3.11-slim":   "FROM python:3.12-slim",
+		"apt-get install -y curl": "apt-get install -y curl=7.88.1-10+deb12u12",
+	}, "RUN pip install requests==2.32.3 flask", "RUN apk add musl=1.2.5-r0", "RUN npm install -g serve@14.2.3\n")
+	got := Coverage(Input{Original: original, Candidate: c, Scan: scan})
+	var summary []string
+	for _, p := range got {
+		summary = append(summary, fmt.Sprintf("%s %s checked=%v %s", p.Manager, p.Name, p.Checked, p.Why))
+	}
+	require.Equal(t, []string{
+		"apt curl checked=false the Debian/Ubuntu release of stage 0's base image is not known",
+		"pip requests checked=true ",
+		"apk musl checked=false apk pins are not checked",
+		"npm serve checked=false npm pins are not checked",
+	}, summary)
+
+	// The same base as the original: the release is known, so the apt pin is
+	// checked, as Verify checks it.
+	c = candidate(map[string]string{"apt-get install -y curl": "apt-get install -y curl=7.88.1-10+deb12u12"})
+	got = Coverage(Input{Original: original, Candidate: c, Scan: scan})
+	require.Len(t, got, 1)
+	require.True(t, got[0].Checked)
+
+	// Extra apt sources: skipped, with Verify's reason.
+	c = strings.Replace(c, "RUN apt-get update", "RUN add-apt-repository ppa:x/y\nRUN apt-get update", 1)
+	got = Coverage(Input{Original: original, Candidate: c, Scan: scan})
+	require.Equal(t, "the Dockerfile adds apt sources besides the distribution's archive", got[0].Why)
+
+	require.Empty(t, Coverage(Input{Original: original, Candidate: "FROM"}))
 }

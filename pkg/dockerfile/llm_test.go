@@ -312,12 +312,12 @@ func TestUnreachable(t *testing.T) {
 	require.NoError(t, err)
 	addr := ln.Addr().String()
 	require.NoError(t, ln.Close())
-	_, err = Chat(context.Background(), "http://"+addr, "k", "m", []Message{{Role: "user", Content: "x"}}, 0, Sampling{})
+	_, _, err = Chat(context.Background(), "http://"+addr, "k", "m", []Message{{Role: "user", Content: "x"}}, 0, Sampling{})
 	require.Error(t, err)
 	require.True(t, Unreachable(err), "%v", err)
 	require.True(t, Unreachable(fmt.Errorf("stage generate: %w", err)), "wrapped")
 
-	_, err = Chat(context.Background(), "http://no-such-host.invalid", "k", "m", nil, 0, Sampling{})
+	_, _, err = Chat(context.Background(), "http://no-such-host.invalid", "k", "m", nil, 0, Sampling{})
 	require.True(t, Unreachable(err), "DNS failure: %v", err)
 
 	// The gateway answered: not unreachable, whatever it said.
@@ -325,9 +325,38 @@ func TestUnreachable(t *testing.T) {
 		w.WriteHeader(http.StatusInternalServerError)
 	}))
 	defer ts.Close()
-	_, err = Chat(context.Background(), ts.URL, "k", "m", nil, 0, Sampling{})
+	_, _, err = Chat(context.Background(), ts.URL, "k", "m", nil, 0, Sampling{})
 	require.Error(t, err)
 	require.False(t, Unreachable(err))
 	require.False(t, Unreachable(nil))
 	require.False(t, Unreachable(errors.New("context deadline exceeded")))
+}
+
+// Chat asks for the token usage and returns what the stream's last chunk
+// reports; a gateway that reports none gives nil, not zero counts.
+func TestChat_Usage(t *testing.T) {
+	var got chatRequest
+	ts := httptest.NewServer(http.HandlerFunc(func(w http.ResponseWriter, r *http.Request) {
+		require.NoError(t, json.NewDecoder(r.Body).Decode(&got))
+		fmt.Fprintln(w, `data: {"choices":[{"delta":{"content":"FROM scratch"}}],"usage":null}`)
+		fmt.Fprintln(w, `data: {"choices":[],"usage":{"prompt_tokens":1200,"completion_tokens":34,"total_tokens":1234}}`)
+		fmt.Fprintln(w, "data: [DONE]")
+	}))
+	defer ts.Close()
+
+	reply, usage, err := Chat(context.Background(), ts.URL, "k", "m", []Message{{Role: "user", Content: "x"}}, 0, Sampling{})
+	require.NoError(t, err)
+	require.Equal(t, "FROM scratch", reply)
+	require.Equal(t, &Usage{PromptTokens: 1200, CompletionTokens: 34}, usage)
+	require.NotNil(t, got.StreamOptions)
+	require.True(t, got.StreamOptions.IncludeUsage)
+
+	silent := httptest.NewServer(http.HandlerFunc(func(w http.ResponseWriter, _ *http.Request) {
+		fmt.Fprintln(w, `data: {"choices":[{"delta":{"content":"FROM scratch"}}]}`)
+		fmt.Fprintln(w, "data: [DONE]")
+	}))
+	defer silent.Close()
+	_, usage, err = Chat(context.Background(), silent.URL, "k", "m", nil, 0, Sampling{})
+	require.NoError(t, err)
+	require.Nil(t, usage)
 }

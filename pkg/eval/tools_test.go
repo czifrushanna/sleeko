@@ -30,6 +30,7 @@ import (
 
 	"github.com/stretchr/testify/require"
 
+	"github.com/czifrushanna/sleeko/pkg/dockerfile"
 	"github.com/czifrushanna/sleeko/pkg/pipeline"
 	"github.com/czifrushanna/sleeko/pkg/score"
 )
@@ -362,13 +363,16 @@ func TestPipelineOptimizer(t *testing.T) {
 		offset = st.SeedOffset
 		st.Candidate = "FROM alpine:3.21\n"
 		st.LLMRounds = 2
+		st.Usage = []*dockerfile.Usage{{PromptTokens: 900, CompletionTokens: 80}, nil}
 		st.Diagnostics = append(st.Diagnostics, pipeline.Diagnostic{Stage: "verify", Message: "dropped RUN"})
 		return nil
 	}))
 	out, err := (&PipelineOptimizer{Pipeline: ok}).Optimize(context.Background(), OptimizeInput{Dockerfile: "FROM alpine:3.20\n", Repetition: 3})
 	require.NoError(t, err)
 	require.Equal(t, int64(3), offset, "the repetition becomes the seed offset")
-	require.Equal(t, OptimizeOutput{Candidate: "FROM alpine:3.21\n", LLMRounds: 2, Diagnostics: []string{"verify: dropped RUN"}}, out)
+	require.Equal(t, OptimizeOutput{Candidate: "FROM alpine:3.21\n", LLMRounds: 2,
+		Usage:       []*dockerfile.Usage{{PromptTokens: 900, CompletionTokens: 80}, nil},
+		Diagnostics: []string{"verify: dropped RUN"}}, out)
 
 	empty := pipeline.NewPipeline(stageFunc(func(*pipeline.State) error { return nil }))
 	_, err = (&PipelineOptimizer{Pipeline: empty}).Optimize(context.Background(), OptimizeInput{})

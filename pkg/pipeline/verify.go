@@ -70,8 +70,9 @@ func (v *Verify) Run(ctx context.Context, st *State) error {
 	for round := 1; round <= v.maxRounds && !current.Passed(); round++ {
 		messages := append(append([]dockerfile.Message{}, st.Messages...),
 			dockerfile.Message{Role: "user", Content: RepairMessage(current)})
-		reply, err := dockerfile.Chat(ctx, v.llm.APIBaseURL, v.llm.APIKey, v.llm.Model, messages, v.llm.Budget.MaxTokens, v.llm.sampling(st))
+		reply, usage, err := dockerfile.Chat(ctx, v.llm.APIBaseURL, v.llm.APIKey, v.llm.Model, messages, v.llm.Budget.MaxTokens, v.llm.sampling(st))
 		st.LLMRounds++
+		st.Usage = append(st.Usage, usage)
 		if err != nil {
 			st.GatewayUnreachable = st.GatewayUnreachable || dockerfile.Unreachable(err)
 			// Keep what we have: a failed repair call is not a failed run.
@@ -120,6 +121,7 @@ func RepairMessage(r verify.Result) string {
 			b.WriteString("- " + f.Message + "\n")
 		}
 	}
-	b.WriteString("\nReturn the complete corrected Dockerfile and nothing else. Keep the improvements that were not part of these problems.\n")
+	b.WriteString("\nReturn the complete corrected Dockerfile and nothing else. Keep the improvements that were not part of these problems, ")
+	b.WriteString("keep a \"# Change:\" comment above each change, and update the comments of the instructions you fix now.\n")
 	return b.String()
 }

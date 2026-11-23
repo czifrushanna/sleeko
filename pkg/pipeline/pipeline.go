@@ -30,16 +30,23 @@ import (
 
 	"github.com/czifrushanna/sleeko/pkg/baseimage"
 	"github.com/czifrushanna/sleeko/pkg/dockerfile"
+	"github.com/czifrushanna/sleeko/pkg/secrets"
 	"github.com/czifrushanna/sleeko/pkg/verify"
 )
 
 // State is what flows through the stages of one optimization. Stages read the
 // inputs, replace Candidate and append to Diagnostics; they never touch
-// Original or ScanReport, so every stage sees what the artifact actually holds.
+// Original or ScanReport, so every stage sees what the artifact actually holds,
+// less its secrets.
 type State struct {
 	// Original is the Dockerfile recovered from the artifact: extracted from its
-	// provenance attestation or reconstructed from image history.
+	// provenance attestation or reconstructed from image history. Run removes
+	// likely secrets from it before the first stage (see Redactions), so no
+	// stage, and no model, ever sees them.
 	Original string
+	// Redactions lists the values Run removed from Original. The values
+	// themselves are not kept anywhere.
+	Redactions []secrets.Redaction
 	// Generated reports that Original was reconstructed from image history, so
 	// it is a best-effort approximation rather than the file that was built.
 	Generated bool
@@ -54,6 +61,10 @@ type State struct {
 	Diagnostics []Diagnostic
 	// LLMRounds counts the gateway calls made for this optimization.
 	LLMRounds int
+	// Usage is the token usage of each gateway call, in call order, one entry
+	// per round: nil where the gateway did not report it, or the call
+	// failed before it could.
+	Usage []*dockerfile.Usage
 	// Messages is the conversation with the gateway so far, for stages that
 	// follow up on it (a repair round).
 	Messages []dockerfile.Message
@@ -122,14 +133,33 @@ func NewPipeline(stages ...Stage) *Pipeline {
 	return &Pipeline{stages: stages}
 }
 
-// Run executes every stage in order and stops at the first error, which is
-// returned as a *StageError.
+// RedactStageName names the diagnostics of the secret removal Run does
+// before the stages. It is not a stage: it always runs.
+const RedactStageName = "redact"
+
+// Run removes likely secrets from Original, executes every stage in order and
+// stops at the first error, which is returned as a *StageError. The candidate
+// then gets back any parser directive of the original it lost (see
+// KeepDirectives) and, when secrets were removed, opens with a note saying
+// which, since the proposal cannot restore them (see pkg/secrets).
 func (p *Pipeline) Run(ctx context.Context, st *State) error {
+	var found []secrets.Redaction
+	st.Original, found = secrets.Redact(st.Original)
+	st.Redactions = append(st.Redactions, found...)
+	for _, r := range found {
+		st.Diagnostics = append(st.Diagnostics, Diagnostic{Stage: RedactStageName, Message: "removed the value of " + r.String()})
+	}
 	for _, s := range p.stages {
 		if err := s.Run(ctx, st); err != nil {
 			return &StageError{Stage: s.Name(), Err: err}
 		}
 	}
+	var fixed []string
+	st.Candidate, fixed = KeepDirectives(st.Original, st.Candidate)
+	for _, m := range fixed {
+		st.Diagnostics = append(st.Diagnostics, Diagnostic{Stage: DirectivesName, Message: m})
+	}
+	st.Candidate = secrets.Annotate(st.Candidate, st.Redactions)
 	return nil
 }
 

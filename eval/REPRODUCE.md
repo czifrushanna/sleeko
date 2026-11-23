@@ -12,7 +12,7 @@ Everything the paper reports was computed from the files in
 [`eval/results/`](results/README.md): the records of every attempt, the
 scans of every image, the run logs, the reports and analyses, and the
 figures. They can be recreated from these files directly, without running
-the study again; the commands of [step 6](#6-recreate-the-papers-results)
+the study again; the commands of [step 8](#8-recreate-the-papers-results)
 reproduce every report, analysis and figure byte for byte.
 
 ## Requirements
@@ -149,9 +149,44 @@ the run info and O′'s saved scan, with the code and settings of the run;
 (requirements: `eval/plots/requirements-tokens.txt`) and adds the latency
 and number of calls from the records. The first request and the final answer
 of an attempt are exact; a repair request resends the conversation with the
-final answer standing in for the earlier ones.
+final answer standing in for the earlier ones. Runs after the paper's record
+the gateway's own count instead: each record's `usage` lists the prompt and
+completion tokens of every model call, in order, and is `null` for a call the
+gateway reported none for. The pipeline asks for it with the
+chat-completions `stream_options.include_usage` field.
 
-## 6. Recreate the paper's results
+## 6. Quality of service across ecosystems
+
+```sh
+bin/sleeko-eval ecosystems -manifest eval/benchmark/v1.yaml -out OUT/ecosystems.md \
+  RESULTS_DIR/w0.jsonl RESULTS_DIR/w1.jsonl RESULTS_DIR/w2.jsonl
+```
+
+Done after the paper, from the same records and scans, so nothing is re-run.
+`ecosystems` splits the solved projects, G3's coverage of the pinned package
+versions and the share of projects offered a base image table by language
+and by distro family. These come from the manifest. G3 looks up only apt and
+pip pins. `ecosystems` counts every exact pin it can read, on apt, pip, apk,
+npm, yarn, pnpm, gem and go command lines. A pin is *checked*, *skipped* (apt
+or pip with an unknown package source: G3's own reasons for skipping), or
+*not covered* (no check knows its manager).
+Repeat it on the records of later runs to compare.
+
+## 7. Secrets in the original Dockerfiles
+
+```sh
+bin/sleeko-eval secrets -out eval/results/secrets.md \
+  RESULTS_DIR/w0.jsonl RESULTS_DIR/w1.jsonl RESULTS_DIR/w2.jsonl
+```
+
+Since the paper, the pipeline removes likely secrets from the Dockerfile
+before any model sees it (`pkg/secrets`), and the proposal names each removed
+value, without the value, for the owner to set again. `secrets` runs the same
+removal over each project's original Dockerfile, so it shows which projects a
+run now sends with a value replaced. In the study that is one project of 56,
+whose `JWT_SECRET` has a default value.
+
+## 8. Recreate the paper's results
 
 With the committed results, the paper's outputs are recreated without
 running anything against a registry or a model:

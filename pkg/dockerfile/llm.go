@@ -39,12 +39,25 @@ type Message struct {
 type chatMessage = Message
 
 type chatRequest struct {
-	Model       string        `json:"model"`
-	Messages    []chatMessage `json:"messages"`
-	Stream      bool          `json:"stream"`
-	MaxTokens   int           `json:"max_tokens,omitempty"`
-	Temperature *float64      `json:"temperature,omitempty"`
-	Seed        *int64        `json:"seed,omitempty"`
+	Model         string         `json:"model"`
+	Messages      []chatMessage  `json:"messages"`
+	Stream        bool           `json:"stream"`
+	StreamOptions *streamOptions `json:"stream_options,omitempty"`
+	MaxTokens     int            `json:"max_tokens,omitempty"`
+	Temperature   *float64       `json:"temperature,omitempty"`
+	Seed          *int64         `json:"seed,omitempty"`
+}
+
+// streamOptions asks an OpenAI-compatible gateway to end the stream with a
+// chunk that reports the call's token usage.
+type streamOptions struct {
+	IncludeUsage bool `json:"include_usage"`
+}
+
+// Usage is the token count of one call, as the gateway reports it.
+type Usage struct {
+	PromptTokens     int `json:"prompt_tokens"`
+	CompletionTokens int `json:"completion_tokens"`
 }
 
 // Sampling sets how the gateway samples the reply. A nil field is not sent,
@@ -60,6 +73,9 @@ type chatResponse struct {
 		Message chatMessage `json:"message"`
 		Delta   chatMessage `json:"delta"`
 	} `json:"choices"`
+	// Usage is sent in the last chunk, which has no choices, when the
+	// request asks for it; other chunks leave it out or send null.
+	Usage *Usage `json:"usage"`
 }
 
 // scanReportHeading introduces the condensed scan report in the prompt, after
@@ -130,7 +146,8 @@ func (b Budget) scanReportBudget(promptPrefix, dockerfile string) int {
 // context window (see pkg/scanreport).
 func OptimizeDockerfile(ctx context.Context, apiBaseURL, apiKey, model, promptPrefix, dockerfile, scanReport string, budget Budget) (string, error) {
 	prompt := BuildPrompt(promptPrefix, dockerfile, scanReport, budget)
-	return Chat(ctx, apiBaseURL, apiKey, model, []Message{{Role: "user", Content: prompt}}, budget.MaxTokens, Sampling{})
+	reply, _, err := Chat(ctx, apiBaseURL, apiKey, model, []Message{{Role: "user", Content: prompt}}, budget.MaxTokens, Sampling{})
+	return reply, err
 }
 
 // BuildPrompt is the optimization prompt: the instructions, the Dockerfile,
@@ -161,26 +178,28 @@ func Unreachable(err error) bool {
 }
 
 // Chat sends a conversation to the gateway and returns the reply, streamed
-// and joined. A follow-up turn (a repair round) sends the whole conversation
+// and joined, and the call's token usage: nil when the gateway does not
+// report it. A follow-up turn (a repair round) sends the whole conversation
 // so far, ending with the new user message. maxTokens of 0 omits the field.
-func Chat(ctx context.Context, apiBaseURL, apiKey, model string, messages []Message, maxTokens int, sampling Sampling) (string, error) {
+func Chat(ctx context.Context, apiBaseURL, apiKey, model string, messages []Message, maxTokens int, sampling Sampling) (string, *Usage, error) {
 	reqBody := chatRequest{
-		Model:       model,
-		Messages:    messages,
-		Stream:      true,
-		MaxTokens:   maxTokens,
-		Temperature: sampling.Temperature,
-		Seed:        sampling.Seed,
+		Model:         model,
+		Messages:      messages,
+		Stream:        true,
+		StreamOptions: &streamOptions{IncludeUsage: true},
+		MaxTokens:     maxTokens,
+		Temperature:   sampling.Temperature,
+		Seed:          sampling.Seed,
 	}
 
 	body, err := json.Marshal(reqBody)
 	if err != nil {
-		return "", err
+		return "", nil, err
 	}
 
 	req, err := http.NewRequestWithContext(ctx, http.MethodPost, apiBaseURL, bytes.NewReader(body))
 	if err != nil {
-		return "", err
+		return "", nil, err
 	}
 	req.Header.Set("Authorization", "Bearer "+apiKey)
 	req.Header.Set("Content-Type", "application/json")
@@ -188,19 +207,20 @@ func Chat(ctx context.Context, apiBaseURL, apiKey, model string, messages []Mess
 	client := &http.Client{Timeout: 90 * time.Second}
 	resp, err := client.Do(req)
 	if err != nil {
-		return "", err
+		return "", nil, err
 	}
 	defer resp.Body.Close()
 
 	if resp.StatusCode < 200 || resp.StatusCode >= 300 {
 		respBody, err := io.ReadAll(resp.Body)
 		if err != nil {
-			return "", err
+			return "", nil, err
 		}
-		return "", fmt.Errorf("llm gateway returned %s: %s", resp.Status, strings.TrimSpace(string(respBody)))
+		return "", nil, fmt.Errorf("llm gateway returned %s: %s", resp.Status, strings.TrimSpace(string(respBody)))
 	}
 
 	var optimized strings.Builder
+	var usage *Usage
 	scanner := bufio.NewScanner(resp.Body)
 	for scanner.Scan() {
 		line := strings.TrimSpace(scanner.Text())
@@ -217,6 +237,9 @@ func Chat(ctx context.Context, apiBaseURL, apiKey, model string, messages []Mess
 		if err := json.Unmarshal([]byte(payload), &parsed); err != nil {
 			continue
 		}
+		if parsed.Usage != nil {
+			usage = parsed.Usage
+		}
 		if len(parsed.Choices) == 0 {
 			continue
 		}
@@ -231,13 +254,13 @@ func Chat(ctx context.Context, apiBaseURL, apiKey, model string, messages []Mess
 		}
 	}
 	if err := scanner.Err(); err != nil {
-		return "", err
+		return "", nil, err
 	}
 
 	result := strings.TrimSpace(optimized.String())
 	if result == "" {
-		return "", fmt.Errorf("llm gateway returned no optimized content")
+		return "", usage, fmt.Errorf("llm gateway returned no optimized content")
 	}
 
-	return result, nil
+	return result, usage, nil
 }

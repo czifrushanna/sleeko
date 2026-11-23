@@ -66,8 +66,9 @@ func (g *Generate) Name() string { return GenerateStageName }
 func (g *Generate) Run(ctx context.Context, st *State) error {
 	prompt := dockerfile.BuildPromptWith(g.llm.Prompt, st.Original, st.ScanReport, g.llm.Budget, strings.Join(st.PromptSections, ""))
 	messages := []dockerfile.Message{{Role: "user", Content: prompt}}
-	optimized, err := dockerfile.Chat(ctx, g.llm.APIBaseURL, g.llm.APIKey, g.llm.Model, messages, g.llm.Budget.MaxTokens, g.llm.sampling(st))
+	optimized, usage, err := dockerfile.Chat(ctx, g.llm.APIBaseURL, g.llm.APIKey, g.llm.Model, messages, g.llm.Budget.MaxTokens, g.llm.sampling(st))
 	st.LLMRounds++
+	st.Usage = append(st.Usage, usage)
 	if err != nil {
 		st.GatewayUnreachable = dockerfile.Unreachable(err)
 		return err
