@@ -41,7 +41,9 @@ For each request the adapter:
    line, for the owner to set again.
 6. **Calls an OpenAI-compatible LLM gateway** (chat-completions API) with the
    instruction prompt, the recovered Dockerfile, and the condensed report, and
-   returns the optimized Dockerfile in the report.
+   returns the optimized Dockerfile in the report. A parser directive of the
+   original (`# syntax=...`) that the answer lost or moved below a comment is
+   put back at the top, once.
 
 Which gateway and model are used is entirely deploy-time configuration —
 nothing about them is committed to this repository. The instruction prompt

@@ -138,9 +138,10 @@ func NewPipeline(stages ...Stage) *Pipeline {
 const RedactStageName = "redact"
 
 // Run removes likely secrets from Original, executes every stage in order and
-// stops at the first error, which is returned as a *StageError. When secrets
-// were removed, the candidate opens with a note saying which, since the
-// proposal cannot restore them (see pkg/secrets).
+// stops at the first error, which is returned as a *StageError. The candidate
+// then gets back any parser directive of the original it lost (see
+// KeepDirectives) and, when secrets were removed, opens with a note saying
+// which, since the proposal cannot restore them (see pkg/secrets).
 func (p *Pipeline) Run(ctx context.Context, st *State) error {
 	var found []secrets.Redaction
 	st.Original, found = secrets.Redact(st.Original)
@@ -152,6 +153,11 @@ func (p *Pipeline) Run(ctx context.Context, st *State) error {
 		if err := s.Run(ctx, st); err != nil {
 			return &StageError{Stage: s.Name(), Err: err}
 		}
+	}
+	var fixed []string
+	st.Candidate, fixed = KeepDirectives(st.Original, st.Candidate)
+	for _, m := range fixed {
+		st.Diagnostics = append(st.Diagnostics, Diagnostic{Stage: DirectivesName, Message: m})
 	}
 	st.Candidate = secrets.Annotate(st.Candidate, st.Redactions)
 	return nil
