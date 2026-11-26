@@ -20,6 +20,9 @@ import (
 	"errors"
 	"fmt"
 	"path/filepath"
+	"strings"
+	"sync"
+	"time"
 
 	"github.com/czifrushanna/sleeko/pkg/score"
 )
@@ -67,6 +70,30 @@ func (t *TrivyScanner) command(archive string, args ...string) (string, []string
 	return "docker", append(append(docker, args...), "--cache-dir", containerCache)
 }
 
+// cacheLocks serializes this process's Trivy runs that share a cache
+// directory, one channel of capacity 1 per directory. Trivy holds its
+// cache's lock for a whole run, so two runs on one cache never overlap
+// anyway; but the second waits for the lock only briefly, then fails ("cache
+// may be in use by another process"), which a long scan outlasts. Queued
+// here, it waits instead.
+var cacheLocks sync.Map
+
+func cacheLock(dir string) chan struct{} {
+	l, _ := cacheLocks.LoadOrStore(dir, make(chan struct{}, 1))
+	return l.(chan struct{})
+}
+
+// cacheRetryDelays are the waits before running Trivy again when another
+// process holds its cache (another sleeko-eval on the same work directory).
+var cacheRetryDelays = []time.Duration{15 * time.Second, 30 * time.Second, time.Minute, 2 * time.Minute}
+
+// cacheInUse reports whether Trivy failed because another process holds its
+// cache's lock.
+func cacheInUse(res execResult, err error) bool {
+	return err == nil && res.ExitCode != 0 &&
+		strings.Contains(string(res.Stderr)+string(res.Stdout), "cache may be in use by another process")
+}
+
 func (t *TrivyScanner) run(ctx context.Context, what, archive string, args ...string) (execResult, error) {
 	if !filepath.IsAbs(t.CacheDir) {
 		return execResult{}, fmt.Errorf("trivy cache dir %q must be absolute", t.CacheDir)
@@ -75,9 +102,26 @@ func (t *TrivyScanner) run(ctx context.Context, what, archive string, args ...st
 	if run == nil {
 		run = runCommand
 	}
+	lock := cacheLock(t.CacheDir)
+	select {
+	case lock <- struct{}{}:
+	case <-ctx.Done():
+		return execResult{}, fmt.Errorf("%s: %w", what, ctx.Err())
+	}
+	defer func() { <-lock }()
+
 	name, full := t.command(archive, args...)
-	res, err := run(ctx, "", name, full...)
-	return mustSucceed(res, err, what)
+	for attempt := 0; ; attempt++ {
+		res, err := run(ctx, "", name, full...)
+		if attempt == len(cacheRetryDelays) || !cacheInUse(res, err) {
+			return mustSucceed(res, err, what)
+		}
+		select {
+		case <-time.After(cacheRetryDelays[attempt]):
+		case <-ctx.Done():
+			return res, fmt.Errorf("%s: %w", what, ctx.Err())
+		}
+	}
 }
 
 // DownloadDB downloads the vulnerability and Java databases into CacheDir.
