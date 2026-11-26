@@ -464,7 +464,8 @@ func (r *Runner) attempt(ctx context.Context, it Item, src string, oFile *dfpars
 		OS: scan.OS, EOSL: scan.EOSL, User: img.Contract.User, BuiltAt: r.now(),
 	}
 
-	gates[score.G5Behaviour] = score.CheckBehaviour(r.Smoker.Smoke(ctx, img, it.Platform, it.Smoke), base.Contract, img.Contract)
+	gates[score.G5Behaviour] = score.CheckBehaviour(r.Smoker.Smoke(ctx, img, it.Platform, it.Smoke),
+		score.ImageContract(base.Contract), score.ImageContract(img.Contract))
 	gates[score.G6NoNewSevere] = score.CheckNoNewSevere(base.Scan, scan.Result)
 	if base.PackagesListed && scan.PackagesListed {
 		gates[score.G6NewPackages] = score.CheckNewPackages(base.Scan, base.Packages, scan.Result, scan.Packages)

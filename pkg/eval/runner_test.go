@@ -434,6 +434,17 @@ func TestRun_RefinedG6(t *testing.T) {
 	require.False(t, score.StrictSuccess(rec.Gates, rec.Components.DeltaV, rec.Components.DeltaS, score.DefaultSizeTolerance))
 }
 
+// TestRun_UnsetWorkdirIsRoot: an O′ whose config sets no working directory
+// runs in "/", so a C whose new base sets "/" keeps its contract.
+func TestRun_UnsetWorkdirIsRoot(t *testing.T) {
+	h := newHarness(t, &fakeOptimizer{candidate: strings.Replace(candidate("# vulns="), "WORKDIR /app", "WORKDIR /", 1)})
+	writeOriginal(h, strings.Replace(originalDockerfile, "WORKDIR /app\n", "", 1))
+	recs := h.run(t)
+	require.Len(t, recs, 1)
+	require.Equal(t, StatusMeasured, recs[0].Status, recs[0].Error)
+	require.Equal(t, pass, gateStatuses(recs[0])[score.G5Behaviour])
+}
+
 func TestRun_OptimizerFailure(t *testing.T) {
 	h := newHarness(t, &fakeOptimizer{err: errors.New("llm gateway returned 500")})
 	recs := h.run(t)

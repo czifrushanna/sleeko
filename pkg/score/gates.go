@@ -164,7 +164,9 @@ type Contract struct {
 	Entrypoint []string
 	Cmd        []string
 	// Expose holds ports; "8080" and "8080/tcp" are the same port.
-	Expose  []string
+	Expose []string
+	// Workdir is empty when not set: in an image config that means "/" (see
+	// ImageContract), in a Dockerfile the base image's.
 	Workdir string
 	// User is empty when not set, which means root.
 	User string
@@ -185,6 +187,17 @@ func ContractFromDockerfile(rc dfparse.RuntimeContract) Contract {
 	}
 }
 
+// ImageContract is an image config's runtime contract as G5 compares it: a
+// config without a WorkingDir starts its containers in "/", so an image that
+// leaves it empty and one that sets "/" (as newer releases of some base
+// images do) have the same working directory.
+func ImageContract(c Contract) Contract {
+	if c.Workdir == "" {
+		c.Workdir = "/"
+	}
+	return c
+}
+
 func commandArgs(c *dfparse.Command) []string {
 	switch {
 	case c == nil:
@@ -200,7 +213,7 @@ func commandArgs(c *dfparse.Command) []string {
 // unchanged — ENTRYPOINT, CMD, EXPOSE and WORKDIR equal, and USER either
 // equal or changed from root to a non-root user. smokeErr is the smoke
 // test's error, nil on success; o and c come from the built O′ and C image
-// configs.
+// configs, through ImageContract.
 func CheckBehaviour(smokeErr error, o, c Contract) Gate {
 	if smokeErr != nil {
 		return fail(G5Behaviour, "smoke test: %v", smokeErr)

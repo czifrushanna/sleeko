@@ -138,6 +138,18 @@ func TestCheckBehaviour(t *testing.T) {
 	}
 }
 
+func TestImageContract(t *testing.T) {
+	unset, root := Contract{Cmd: []string{"/server"}}, Contract{Cmd: []string{"/server"}, Workdir: "/"}
+	// An image config without a WorkingDir runs in "/", like one that sets it.
+	require.Equal(t, root, ImageContract(unset))
+	require.Equal(t, Fail, CheckBehaviour(nil, unset, root).Status)
+	require.Equal(t, Pass, CheckBehaviour(nil, ImageContract(unset), ImageContract(root)).Status)
+	// Another directory is still a change.
+	g := CheckBehaviour(nil, ImageContract(unset), ImageContract(Contract{Cmd: []string{"/server"}, Workdir: "/app"}))
+	require.Equal(t, Fail, g.Status)
+	require.Contains(t, g.Reason, `WORKDIR "/" -> "/app"`)
+}
+
 func TestContractFromDockerfile(t *testing.T) {
 	contract := func(src string) Contract {
 		rc, err := mustParse(t, src).RuntimeContract()

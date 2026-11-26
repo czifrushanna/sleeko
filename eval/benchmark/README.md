@@ -140,6 +140,14 @@ moving off an end-of-life release, does not count). Success uses the
 refined G6; the report and the analyses also give success under the strict
 one. Records from before the refined G6 have only the strict, which their
 success used.
+G5 reads a working directory the image config leaves unset as `/`, where
+Docker starts the container, so a newer base that sets `/` explicitly does
+not change the contract. The TDK report's records compared them as
+written: three of their G5 failures are `WORKDIR "" -> "/"` alone
+(`d3-projectdiscovery-httpx` repetition 1 in W0, W0+W1 and the baseline);
+the W0 and W0+W1 ones would otherwise succeed, though the project counts as
+solved in both through its other repetitions. Their records, and reports
+from them, keep the gate as it was measured.
 The run scripts fix the LLM's sampling (`LLMGW_TEMPERATURE` 0.7,
 `LLMGW_SEED` 1000); repetition n of an attempt uses seed 1000 + n for all its
 LLM calls, so repetitions differ but every attempt can be replayed. Records
