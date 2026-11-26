@@ -145,7 +145,13 @@ scanner only now reports in a package O′ already had, typically after
 moving off an end-of-life release, does not count). Success uses the
 refined G6; the report and the analyses also give success under the strict
 one. Records from before the refined G6 have only the strict, which their
-success used.
+success used. The refined G6 does not know which packages pip and npm
+vendor inside themselves (pip's `urllib3` and `msgpack`, npm's `undici`) or
+an interpreter image bundles (`setuptools`): when C's newer base brings a
+pip, npm or interpreter whose bundled packages the scanner lists and O′'s
+did not, their findings count as new to C, though neither the model nor
+the rule added them. In a seven-project smoke run of the end-of-life-aware
+rule alone, this failed three of its moves.
 G5 reads a working directory the image config leaves unset as `/`, where
 Docker starts the container, so a newer base that sets `/` explicitly does
 not change the contract. The TDK report's records compared them as
