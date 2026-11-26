@@ -31,14 +31,17 @@ type Package struct {
 	// Version is written the way the scanner writes a finding's
 	// InstalledVersion, epoch and release included.
 	Version string `json:"version"`
-	// Source is the source package it was built from, when the scanner knows
-	// one ("openssl" for libssl3): binary packages renamed between releases
-	// keep their source.
+	// Source is the distribution source package it was built from
+	// ("openssl" for libssl3, its own name for many): binary packages renamed
+	// between releases keep their source. Language packages have none. Scans
+	// saved before the source was kept when it equals the name lack it there
+	// too.
 	Source string `json:"source,omitempty"`
 }
 
 // ParseTrivyPackages reads the package lists of a Trivy JSON report written
-// with --list-all-pkgs. A report without them lists no packages.
+// with --list-all-pkgs. A report without them lists no packages. Trivy gives
+// every distribution package its source and no language package one.
 func ParseTrivyPackages(data []byte) ([]Package, error) {
 	var r struct {
 		Results []struct {
@@ -57,11 +60,7 @@ func ParseTrivyPackages(data []byte) ([]Package, error) {
 	var out []Package
 	for _, res := range r.Results {
 		for _, p := range res.Packages {
-			src := p.SrcName
-			if src == p.Name {
-				src = ""
-			}
-			out = append(out, Package{Name: p.Name, Version: fullVersion(p.Epoch, p.Version, p.Release), Source: src})
+			out = append(out, Package{Name: p.Name, Version: fullVersion(p.Epoch, p.Version, p.Release), Source: p.SrcName})
 		}
 	}
 	return out, nil
@@ -100,23 +99,53 @@ var renamed = []struct {
 	{regexp.MustCompile(`^(lib)?python3\.[0-9]+(-minimal|-stdlib)?$`), "python3"},
 }
 
+// versionedSource matches a source package that carries its version line in
+// its name, as distributions package several lines side by side: "gcc-8",
+// "mariadb-10.3", "openjdk-17", "ruby2.5", "db5.3". A digit without a dot
+// after letters is part of the name ("libde265", "lz4", "pcre2").
+var versionedSource = regexp.MustCompile(`^(.+?)-[0-9]+(\.[0-9]+)*$|^(.*[a-z])[0-9]+(\.[0-9]+)+$`)
+
+// sourceLine is the source package without its version line ("gcc" for
+// "gcc-8"), or "" when its name carries none.
+func sourceLine(source string) string {
+	m := versionedSource.FindStringSubmatch(source)
+	switch {
+	case m == nil:
+		return ""
+	case m[1] != "":
+		return m[1]
+	default:
+		return m[3]
+	}
+}
+
+// packageSource is the source a package was built from: its own name when
+// the scanner gives none.
+func packageSource(name, source string) string {
+	if source == "" {
+		return normalizePackage(name)
+	}
+	return normalizePackage(source)
+}
+
 // packageKeys are the names a package is matched under, most specific
 // first: its own name, the source package it was built from (its own name
-// when the scanner gives none), and its family when it is one of the
-// renamed libraries.
+// when the scanner gives none), its family when it is one of the renamed
+// libraries, and the version line of its distribution source when that
+// carries one. Only a package the scanner gives a source is matched by
+// line: a language package's name ending in a number ("string-width-4") is
+// not a version.
 func packageKeys(name, source string) []string {
 	name = normalizePackage(name)
-	keys := []string{"name:" + name}
-	if source == "" {
-		keys = append(keys, "source:"+name)
-	} else {
-		keys = append(keys, "source:"+normalizePackage(source))
-	}
+	keys := []string{"name:" + name, "source:" + packageSource(name, source)}
 	for _, r := range renamed {
 		if r.re.MatchString(name) {
 			keys = append(keys, "family:"+r.family)
 			break
 		}
+	}
+	if line := sourceLine(normalizePackage(source)); line != "" {
+		keys = append(keys, "line:"+line)
 	}
 	return keys
 }

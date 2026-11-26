@@ -302,13 +302,25 @@ func CheckNoNewSevere(o, c ScanResult) Gate {
 // is what makes the finding visible. A package is O′'s when O′ lists it
 // under its own name, its source package (libssl3 and libssl1.1 are both
 // openssl), or the family of a renamed library; one O′ has only at a newer
-// version was downgraded, and is new. oPkgs and cPkgs are every package of
-// O′ and C; the packages O′'s scan reports count as O′'s too.
+// version was downgraded, and is new. A source with its version line in its
+// name (gcc-6) matches another line of it (gcc-8) only when C no longer has
+// O′'s line: C replaced it, as a newer release does. When C still has it,
+// the other line was added beside it, and its packages are new. oPkgs and
+// cPkgs are every package of O′ and C; the packages O′'s scan reports count
+// as O′'s too.
 func CheckNewPackages(o ScanResult, oPkgs []Package, c ScanResult, cPkgs []Package) Gate {
 	inO := o.ids(SeverityUnknown)
+	cSources := map[string]bool{}
+	for _, p := range cPkgs {
+		cSources[packageSource(p.Name, p.Source)] = true
+	}
 	index := map[string][]string{}
 	add := func(name, version, source string) {
+		replaced := !cSources[packageSource(name, source)]
 		for _, k := range packageKeys(name, source) {
+			if strings.HasPrefix(k, "line:") && !replaced {
+				continue
+			}
 			index[k] = append(index[k], version)
 		}
 	}

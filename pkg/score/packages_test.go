@@ -33,7 +33,7 @@ func TestParseTrivyPackages(t *testing.T) {
 	require.Equal(t, []Package{
 		{Name: "zlib1g", Version: "1:1.2.13.dfsg-1", Source: "zlib"},
 		{Name: "libssl3", Version: "3.0.15-1~deb12u1", Source: "openssl"},
-		{Name: "libc6", Version: "2.36-9+deb12u9"}, // its own source is not repeated
+		{Name: "libc6", Version: "2.36-9+deb12u9", Source: "libc6"}, // a distribution package has a source, if only its own
 		{Name: "urllib3", Version: "2.2.3"},
 	}, pkgs)
 
@@ -101,6 +101,35 @@ func TestCheckNewPackages(t *testing.T) {
 			nil, []Package{{Name: "System.Security.Cryptography.Xml", Version: ""}},
 			[]Vulnerability{vuln("CVE-NET", "System.Security.Cryptography.Xml", "8.0.3", SeverityHigh)}, nil,
 			""},
+		{"a newer release replaces a versioned source line: gcc-6 by gcc-8",
+			nil, []Package{{Name: "gcc-6", Version: "6.3.0-18+deb9u1", Source: "gcc-6"}, {Name: "libasan3", Version: "6.3.0-18+deb9u1", Source: "gcc-6"}},
+			[]Vulnerability{vuln("CVE-GCC", "gcc-8", "8.3.0-6", SeverityHigh), vuln("CVE-GCC", "cpp-8", "8.3.0-6", SeverityHigh), vuln("CVE-GCC", "libasan5", "8.3.0-6", SeverityHigh)},
+			[]Package{{Name: "gcc-8", Version: "8.3.0-6", Source: "gcc-8"}, {Name: "cpp-8", Version: "8.3.0-6", Source: "gcc-8"}, {Name: "libasan5", Version: "8.3.0-6", Source: "gcc-8"}},
+			""},
+		{"a language package's name ending in a number is not a version line",
+			nil, []Package{{Name: "string-width-4", Version: "4.2.3"}},
+			[]Vulnerability{vuln("CVE-NPM", "string-width-5", "5.1.2", SeverityHigh)}, []Package{{Name: "string-width-5", Version: "5.1.2"}},
+			"new critical/high in packages new to the image: CVE-NPM in string-width-5"},
+		{"also when the binaries are renamed and the version gains an epoch",
+			nil, []Package{{Name: "libmariadbclient18", Version: "10.1.37-0+deb9u1", Source: "mariadb-10.1"}},
+			[]Vulnerability{vuln("CVE-DB", "libmariadb3", "1:10.3.29-0+deb10u1", SeverityHigh)},
+			[]Package{{Name: "libmariadb3", Version: "1:10.3.29-0+deb10u1", Source: "mariadb-10.3"}},
+			""},
+		{"a line added beside O′'s, which C keeps, is new: g++-12 next to gcc-8",
+			nil, []Package{{Name: "gcc-8-base", Version: "8.3.0-6", Source: "gcc-8"}},
+			[]Vulnerability{vuln("CVE-GCC", "g++-12", "12.2.0-14", SeverityHigh)},
+			[]Package{{Name: "gcc-8-base", Version: "8.3.0-6", Source: "gcc-8"}, {Name: "g++-12", Version: "12.2.0-14", Source: "gcc-12"}},
+			"new critical/high in packages new to the image: CVE-GCC in g++-12"},
+		{"a replaced line moved to an older one was downgraded, and is new",
+			nil, []Package{{Name: "openjdk-17-jre-headless", Version: "17.0.12+7-2", Source: "openjdk-17"}},
+			[]Vulnerability{vuln("CVE-JDK", "openjdk-11-jre-headless", "11.0.24+8-1", SeverityHigh)},
+			[]Package{{Name: "openjdk-11-jre-headless", Version: "11.0.24+8-1", Source: "openjdk-11"}},
+			"new critical/high in packages new to the image: CVE-JDK in openjdk-11-jre-headless"},
+		{"a package of a source O′ never had is new, whatever the line matching",
+			nil, []Package{{Name: "cpp-6", Version: "6.3.0-18", Source: "gcc-6"}},
+			[]Vulnerability{vuln("CVE-HEIF", "libheif1", "1.3.2-2~deb10u1", SeverityHigh), vuln("CVE-265", "libde265-0", "1.0.3-1+b1", SeverityCritical)},
+			[]Package{{Name: "cpp-8", Version: "8.3.0-6", Source: "gcc-8"}, {Name: "libheif1", Version: "1.3.2-2~deb10u1", Source: "libheif"}, {Name: "libde265-0", Version: "1.0.3-1+b1", Source: "libde265"}},
+			"new critical/high in packages new to the image: CVE-265 in libde265-0, CVE-HEIF in libheif1"},
 		{"an ID in one old and one new package is new",
 			nil, []Package{{Name: "libc6", Version: "2.24-11"}},
 			[]Vulnerability{vuln("CVE-TWO", "libc6", "2.36-9", SeverityHigh), vuln("CVE-TWO", "busybox", "1.36.1", SeverityHigh)}, nil,
@@ -122,5 +151,16 @@ func TestCheckNewPackages(t *testing.T) {
 				require.Equal(t, Pass, g.Status)
 			}
 		})
+	}
+}
+
+func TestSourceLine(t *testing.T) {
+	for source, want := range map[string]string{
+		"gcc-8": "gcc", "mariadb-10.3": "mariadb", "openjdk-17": "openjdk", "llvm-toolchain-14": "llvm-toolchain",
+		"ruby2.5": "ruby", "db5.3": "db", "tcl8.6": "tcl",
+		// A version-like end without a dot after letters is the name.
+		"libde265": "", "lz4": "", "pcre2": "", "openssl": "", "gcc-defaults": "", "": "",
+	} {
+		require.Equal(t, want, sourceLine(source), source)
 	}
 }
