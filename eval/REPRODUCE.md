@@ -165,6 +165,12 @@ the gateway's own count instead: each record's `usage` lists the prompt and
 completion tokens of every model call, in order, and is `null` for a call the
 gateway reported none for. The pipeline asks for it with the
 chat-completions `stream_options.include_usage` field.
+`python3 eval/plots/energy.py RESULTS.jsonl...` gives, per pipeline, the
+calls, tokens and latency of a proposal from that usage, and the energy of
+the model's inference from figures it is given rather than assumes:
+`--wh-per-1k-output` (and `--wh-per-1k-input`) per 1000 tokens, for example
+from EcoLogits' methodology for the serving model's size, or `--gpu-watts`,
+the serving GPUs' power, times the latency (an upper bound).
 
 ## 6. Quality of service across ecosystems
 
