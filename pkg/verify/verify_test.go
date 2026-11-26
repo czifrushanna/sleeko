@@ -390,6 +390,44 @@ func TestVerify_EOLBase(t *testing.T) {
 	require.False(t, Conditional(CheckBaseTag))
 }
 
+func TestVerify_KeptStages(t *testing.T) {
+	const multi = `FROM node:22 AS ui
+RUN npm ci && npm run build
+FROM golang:1.22 AS build
+COPY --from=ui /dist /dist
+RUN go build -o /app .
+FROM alpine:3.20 AS development
+COPY --from=build /app /app
+FROM development AS production
+CMD ["/app"]
+`
+	check := func(target, cand string) []string {
+		r := (&Verifier{}).Verify(context.Background(), Input{Original: multi, Candidate: cand, Target: target})
+		return messages(r, CheckStages)
+	}
+	require.Empty(t, check("", multi))
+	require.Empty(t, check("development", multi))
+
+	// The model kept only the last stages, still copying from a removed one.
+	dropped := "FROM alpine:3.22 AS development\nCOPY --from=build /app /app\nFROM development AS production\nCMD [\"/app\"]\n"
+	require.Equal(t, []string{"fail: COPY --from=build names the original's stage build, which the candidate no longer has, so the build would look for an image called build; keep that stage, or take the files from a stage the candidate has"},
+		check("", dropped))
+
+	// The stage the image is built from is gone, and a FROM still names it.
+	merged := "FROM golang:1.22 AS build\nRUN go build -o /app .\nFROM alpine:3.22\nCOPY --from=build /app /app\nFROM development\nCMD [\"/app\"]\n"
+	require.Equal(t, []string{
+		"fail: FROM development names the original's stage development, which the candidate no longer has, so the build would look for an image called development; keep that stage, or take the files from a stage the candidate has",
+		"fail: the image is built from the stage development (--target development), which the candidate no longer has; keep that stage",
+	}, check("development", merged))
+
+	// Removing or merging a stage nothing uses is a legitimate change, an
+	// image named like no stage of the original is an image, and stage
+	// names compare as BuildKit's do.
+	require.Empty(t, check("", "FROM golang:1.22 AS BUILD\nRUN go build -o /app .\nFROM alpine:3.22\nCOPY --from=Build /app /app\nCOPY --from=nginx:1.27 /etc/nginx /etc/nginx\nCMD [\"/app\"]\n"))
+	require.Empty(t, check("production", "FROM golang:1.22 AS build\nRUN go build -o /app .\nFROM alpine:3.22 AS production\nCOPY --from=build /app /app\nCMD [\"/app\"]\n"))
+	require.True(t, Conditional(CheckStages))
+}
+
 func TestVerify_KeptBase(t *testing.T) {
 	check := func(fixed, cand string) []string {
 		r := (&Verifier{}).Verify(context.Background(), Input{Original: original, Candidate: cand, Scan: scan, FixedBase: fixed})

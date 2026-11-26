@@ -107,6 +107,8 @@ type OptimizeInput struct {
 	// Repetition is the attempt's repetition number, added to the LLM's
 	// base seed so repetitions sample differently.
 	Repetition int
+	// Target is the item's build stage (--target); empty for the final one.
+	Target string
 }
 
 // OptimizeOutput is one pipeline run's result.

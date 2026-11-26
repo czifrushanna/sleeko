@@ -371,7 +371,7 @@ func (r *Runner) remove(img Image) {
 func (r *Runner) attempt(ctx context.Context, it Item, src string, oFile *dfparse.File, original, report string, base *baseline, rec *Record) {
 	rec.OriginalDockerfile = original
 	start := r.now()
-	out, err := r.Optimizer.Optimize(ctx, OptimizeInput{Dockerfile: original, ScanReport: report, Repetition: rec.Repetition})
+	out, err := r.Optimizer.Optimize(ctx, OptimizeInput{Dockerfile: original, ScanReport: report, Repetition: rec.Repetition, Target: it.Target})
 	rec.LatencyMS = r.now().Sub(start).Milliseconds()
 	rec.LLMRounds = out.LLMRounds
 	rec.Usage = out.Usage

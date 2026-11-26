@@ -43,6 +43,7 @@ import (
 const (
 	CheckParse      = "parse"
 	CheckContext    = "context_copies"
+	CheckStages     = "kept_stages"
 	CheckDroppedRun = "dropped_run"
 	CheckBaseTag    = "base_tag_exists"
 	CheckAptVersion = "apt_version_exists"
@@ -57,14 +58,15 @@ const (
 )
 
 // AllChecks lists the checks in the order they run.
-var AllChecks = []string{CheckParse, CheckContext, CheckDroppedRun, CheckBaseTag, CheckAptVersion, CheckPipVersion, CheckFixVersion, CheckContract, CheckLint, CheckEOLBase, CheckKeptBase}
+var AllChecks = []string{CheckParse, CheckContext, CheckStages, CheckDroppedRun, CheckBaseTag, CheckAptVersion, CheckPipVersion, CheckFixVersion, CheckContract, CheckLint, CheckEOLBase, CheckKeptBase}
 
-// Conditional reports whether a check runs only in some pipelines (with an
-// end-of-life-aware table): reports leave it out where it never failed, so
-// pipelines that never run it look as they did before it existed. It is
-// the same for the base the hybrid fixes.
+// Conditional reports whether reports leave a check out where it never
+// failed: a check that runs only in some pipelines (with an
+// end-of-life-aware table, or with the base the hybrid fixes), or one added
+// after the runs of the TDK report (CheckStages), so that runs which never
+// had it report as they did before it existed.
 func Conditional(check string) bool {
-	return check == CheckEOLBase || check == CheckKeptBase
+	return check == CheckEOLBase || check == CheckKeptBase || check == CheckStages
 }
 
 // Severity says whether a finding fails the candidate.
@@ -168,6 +170,9 @@ type Input struct {
 	// FixedBase is the final stage's base the rule fixed (the hybrid); the
 	// candidate must keep it (CheckKeptBase). Empty when none was.
 	FixedBase string
+	// Target is the stage the image is built from (docker build --target);
+	// empty for the final stage.
+	Target string
 }
 
 // Verifier runs the checks.
@@ -194,11 +199,12 @@ func (v *Verifier) Verify(ctx context.Context, in Input) Result {
 	oFile, err := dfparse.Parse(in.Original)
 	if err != nil {
 		// Nothing to compare against; the original is the benchmark's.
-		for _, c := range []string{CheckContext, CheckDroppedRun, CheckContract} {
+		for _, c := range []string{CheckContext, CheckStages, CheckDroppedRun, CheckContract} {
 			res.skip(c, "the original Dockerfile does not parse")
 		}
 	} else {
 		checkContext(&res, oFile, cFile)
+		checkStages(&res, oFile, cFile, in.Target)
 		checkDroppedRuns(&res, oFile, cFile)
 		checkContract(&res, oFile, cFile)
 	}
@@ -211,6 +217,28 @@ func (v *Verifier) Verify(ctx context.Context, in Input) Result {
 	checkEOLBase(&res, in.BaseTable, cFile)
 	checkKeptBase(&res, in.FixedBase, cFile)
 	return res
+}
+
+// checkStages fails a candidate that removed a stage of the original it
+// still needs: one a FROM or COPY --from still names, which BuildKit would
+// then pull as an image of that name, or the stage the image is built from.
+// A name that was never one of the original's stages is an image (COPY
+// --from=nginx:1.27) and is left alone, as is a removed stage nothing uses:
+// merging stages is a legitimate change.
+func checkStages(res *Result, o, c *dfparse.File, target string) {
+	had, has := o.StageNames(), c.StageNames()
+	for _, u := range c.StageUses() {
+		if had[u.Name] && !has[u.Name] {
+			what := "FROM " + u.Name
+			if u.Instruction == "copy" {
+				what = "COPY --from=" + u.Name
+			}
+			res.add(CheckStages, Fail, u.Line, "%s names the original's stage %s, which the candidate no longer has, so the build would look for an image called %s; keep that stage, or take the files from a stage the candidate has", what, u.Name, u.Name)
+		}
+	}
+	if t := strings.ToLower(target); t != "" && had[t] && !has[t] {
+		res.add(CheckStages, Fail, 0, "the image is built from the stage %s (--target %s), which the candidate no longer has; keep that stage", t, target)
+	}
 }
 
 // checkKeptBase fails a candidate whose final stage is no longer on the base

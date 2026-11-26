@@ -94,7 +94,13 @@ e.g. `--pipeline generate --name W0`; `eval/runs/w0.sh` is the W0 measurement
 as one command, and `eval/runs/w1.sh` (`generate,verify`) is W0+W1, to run
 right after it so both use the same O′ builds. W1 records each verify round
 per attempt; the report adds per-check failure rates before and after repair
-and the repair rounds used. `eval/runs/w2.sh` (`baseimage,generate,verify`)
+and the repair rounds used. Since the TDK report, its `kept_stages` check
+fails a candidate that removed a stage of the original which a `FROM` or
+`COPY --from` still names (BuildKit would then pull an image of that name),
+or the stage the item builds (`target`), so the repair round restores it;
+over the study's candidates it flags 3, all of which failed G4. Reports
+leave the check out where it never failed, so the study's read as before.
+`eval/runs/w2.sh` (`baseimage,generate,verify`)
 is W0+W1+W2: first `sleeko-eval bases` measures each item's base image table
 (official images only; same image, distribution family and major version, no
 older than the current base; up to 4 candidates, the current release line

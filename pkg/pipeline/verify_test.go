@@ -322,6 +322,28 @@ func TestVerify_RepairsAnEndOfLifeBase(t *testing.T) {
 	require.Equal(t, moved, st.Candidate)
 }
 
+// A candidate that drops the stage the image is built from fails
+// kept_stages, and the repair round brings it back.
+func TestVerify_RepairsARemovedTargetStage(t *testing.T) {
+	const original = "FROM node:22 AS development\nCOPY app /app\nCMD [\"node\", \"/app\"]\nFROM development AS production\n"
+	merged := "FROM node:22-slim\nCOPY app /app\nCMD [\"node\", \"/app\"]\n"
+	kept := "FROM node:22-slim AS development\nCOPY app /app\nCMD [\"node\", \"/app\"]\n"
+	gw := &scriptedGateway{replies: []string{merged, kept}}
+	srv := gw.serve(t)
+	p, err := New([]string{GenerateStageName, VerifyStageName}, Deps{
+		LLM:             LLM{APIBaseURL: srv.URL, APIKey: "k", Model: "m", Prompt: "optimize:\n"},
+		Verifier:        &verify.Verifier{},
+		MaxRepairRounds: 1,
+	})
+	require.NoError(t, err)
+	st := &State{Original: original, ScanReport: `{"vulnerabilities": []}`, Target: "development"}
+	require.NoError(t, p.Run(context.Background(), st))
+
+	require.Equal(t, [][]string{{verify.CheckStages}, nil}, failed(st))
+	require.Contains(t, gw.sent[1][2].Content, "the image is built from the stage development")
+	require.Equal(t, kept, st.Candidate)
+}
+
 // The hybrid: the rule moves the base, the model gets the rebased draft and
 // the fixed base, and a candidate that changes the base fails kept_base
 // until the repair round restores it.

@@ -91,6 +91,10 @@ type State struct {
 	// FixedBase is the final stage's base the rule fixed, for the verify
 	// stage to hold the model to (CheckKeptBase); empty when none was.
 	FixedBase string
+	// Target is the stage of Original the image is built from (docker build
+	// --target), when it is not the final one, for the verify stage to
+	// hold the candidate to (CheckStages).
+	Target string
 }
 
 // VerifyRound is the verification of one candidate.

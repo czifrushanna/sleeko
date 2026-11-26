@@ -195,12 +195,14 @@ type fakeOptimizer struct {
 	candidate string
 	err       error
 	calls     int
+	targets   []string
 	mu        sync.Mutex
 }
 
 func (f *fakeOptimizer) Optimize(_ context.Context, in OptimizeInput) (OptimizeOutput, error) {
 	f.mu.Lock()
 	f.calls++
+	f.targets = append(f.targets, in.Target)
 	f.mu.Unlock()
 	if !strings.Contains(in.ScanReport, `"vulnerabilities"`) {
 		return OptimizeOutput{}, errors.New("optimizer did not get a Harbor-shape report")
@@ -432,6 +434,16 @@ func TestRun_RefinedG6(t *testing.T) {
 	require.Equal(t, pass, statuses[score.G6NewPackages])
 	require.True(t, rec.Success)
 	require.False(t, score.StrictSuccess(rec.Gates, rec.Components.DeltaV, rec.Components.DeltaS, score.DefaultSizeTolerance))
+}
+
+// TestRun_PassesTheBuildTarget: the optimizer learns which stage the item
+// builds, for verify to hold the candidate to it.
+func TestRun_PassesTheBuildTarget(t *testing.T) {
+	opt := &fakeOptimizer{candidate: candidate("# vulns=")}
+	it := testItem
+	it.Target = "builder"
+	newHarness(t, opt).run(t, it)
+	require.Equal(t, []string{"builder"}, opt.targets)
 }
 
 // TestRun_UnsetWorkdirIsRoot: an O′ whose config sets no working directory
