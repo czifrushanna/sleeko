@@ -59,6 +59,10 @@ def proposals(files):
                 if not line:
                     continue
                 r = json.loads(line)
+                if "item" not in r:
+                    # a run info line: RESULTS.runs.jsonl, as a glob of a
+                    # results directory picks it up with the records
+                    continue
                 if r.get("status") in ("infra_error", "item_invalid"):
                     continue
                 last[(r["pipeline"], r["item"], r["repetition"])] = r
