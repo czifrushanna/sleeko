@@ -277,8 +277,9 @@ func TestTrivyScanner_Container(t *testing.T) {
 	require.Len(t, out.Result.Vulnerabilities, 1)
 	require.Equal(t, []string{"docker", "run", "--rm",
 		"-v", "/work/trivy-cache:/trivy-cache", "-v", "/work/images/x/o-1:/input:ro", DefaultTrivyImage,
-		"image", "--quiet", "--format", "json", "--scanners", "vuln", "--skip-db-update", "--skip-java-db-update",
+		"image", "--quiet", "--format", "json", "--scanners", "vuln", "--list-all-pkgs", "--skip-db-update", "--skip-java-db-update",
 		"--input", "/input/image.tar", "--cache-dir", "/trivy-cache"}, rec.calls[1])
+	require.True(t, out.PackagesListed, "every scan lists the packages")
 
 	require.NoError(t, s.DownloadDB(context.Background()))
 	require.Contains(t, rec.calls[2], "--download-db-only")
@@ -290,7 +291,7 @@ func TestTrivyScanner_Binary(t *testing.T) {
 	s := &TrivyScanner{CacheDir: "/cache", exec: rec.run}
 	_, err := s.Scan(context.Background(), Image{Archive: "/a/image.tar"})
 	require.NoError(t, err)
-	require.Equal(t, []string{"trivy", "image", "--quiet", "--format", "json", "--scanners", "vuln",
+	require.Equal(t, []string{"trivy", "image", "--quiet", "--format", "json", "--scanners", "vuln", "--list-all-pkgs",
 		"--skip-db-update", "--skip-java-db-update", "--input", "/a/image.tar", "--cache-dir", "/cache"}, rec.calls[0])
 }
 

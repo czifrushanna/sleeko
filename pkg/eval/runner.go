@@ -232,11 +232,13 @@ func (r *Runner) baseline(ctx context.Context, it Item, src, dbVersion string) (
 		return nil, err
 	} else if ok && b.Image.EOSL == nil {
 		r.logf("%s: cached O′ predates the end-of-life flag, rebuilding", it.ID)
+	} else if ok && !b.PackagesListed {
+		r.logf("%s: cached O′ predates its package list, rebuilding", it.ID)
 	} else if ok {
 		age := r.now().Sub(b.Image.BuiltAt)
 		if r.MaxOriginalAge <= 0 || age <= r.MaxOriginalAge {
 			r.logf("%s: O′ from cache (built %s)", it.ID, b.Image.BuiltAt.Format(time.RFC3339))
-			return &b, r.saveScan(b.Image.Digest, ScanOutput{Result: b.Scan, OS: b.Image.OS, EOSL: b.Image.EOSL})
+			return &b, r.saveScan(b.Image.Digest, b.scanOutput())
 		}
 		r.logf("%s: cached O′ is %s old, rebuilding", it.ID, age.Round(time.Minute))
 	}
@@ -266,8 +268,10 @@ func (r *Runner) baseline(ctx context.Context, it Item, src, dbVersion string) (
 			Digest: img.Digest, Size: img.Size, Severities: severityCounts(scan.Result),
 			OS: scan.OS, EOSL: scan.EOSL, User: img.Contract.User, BuiltAt: r.now(),
 		},
-		Scan:     scan.Result,
-		Contract: img.Contract,
+		Scan:           scan.Result,
+		Packages:       scan.Packages,
+		PackagesListed: scan.PackagesListed,
+		Contract:       img.Contract,
 	}
 	if err := r.Smoker.Smoke(ctx, img, it.Platform, it.Smoke); err != nil {
 		b.SmokeError = err.Error()
@@ -284,7 +288,7 @@ func (r *Runner) scan(ctx context.Context, img Image, dbVersion string) (ScanOut
 	var out ScanOutput
 	if ok, err := r.Cache.get("scan", key, &out); err != nil {
 		return out, err
-	} else if ok && out.EOSL != nil {
+	} else if ok && out.EOSL != nil && out.PackagesListed {
 		return out, nil
 	}
 	out, err := r.Scanner.Scan(ctx, img)

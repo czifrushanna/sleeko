@@ -110,15 +110,24 @@ func (t *TrivyScanner) DBVersion(ctx context.Context) (string, error) {
 	return "trivy " + v.Version + " db " + v.VulnerabilityDB.UpdatedAt, nil
 }
 
-// Scan scans the image archive for vulnerabilities only.
+// Scan scans the image archive for vulnerabilities, and lists every package
+// in it.
 func (t *TrivyScanner) Scan(ctx context.Context, img Image) (ScanOutput, error) {
 	res, err := t.run(ctx, "trivy scan", img.Archive,
-		"image", "--quiet", "--format", "json", "--scanners", "vuln",
+		"image", "--quiet", "--format", "json", "--scanners", "vuln", "--list-all-pkgs",
 		"--skip-db-update", "--skip-java-db-update")
 	if err != nil {
 		return ScanOutput{}, err
 	}
-	return parseScan(res.Stdout)
+	out, err := parseScan(res.Stdout)
+	if err != nil {
+		return ScanOutput{}, err
+	}
+	if out.Packages, err = score.ParseTrivyPackages(res.Stdout); err != nil {
+		return ScanOutput{}, err
+	}
+	out.PackagesListed = true
+	return out, nil
 }
 
 // parseScan reads the findings, the distribution and its end-of-life flag

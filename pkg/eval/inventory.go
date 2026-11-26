@@ -20,7 +20,6 @@ import (
 	"fmt"
 	"os"
 	"path/filepath"
-	"strconv"
 	"time"
 
 	"github.com/czifrushanna/sleeko/pkg/score"
@@ -29,14 +28,12 @@ import (
 // The study's scans keep the vulnerable packages of every image, not the
 // full inventory, so they cannot tell whether a package C reports a new
 // vulnerability in was already in O′ unreported. An inventory rebuilds O′
-// and lists every package in it, with the same scanner and database.
+// and lists every package in it, with the same scanner and database. Scans
+// made since list every package themselves (ScanOutput.Packages); the
+// inventories are for the runs before.
 
-// InstalledPackage is one package of an image's inventory, its version
-// written the way the scanner writes InstalledVersion in findings.
-type InstalledPackage struct {
-	Name    string `json:"name"`
-	Version string `json:"version"`
-}
+// InstalledPackage is one package of an image's inventory.
+type InstalledPackage = score.Package
 
 // Inventory is one rebuilt O′: its full package list and its scan.
 type Inventory struct {
@@ -48,61 +45,6 @@ type Inventory struct {
 	BuiltAt  time.Time          `json:"built_at"`
 	Packages []InstalledPackage `json:"packages"`
 	Scan     score.ScanResult   `json:"scan"`
-}
-
-// trivyPackages reads the package lists of a Trivy JSON report written with
-// --list-all-pkgs.
-func trivyPackages(data []byte) ([]InstalledPackage, error) {
-	var r struct {
-		Results []struct {
-			Packages []struct {
-				Name    string `json:"Name"`
-				Version string `json:"Version"`
-				Release string `json:"Release"`
-				Epoch   int    `json:"Epoch"`
-			} `json:"Packages"`
-		} `json:"Results"`
-	}
-	if err := json.Unmarshal(data, &r); err != nil {
-		return nil, fmt.Errorf("decode trivy packages: %w", err)
-	}
-	var out []InstalledPackage
-	for _, res := range r.Results {
-		for _, p := range res.Packages {
-			out = append(out, InstalledPackage{Name: p.Name, Version: fullVersion(p.Epoch, p.Version, p.Release)})
-		}
-	}
-	return out, nil
-}
-
-// fullVersion joins epoch, version and release the way Trivy writes a
-// finding's InstalledVersion.
-func fullVersion(epoch int, version, release string) string {
-	v := version
-	if release != "" {
-		v += "-" + release
-	}
-	if epoch > 0 {
-		v = strconv.Itoa(epoch) + ":" + v
-	}
-	return v
-}
-
-// ScanInventory scans an image archive like Scan, and also lists every
-// package in it.
-func (t *TrivyScanner) ScanInventory(ctx context.Context, img Image) (ScanOutput, []InstalledPackage, error) {
-	res, err := t.run(ctx, "trivy inventory scan", img.Archive,
-		"image", "--quiet", "--format", "json", "--scanners", "vuln", "--list-all-pkgs",
-		"--skip-db-update", "--skip-java-db-update")
-	if err != nil {
-		return ScanOutput{}, nil, err
-	}
-	out, err := parseScan(res.Stdout)
-	if err != nil {
-		return ScanOutput{}, nil, err
-	}
-	pkgs, err := trivyPackages(res.Stdout)
-	return out, pkgs, err
 }
 
 // BuildInventory checks out an item, builds O′ exactly as the runner does
@@ -119,11 +61,11 @@ func BuildInventory(ctx context.Context, it Item, src Source, b Builder, t *Triv
 		return Inventory{}, fmt.Errorf("build: %w", err)
 	}
 	defer r.remove(img)
-	scan, pkgs, err := t.ScanInventory(ctx, img)
+	scan, err := t.Scan(ctx, img)
 	if err != nil {
 		return Inventory{}, fmt.Errorf("scan: %w", err)
 	}
-	inv := Inventory{Item: it.ID, Digest: img.Digest, OS: scan.OS, TrivyDB: dbVersion, BuiltAt: time.Now().UTC(), Packages: pkgs, Scan: scan.Result}
+	inv := Inventory{Item: it.ID, Digest: img.Digest, OS: scan.OS, TrivyDB: dbVersion, BuiltAt: time.Now().UTC(), Packages: scan.Packages, Scan: scan.Result}
 	if scan.EOSL != nil {
 		inv.EOSL = *scan.EOSL
 	}
