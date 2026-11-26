@@ -389,3 +389,17 @@ func TestVerify_EOLBase(t *testing.T) {
 	require.True(t, Conditional(CheckEOLBase))
 	require.False(t, Conditional(CheckBaseTag))
 }
+
+func TestVerify_KeptBase(t *testing.T) {
+	check := func(fixed, cand string) []string {
+		r := (&Verifier{}).Verify(context.Background(), Input{Original: original, Candidate: cand, Scan: scan, FixedBase: fixed})
+		return messages(r, CheckKeptBase)
+	}
+	on := func(base string) string { return candidate(map[string]string{"FROM python:3.11-slim": "FROM " + base}) }
+	require.Empty(t, check("python:3.12-slim-bookworm", on("python:3.12-slim-bookworm")))
+	require.Equal(t, []string{"fail: the final stage's base is python:3.13-slim, but it must stay python:3.12-slim-bookworm, the base the rule fixed; change the rest of the Dockerfile instead"},
+		check("python:3.12-slim-bookworm", on("python:3.13-slim")))
+	require.Empty(t, check("", on("python:3.13-slim")), "nothing fixed outside the hybrid")
+	require.NotEmpty(t, check("python:3.12-slim-bookworm", "FROM python:3.12-slim-bookworm AS b\nFROM scratch\nCOPY --from=b /a /a\n"), "a final stage FROM scratch left it")
+	require.True(t, Conditional(CheckKeptBase))
+}

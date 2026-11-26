@@ -12,6 +12,8 @@
 # O′ and C, so the run's latency is the pipeline's and not the first scans'.
 # Base image manifests and pulls go through the Docker login (Docker Hub
 # limits anonymous pulls). Run from a committed tree.
+# The tables ignore end of life, as in the TDK report (BASE_EOL=ignore);
+# eval/runs/s15.sh runs the end-of-life-aware W2 next to it.
 set -eu
 
 out=${1:?usage: eval/runs/w2.sh RESULTS_DIR}
@@ -34,6 +36,7 @@ go build -o "$out/sleeko-eval" ./cmd/sleeko-eval
 "$out/sleeko-eval" run \
 	--manifest eval/benchmark/v1.yaml \
 	--pipeline baseimage,generate,verify --name W0+W1+W2 --reps 3 \
+	--base-eol "${BASE_EOL:-ignore}" \
 	--concurrency "$concurrency" --build-timeout 10m \
 	--max-original-age "${MAX_ORIGINAL_AGE:-12h}" \
 	--out "$out/w2.jsonl"

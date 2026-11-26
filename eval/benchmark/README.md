@@ -117,6 +117,17 @@ keeps the report's tables and rule, choosing by V alone, for the ablation;
 the run info records which. For records since the refined G6, the report
 also gives the cost of such moves: the attempts on an end-of-life O′ whose
 candidate does not build (G4) or fails G5.
+The hybrid (`baseimage,rebase,generate,verify`) lets the rule choose the base
+and the model adapt the rest: `rebase` moves the final stage to the table's
+best candidate (or keeps the current base when none is better), the model
+gets that Dockerfile and a section saying the base is fixed instead of the
+table, and the verify stage's `kept_base` check fails a candidate that
+changes it. Without a table it is W0+W1. `sleeko-eval prompts` does not
+reconstruct its calls; its records carry the gateway's token usage.
+`eval/runs/s15.sh` runs W0+W1+W2 (tables ignoring end of life), W0+W1+W2-EOL,
+the hybrid and the end-of-life-aware rule alone (`Rebase-EOL`) on one
+snapshot of the base images, every arm replaying the tables the first
+recorded, then their reports and the comparisons between them.
 G3 checks that the candidate's base image tags and apt/pip pins exist
 (`pkg/verify`'s existence checks; pins are skipped when the Dockerfile adds
 package sources). A G3 failure fails the attempt, but C is still built and

@@ -214,3 +214,32 @@ func TestGenerate_PromptWithEOLTableGolden(t *testing.T) {
 	}
 	require.Equal(t, readTestdata(t, "generate_prompt_table_eol.golden"), sent.Messages[0].Content)
 }
+
+// TestGenerate_PromptHybridGolden pins the hybrid's prompt: the draft on the
+// base the rule chose, and the fixed-base section instead of the table.
+func TestGenerate_PromptHybridGolden(t *testing.T) {
+	var sent sentRequest
+	gw := fakeGateway(t, "FROM python:3.12-slim-bookworm\n", &sent)
+	st := &State{
+		Original:   strings.Replace(readTestdata(t, "generate_input.Dockerfile"), "FROM python:3.11-slim", "FROM python:3.12-slim-bullseye", 1),
+		ScanReport: readTestdata(t, "generate_scanreport.json"),
+	}
+	p, err := New([]string{BaseImageStageName, RebaseStageName, GenerateStageName}, Deps{
+		LLM: LLM{
+			APIBaseURL: gw.URL, APIKey: "key", Model: "test-model",
+			Prompt: dockerfile.DefaultPrompt,
+			Budget: dockerfile.Budget{MaxTokens: 4096, ContextWindow: 32768},
+		},
+		Proposer: stubProposer("3.12-slim-bullseye", "3.12-slim-bookworm", "3.13-slim-bookworm"),
+		AvoidEOL: true,
+	})
+	require.NoError(t, err)
+	require.NoError(t, p.Run(context.Background(), st))
+	require.Equal(t, "python:3.12-slim-bookworm", st.FixedBase, "%v", st.Diagnostics)
+
+	golden := filepath.Join("testdata", "generate_prompt_hybrid.golden")
+	if *update {
+		require.NoError(t, os.WriteFile(golden, []byte(sent.Messages[0].Content), 0o644))
+	}
+	require.Equal(t, readTestdata(t, "generate_prompt_hybrid.golden"), sent.Messages[0].Content)
+}

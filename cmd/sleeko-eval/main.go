@@ -978,6 +978,11 @@ func runPrompts(args []string) error {
 			return fmt.Errorf("%s.runs.jsonl: %v", base, err)
 		}
 		info := infos[0]
+		if names := strings.Split(info.Stages, ","); slices.Contains(names, pipeline.RebaseStageName) && slices.Contains(names, pipeline.GenerateStageName) {
+			// The model was sent the rebased draft and the fixed base, not
+			// the original and the table these calls are rebuilt from.
+			return fmt.Errorf("%s: the hybrid's (%s) calls are not reconstructed; its records carry the gateway's token usage", file, info.Stages)
+		}
 		budget := dockerfile.Budget{MaxTokens: info.MaxTokens, ContextWindow: info.ContextWindow}
 		recs, err := eval.ReadRecords(file)
 		if err != nil {

@@ -52,16 +52,19 @@ const (
 	CheckLint       = "hadolint"
 	// CheckEOLBase runs only with an end-of-life-aware base image table.
 	CheckEOLBase = "eol_base"
+	// CheckKeptBase runs only when the rule fixed the base (the hybrid).
+	CheckKeptBase = "kept_base"
 )
 
 // AllChecks lists the checks in the order they run.
-var AllChecks = []string{CheckParse, CheckContext, CheckDroppedRun, CheckBaseTag, CheckAptVersion, CheckPipVersion, CheckFixVersion, CheckContract, CheckLint, CheckEOLBase}
+var AllChecks = []string{CheckParse, CheckContext, CheckDroppedRun, CheckBaseTag, CheckAptVersion, CheckPipVersion, CheckFixVersion, CheckContract, CheckLint, CheckEOLBase, CheckKeptBase}
 
 // Conditional reports whether a check runs only in some pipelines (with an
 // end-of-life-aware table): reports leave it out where it never failed, so
-// pipelines that never run it look as they did before it existed.
+// pipelines that never run it look as they did before it existed. It is
+// the same for the base the hybrid fixes.
 func Conditional(check string) bool {
-	return check == CheckEOLBase
+	return check == CheckEOLBase || check == CheckKeptBase
 }
 
 // Severity says whether a finding fails the candidate.
@@ -162,6 +165,9 @@ type Input struct {
 	// a final base on an end-of-life release fails when it offers a
 	// supported one (CheckEOLBase).
 	BaseTable *baseimage.Table
+	// FixedBase is the final stage's base the rule fixed (the hybrid); the
+	// candidate must keep it (CheckKeptBase). Empty when none was.
+	FixedBase string
 }
 
 // Verifier runs the checks.
@@ -203,7 +209,25 @@ func (v *Verifier) Verify(ctx context.Context, in Input) Result {
 	checkFixVersions(&res, in.Scan, pins)
 	v.checkLint(ctx, &res, in)
 	checkEOLBase(&res, in.BaseTable, cFile)
+	checkKeptBase(&res, in.FixedBase, cFile)
 	return res
+}
+
+// checkKeptBase fails a candidate whose final stage is no longer on the base
+// the rule fixed: in the hybrid the rule chooses the base and the model
+// adapts the rest.
+func checkKeptBase(res *Result, fixed string, c *dfparse.File) {
+	if fixed == "" {
+		return
+	}
+	ref, err := c.BaseRef("")
+	if err != nil {
+		res.add(CheckKeptBase, Fail, 0, "the final stage must stay on %s, the base the rule fixed: %v", fixed, err)
+		return
+	}
+	if ref.Image != fixed {
+		res.add(CheckKeptBase, Fail, ref.Line, "the final stage's base is %s, but it must stay %s, the base the rule fixed; change the rest of the Dockerfile instead", ref.Image, fixed)
+	}
 }
 
 // checkEOLBase fails a final base on an end-of-life release when the table

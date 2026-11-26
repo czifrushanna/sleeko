@@ -84,6 +84,13 @@ type State struct {
 	PromptSections []string
 	// BaseTable is the base image candidate table offered, if any.
 	BaseTable *baseimage.Table
+	// Draft is the Dockerfile generate asks the model to improve, when an
+	// earlier stage prepared one (rebase, in the hybrid: Original on the
+	// base the rule chose); generate uses Original otherwise.
+	Draft string
+	// FixedBase is the final stage's base the rule fixed, for the verify
+	// stage to hold the model to (CheckKeptBase); empty when none was.
+	FixedBase string
 }
 
 // VerifyRound is the verification of one candidate.
