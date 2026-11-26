@@ -143,6 +143,17 @@ to C, and compares each rebuilt O′ with the study's O′ scan. Without
 `-inventory`, it bounds the effect from the scans alone. The paper rebuilt
 the 28 projects with a G6 failure in any pipeline, on 29 October 2026.
 
+Runs since the paper need neither step: every scan lists all packages of
+the image (`Packages` in each saved scan), and each record carries G6 twice.
+`G6_no_new_severe` is the strict G6 above, the paper's; `G6_new_packages` is
+the refined one, which success uses: a new critical or high finding counts
+only in a package new to C, one O′ does not have under its name, its source
+package (`libssl1.1` and `libssl3` are both `openssl`) or a small table of
+libraries renamed between releases, or has only at a newer version (C
+downgraded it). `report` adds success under the strict G6 to its table, and
+`analyze` a rule for it, so new results stay comparable with the paper's;
+for records from before, which have only the strict G6, both are unchanged.
+
 `prompts` reconstructs every model call of every attempt from the records,
 the run info and O′'s saved scan, with the code and settings of the run;
 `tokens.py` counts their tokens with the study model's tokenizer

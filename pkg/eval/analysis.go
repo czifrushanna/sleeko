@@ -152,6 +152,15 @@ type view struct {
 type SuccessRule struct {
 	Name string
 	ok   func(v view, tol float64) bool
+	// refinedOnly: the rule differs from "as measured" only for records
+	// with the refined G6, so it is left out for records from before it.
+	refinedOnly bool
+}
+
+// bothG6 overrides both G6s, strict and refined, with one decision: a rule
+// that replaces G6 replaces whichever the record's success uses.
+func bothG6(f func(Record) score.Status) map[score.GateID]func(Record) score.Status {
+	return map[score.GateID]func(Record) score.Status{score.G6NoNewSevere: f, score.G6NewPackages: f}
 }
 
 // successWith recomputes the success rule with the checked gates in override
@@ -175,17 +184,31 @@ func successWith(v view, tol float64, override map[score.GateID]func(Record) sco
 
 // SuccessRules are the definitions compared: as measured first.
 var SuccessRules = []SuccessRule{
-	{"as measured (G1–G6)", func(v view, tol float64) bool { return successWith(v, tol, nil, false) }},
-	{"with G7 (lint)", func(v view, tol float64) bool { return successWith(v, tol, nil, true) }},
-	{"without G6", func(v view, tol float64) bool {
-		return successWith(v, tol, map[score.GateID]func(Record) score.Status{score.G6NoNewSevere: func(Record) score.Status { return score.Pass }}, false)
+	{Name: "as measured (G1–G6)", ok: func(v view, tol float64) bool { return successWith(v, tol, nil, false) }},
+	{Name: "with strict G6 (TDK report)", refinedOnly: true, ok: func(v view, tol float64) bool {
+		return successWith(v, tol, nil, false) && gateStatus(v.Record, score.G6NoNewSevere) == score.Pass
 	}},
-	{"softer G6 (no more critical + high than O′)", func(v view, tol float64) bool {
-		return successWith(v, tol, map[score.GateID]func(Record) score.Status{score.G6NoNewSevere: softG6}, false)
+	{Name: "with G7 (lint)", ok: func(v view, tol float64) bool { return successWith(v, tol, nil, true) }},
+	{Name: "without G6", ok: func(v view, tol float64) bool {
+		return successWith(v, tol, bothG6(func(Record) score.Status { return score.Pass }), false)
 	}},
-	{"G5 accepting shell/exec forms of the same command", func(v view, tol float64) bool {
+	{Name: "softer G6 (no more critical + high than O′)", ok: func(v view, tol float64) bool {
+		return successWith(v, tol, bothG6(softG6), false)
+	}},
+	{Name: "G5 accepting shell/exec forms of the same command", ok: func(v view, tol float64) bool {
 		return successWith(v, tol, map[score.GateID]func(Record) score.Status{score.G5Behaviour: lenientG5}, false)
 	}},
+}
+
+// successRules are the rules that apply to the records analysed.
+func (a *Analysis) successRules() []SuccessRule {
+	var out []SuccessRule
+	for _, r := range SuccessRules {
+		if !r.refinedOnly || a.RefinedG6 {
+			out = append(out, r)
+		}
+	}
+	return out
 }
 
 // softG6 passes when C has no more critical + high findings than O′, new
@@ -348,6 +371,9 @@ type Analysis struct {
 	// the McNemar tests between consecutive pipelines and first and last.
 	Rules map[string]map[string]RuleResult
 	Pairs map[string][]PairResult
+	// RefinedG6: some record has the refined G6, so "as measured" uses it
+	// and the strict G6 is a rule of its own.
+	RefinedG6 bool
 	// Mismatches counts attempts whose recomputed "as measured" success
 	// differs from the recorded one: a check that the recomputation is
 	// right; it must be 0.
@@ -427,11 +453,12 @@ func Analyze(ctx context.Context, records []Record, pipelines []string, lint ver
 			if successWith(v, tol, nil, false) != r.Success {
 				a.Mismatches++
 			}
+			a.RefinedG6 = a.RefinedG6 || score.HasRefinedG6(r.Gates)
 			views[p] = append(views[p], v)
 		}
 	}
 
-	for _, rule := range SuccessRules {
+	for _, rule := range a.successRules() {
 		a.Rules[rule.Name] = map[string]RuleResult{}
 		outcomes := map[string]map[string]*itemOutcome{}
 		for _, p := range pipelines {
@@ -569,7 +596,7 @@ func WriteAnalysis(w io.Writer, a *Analysis) error {
 	b.WriteString(strings.Repeat("---:|---:|", len(a.Pipelines)))
 	b.WriteString(strings.Repeat("---|", len(pairs(a.Pipelines))))
 	b.WriteString("\n")
-	for _, rule := range SuccessRules {
+	for _, rule := range a.successRules() {
 		fmt.Fprintf(&b, "| %s |", rule.Name)
 		for _, p := range a.Pipelines {
 			r := a.Rules[rule.Name][p]

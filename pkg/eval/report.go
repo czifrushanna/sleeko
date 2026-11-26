@@ -63,6 +63,10 @@ type PipelineReport struct {
 	EOSL EOSLStats `json:"eosl"`
 	// GateFailures counts measured attempts failing each gate.
 	GateFailures map[score.GateID]int `json:"gate_failures"`
+	// Strict is All under the strict G6, the TDK report's success
+	// definition, when the records have the refined G6 that success uses
+	// since; nil for records from before it, whose success is the strict.
+	Strict *Group `json:"strict,omitempty"`
 	// OptimizerFailures counts attempts where the pipeline produced nothing.
 	OptimizerFailures int `json:"optimizer_failures"`
 	// Unmeasured counts attempts that could not be measured, through the
@@ -72,6 +76,16 @@ type PipelineReport struct {
 	Verify *VerifyStats `json:"verify,omitempty"`
 	// Bases holds W2's metrics, for pipelines that offered base image tables.
 	Bases *BaseStats `json:"bases,omitempty"`
+}
+
+// anyRefinedG6 reports whether any of the records has the refined G6.
+func anyRefinedG6(recs []Record) bool {
+	for _, r := range recs {
+		if score.HasRefinedG6(r.Gates) {
+			return true
+		}
+	}
+	return false
 }
 
 // BuildReport aggregates records into per-pipeline reports, sorted by
@@ -121,6 +135,16 @@ func BuildReport(records []Record) []PipelineReport {
 		}
 
 		pr.All = group(counted)
+		if anyRefinedG6(counted) {
+			strict := make([]Record, len(counted))
+			for i, rec := range counted {
+				strict[i] = rec
+				// The refined G6 never fails where the strict one passes.
+				strict[i].Success = rec.Success && gateStatus(rec, score.G6NoNewSevere) == score.Pass
+			}
+			g := group(strict)
+			pr.Strict = &g
+		}
 		pr.Verify = verifyStats(counted)
 		pr.Bases = baseStats(counted)
 		for distro, rs := range byDistro {
@@ -259,6 +283,9 @@ func WriteMarkdown(w io.Writer, reports []PipelineReport) error {
 		b.WriteString("| Group | Images | Attempts | Solved | 95% CI (Wilson) | Per attempt | Majority | ΔV median (IQR) | Fix rate median (IQR) | Nothing to fix | ΔS median (IQR) |\n")
 		b.WriteString("|---|---:|---:|---:|---|---:|---:|---|---|---:|---|\n")
 		writeGroupRow(&b, "all", pr.All)
+		if pr.Strict != nil {
+			writeGroupRow(&b, "all, strict G6 (TDK report)", *pr.Strict)
+		}
 		distros := make([]string, 0, len(pr.ByDistro))
 		for d := range pr.ByDistro {
 			distros = append(distros, d)
@@ -275,6 +302,9 @@ func WriteMarkdown(w io.Writer, reports []PipelineReport) error {
 
 		b.WriteString("\n| Failure | Attempts | Share of attempts |\n|---|---:|---:|\n")
 		for _, id := range score.AllGates {
+			if id == score.G6NewPackages && pr.Strict == nil {
+				continue // records from before the refined G6
+			}
 			writeFailureRow(&b, string(id), pr.GateFailures[id], pr.All.Attempts)
 		}
 		writeFailureRow(&b, "optimizer produced no candidate", pr.OptimizerFailures, pr.All.Attempts)

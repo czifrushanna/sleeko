@@ -75,7 +75,8 @@ func (l *analysisLinter) Lint(_ context.Context, df string) ([]verify.LintFindin
 }
 
 // measured is a measured attempt with every gate passed and the given ΔV;
-// fail names gates to fail instead.
+// fail names gates to fail instead. It has the gates of the study's records:
+// strict G6 only.
 func measured(item, pipelineName string, rep int, dv float64, fail ...score.GateID) Record {
 	r := Record{Item: item, Pipeline: pipelineName, Repetition: rep, Status: StatusMeasured,
 		OriginalDockerfile: "FROM a\n", CandidateDockerfile: "FROM b\n",
@@ -87,6 +88,9 @@ func measured(item, pipelineName string, rep int, dv float64, fail ...score.Gate
 		failed[id] = true
 	}
 	for _, id := range score.AllGates {
+		if id == score.G6NewPackages {
+			continue
+		}
 		g := score.Gate{ID: id, Status: score.Pass}
 		if failed[id] {
 			g.Status = score.Fail
@@ -178,4 +182,39 @@ func (l *lockedLinter) n() int {
 	l.mu.Lock()
 	defer l.mu.Unlock()
 	return l.l.calls
+}
+
+// refined is measured with the refined G6 as well, as records are since;
+// strictFails fails the strict G6 alone.
+func refined(item, pipelineName string, rep int, dv float64, strictFails bool) Record {
+	var fail []score.GateID
+	if strictFails {
+		fail = append(fail, score.G6NoNewSevere)
+	}
+	r := measured(item, pipelineName, rep, dv, fail...)
+	r.Gates = append(r.Gates, score.Gate{ID: score.G6NewPackages, Status: score.Pass})
+	r.Success = score.Success(r.Gates, dv, 0, score.DefaultSizeTolerance)
+	return r
+}
+
+// With the refined G6, a strict G6 failure alone succeeds as measured, and
+// the strict G6 is reported as a rule of its own; records from before it
+// get no such rule.
+func TestAnalyze_RefinedG6(t *testing.T) {
+	recs := []Record{refined("x", "A", 1, 0.5, true), refined("y", "A", 1, 0.5, false)}
+	a, err := Analyze(context.Background(), recs, []string{"A"}, nil, score.DefaultSizeTolerance)
+	require.NoError(t, err)
+	require.Zero(t, a.Mismatches)
+	require.True(t, a.RefinedG6)
+	require.Equal(t, 2, a.Rules["as measured (G1–G6)"]["A"].Solved)
+	require.Equal(t, 1, a.Rules["with strict G6 (TDK report)"]["A"].Solved)
+
+	var b strings.Builder
+	require.NoError(t, WriteAnalysis(&b, a))
+	require.Contains(t, b.String(), "| with strict G6 (TDK report) | 1/2 (50.0%)")
+
+	old, err := Analyze(context.Background(), []Record{measured("x", "A", 1, 0.5, score.G6NoNewSevere)}, []string{"A"}, nil, score.DefaultSizeTolerance)
+	require.NoError(t, err)
+	require.False(t, old.RefinedG6)
+	require.NotContains(t, old.Rules, "with strict G6 (TDK report)")
 }

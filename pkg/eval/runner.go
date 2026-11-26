@@ -466,6 +466,11 @@ func (r *Runner) attempt(ctx context.Context, it Item, src string, oFile *dfpars
 
 	gates[score.G5Behaviour] = score.CheckBehaviour(r.Smoker.Smoke(ctx, img, it.Platform, it.Smoke), base.Contract, img.Contract)
 	gates[score.G6NoNewSevere] = score.CheckNoNewSevere(base.Scan, scan.Result)
+	if base.PackagesListed && scan.PackagesListed {
+		gates[score.G6NewPackages] = score.CheckNewPackages(base.Scan, base.Packages, scan.Result, scan.Packages)
+	} else {
+		gates[score.G6NewPackages] = score.Gate{ID: score.G6NewPackages, Status: score.NotChecked, Reason: "the package lists of O′ and C are needed"}
+	}
 
 	vO, vC := r.Weights.V(base.Scan), r.Weights.V(scan.Result)
 	dS, err := score.DeltaS(base.Image.Size, img.Size)

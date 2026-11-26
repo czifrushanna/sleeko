@@ -111,6 +111,14 @@ G3 checks that the candidate's base image tags and apt/pip pins exist
 (`pkg/verify`'s existence checks; pins are skipped when the Dockerfile adds
 package sources). A G3 failure fails the attempt, but C is still built and
 measured, so G3's own mistakes would show as "G3 fails, C builds".
+G6 is recorded twice: strict (`G6_no_new_severe`, the TDK report's: no
+critical or high ID O′'s scan does not report) and refined
+(`G6_new_packages`: no such ID in a package new to C, so a finding the
+scanner only now reports in a package O′ already had, typically after
+moving off an end-of-life release, does not count). Success uses the
+refined G6; the report and the analyses also give success under the strict
+one. Records from before the refined G6 have only the strict, which their
+success used.
 The run scripts fix the LLM's sampling (`LLMGW_TEMPERATURE` 0.7,
 `LLMGW_SEED` 1000); repetition n of an attempt uses seed 1000 + n for all its
 LLM calls, so repetitions differ but every attempt can be replayed. Records
@@ -124,9 +132,9 @@ not a pipeline failure; that includes a repair call the pipeline would
 otherwise absorb.
 After a study, `sleeko-eval analyze --out analysis.md w0.jsonl w1.jsonl
 w2.jsonl` runs the S9 analyses from the records: success under other
-definitions (with G7, a lint gate computed afterwards with the pinned
-Hadolint; without G6; a softer G6; G5 accepting shell/exec forms of the same
-command), each with pass@3 and McNemar per pipeline pair; G3 failures with
+definitions (with the strict G6, for records that have the refined one;
+with G7, a lint gate computed afterwards with the pinned Hadolint; without
+G6; a softer G6; G5 accepting shell/exec forms of the same command), each with pass@3 and McNemar per pipeline pair; G3 failures with
 paired tests; and an audit of G5's runtime-contract failures. It first checks
 that recomputing the recorded success reproduces it exactly. Figures for the
 paper: `python3 eval/plots/figures.py RESULTS_DIR` (requirements in
@@ -155,7 +163,8 @@ What a run leaves next to `--out results/w0.jsonl`:
   resume whose code, pipeline, model, prompt, budget, manifest or DB differs
   from the first is refused (`--allow-mixed-runs` overrides).
 - `w0-scans/<digest>.json`: the full scan of every O′ and C the records refer
-  to, so results can be analysed per CVE without the work directory.
+  to, with every package of the image, so results can be analysed per CVE
+  and per package without the work directory.
 - `report` and `failures` derive the rest from these files. Runs need git and Docker with buildx;
 Trivy runs from its pinned container image unless `--trivy-image ""` selects a
 local `trivy` binary. The working directory (`--work`) defaults to the user

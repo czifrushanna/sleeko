@@ -283,10 +283,12 @@ func gateStatuses(rec Record) map[score.GateID]score.Status {
 	return out
 }
 
+// allGates is every gate's status, with g6 for both the strict and the
+// refined G6.
 func allGates(g1, g2, g3, g4, g5, g6 score.Status) map[score.GateID]score.Status {
 	return map[score.GateID]score.Status{
 		score.G1Parse: g1, score.G2NoInvention: g2, score.G3Versions: g3,
-		score.G4Build: g4, score.G5Behaviour: g5, score.G6NoNewSevere: g6,
+		score.G4Build: g4, score.G5Behaviour: g5, score.G6NoNewSevere: g6, score.G6NewPackages: g6,
 	}
 }
 
@@ -413,6 +415,23 @@ func TestRun_GateFailures(t *testing.T) {
 			require.NotEmpty(t, rec.CandidateDockerfile)
 		})
 	}
+}
+
+// TestRun_RefinedG6: a new high finding in a package O′ already had fails
+// the strict G6 only; success follows the refined one, and the strict
+// outcome stays in the record.
+func TestRun_RefinedG6(t *testing.T) {
+	h := newHarness(t, &fakeOptimizer{candidate: candidate("# vulns=CVE-9:high:\n# size=900")})
+	writeOriginal(h, originalDockerfile+"# pkgs=pkg-CVE-9@\n")
+	recs := h.run(t)
+	require.Len(t, recs, 1)
+	rec := recs[0]
+	require.Equal(t, StatusMeasured, rec.Status, rec.Error)
+	statuses := gateStatuses(rec)
+	require.Equal(t, fail, statuses[score.G6NoNewSevere])
+	require.Equal(t, pass, statuses[score.G6NewPackages])
+	require.True(t, rec.Success)
+	require.False(t, score.StrictSuccess(rec.Gates, rec.Components.DeltaV, rec.Components.DeltaS, score.DefaultSizeTolerance))
 }
 
 func TestRun_OptimizerFailure(t *testing.T) {
