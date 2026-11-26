@@ -23,6 +23,7 @@ import (
 
 	"github.com/stretchr/testify/require"
 
+	"github.com/czifrushanna/sleeko/pkg/baseimage"
 	"github.com/czifrushanna/sleeko/pkg/lookup"
 	"github.com/czifrushanna/sleeko/pkg/score"
 )
@@ -353,4 +354,38 @@ func TestCoverage(t *testing.T) {
 	require.Equal(t, "the Dockerfile adds apt sources besides the distribution's archive", got[0].Why)
 
 	require.Empty(t, Coverage(Input{Original: original, Candidate: "FROM"}))
+}
+
+func TestVerify_EOLBase(t *testing.T) {
+	table := &baseimage.Table{AvoidEOL: true,
+		Current: baseimage.Measurement{Ref: "python:3.11-slim-bullseye", EOSL: true},
+		Candidates: []baseimage.Measurement{
+			{Ref: "python:3.11-slim-buster", EOSL: true},
+			{Ref: "python:3.11-slim-bookworm"},
+			{Ref: "python:3.12-slim-bookworm"},
+		}}
+	check := func(t *testing.T, tb *baseimage.Table, cand string) []string {
+		t.Helper()
+		r := (&Verifier{}).Verify(context.Background(), Input{Original: original, Candidate: cand, Scan: scan, BaseTable: tb})
+		return messages(r, CheckEOLBase)
+	}
+	stay := candidate(map[string]string{"FROM python:3.11-slim": "FROM python:3.11-slim-bullseye"})
+	require.Equal(t, []string{"fail: the final stage's base python:3.11-slim-bullseye is on an end-of-life release, which no longer receives security advisories, " +
+		"so its vulnerabilities go unreported rather than fixed; choose one of the supported images the table offers: python:3.11-slim-bookworm, python:3.12-slim-bookworm"},
+		check(t, table, stay))
+	require.NotEmpty(t, check(t, table, candidate(map[string]string{"FROM python:3.11-slim": "FROM python:3.11-slim-buster"})), "another end-of-life row fails too")
+
+	require.Empty(t, check(t, table, candidate(map[string]string{"FROM python:3.11-slim": "FROM python:3.12-slim-bookworm"})), "a supported row passes")
+	require.Empty(t, check(t, table, candidate(map[string]string{"FROM python:3.11-slim": "FROM python:3.13-slim"})), "a base the table does not have is for other checks")
+	multi := "FROM python:3.11-slim-bullseye AS base\nFROM base\nCMD [\"app\"]\n"
+	require.NotEmpty(t, check(t, table, multi), "the final stage is followed to its image")
+
+	ignoring := *table
+	ignoring.AvoidEOL = false
+	require.Empty(t, check(t, &ignoring, stay), "only an end-of-life-aware table asks for it")
+	allEOL := baseimage.Table{AvoidEOL: true, Current: table.Current, Candidates: table.Candidates[:1]}
+	require.Empty(t, check(t, &allEOL, stay), "nothing supported to choose instead")
+	require.Empty(t, check(t, nil, stay), "no table")
+	require.True(t, Conditional(CheckEOLBase))
+	require.False(t, Conditional(CheckBaseTag))
 }

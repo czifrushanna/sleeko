@@ -110,9 +110,13 @@ end-of-life release, or onto one. `--base-eol avoid`, the default since the
 TDK report, makes the tables end-of-life-aware: they mark the rows on an
 end-of-life release and tell the model to choose a supported one when the
 table has one, even at a higher V, since an end-of-life image's V reads low;
-rebase's rule (`Table.Best`) does the same. `--base-eol ignore` keeps the
-report's tables and rule, choosing by V alone, for the ablation; the run info
-records which.
+rebase's rule (`Table.Best`) does the same, and the verify stage's `eol_base`
+check fails a final base still on an end-of-life release when the table
+offered a supported one, so the repair round moves it. `--base-eol ignore`
+keeps the report's tables and rule, choosing by V alone, for the ablation;
+the run info records which. For records since the refined G6, the report
+also gives the cost of such moves: the attempts on an end-of-life O′ whose
+candidate does not build (G4) or fails G5.
 G3 checks that the candidate's base image tags and apt/pip pins exist
 (`pkg/verify`'s existence checks; pins are skipped when the Dockerfile adds
 package sources). A G3 failure fails the attempt, but C is still built and

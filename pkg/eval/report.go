@@ -186,9 +186,24 @@ type EOSLStats struct {
 	// MovedOff: O′ end of life, C supported. MovedOnto: the reverse.
 	MovedOff  int `json:"moved_off"`
 	MovedOnto int `json:"moved_onto"`
+	// OnEOL counts the attempts whose O′ is end of life, scanned or not, and
+	// of those Unbuilt the candidates failing G4, Broken those failing G5:
+	// what moving images off end-of-life releases costs.
+	OnEOL   int `json:"on_eol"`
+	Unbuilt int `json:"unbuilt"`
+	Broken  int `json:"broken"`
 }
 
 func (s *EOSLStats) add(rec Record) {
+	if rec.Original != nil && rec.Original.EOSL != nil && *rec.Original.EOSL {
+		s.OnEOL++
+		switch {
+		case gateStatus(rec, score.G4Build) == score.Fail:
+			s.Unbuilt++
+		case gateStatus(rec, score.G5Behaviour) == score.Fail:
+			s.Broken++
+		}
+	}
 	if rec.Original == nil || rec.Original.EOSL == nil || rec.Candidate == nil || rec.Candidate.EOSL == nil {
 		return
 	}
@@ -205,7 +220,7 @@ func (s *EOSLStats) add(rec Record) {
 	}
 }
 
-func writeEOSLStats(b *strings.Builder, s EOSLStats) {
+func writeEOSLStats(b *strings.Builder, s EOSLStats, breakage bool) {
 	if s.Scanned == 0 {
 		return
 	}
@@ -213,6 +228,10 @@ func writeEOSLStats(b *strings.Builder, s EOSLStats) {
 		"O′ is past its end of life in %d of %d attempts with C scanned; C moved off it in %d (%s of those), "+
 		"and onto it from a supported O′ in %d.\n",
 		s.OriginalEOSL, s.Scanned, s.MovedOff, percent(ratio(s.MovedOff, s.OriginalEOSL)), s.MovedOnto)
+	if breakage && s.OnEOL > 0 {
+		fmt.Fprintf(b, "On an end-of-life O′ (%d attempts), C does not build (G4) in %d (%s) and builds but fails G5 in %d (%s).\n",
+			s.OnEOL, s.Unbuilt, percent(ratio(s.Unbuilt, s.OnEOL)), s.Broken, percent(ratio(s.Broken, s.OnEOL)))
+	}
 }
 
 func ratio(n, d int) float64 {
@@ -309,7 +328,7 @@ func WriteMarkdown(w io.Writer, reports []PipelineReport) error {
 		}
 		writeFailureRow(&b, "optimizer produced no candidate", pr.OptimizerFailures, pr.All.Attempts)
 		fmt.Fprintf(&b, "\nNot measured (harness errors or invalid items, excluded above): %d attempts.\n", pr.Unmeasured)
-		writeEOSLStats(&b, pr.EOSL)
+		writeEOSLStats(&b, pr.EOSL, pr.Strict != nil) // the breakage line is new since the refined G6
 		if pr.Verify != nil {
 			writeVerifyStats(&b, pr.Verify)
 		}

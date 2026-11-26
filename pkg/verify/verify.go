@@ -32,6 +32,7 @@ import (
 	"sort"
 	"strings"
 
+	"github.com/czifrushanna/sleeko/pkg/baseimage"
 	"github.com/czifrushanna/sleeko/pkg/dfparse"
 	"github.com/czifrushanna/sleeko/pkg/lookup"
 	"github.com/czifrushanna/sleeko/pkg/score"
@@ -49,10 +50,19 @@ const (
 	CheckFixVersion = "fix_version"
 	CheckContract   = "runtime_contract"
 	CheckLint       = "hadolint"
+	// CheckEOLBase runs only with an end-of-life-aware base image table.
+	CheckEOLBase = "eol_base"
 )
 
 // AllChecks lists the checks in the order they run.
-var AllChecks = []string{CheckParse, CheckContext, CheckDroppedRun, CheckBaseTag, CheckAptVersion, CheckPipVersion, CheckFixVersion, CheckContract, CheckLint}
+var AllChecks = []string{CheckParse, CheckContext, CheckDroppedRun, CheckBaseTag, CheckAptVersion, CheckPipVersion, CheckFixVersion, CheckContract, CheckLint, CheckEOLBase}
+
+// Conditional reports whether a check runs only in some pipelines (with an
+// end-of-life-aware table): reports leave it out where it never failed, so
+// pipelines that never run it look as they did before it existed.
+func Conditional(check string) bool {
+	return check == CheckEOLBase
+}
 
 // Severity says whether a finding fails the candidate.
 type Severity string
@@ -148,6 +158,10 @@ type Input struct {
 	Candidate string
 	// Scan is O′'s scan: the vulnerabilities the candidate is meant to fix.
 	Scan score.ScanResult
+	// BaseTable is the base image table offered, if any: with AvoidEOL,
+	// a final base on an end-of-life release fails when it offers a
+	// supported one (CheckEOLBase).
+	BaseTable *baseimage.Table
 }
 
 // Verifier runs the checks.
@@ -188,7 +202,35 @@ func (v *Verifier) Verify(ctx context.Context, in Input) Result {
 	v.checkPins(ctx, &res, in, oFile, cFile, pins)
 	checkFixVersions(&res, in.Scan, pins)
 	v.checkLint(ctx, &res, in)
+	checkEOLBase(&res, in.BaseTable, cFile)
 	return res
+}
+
+// checkEOLBase fails a final base on an end-of-life release when the table
+// offered a supported one: the release no longer receives advisories, so
+// its findings are missing, not fixed. A base the table does not have is
+// left to the other checks.
+func checkEOLBase(res *Result, t *baseimage.Table, c *dfparse.File) {
+	if t == nil || !t.AvoidEOL || !t.HasSupported() {
+		return
+	}
+	ref, err := c.BaseRef("")
+	if err != nil {
+		res.skip(CheckEOLBase, err.Error())
+		return
+	}
+	row, ok := t.Find(ref.Image)
+	if !ok || !row.EOSL {
+		return
+	}
+	var supported []string
+	for _, m := range append([]baseimage.Measurement{t.Current}, t.Candidates...) {
+		if !m.EOSL {
+			supported = append(supported, m.Ref)
+		}
+	}
+	res.add(CheckEOLBase, Fail, ref.Line, "the final stage's base %s is on an end-of-life release, which no longer receives security advisories, so its vulnerabilities go unreported rather than fixed; choose one of the supported images the table offers: %s",
+		ref.Image, strings.Join(supported, ", "))
 }
 
 func checkContext(res *Result, o, c *dfparse.File) {

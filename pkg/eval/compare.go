@@ -240,6 +240,9 @@ func writeVerifyStats(b *strings.Builder, vs *VerifyStats) {
 	b.WriteString("| Check | Generated candidate fails | Kept candidate fails |\n|---|---:|---:|\n")
 	for _, c := range verify.AllChecks {
 		i, f := vs.InitialFailures[c], vs.FinalFailures[c]
+		if verify.Conditional(c) && i == 0 && f == 0 {
+			continue
+		}
 		fmt.Fprintf(b, "| %s | %d (%s) | %d (%s) |\n", c, i, percent(float64(i)/float64(vs.Attempts)), f, percent(float64(f)/float64(vs.Attempts)))
 	}
 	rounds := make([]int, 0, len(vs.RepairRounds))

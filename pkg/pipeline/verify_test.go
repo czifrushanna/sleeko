@@ -297,3 +297,27 @@ func TestGatewayUnreachable(t *testing.T) {
 	stOK, _ := runVerify(t, 2, "```dockerfile\n"+invented+"```", "ERROR")
 	require.False(t, stOK.GatewayUnreachable)
 }
+
+// With an end-of-life-aware table, a candidate left on the end-of-life base
+// fails eol_base and the repair round moves it to a supported one.
+func TestVerify_RepairsAnEndOfLifeBase(t *testing.T) {
+	const original = "FROM python:3.12-slim-bullseye\nCOPY app /app\nCMD [\"/app\"]\n"
+	stayed := "FROM python:3.12-slim-bullseye\nCOPY app /app\nCMD [\"/app\"]\n"
+	moved := "FROM python:3.12-slim-bookworm\nCOPY app /app\nCMD [\"/app\"]\n"
+	gw := &scriptedGateway{replies: []string{stayed, moved}}
+	srv := gw.serve(t)
+	p, err := New([]string{BaseImageStageName, GenerateStageName, VerifyStageName}, Deps{
+		LLM:             LLM{APIBaseURL: srv.URL, APIKey: "k", Model: "m", Prompt: "optimize:\n"},
+		Verifier:        &verify.Verifier{},
+		MaxRepairRounds: 1,
+		Proposer:        stubProposer("3.12-slim-bullseye", "3.12-slim-bookworm", "3.13-slim-bookworm"),
+		AvoidEOL:        true,
+	})
+	require.NoError(t, err)
+	st := &State{Original: original, ScanReport: `{"vulnerabilities": []}`}
+	require.NoError(t, p.Run(context.Background(), st))
+
+	require.Equal(t, [][]string{{verify.CheckEOLBase}, nil}, failed(st))
+	require.Contains(t, gw.sent[1][2].Content, "python:3.12-slim-bullseye is on an end-of-life release")
+	require.Equal(t, moved, st.Candidate)
+}
