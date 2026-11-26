@@ -42,3 +42,85 @@ func TestParseTrivyPackages(t *testing.T) {
 	require.NoError(t, err)
 	require.Empty(t, pkgs)
 }
+
+func TestCheckNewPackages(t *testing.T) {
+	vuln := func(id, pkg, version string, sev Severity) Vulnerability {
+		return Vulnerability{ID: id, Package: pkg, InstalledVersion: version, Severity: sev}
+	}
+	cases := []struct {
+		name       string
+		o          []Vulnerability
+		oPkgs      []Package
+		c          []Vulnerability
+		cPkgs      []Package
+		wantFailed string // "" passes
+	}{
+		{"an end-of-life base moved to a supported one shows findings O′ already had",
+			nil, []Package{{Name: "libc6", Version: "2.24-11+deb9u4", Source: "glibc"}},
+			[]Vulnerability{vuln("CVE-SEEN", "libc6", "2.36-9+deb12u9", SeverityHigh)}, []Package{{Name: "libc6", Version: "2.36-9+deb12u9", Source: "glibc"}},
+			""},
+		{"a library renamed between releases matches by its source package",
+			nil, []Package{{Name: "libssl1.1", Version: "1.1.1n-0+deb11u5", Source: "openssl"}},
+			[]Vulnerability{vuln("CVE-SSL", "libssl3", "3.0.15-1~deb12u1", SeverityCritical)}, []Package{{Name: "libssl3", Version: "3.0.15-1~deb12u1", Source: "openssl"}},
+			""},
+		{"and by the rename table when the scanner gives no source",
+			nil, []Package{{Name: "libcrypto1.1", Version: "1.1.1w-r1"}},
+			[]Vulnerability{vuln("CVE-SSL", "libcrypto3", "3.3.2-r1", SeverityHigh)}, nil,
+			""},
+		{"a package O′'s scan reports is O′'s, listed or not",
+			[]Vulnerability{vuln("CVE-OLD", "zlib1g", "1:1.2.11.dfsg-2", SeverityLow)}, nil,
+			[]Vulnerability{vuln("CVE-NEW", "zlib1g", "1:1.2.13.dfsg-1", SeverityHigh)}, nil,
+			""},
+		{"language packages match however their name is spelt",
+			nil, []Package{{Name: "Flask_Login", Version: "0.6.0"}},
+			[]Vulnerability{vuln("CVE-PY", "flask-login", "0.6.3", SeverityHigh)}, nil,
+			""},
+		{"an ID O′'s scan reports is never new, as in strict G6",
+			[]Vulnerability{vuln("CVE-BOTH", "curl", "7.64.0-4", SeverityMedium)}, nil,
+			[]Vulnerability{vuln("CVE-BOTH", "libcurl4", "7.88.1-10", SeverityHigh)}, nil,
+			""},
+		{"a medium finding does not count",
+			nil, nil, []Vulnerability{vuln("CVE-MED", "curl", "7.88.1-10", SeverityMedium)}, nil, ""},
+		{"a package O′ does not have is new",
+			nil, []Package{{Name: "libc6", Version: "2.36-9"}},
+			[]Vulnerability{vuln("CVE-ADD", "curl", "7.88.1-10", SeverityHigh)}, []Package{{Name: "curl", Version: "7.88.1-10"}},
+			"new critical/high in packages new to the image: CVE-ADD in curl"},
+		{"a package O′ had at a newer version was downgraded, and is new",
+			nil, []Package{{Name: "perl-base", Version: "5.36.0-7"}},
+			[]Vulnerability{vuln("CVE-DOWN", "perl-base", "5.24.1-3", SeverityHigh)}, nil,
+			"new critical/high in packages new to the image: CVE-DOWN in perl-base"},
+		{"Go's own versions compare: a downgraded Go is new",
+			nil, []Package{{Name: "stdlib", Version: "v1.27.3"}},
+			[]Vulnerability{vuln("CVE-GO", "stdlib", "v1.22.12", SeverityHigh)}, nil,
+			"new critical/high in packages new to the image: CVE-GO in stdlib"},
+		{"and an upgraded one is O′'s",
+			nil, []Package{{Name: "stdlib", Version: "v1.22.12"}},
+			[]Vulnerability{vuln("CVE-GO", "stdlib", "v1.27.3", SeverityHigh)}, nil,
+			""},
+		{"a version the scanner left empty cannot show a downgrade",
+			nil, []Package{{Name: "System.Security.Cryptography.Xml", Version: ""}},
+			[]Vulnerability{vuln("CVE-NET", "System.Security.Cryptography.Xml", "8.0.3", SeverityHigh)}, nil,
+			""},
+		{"an ID in one old and one new package is new",
+			nil, []Package{{Name: "libc6", Version: "2.24-11"}},
+			[]Vulnerability{vuln("CVE-TWO", "libc6", "2.36-9", SeverityHigh), vuln("CVE-TWO", "busybox", "1.36.1", SeverityHigh)}, nil,
+			"new critical/high in packages new to the image: CVE-TWO in busybox"},
+	}
+	for _, c := range cases {
+		t.Run(c.name, func(t *testing.T) {
+			o, cs := NewScanResult(c.o), NewScanResult(c.c)
+			g := CheckNewPackages(o, c.oPkgs, cs, c.cPkgs)
+			require.Equal(t, G6NewPackages, g.ID)
+			if c.wantFailed == "" {
+				require.Equal(t, Pass, g.Status, g.Reason)
+			} else {
+				require.Equal(t, Fail, g.Status)
+				require.Equal(t, c.wantFailed, g.Reason)
+			}
+			// The refined G6 never fails where strict G6 passes.
+			if CheckNoNewSevere(o, cs).Status == Pass {
+				require.Equal(t, Pass, g.Status)
+			}
+		})
+	}
+}

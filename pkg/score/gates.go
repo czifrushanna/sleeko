@@ -34,6 +34,8 @@ const (
 	G4Build       GateID = "G4_build"
 	G5Behaviour   GateID = "G5_behaviour"
 	G6NoNewSevere GateID = "G6_no_new_severe"
+	// G6NewPackages is the refined G6 (CheckNewPackages).
+	G6NewPackages GateID = "G6_new_packages"
 )
 
 // AllGates lists the gates in order.
@@ -275,4 +277,60 @@ func CheckNoNewSevere(o, c ScanResult) Gate {
 		return fail(G6NoNewSevere, "new critical/high: %s", strings.Join(added, ", "))
 	}
 	return pass(G6NoNewSevere)
+}
+
+// CheckNewPackages is the refined G6: C has no critical or high CVE that O′'s
+// scan does not report, in a package new to the image. A finding in a
+// package O′ already had, at the same or an older version, is the
+// scanner's: it reports what it did not see in O′, typically because O′ is
+// on an end-of-life release whose advisories stopped, and moving C off it
+// is what makes the finding visible. A package is O′'s when O′ lists it
+// under its own name, its source package (libssl3 and libssl1.1 are both
+// openssl), or the family of a renamed library; one O′ has only at a newer
+// version was downgraded, and is new. oPkgs and cPkgs are every package of
+// O′ and C; the packages O′'s scan reports count as O′'s too.
+func CheckNewPackages(o ScanResult, oPkgs []Package, c ScanResult, cPkgs []Package) Gate {
+	inO := o.ids(SeverityUnknown)
+	index := map[string][]string{}
+	add := func(name, version, source string) {
+		for _, k := range packageKeys(name, source) {
+			index[k] = append(index[k], version)
+		}
+	}
+	for _, p := range oPkgs {
+		add(p.Name, p.Version, p.Source)
+	}
+	for _, v := range o.Vulnerabilities {
+		add(v.Package, v.InstalledVersion, "")
+	}
+	source := map[string]string{}
+	for _, p := range cPkgs {
+		source[p.Name+"@"+p.Version] = p.Source
+		if _, ok := source[p.Name]; !ok {
+			source[p.Name] = p.Source
+		}
+	}
+
+	added := map[string]bool{}
+	for _, v := range c.Vulnerabilities {
+		if v.Severity < SeverityHigh || inO[v.ID] {
+			continue
+		}
+		src, ok := source[v.Package+"@"+v.InstalledVersion]
+		if !ok {
+			src = source[v.Package]
+		}
+		if newInImage(v.Package, v.InstalledVersion, src, index) {
+			added[v.ID+" in "+v.Package] = true
+		}
+	}
+	if len(added) > 0 {
+		list := make([]string, 0, len(added))
+		for k := range added {
+			list = append(list, k)
+		}
+		sort.Strings(list)
+		return fail(G6NewPackages, "new critical/high in packages new to the image: %s", strings.Join(list, ", "))
+	}
+	return pass(G6NewPackages)
 }

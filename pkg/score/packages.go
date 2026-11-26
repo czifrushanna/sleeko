@@ -17,7 +17,11 @@ package score
 import (
 	"encoding/json"
 	"fmt"
+	"regexp"
 	"strconv"
+	"strings"
+
+	"github.com/czifrushanna/sleeko/pkg/versions"
 )
 
 // Package is one installed package of an image, as the scanner lists it with
@@ -74,4 +78,88 @@ func fullVersion(epoch int, version, release string) string {
 		v = strconv.Itoa(epoch) + ":" + v
 	}
 	return v
+}
+
+// renamed maps binary packages that change name between releases, and that
+// the scanner may not give a source for, to one family name: a library's
+// soname in its name ("libssl1.1" in Debian 11, "libssl3" in Debian 12), or
+// the interpreter's version ("python3.9", "libpython3.11").
+var renamed = []struct {
+	re     *regexp.Regexp
+	family string
+}{
+	{regexp.MustCompile(`^lib(ssl|crypto)[0-9.]*(-dev)?$`), "openssl"},
+	{regexp.MustCompile(`^libffi[0-9]+$`), "libffi"},
+	{regexp.MustCompile(`^libicu[0-9]+$`), "icu"},
+	{regexp.MustCompile(`^libreadline[0-9]+$`), "readline"},
+	{regexp.MustCompile(`^libtiff[0-9]+$`), "tiff"},
+	{regexp.MustCompile(`^libldap-?[0-9.]+$`), "openldap"},
+	{regexp.MustCompile(`^libsasl2-[0-9]+$`), "cyrus-sasl2"},
+	{regexp.MustCompile(`^libdb[0-9.]+$`), "db"},
+	{regexp.MustCompile(`^libperl[0-9.]+$|^perl-modules-[0-9.]+$`), "perl"},
+	{regexp.MustCompile(`^(lib)?python3\.[0-9]+(-minimal|-stdlib)?$`), "python3"},
+}
+
+// packageKeys are the names a package is matched under, most specific
+// first: its own name, the source package it was built from (its own name
+// when the scanner gives none), and its family when it is one of the
+// renamed libraries.
+func packageKeys(name, source string) []string {
+	name = normalizePackage(name)
+	keys := []string{"name:" + name}
+	if source == "" {
+		keys = append(keys, "source:"+name)
+	} else {
+		keys = append(keys, "source:"+normalizePackage(source))
+	}
+	for _, r := range renamed {
+		if r.re.MatchString(name) {
+			keys = append(keys, "family:"+r.family)
+			break
+		}
+	}
+	return keys
+}
+
+// normalizePackage folds the spellings language ecosystems treat as one
+// name ("Flask_Login", "flask-login").
+func normalizePackage(name string) string {
+	return strings.ReplaceAll(strings.ToLower(name), "_", "-")
+}
+
+// newInImage reports whether C's package name at version, built from
+// source, is new to O′: O′ has nothing matching it, or has it only at a
+// newer version (C downgraded it). A package O′ has at the same or an older
+// version is not new, whatever its findings: when O′'s scan does not report
+// one of C's, the scanner did not see it in O′ (an end-of-life release, a
+// package it now detects), it did not appear. Versions compare by Debian's
+// ordering, which also orders Alpine's, dotted and Go's ("v1.22.12")
+// versions; when they still do not compare (a version the scanner left
+// empty), a downgrade cannot be told and the package counts as O′'s.
+func newInImage(name, version, source string, o map[string][]string) bool {
+	for _, k := range packageKeys(name, source) {
+		vs, ok := o[k]
+		if !ok {
+			continue
+		}
+		for _, ov := range vs {
+			if cmp, err := compareVersions(ov, version); err != nil || cmp <= 0 {
+				return false
+			}
+		}
+		return true
+	}
+	return true
+}
+
+// compareVersions orders two versions of one package, dropping the "v" Go
+// writes before its versions.
+func compareVersions(a, b string) (int, error) {
+	trim := func(v string) string {
+		if len(v) > 1 && v[0] == 'v' && v[1] >= '0' && v[1] <= '9' {
+			return v[1:]
+		}
+		return v
+	}
+	return versions.Deb(trim(a), trim(b))
 }
