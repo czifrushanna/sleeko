@@ -184,13 +184,16 @@ type Deps struct {
 	// or tables recorded by an earlier run); without one the
 	// baseimage stage is skipped (the adapter has no scanner, D2).
 	Proposer TableProposer
+	// AvoidEOL makes the baseimage stage's tables end-of-life-aware (see
+	// baseimage.Table.AvoidEOL), for the model and for rebase's rule.
+	AvoidEOL bool
 }
 
 // constructors maps every stage name accepted in configuration to its
 // constructor.
 var constructors = map[string]func(Deps) Stage{
 	GenerateStageName:  func(d Deps) Stage { return NewGenerate(d.LLM) },
-	BaseImageStageName: func(d Deps) Stage { return &BaseImage{proposer: d.Proposer} },
+	BaseImageStageName: func(d Deps) Stage { return &BaseImage{proposer: d.Proposer, avoidEOL: d.AvoidEOL} },
 	RebaseStageName:    func(Deps) Stage { return Rebase{} },
 	VerifyStageName: func(d Deps) Stage {
 		return &Verify{llm: d.LLM, verifier: d.Verifier, maxRounds: d.MaxRepairRounds}

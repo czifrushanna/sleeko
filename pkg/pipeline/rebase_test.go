@@ -103,3 +103,20 @@ func TestRebase_AfterBaseImage(t *testing.T) {
 	require.Equal(t, "FROM python:3.12-slim-trixie\nCMD [\"app\"]\n", st.Candidate)
 	require.Empty(t, st.Diagnostics)
 }
+
+// TestRebase_AvoidsEOL: the rule leaves an end-of-life base for a supported
+// one, though the end-of-life image's V reads lower; ignoring end of life,
+// it keeps the end-of-life base.
+func TestRebase_AvoidsEOL(t *testing.T) {
+	run := func(avoid bool) *State {
+		p, err := New([]string{BaseImageStageName, RebaseStageName}, Deps{Proposer: stubProposer("3.12-slim-bullseye", "3.12-slim-bookworm", "3.13-slim-bookworm"), AvoidEOL: avoid})
+		require.NoError(t, err)
+		st := &State{Original: "FROM python:3.12-slim-bullseye\nCMD [\"app\"]\n"}
+		require.NoError(t, p.Run(context.Background(), st))
+		return st
+	}
+	require.Equal(t, "FROM python:3.12-slim-bookworm\nCMD [\"app\"]\n", run(true).Candidate, "the smaller of the two supported candidates")
+	st := run(false)
+	require.Equal(t, "FROM python:3.12-slim-bullseye\nCMD [\"app\"]\n", st.Candidate)
+	require.Equal(t, []Diagnostic{{Stage: RebaseStageName, Message: "original kept: no candidate is better than python:3.12-slim-bullseye"}}, st.Diagnostics)
+}

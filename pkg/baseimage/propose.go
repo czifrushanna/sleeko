@@ -52,8 +52,9 @@ type Measurement struct {
 	Size   int64                  `json:"size"`
 	Counts map[score.Severity]int `json:"counts"`
 	V      int                    `json:"v"`
-	// EOSL is recorded for the analysis; the prompt does not show it, so
-	// the model chooses by the same V the metric uses.
+	// EOSL: the image's release is past its end of life. The prompt shows
+	// it, and the rule avoids such rows, only when the table's AvoidEOL is
+	// set; otherwise the model chooses by V alone, as in the TDK report.
 	EOSL    bool `json:"eosl"`
 	Current bool `json:"current,omitempty"`
 }
@@ -64,6 +65,12 @@ type Table struct {
 	Candidates []Measurement `json:"candidates"`
 	// Dropped lists candidates that could not be measured, with why.
 	Dropped []string `json:"dropped,omitempty"`
+	// AvoidEOL makes the table end-of-life-aware: Render marks the rows on
+	// an end-of-life release and states the rule Best applies, which
+	// prefers a supported release to any end-of-life one. An end-of-life
+	// image's V reads low, its advisories having stopped, so V alone keeps
+	// images there.
+	AvoidEOL bool `json:"avoid_eol,omitempty"`
 }
 
 // Refs lists every image in the table, the current one first.
@@ -77,10 +84,33 @@ func (t Table) Refs() []string {
 
 // Best is the candidate the table recommends by the rule the prompt states:
 // the lowest V, a smaller image breaking ties. It reports false when no
-// candidate is better than the current base, which is then kept.
+// candidate is better than the current base, which is then kept. With
+// AvoidEOL, a supported release goes first: when the table has one, only
+// supported rows are chosen from, and an end-of-life current base is left
+// for the best supported candidate even at a higher V; a table that is all
+// end-of-life is chosen from by V alone.
 func (t Table) Best() (Measurement, bool) {
 	better := func(a, b Measurement) bool {
 		return a.V < b.V || a.V == b.V && a.Size < b.Size
+	}
+	if t.AvoidEOL && t.HasSupported() {
+		var best Measurement
+		found := false
+		if !t.Current.EOSL {
+			best = t.Current
+		}
+		for _, c := range t.Candidates {
+			if c.EOSL {
+				continue
+			}
+			if (t.Current.EOSL && !found) || better(c, best) {
+				best, found = c, true
+			}
+		}
+		if !found {
+			return t.Current, false
+		}
+		return best, true
 	}
 	best, found := t.Current, false
 	for _, c := range t.Candidates {
@@ -89,6 +119,33 @@ func (t Table) Best() (Measurement, bool) {
 		}
 	}
 	return best, found
+}
+
+// HasSupported reports whether any row of the table, the current base
+// included, is on a supported release.
+func (t Table) HasSupported() bool {
+	if !t.Current.EOSL {
+		return true
+	}
+	for _, c := range t.Candidates {
+		if !c.EOSL {
+			return true
+		}
+	}
+	return false
+}
+
+// Find returns the table's row for ref.
+func (t Table) Find(ref string) (Measurement, bool) {
+	if t.Current.Ref == ref {
+		return t.Current, true
+	}
+	for _, c := range t.Candidates {
+		if c.Ref == ref {
+			return c, true
+		}
+	}
+	return Measurement{}, false
 }
 
 // Proposer builds candidate tables.
@@ -212,14 +269,35 @@ func (t Table) Render() string {
 	b.WriteString("\n\nBase image candidates for the final stage, measured with the same vulnerability scanner " +
 		"(same image, same distribution family, no older than the current base; " +
 		"V = 10×critical + 5×high + 2×medium + 1×low):\n")
-	b.WriteString("| Base image | Compressed size | Critical | High | Medium | Low | V |\n|---|---:|---:|---:|---:|---:|---:|\n")
+	if t.AvoidEOL {
+		b.WriteString("| Base image | Compressed size | Critical | High | Medium | Low | V | End of life |\n|---|---:|---:|---:|---:|---:|---:|---|\n")
+	} else {
+		b.WriteString("| Base image | Compressed size | Critical | High | Medium | Low | V |\n|---|---:|---:|---:|---:|---:|---:|\n")
+	}
 	row := func(m Measurement, note string) {
-		fmt.Fprintf(&b, "| %s%s | %.1f MB | %d | %d | %d | %d | %d |\n", m.Ref, note, float64(m.Size)/1e6,
+		fmt.Fprintf(&b, "| %s%s | %.1f MB | %d | %d | %d | %d | %d |", m.Ref, note, float64(m.Size)/1e6,
 			m.Counts[score.SeverityCritical], m.Counts[score.SeverityHigh], m.Counts[score.SeverityMedium], m.Counts[score.SeverityLow], m.V)
+		if t.AvoidEOL {
+			eol := "no"
+			if m.EOSL {
+				eol = "yes"
+			}
+			fmt.Fprintf(&b, " %s |", eol)
+		}
+		b.WriteString("\n")
 	}
 	row(t.Current, " (current)")
 	for _, c := range t.Candidates {
 		row(c, "")
+	}
+	if t.AvoidEOL {
+		b.WriteString("To change the final stage's base image, choose one from this table and write it exactly as shown. " +
+			"An end-of-life release no longer receives security advisories, so its V reads low: " +
+			"when the table has an image that is not end of life, choose among those, even at a higher V, " +
+			"and move off an end-of-life current base. Among them, prefer the lowest V; a smaller image breaks ties. " +
+			"Keep the current base if no candidate is better. " +
+			"Build stages do not ship and need no change.\n")
+		return b.String()
 	}
 	b.WriteString("To change the final stage's base image, choose one from this table and write it exactly as shown. " +
 		"Prefer the lowest V; a smaller image breaks ties. Keep the current base if no candidate is better. " +

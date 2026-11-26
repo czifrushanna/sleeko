@@ -194,8 +194,12 @@ func runEval(ctx context.Context, args []string) error {
 	hadolintImage := fs.String("hadolint-image", verify.DefaultHadolintImage, "Hadolint container image for the verify stage's lint check; empty uses hadolint on PATH, or skips lint without it")
 	maxBases := fs.Int("max-base-candidates", baseimage.DefaultMaxCandidates, "base image candidates the baseimage stage offers besides the current base")
 	tablesFile := fs.String("tables", "", "records (JSONL) whose base image tables the baseimage stage replays instead of measuring new ones")
+	baseEOL := fs.String("base-eol", "avoid", `base image tables and rebase's rule: "avoid" end-of-life releases when a supported one is offered, or "ignore" them, choosing by V alone as in the TDK report`)
 	tolerance := fs.Float64("size-tolerance", score.DefaultSizeTolerance, "size tolerance of the success rule")
 	fs.Parse(args)
+	if *baseEOL != "avoid" && *baseEOL != "ignore" {
+		return fmt.Errorf("--base-eol is avoid or ignore, not %q", *baseEOL)
+	}
 
 	if *manifestFile == "" || *stages == "" {
 		return errors.New("--manifest and --pipeline are required")
@@ -243,7 +247,7 @@ func runEval(ctx context.Context, args []string) error {
 			return fmt.Errorf("%s: %w", *tablesFile, err)
 		}
 	}
-	optimizer, llm, vcfg, err := buildOptimizer(*stages, *hadolintImage, proposer, *maxBases)
+	optimizer, llm, vcfg, err := buildOptimizer(*stages, *hadolintImage, proposer, *maxBases, *baseEOL == "avoid")
 	if err != nil {
 		return err
 	}
@@ -274,6 +278,7 @@ func runEval(ctx context.Context, args []string) error {
 		MaxRepairRounds:   vcfg.maxRepairRounds,
 		Lint:              vcfg.lint,
 		MaxBaseCandidates: vcfg.maxBaseCandidates,
+		BaseEOL:           vcfg.baseEOL,
 		Tables:            *tablesFile,
 		TablesSHA256:      tablesSHA,
 		G3:                g3Checks,
@@ -471,6 +476,7 @@ type verifyConfig struct {
 	maxRepairRounds   int
 	lint              string
 	maxBaseCandidates int
+	baseEOL           string
 }
 
 // newProposer measures base images as the harness measures O′ and C: the
@@ -490,7 +496,7 @@ func newProposer(scanner *eval.TrivyScanner, dbVersion string, cache *eval.Cache
 // differs, running Hadolint from its container image, which the adapter's
 // image cannot (D2), and the baseimage stage has the harness's scanner,
 // which the adapter has none of (D2).
-func buildOptimizer(stages, hadolintImage string, proposer pipeline.TableProposer, maxBases int) (eval.Optimizer, pipeline.LLM, verifyConfig, error) {
+func buildOptimizer(stages, hadolintImage string, proposer pipeline.TableProposer, maxBases int, avoidEOL bool) (eval.Optimizer, pipeline.LLM, verifyConfig, error) {
 	if stages == "noop" {
 		return eval.NoopOptimizer{}, pipeline.LLM{}, verifyConfig{}, nil
 	}
@@ -502,13 +508,14 @@ func buildOptimizer(stages, hadolintImage string, proposer pipeline.TablePropose
 	// A pipeline without an LLM stage (the rule-based baseline) needs no
 	// gateway, and must not record a model, prompt or sampling it never used.
 	if !slices.Contains(names, pipeline.GenerateStageName) && !slices.Contains(names, pipeline.VerifyStageName) {
-		p, err := pipeline.New(names, pipeline.Deps{Proposer: proposer})
+		p, err := pipeline.New(names, pipeline.Deps{Proposer: proposer, AvoidEOL: avoidEOL})
 		if err != nil {
 			return nil, pipeline.LLM{}, verifyConfig{}, err
 		}
 		var vcfg verifyConfig
 		if slices.Contains(names, pipeline.BaseImageStageName) {
 			vcfg.maxBaseCandidates = maxBases
+			vcfg.baseEOL = eolMode(avoidEOL)
 		}
 		return &eval.PipelineOptimizer{Pipeline: p}, pipeline.LLM{}, vcfg, nil
 	}
@@ -530,6 +537,7 @@ func buildOptimizer(stages, hadolintImage string, proposer pipeline.TablePropose
 	for _, n := range names {
 		if n == pipeline.BaseImageStageName {
 			vcfg.maxBaseCandidates = maxBases
+			vcfg.baseEOL = eolMode(avoidEOL)
 		}
 		if n != pipeline.VerifyStageName {
 			continue
@@ -545,11 +553,19 @@ func buildOptimizer(stages, hadolintImage string, proposer pipeline.TablePropose
 		}
 	}
 
-	p, err := pipeline.New(names, pipeline.Deps{LLM: llm, Verifier: verifier, MaxRepairRounds: cfg.MaxRepairRounds, Proposer: proposer})
+	p, err := pipeline.New(names, pipeline.Deps{LLM: llm, Verifier: verifier, MaxRepairRounds: cfg.MaxRepairRounds, Proposer: proposer, AvoidEOL: avoidEOL})
 	if err != nil {
 		return nil, pipeline.LLM{}, verifyConfig{}, err
 	}
 	return &eval.PipelineOptimizer{Pipeline: p}, llm, vcfg, nil
+}
+
+// eolMode is --base-eol's value, for the run info.
+func eolMode(avoid bool) string {
+	if avoid {
+		return "avoid"
+	}
+	return "ignore"
 }
 
 // codeVersion is the commit this binary was built from, as `go build`

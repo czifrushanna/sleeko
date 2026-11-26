@@ -34,6 +34,8 @@ const BaseImageStageName = "baseimage"
 // diagnostic and the prompt stays as it is.
 type BaseImage struct {
 	proposer TableProposer
+	// avoidEOL sets each table's AvoidEOL.
+	avoidEOL bool
 }
 
 // TableProposer gives the base image table for a current base image.
@@ -67,6 +69,7 @@ func (b *BaseImage) Run(ctx context.Context, st *State) error {
 	if len(table.Candidates) == 0 {
 		return skip("%s has no newer image in its family", base)
 	}
+	table.AvoidEOL = b.avoidEOL
 	st.BaseTable = &table
 	st.PromptSections = append(st.PromptSections, table.Render())
 	return nil

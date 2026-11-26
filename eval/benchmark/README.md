@@ -106,7 +106,13 @@ off-table and lowest-V choices. Every scanned image (O′, C, table rows) record
 `eosl`: Trivy reports its distribution release past its end of life, where
 advisories stop and V reads low (31 of the 57 items' O′). The report splits
 results by O′ end of life / supported and counts candidates that moved off an
-end-of-life release, or onto one; V, the gates and the prompt are unchanged.
+end-of-life release, or onto one. `--base-eol avoid`, the default since the
+TDK report, makes the tables end-of-life-aware: they mark the rows on an
+end-of-life release and tell the model to choose a supported one when the
+table has one, even at a higher V, since an end-of-life image's V reads low;
+rebase's rule (`Table.Best`) does the same. `--base-eol ignore` keeps the
+report's tables and rule, choosing by V alone, for the ablation; the run info
+records which.
 G3 checks that the candidate's base image tags and apt/pip pins exist
 (`pkg/verify`'s existence checks; pins are skipped when the Dockerfile adds
 package sources). A G3 failure fails the attempt, but C is still built and

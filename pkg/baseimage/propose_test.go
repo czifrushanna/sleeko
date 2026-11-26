@@ -162,3 +162,55 @@ func TestOfficial(t *testing.T) {
 		require.Equal(t, want, Official(r), ref)
 	}
 }
+
+func TestTable_BestAvoidsEOL(t *testing.T) {
+	m := func(ref string, v int, size int64, eol bool) Measurement {
+		return Measurement{Ref: ref, V: v, Size: size, EOSL: eol}
+	}
+	cases := []struct {
+		name     string
+		table    Table
+		want     string
+		improved bool
+	}{
+		{"an end-of-life current base moves to a supported one at a higher V",
+			Table{AvoidEOL: true, Current: m("a:old", 5, 10, true), Candidates: []Measurement{m("a:eol-newer", 2, 10, true), m("a:new", 40, 10, false), m("a:newest", 30, 12, false)}},
+			"a:newest", true},
+		{"a supported current base never moves to an end-of-life one",
+			Table{AvoidEOL: true, Current: m("a:cur", 20, 10, false), Candidates: []Measurement{m("a:eol", 1, 5, true)}},
+			"a:cur", false},
+		{"among supported candidates, the lowest V and then the smaller image",
+			Table{AvoidEOL: true, Current: m("a:cur", 20, 10, false), Candidates: []Measurement{m("a:b", 10, 12, false), m("a:c", 10, 11, false)}},
+			"a:c", true},
+		{"an all end-of-life table is chosen from by V",
+			Table{AvoidEOL: true, Current: m("a:cur", 20, 10, true), Candidates: []Measurement{m("a:b", 10, 12, true)}},
+			"a:b", true},
+		{"ignoring end of life, V alone decides, as before",
+			Table{Current: m("a:old", 5, 10, true), Candidates: []Measurement{m("a:new", 40, 10, false)}},
+			"a:old", false},
+	}
+	for _, c := range cases {
+		t.Run(c.name, func(t *testing.T) {
+			best, improved := c.table.Best()
+			require.Equal(t, c.want, best.Ref)
+			require.Equal(t, c.improved, improved)
+		})
+	}
+}
+
+func TestTable_RenderEOL(t *testing.T) {
+	table := Table{Current: Measurement{Ref: "a:old", EOSL: true}, Candidates: []Measurement{{Ref: "a:new"}}}
+	plain := table.Render()
+	require.NotContains(t, plain, "End of life")
+	require.Contains(t, plain, "| a:old (current) | 0.0 MB | 0 | 0 | 0 | 0 | 0 |\n")
+
+	table.AvoidEOL = true
+	marked := table.Render()
+	require.Contains(t, marked, "| V | End of life |")
+	require.Contains(t, marked, "| a:old (current) | 0.0 MB | 0 | 0 | 0 | 0 | 0 | yes |\n")
+	require.Contains(t, marked, "| a:new | 0.0 MB | 0 | 0 | 0 | 0 | 0 | no |\n")
+	require.Contains(t, marked, "choose among those, even at a higher V")
+	require.True(t, table.HasSupported())
+	_, ok := table.Find("a:new")
+	require.True(t, ok)
+}
