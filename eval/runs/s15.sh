@@ -1,7 +1,8 @@
 #!/bin/sh
 # Steps 6–8 of the plan after the TDK report: the end-of-life-aware W2 and the
-# hybrid, against W2 as the report ran it and against the rule alone, on one
-# snapshot of the base images and on the same base image tables.
+# hybrid, against W2 and the rule-based baseline as the report ran them and
+# against the end-of-life-aware rule alone, on one snapshot of the base
+# images and on the same base image tables.
 #
 #   LLMGW_API_BASE_URL=... LLMGW_API_KEY=... LLMGW_MODEL=... eval/runs/s15.sh RESULTS_DIR
 #
@@ -13,7 +14,10 @@
 #   hybrid.jsonl    Hybrid (baseimage,rebase,generate,verify): the
 #                   end-of-life-aware rule chooses the base, the model adapts
 #                   the rest and must keep it;
-#   rule-eol.jsonl  Rebase-EOL: the end-of-life-aware rule alone, no model.
+#   rule-eol.jsonl  Rebase-EOL: the end-of-life-aware rule alone, no model;
+#   baseline.jsonl  Rebase: the rule alone as the report ran it, ignoring end
+#                   of life (eval/runs/baseline.sh), so the end-of-life-aware
+#                   rule and W2 have it on the same snapshot.
 # Every arm after the first replays the tables w2.jsonl recorded, so all face
 # the same choice. Success uses the refined G6; the reports also give it under
 # the strict G6 of the TDK report. Like eval/runs/study.sh, it shares one O′
@@ -62,13 +66,17 @@ for pass in 1 2; do
 	run Hybrid baseimage,rebase,generate,verify 3 hybrid.jsonl --base-eol avoid --tables "$out/w2.jsonl"
 	echo "=== pass $pass: Rebase-EOL $(date)"
 	run Rebase-EOL baseimage,rebase 1 rule-eol.jsonl --base-eol avoid --tables "$out/w2.jsonl"
+	echo "=== pass $pass: Rebase $(date)"
+	BASE_EOL=ignore "$runs/baseline.sh" "$out" "$out/w2.jsonl"
 done
 
-for arm in w2eol hybrid rule-eol; do
+for arm in w2eol hybrid rule-eol; do # w2.sh and baseline.sh write their own
 	"$out/sleeko-eval" report --out "$out/$arm-report.md" "$out/$arm.jsonl"
 	"$out/sleeko-eval" failures --out "$out/$arm-failures" "$out/$arm.jsonl" > "$out/$arm-failures.txt"
 done
 "$out/sleeko-eval" compare --a W0+W1+W2 --b W0+W1+W2-EOL --out "$out/w2-vs-w2eol.md" "$out/w2.jsonl" "$out/w2eol.jsonl"
 "$out/sleeko-eval" compare --a W0+W1+W2-EOL --b Hybrid --out "$out/w2eol-vs-hybrid.md" "$out/w2eol.jsonl" "$out/hybrid.jsonl"
 "$out/sleeko-eval" compare --a Rebase-EOL --b Hybrid --out "$out/rule-eol-vs-hybrid.md" "$out/rule-eol.jsonl" "$out/hybrid.jsonl"
-echo "=== done $(date): reports $out/{w2,w2eol,hybrid,rule-eol}-report.md, comparisons $out/*-vs-*.md"
+"$out/sleeko-eval" compare --a Rebase --b Rebase-EOL --out "$out/baseline-vs-rule-eol.md" "$out/baseline.jsonl" "$out/rule-eol.jsonl"
+"$out/sleeko-eval" compare --a Rebase --b W0+W1+W2 --out "$out/baseline-vs-w2.md" "$out/baseline.jsonl" "$out/w2.jsonl"
+echo "=== done $(date): reports $out/{w2,w2eol,hybrid,rule-eol,baseline}-report.md, comparisons $out/*-vs-*.md"

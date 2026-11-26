@@ -131,9 +131,10 @@ table, and the verify stage's `kept_base` check fails a candidate that
 changes it. Without a table it is W0+W1. `sleeko-eval prompts` does not
 reconstruct its calls; its records carry the gateway's token usage.
 `eval/runs/s15.sh` runs W0+W1+W2 (tables ignoring end of life), W0+W1+W2-EOL,
-the hybrid and the end-of-life-aware rule alone (`Rebase-EOL`) on one
-snapshot of the base images, every arm replaying the tables the first
-recorded, then their reports and the comparisons between them.
+the hybrid, the end-of-life-aware rule alone (`Rebase-EOL`) and the rule as
+the TDK report ran it (`Rebase`, ignoring end of life) on one snapshot of
+the base images, every arm replaying the tables the first recorded, then
+their reports and the comparisons between them.
 G3 checks that the candidate's base image tags and apt/pip pins exist
 (`pkg/verify`'s existence checks; pins are skipped when the Dockerfile adds
 package sources). A G3 failure fails the attempt, but C is still built and
