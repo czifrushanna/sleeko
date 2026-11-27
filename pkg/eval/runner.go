@@ -392,8 +392,12 @@ func (r *Runner) attempt(ctx context.Context, it Item, src string, oFile *dfpars
 		// outage): the attempt measured nothing about the pipeline, so it
 		// is retried on resume rather than counted as its failure.
 		rec.Status, rec.Error = StatusInfraError, "LLM gateway unreachable"
-		if err != nil {
+		switch {
+		case err != nil:
 			rec.Error += ": " + err.Error()
+		case out.GatewayError != "":
+			// A repair call the pipeline absorbed.
+			rec.Error += ": " + out.GatewayError
 		}
 		return
 	}

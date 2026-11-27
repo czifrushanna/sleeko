@@ -74,7 +74,7 @@ func (g *Generate) Run(ctx context.Context, st *State) error {
 	st.LLMRounds++
 	st.Usage = append(st.Usage, usage)
 	if err != nil {
-		st.GatewayUnreachable = dockerfile.Unreachable(err)
+		st.gatewayFailed(err)
 		return err
 	}
 

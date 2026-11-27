@@ -76,6 +76,8 @@ type State struct {
 	// the verify stage otherwise absorbs: an evaluation must not count such
 	// a run against the pipeline.
 	GatewayUnreachable bool
+	// GatewayError is the first such call's error, for the record.
+	GatewayError string
 	// SeedOffset is added to the configured base seed for every LLM call of
 	// this optimization; an evaluation sets it to the repetition number.
 	SeedOffset int64
@@ -104,6 +106,18 @@ type State struct {
 	// candidate builds (the machine broke it): an evaluation must not count
 	// such a run against the pipeline.
 	BuilderUnavailable bool
+}
+
+// gatewayFailed marks the state when a gateway call failed for the
+// gateway's reason, not the request's (see dockerfile.Unreachable).
+func (st *State) gatewayFailed(err error) {
+	if !dockerfile.Unreachable(err) {
+		return
+	}
+	st.GatewayUnreachable = true
+	if st.GatewayError == "" {
+		st.GatewayError = err.Error()
+	}
 }
 
 // VerifyRound is the verification of one candidate.

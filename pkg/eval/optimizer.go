@@ -36,7 +36,8 @@ func (p *PipelineOptimizer) Optimize(ctx context.Context, in OptimizeInput) (Opt
 	err := p.Pipeline.Run(ctx, st)
 
 	out := OptimizeOutput{Candidate: st.Candidate, LLMRounds: st.LLMRounds, Usage: st.Usage, Verification: st.Verification, BuildRounds: st.BuildRounds,
-		BaseTable: st.BaseTable, GatewayUnreachable: st.GatewayUnreachable, BuilderUnavailable: st.BuilderUnavailable}
+		BaseTable: st.BaseTable, GatewayUnreachable: st.GatewayUnreachable, BuilderUnavailable: st.BuilderUnavailable,
+		GatewayError: st.GatewayError}
 	for _, d := range st.Diagnostics {
 		out.Diagnostics = append(out.Diagnostics, d.Stage+": "+d.Message)
 	}

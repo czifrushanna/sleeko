@@ -131,6 +131,8 @@ type OptimizeOutput struct {
 	// stage's build could not tell (the machine broke it), likewise.
 	GatewayUnreachable bool
 	BuilderUnavailable bool
+	// GatewayError is the gateway call's error when GatewayUnreachable.
+	GatewayError string
 }
 
 // VersionChecker checks that what a candidate pins exists (G3);

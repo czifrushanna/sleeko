@@ -320,14 +320,23 @@ func TestUnreachable(t *testing.T) {
 	_, _, err = Chat(context.Background(), "http://no-such-host.invalid", "k", "m", nil, 0, Sampling{})
 	require.True(t, Unreachable(err), "DNS failure: %v", err)
 
-	// The gateway answered: not unreachable, whatever it said.
-	ts := httptest.NewServer(http.HandlerFunc(func(w http.ResponseWriter, _ *http.Request) {
-		w.WriteHeader(http.StatusInternalServerError)
-	}))
-	defer ts.Close()
-	_, _, err = Chat(context.Background(), ts.URL, "k", "m", nil, 0, Sampling{})
-	require.Error(t, err)
-	require.False(t, Unreachable(err))
+	// The gateway answered. Its proxy failing, or a rate limit, says nothing
+	// about the request; another answer may, and counts.
+	for code, unreachable := range map[int]bool{
+		http.StatusTooManyRequests: true, http.StatusBadGateway: true, http.StatusServiceUnavailable: true, http.StatusGatewayTimeout: true,
+		http.StatusInternalServerError: false, http.StatusBadRequest: false, http.StatusUnauthorized: false,
+	} {
+		ts := httptest.NewServer(http.HandlerFunc(func(w http.ResponseWriter, _ *http.Request) {
+			w.WriteHeader(code)
+			fmt.Fprint(w, "<html>nginx</html>\n")
+		}))
+		_, _, err = Chat(context.Background(), ts.URL, "k", "m", nil, 0, Sampling{})
+		ts.Close()
+		require.Error(t, err)
+		require.Equal(t, unreachable, Unreachable(fmt.Errorf("stage generate: %w", err)), "%d", code)
+		// The message records keep is as before.
+		require.Equal(t, fmt.Sprintf("llm gateway returned %d %s: <html>nginx</html>", code, http.StatusText(code)), err.Error())
+	}
 	require.False(t, Unreachable(nil))
 	require.False(t, Unreachable(errors.New("context deadline exceeded")))
 }

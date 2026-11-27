@@ -328,6 +328,22 @@ func TestBuild_FindsTheFailingWorkInTheBuiltFile(t *testing.T) {
 	require.Equal(t, []string{"apk add", "package curl"}, st.BuildRounds[1].Dropped)
 }
 
+// The gateway's proxy failing in a repair round says nothing about the
+// pipeline: the state is marked, with the error, for the evaluation.
+func TestBuild_AGatewayOutageInARepairMarksTheState(t *testing.T) {
+	b := &fakeBuilder{answers: map[string]error{pinned: pinnedFails}}
+	st, _, err := runBuild(t, b, 2, pinned, "502")
+	require.NoError(t, err)
+	require.True(t, st.GatewayUnreachable)
+	require.Equal(t, "llm gateway returned 502 Bad Gateway: <html>bad gateway</html>", st.GatewayError)
+
+	// A 500 counts against the pipeline: the candidate is kept, unmarked.
+	st, _, err = runBuild(t, b, 2, pinned, "ERROR")
+	require.NoError(t, err)
+	require.False(t, st.GatewayUnreachable)
+	require.Empty(t, st.GatewayError)
+}
+
 // The model takes the failure to come from the placeholders and returns the
 // candidate unchanged: the stage stops, as building it again fails again.
 func TestBuild_AnUnchangedRepairEndsTheStage(t *testing.T) {

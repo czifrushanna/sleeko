@@ -159,7 +159,7 @@ func (b *Build) Run(ctx context.Context, st *State) error {
 		st.LLMRounds++
 		st.Usage = append(st.Usage, usage)
 		if err != nil {
-			st.GatewayUnreachable = st.GatewayUnreachable || dockerfile.Unreachable(err)
+			st.gatewayFailed(err)
 			st.Diagnostics = append(st.Diagnostics, Diagnostic{Stage: BuildStageName, Message: fmt.Sprintf("repair round %d failed: %v", round, err)})
 			break
 		}

@@ -1013,3 +1013,20 @@ func TestRun_ThePipelinesBuildStage(t *testing.T) {
 	require.True(t, rec.BuildRounds[1].Built)
 	require.Equal(t, pass, gateStatuses(rec)[score.G4Build])
 }
+
+// proxyOutageOptimizer is a pipeline whose repair call hit the gateway's proxy
+// failing, which it absorbed.
+type proxyOutageOptimizer struct{}
+
+func (proxyOutageOptimizer) Optimize(context.Context, OptimizeInput) (OptimizeOutput, error) {
+	return OptimizeOutput{Candidate: candidate("# vulns="), LLMRounds: 2, GatewayUnreachable: true,
+		GatewayError: "llm gateway returned 502 Bad Gateway: <html>"}, nil
+}
+
+func TestRun_AGatewayOutageIsRetriedAndNamed(t *testing.T) {
+	h := newHarness(t, proxyOutageOptimizer{})
+	rec := h.run(t)[0]
+	require.Equal(t, StatusInfraError, rec.Status)
+	require.Equal(t, "LLM gateway unreachable: llm gateway returned 502 Bad Gateway: <html>", rec.Error)
+	require.Equal(t, 1, h.w.buildCount(), "C is not built")
+}
