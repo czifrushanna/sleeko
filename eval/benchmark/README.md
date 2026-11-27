@@ -130,11 +130,14 @@ gets that Dockerfile and a section saying the base is fixed instead of the
 table, and the verify stage's `kept_base` check fails a candidate that
 changes it. Without a table it is W0+W1. `sleeko-eval prompts` does not
 reconstruct its calls; its records carry the gateway's token usage.
-`eval/runs/s15.sh` runs W0+W1+W2 (tables ignoring end of life), W0+W1+W2-EOL,
-the hybrid, the end-of-life-aware rule alone (`Rebase-EOL`) and the rule as
-the TDK report ran it (`Rebase`, ignoring end of life) on one snapshot of
-the base images, every arm replaying the tables the first recorded, then
-their reports and the comparisons between them.
+`eval/runs/final.sh` is the final study: W0, the rule alone ignoring end of
+life (`Rebase`) and avoiding it (`Rebase-EOL`), W0+W1+W2-EOL and the hybrid,
+on one snapshot of the base images. `sleeko-eval bases` measures the tables
+once, before any arm, and every arm replays them (`run --tables` reads its
+output as well as records); `bases` measures a project again when measuring
+failed or dropped candidates, and fails when one still has no table for
+such a reason, which `run --tables` refuses, so no arm runs a project
+without the table the others had.
 G3 checks that the candidate's base image tags and apt/pip pins exist
 (`pkg/verify`'s existence checks; pins are skipped when the Dockerfile adds
 package sources). A G3 failure fails the attempt, but C is still built and

@@ -33,7 +33,7 @@ ways, from figures the script does not assume:
 - from the hardware: --gpu-watts, the average power of the GPUs serving the
   model while it answers, times the proposal's latency. That is the whole
   pipeline run, queueing at a shared server included, and measuring the base
-  image tables when they are not replayed (eval/runs/s15.sh replays them),
+  image tables when they are not replayed (eval/runs/final.sh replays them),
   so it is an upper bound.
 
 Only the model's inference is counted, not the harness's builds and scans,

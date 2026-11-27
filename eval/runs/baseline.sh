@@ -17,7 +17,7 @@
 # the second pass retrying the attempts the machine broke (a registry rate
 # limit). Base image pulls go through the Docker login (Docker Hub limits
 # pulls per hour). The rule ignores end of life, as in the TDK report
-# (BASE_EOL=ignore); eval/runs/s15.sh runs the end-of-life-aware rule. Run
+# (BASE_EOL=ignore); eval/runs/final.sh runs the end-of-life-aware rule. Run
 # from a committed tree.
 set -eu
 

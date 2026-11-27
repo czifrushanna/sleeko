@@ -13,8 +13,8 @@
 # Base image manifests and pulls go through the Docker login (Docker Hub
 # limits anonymous pulls). Run from a committed tree.
 # The tables ignore end of life, as in the TDK report (BASE_EOL=ignore);
-# eval/runs/s15.sh runs the end-of-life-aware W2 next to it. When some
-# tables fail to measure, the run measures them again.
+# eval/runs/final.sh runs the end-of-life-aware W2. When some tables fail to
+# measure, the run measures them again.
 set -eu
 
 out=${1:?usage: eval/runs/w2.sh RESULTS_DIR}
