@@ -55,6 +55,8 @@ type RunInfo struct {
 	// one: Lint is the Hadolint used, or empty when lint is skipped.
 	MaxRepairRounds int    `json:"max_repair_rounds,omitempty"`
 	Lint            string `json:"lint,omitempty"`
+	// MaxBuildRounds configures the build stage, when there is one.
+	MaxBuildRounds int `json:"max_build_rounds,omitempty"`
 	// G3 is what the versions gate checks, or empty when it is not checked.
 	G3 string `json:"g3,omitempty"`
 	// MaxBaseCandidates configures the baseimage stage, when there is one.
@@ -105,6 +107,7 @@ func conflicts(first, next RunInfo) []string {
 	check("seed", deref(first.Seed), deref(next.Seed))
 	check("max_repair_rounds", first.MaxRepairRounds, next.MaxRepairRounds)
 	check("lint", first.Lint, next.Lint)
+	check("max_build_rounds", first.MaxBuildRounds, next.MaxBuildRounds)
 	check("max_base_candidates", first.MaxBaseCandidates, next.MaxBaseCandidates)
 	check("base_eol", first.BaseEOL, next.BaseEOL)
 	check("tables_sha256", first.TablesSHA256, next.TablesSHA256)

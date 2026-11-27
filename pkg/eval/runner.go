@@ -353,10 +353,15 @@ func (r *Runner) build(ctx context.Context, spec BuildSpec) (Image, error) {
 	defer cancel()
 	img, err := r.Builder.Build(buildCtx, spec)
 	if err != nil && buildCtx.Err() != nil && ctx.Err() == nil {
-		return img, fmt.Errorf("build took longer than %s", r.BuildTimeout)
+		return img, buildTimeout{r.BuildTimeout}
 	}
 	return img, err
 }
+
+// buildTimeout is a build that took longer than the limit.
+type buildTimeout struct{ limit time.Duration }
+
+func (e buildTimeout) Error() string { return fmt.Sprintf("build took longer than %s", e.limit) }
 
 func (r *Runner) remove(img Image) {
 	// Cleanup must not be cut short by a cancelled run.
@@ -371,12 +376,17 @@ func (r *Runner) remove(img Image) {
 func (r *Runner) attempt(ctx context.Context, it Item, src string, oFile *dfparse.File, original, report string, base *baseline, rec *Record) {
 	rec.OriginalDockerfile = original
 	start := r.now()
-	out, err := r.Optimizer.Optimize(ctx, OptimizeInput{Dockerfile: original, ScanReport: report, Repetition: rec.Repetition, Target: it.Target})
+	builds := &stageBuilds{r: r, it: it, rep: rec.Repetition}
+	out, err := r.Optimizer.Optimize(ctx, OptimizeInput{Dockerfile: original, ScanReport: report, Repetition: rec.Repetition, Target: it.Target, Builder: builds})
 	rec.LatencyMS = r.now().Sub(start).Milliseconds()
 	rec.LLMRounds = out.LLMRounds
 	rec.Usage = out.Usage
 	rec.Diagnostics = out.Diagnostics
 	rec.Verification = out.Verification
+	rec.BuildRounds = out.BuildRounds
+	for _, b := range out.BuildRounds {
+		rec.BuildMS += b.DurationMS
+	}
 	if out.GatewayUnreachable || dockerfile.Unreachable(err) {
 		// The LLM gateway could not be reached (off the network, an
 		// outage): the attempt measured nothing about the pipeline, so it
@@ -384,6 +394,15 @@ func (r *Runner) attempt(ctx context.Context, it Item, src string, oFile *dfpars
 		rec.Status, rec.Error = StatusInfraError, "LLM gateway unreachable"
 		if err != nil {
 			rec.Error += ": " + err.Error()
+		}
+		return
+	}
+	if out.BuilderUnavailable {
+		// A build stage's build broke on the machine: as with the gateway,
+		// the attempt is retried on resume.
+		rec.Status, rec.Error = StatusInfraError, "build stage: the build could not tell"
+		if n := len(out.BuildRounds); n > 0 && out.BuildRounds[n-1].Reason != "" {
+			rec.Error += ": " + out.BuildRounds[n-1].Reason
 		}
 		return
 	}

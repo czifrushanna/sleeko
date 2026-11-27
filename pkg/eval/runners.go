@@ -109,6 +109,8 @@ type OptimizeInput struct {
 	Repetition int
 	// Target is the item's build stage (--target); empty for the final one.
 	Target string
+	// Builder builds candidates as the harness builds C, for a build stage.
+	Builder pipeline.Builder
 }
 
 // OptimizeOutput is one pipeline run's result.
@@ -120,11 +122,15 @@ type OptimizeOutput struct {
 	Diagnostics []string
 	// Verification is the verify stage's rounds, when the pipeline has one.
 	Verification []pipeline.VerifyRound
+	// BuildRounds is the build stage's rounds, when the pipeline has one.
+	BuildRounds []pipeline.BuildRound
 	// BaseTable is the base image table W2 offered, when it offered one.
 	BaseTable *baseimage.Table
 	// GatewayUnreachable: an LLM call never reached the gateway, so the
-	// attempt says nothing about the pipeline.
+	// attempt says nothing about the pipeline. BuilderUnavailable: a build
+	// stage's build could not tell (the machine broke it), likewise.
 	GatewayUnreachable bool
+	BuilderUnavailable bool
 }
 
 // VersionChecker checks that what a candidate pins exists (G3);
