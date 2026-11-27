@@ -1,0 +1,1640 @@
+# Benchmark v2: v1's 57 items and 77 more from FLAKE4DOCK, 134 in all. Each
+# built, passed its smoke test and measured cleanly with a no-op pipeline
+# (trivy 0.75.0 db 2026-10-13T13:06:33.602531196Z): v1's on 2026-10-15, the new
+# ones on 2026-11-27. Selected by eval/benchmark/import/select:
+#   -keep eval/benchmark/v1.yaml -target 180 -max-per-language 25
+#   -exclude f4d-decc-twenty-fifty-new-look,d3-dgtlmoon-changedetection-io,
+#            d3-omnigres-omnigres-builder,f4d-finalduty-docker-archlinux
+# over the 2026-10-15 no-op results and the 2026-11-27 ones, which tried the
+# rest: candidates/d3.yaml's 11 items cut short by harness errors (none passed)
+# and 367 of candidates/flake4dock.yaml's 499 (97 passed): the 144 of the first
+# 206 that 2026-10-15 did not finish, and 223 of the 293 drawn on 2026-11-27,
+# leaving out the 70 whose first base image is node, python or golang, the
+# languages the benchmark had most of. The target was the size the six arms
+# of the final study can run in 48 h; the yield fell short of it.
+# Left out on purpose, besides v1's exclusions (see v1.yaml):
+# - images that scan with no findings although not FROM scratch (23 here, most
+#   on Ubuntu 14.04/16.04 or Alpine);
+# - f4d-finalduty-docker-archlinux: an Arch Linux root filesystem FROM scratch,
+#   whose packages Trivy cannot read, so it scans with no findings and W2 has
+#   no base image to offer.
+# Like v1, the heavy item unitycatalog needs the Docker VM's memory to itself.
+items:
+    - id: demo-flask
+      source: demo
+      repo: https://github.com/docker/awesome-compose
+      commit: 30f4b7f6a6c3b0c0ecf4d4efb0de203c48d11562
+      context: flask/app
+      dockerfile: flask/app/Dockerfile
+      platform: linux/amd64
+      target: builder
+      smoke:
+        command:
+            - -c
+            - import app
+        timeout: 2m0s
+      distro_family: alpine
+      language: python
+    - id: demo-express-backend
+      source: demo
+      repo: https://github.com/docker/awesome-compose
+      commit: 30f4b7f6a6c3b0c0ecf4d4efb0de203c48d11562
+      context: react-express-mongodb/backend
+      dockerfile: react-express-mongodb/backend/Dockerfile
+      platform: linux/amd64
+      target: development
+      smoke:
+        command:
+            - node
+            - -e
+            - require('express'); require('mongoose')
+        timeout: 2m0s
+      distro_family: debian
+      language: javascript
+    - id: demo-django
+      source: demo
+      repo: https://github.com/docker/awesome-compose
+      commit: 30f4b7f6a6c3b0c0ecf4d4efb0de203c48d11562
+      context: django/app
+      dockerfile: django/app/Dockerfile
+      platform: linux/amd64
+      target: builder
+      smoke:
+        timeout: 2m0s
+        run_for: 10s
+      distro_family: alpine
+      language: python
+    - id: demo-fastapi
+      source: demo
+      repo: https://github.com/docker/awesome-compose
+      commit: 30f4b7f6a6c3b0c0ecf4d4efb0de203c48d11562
+      context: fastapi
+      dockerfile: fastapi/Dockerfile
+      platform: linux/amd64
+      target: builder
+      smoke:
+        timeout: 2m0s
+        run_for: 10s
+      distro_family: debian
+      language: python
+    - id: demo-apache-php
+      source: demo
+      repo: https://github.com/docker/awesome-compose
+      commit: 30f4b7f6a6c3b0c0ecf4d4efb0de203c48d11562
+      context: apache-php/app
+      dockerfile: apache-php/app/Dockerfile
+      platform: linux/amd64
+      target: builder
+      smoke:
+        timeout: 2m0s
+        run_for: 10s
+      distro_family: debian
+      language: php
+    - id: demo-sparkjava
+      source: demo
+      repo: https://github.com/docker/awesome-compose
+      commit: 30f4b7f6a6c3b0c0ecf4d4efb0de203c48d11562
+      context: sparkjava/sparkjava
+      dockerfile: sparkjava/sparkjava/Dockerfile
+      platform: linux/amd64
+      smoke:
+        timeout: 2m0s
+        run_for: 10s
+      distro_family: ubuntu
+      language: java
+    - id: demo-nodejs-web
+      source: demo
+      repo: https://github.com/docker/awesome-compose
+      commit: 30f4b7f6a6c3b0c0ecf4d4efb0de203c48d11562
+      context: nginx-nodejs-redis/web
+      dockerfile: nginx-nodejs-redis/web/Dockerfile
+      platform: linux/amd64
+      smoke:
+        timeout: 2m0s
+        run_for: 10s
+      distro_family: alpine
+      language: javascript
+    - id: demo-golang-backend
+      source: demo
+      repo: https://github.com/docker/awesome-compose
+      commit: 30f4b7f6a6c3b0c0ecf4d4efb0de203c48d11562
+      context: nginx-golang/backend
+      dockerfile: nginx-golang/backend/Dockerfile
+      platform: linux/amd64
+      smoke:
+        timeout: 2m0s
+        run_for: 10s
+      distro_family: scratch
+      language: go
+    - id: demo-traefik-golang
+      source: demo
+      repo: https://github.com/docker/awesome-compose
+      commit: 30f4b7f6a6c3b0c0ecf4d4efb0de203c48d11562
+      context: traefik-golang/backend
+      dockerfile: traefik-golang/backend/Dockerfile
+      platform: linux/amd64
+      smoke:
+        timeout: 2m0s
+        run_for: 10s
+      distro_family: scratch
+      language: go
+    - id: demo-aspnet
+      source: demo
+      repo: https://github.com/docker/awesome-compose
+      commit: 30f4b7f6a6c3b0c0ecf4d4efb0de203c48d11562
+      context: aspnet-mssql/app/aspnetapp
+      dockerfile: aspnet-mssql/app/aspnetapp/Dockerfile
+      platform: linux/amd64
+      smoke:
+        timeout: 2m0s
+        run_for: 10s
+      distro_family: debian
+      language: c#
+    - id: d3-astrbotdevs-astrbot
+      source: d3
+      repo: https://github.com/AstrBotDevs/AstrBot
+      commit: 86e2fd9aee7459a9a9d71faf9c30e64e141359cd
+      context: .
+      dockerfile: Dockerfile
+      platform: linux/amd64
+      smoke:
+        timeout: 2m0s
+        run_for: 10s
+      distro_family: debian
+      language: python
+    - id: d3-glimesh-broadcast-box
+      source: d3
+      repo: https://github.com/Glimesh/broadcast-box
+      commit: de7e6cc6f4957715d2f2b2863832ed5984d8992b
+      context: .
+      dockerfile: Dockerfile
+      platform: linux/amd64
+      smoke:
+        timeout: 2m0s
+        run_for: 10s
+      distro_family: alpine
+      language: go
+    - id: d3-jfryy-qq
+      source: d3
+      repo: https://github.com/JFryy/qq
+      commit: fdc28b39b6fe2d5992974512a45d70e15e7d1490
+      context: .
+      dockerfile: Dockerfile
+      platform: linux/amd64
+      smoke:
+        timeout: 2m0s
+        run_for: 10s
+      distro_family: debian
+      language: go
+    - id: d3-raywangqvq-bilibilitoolpro
+      source: d3
+      repo: https://github.com/RayWangQvQ/BiliBiliToolPro
+      commit: afb79d2ae1c6045f82ff13febbe0d25b389d5043
+      context: .
+      dockerfile: Dockerfile
+      platform: linux/amd64
+      smoke:
+        timeout: 2m0s
+        run_for: 10s
+      distro_family: debian
+      language: c#
+    - id: d3-tracecathq-tracecat-prod
+      source: d3
+      repo: https://github.com/TracecatHQ/tracecat
+      commit: 123b2ebc4a0c0256fe0b0ffa9abf42c6a1fadaf5
+      context: frontend
+      dockerfile: frontend/Dockerfile.prod
+      build_args:
+        NEXT_PUBLIC_API_URL: http://localhost:8000
+        NEXT_PUBLIC_APP_ENV: production
+        NEXT_PUBLIC_APP_URL: http://localhost:3000
+        NEXT_SERVER_API_URL: http://localhost:8000
+        NODE_ENV: production
+      platform: linux/amd64
+      smoke:
+        timeout: 2m0s
+        run_for: 10s
+      distro_family: alpine
+      language: python
+    - id: d3-badtuxx-girus-cli
+      source: d3
+      repo: https://github.com/badtuxx/girus-cli
+      commit: f83f3a2e7cbb7f5c6c5c2641ac43eef4c2e24898
+      context: .
+      dockerfile: Dockerfile
+      platform: linux/amd64
+      smoke:
+        timeout: 2m0s
+        run_for: 10s
+      distro_family: alpine
+      language: go
+    - id: d3-bruin-data-bruin
+      source: d3
+      repo: https://github.com/bruin-data/bruin
+      commit: 481daffc57899f9ddc5dcd23e1339fab6cfd3018
+      context: .
+      dockerfile: Dockerfile
+      platform: linux/amd64
+      smoke:
+        timeout: 2m0s
+        run_for: 10s
+      distro_family: debian
+      language: go
+    - id: d3-cilium-tetragon-rthooks
+      source: d3
+      repo: https://github.com/cilium/tetragon
+      commit: e3c2b34717f90da433fae1465cc7fd2adbc7f401
+      context: .
+      dockerfile: Dockerfile.rthooks
+      build_args:
+        TETRAGON_VERSION: v1.5.0-pre.0-229-g792590e57
+      platform: linux/amd64
+      smoke:
+        timeout: 2m0s
+        run_for: 10s
+      distro_family: alpine
+      language: c
+    - id: d3-datawhores-of-scraper
+      source: d3
+      repo: https://github.com/datawhores/OF-Scraper
+      commit: 34f038d84f1a298f95d8b84c5ca108ad95aefe1c
+      context: .
+      dockerfile: Dockerfile
+      build_args:
+        BUILD_VERSION: 3.13.dev9+gcc22f822
+        INSTALL_FFMPEG: "true"
+      platform: linux/amd64
+      smoke:
+        timeout: 2m0s
+        run_for: 10s
+      distro_family: debian
+      language: python
+    - id: d3-hanxi-xiaomusic-builder
+      source: d3
+      repo: https://github.com/hanxi/xiaomusic
+      commit: fe25ad6b81d1496f9a83d17e3a02dff179a901a5
+      context: .
+      dockerfile: Dockerfile.builder
+      platform: linux/amd64
+      smoke:
+        timeout: 2m0s
+        run_for: 10s
+      distro_family: alpine
+      language: python
+    - id: d3-langchain-ai-local-deep-researcher
+      source: d3
+      repo: https://github.com/langchain-ai/local-deep-researcher
+      commit: 5e53626c1280b1bbf51b70ba9738dc8a325bb941
+      context: .
+      dockerfile: Dockerfile
+      platform: linux/amd64
+      smoke:
+        timeout: 2m0s
+        run_for: 10s
+      distro_family: debian
+      language: python
+    - id: d3-lanyi1998-dnslog-go
+      source: d3
+      repo: https://github.com/lanyi1998/DNSlog-GO
+      commit: c01f0d317874dd7ed4b0413c751c3c983d49e4c3
+      context: .
+      dockerfile: Dockerfile
+      platform: linux/amd64
+      smoke:
+        timeout: 2m0s
+        run_for: 10s
+      distro_family: alpine
+      language: go
+    - id: d3-marcopiovanello-yt-dlp-web-ui
+      source: d3
+      repo: https://github.com/marcopiovanello/yt-dlp-web-ui
+      commit: f578f44cfdea105053a9a6657f3f30d9a458ef24
+      context: .
+      dockerfile: Dockerfile
+      platform: linux/amd64
+      smoke:
+        timeout: 2m0s
+        run_for: 10s
+      distro_family: alpine
+      language: typescript
+    - id: d3-markqvist-nomadnet
+      source: d3
+      repo: https://github.com/markqvist/NomadNet
+      commit: 58407b9ec46044fbc496933cd5eeaef0e4f12c7e
+      context: .
+      dockerfile: Dockerfile
+      platform: linux/amd64
+      smoke:
+        timeout: 2m0s
+        run_for: 10s
+      distro_family: alpine
+      language: python
+    - id: d3-projectdiscovery-httpx
+      source: d3
+      repo: https://github.com/projectdiscovery/httpx
+      commit: a10bd2d558be4b211354893072cec6c147c4a0d7
+      context: .
+      dockerfile: Dockerfile
+      platform: linux/amd64
+      smoke:
+        timeout: 2m0s
+        run_for: 10s
+      distro_family: alpine
+      language: go
+    - id: d3-unitycatalog-unitycatalog
+      source: d3
+      repo: https://github.com/unitycatalog/unitycatalog
+      commit: 0b954e1a0c40392db2729558f44db8842871c068
+      context: .
+      dockerfile: Dockerfile
+      platform: linux/amd64
+      smoke:
+        timeout: 2m0s
+        run_for: 10s
+      distro_family: alpine
+      language: scala
+    - id: d3-vogler-free-games-claimer
+      source: d3
+      repo: https://github.com/vogler/free-games-claimer
+      commit: a7b882f3a1b8637b721b1ae5c619dace6a5a179e
+      context: .
+      dockerfile: Dockerfile
+      build_args:
+        BRANCH: mega-linter
+        COMMIT: 2a6f0733ab6384af1ab3ad1f30330d55c21d86bd
+        NOW: Sat,
+      platform: linux/amd64
+      smoke:
+        timeout: 2m0s
+        run_for: 10s
+      distro_family: ubuntu
+      language: javascript
+    - id: f4d-18f-content-guide
+      source: flake4dock
+      repo: https://github.com/18F/content-guide
+      commit: 0129f1f63389233a30c5131d95eab122ad150b25
+      context: .
+      dockerfile: Dockerfile
+      platform: linux/amd64
+      smoke:
+        timeout: 2m0s
+        run_for: 10s
+      distro_family: debian
+      language: javascript
+    - id: f4d-3scale-3scale-toolbox
+      source: flake4dock
+      repo: https://github.com/3scale/3scale_toolbox
+      commit: fca936acc2ca26c5f83b9e0bad92db8625799b7c
+      context: .
+      dockerfile: Dockerfile
+      platform: linux/amd64
+      smoke:
+        timeout: 2m0s
+        run_for: 10s
+      distro_family: redhat
+      language: ruby
+    - id: f4d-alexr1712-messenger-to-telegram
+      source: flake4dock
+      repo: https://github.com/AlexR1712/messenger-to-telegram
+      commit: 01ab0477642aed47028af21e09936644af1c2546
+      context: .
+      dockerfile: Dockerfile
+      platform: linux/amd64
+      smoke:
+        timeout: 2m0s
+        run_for: 10s
+      distro_family: alpine
+      language: javascript
+    - id: f4d-amiralies-metalarchives-api
+      source: flake4dock
+      repo: https://github.com/amiralies/metalarchives-api
+      commit: ea1bb94e864f044d5ac979ceca67f789aa400513
+      context: .
+      dockerfile: Dockerfile
+      platform: linux/amd64
+      smoke:
+        timeout: 2m0s
+        run_for: 10s
+      distro_family: alpine
+      language: javascript
+    - id: f4d-appwish-graphqlapi
+      source: flake4dock
+      repo: https://github.com/appwish/graphqlapi
+      commit: ed1df7947393666be734c27e8a8532c32b401837
+      context: .
+      dockerfile: Dockerfile
+      platform: linux/amd64
+      smoke:
+        timeout: 2m0s
+        run_for: 10s
+      distro_family: alpine
+      language: java
+    - id: f4d-ardalis-specification
+      source: flake4dock
+      repo: https://github.com/ardalis/Specification
+      commit: ad389cf5bccf753c839ab724e5109b553b574396
+      context: .
+      dockerfile: Dockerfile
+      platform: linux/amd64
+      smoke:
+        timeout: 2m0s
+        run_for: 10s
+      distro_family: debian
+      language: c#
+    - id: f4d-atifaziz-linqpadless
+      source: flake4dock
+      repo: https://github.com/atifaziz/LinqPadless
+      commit: 3475f2525f7bf9d21a73b643061ab7c1a8ff585e
+      context: .
+      dockerfile: Dockerfile
+      platform: linux/amd64
+      smoke:
+        timeout: 2m0s
+        run_for: 10s
+      distro_family: alpine
+      language: c#
+    - id: f4d-atomheartother-wanwan-html5
+      source: flake4dock
+      repo: https://github.com/atomheartother/wanwan-html5
+      commit: cae285bbc964ffecb69cb028fd0e08055cff640e
+      context: .
+      dockerfile: Dockerfile
+      platform: linux/amd64
+      smoke:
+        timeout: 2m0s
+        run_for: 10s
+      distro_family: alpine
+      language: javascript
+    - id: f4d-bizanc-bizanc-io-core
+      source: flake4dock
+      repo: https://github.com/bizanc/Bizanc.io.Core
+      commit: 521e10c3e48e7fcbbe5b8e0b2740c7d76a37ff3b
+      context: .
+      dockerfile: Dockerfile
+      platform: linux/amd64
+      smoke:
+        timeout: 2m0s
+        run_for: 10s
+      distro_family: debian
+      language: c#
+    - id: f4d-centerforopenscience-cas-overlay
+      source: flake4dock
+      repo: https://github.com/CenterForOpenScience/cas-overlay
+      commit: d12de4165be6eb759b18e0e134faa73d1f86e66e
+      context: .
+      dockerfile: Dockerfile
+      platform: linux/amd64
+      smoke:
+        timeout: 2m0s
+        run_for: 10s
+      distro_family: debian
+      language: java
+    - id: f4d-code4sac-codeforsacramento-org
+      source: flake4dock
+      repo: https://github.com/code4sac/codeforsacramento.org
+      commit: a78ee80ce004af612e52a0623c96e29ec54fdb1f
+      context: .
+      dockerfile: Dockerfile
+      platform: linux/amd64
+      smoke:
+        timeout: 2m0s
+        run_for: 10s
+      distro_family: debian
+      language: javascript
+    - id: f4d-couchrest-couchrest-model
+      source: flake4dock
+      repo: https://github.com/couchrest/couchrest_model
+      commit: 47c66598a65b4a650c95ba5156e0715f18be4728
+      context: .
+      dockerfile: Dockerfile
+      platform: linux/amd64
+      smoke:
+        timeout: 2m0s
+        run_for: 10s
+      distro_family: debian
+      language: ruby
+    - id: f4d-digimarc-corp-whalerator
+      source: flake4dock
+      repo: https://github.com/digimarc-corp/whalerator
+      commit: a1b4fd89738f7ce2cdd29252c0dcf6d96dba8723
+      context: .
+      dockerfile: Dockerfile
+      platform: linux/amd64
+      smoke:
+        timeout: 2m0s
+        run_for: 10s
+      distro_family: debian
+      language: c#
+    - id: f4d-dsibilio-rsocket-demo
+      source: flake4dock
+      repo: https://github.com/dsibilio/rsocket-demo
+      commit: 7ecea33ab5227f0ca25b0b4a3a9f38cf99348e65
+      context: .
+      dockerfile: Dockerfile
+      platform: linux/amd64
+      smoke:
+        timeout: 2m0s
+        run_for: 10s
+      distro_family: debian
+      language: java
+    - id: f4d-eiriktsarpalis-typeshape
+      source: flake4dock
+      repo: https://github.com/eiriktsarpalis/TypeShape
+      commit: 6758196760bc954e5a0e4c091516d5e1d2770e8e
+      context: .
+      dockerfile: Dockerfile
+      platform: linux/amd64
+      smoke:
+        timeout: 2m0s
+        run_for: 10s
+      distro_family: debian
+      language: f#
+    - id: f4d-ety001-online-clipboard
+      source: flake4dock
+      repo: https://github.com/ety001/online-clipboard
+      commit: ee4c28740165076218b11c7abe6f030dcf09106d
+      context: .
+      dockerfile: Dockerfile
+      platform: linux/amd64
+      smoke:
+        timeout: 2m0s
+        run_for: 10s
+      distro_family: alpine
+      language: php
+    - id: f4d-flix-tech-avro-serde-php
+      source: flake4dock
+      repo: https://github.com/flix-tech/avro-serde-php
+      commit: b49d7c6f212cedba8afb679401db50b18bc18f2b
+      context: .
+      dockerfile: Dockerfile
+      platform: linux/amd64
+      smoke:
+        timeout: 2m0s
+        run_for: 10s
+      distro_family: alpine
+      language: php
+    - id: f4d-flores-moarcats-app
+      source: flake4dock
+      repo: https://github.com/flores/moarcats-app
+      commit: e0871ea2d21e5168d3c9066e927b72998617983a
+      context: .
+      dockerfile: Dockerfile
+      platform: linux/amd64
+      smoke:
+        timeout: 2m0s
+        run_for: 10s
+      distro_family: alpine
+      language: ruby
+    - id: f4d-fsprojects-argu
+      source: flake4dock
+      repo: https://github.com/fsprojects/Argu
+      commit: 2b949a81c23bb471905cabedd949e3dcf4761b1b
+      context: .
+      dockerfile: Dockerfile
+      platform: linux/amd64
+      smoke:
+        timeout: 2m0s
+        run_for: 10s
+      distro_family: debian
+      language: f#
+    - id: f4d-hmbsbige-bilibilimangaautoclockin
+      source: flake4dock
+      repo: https://github.com/HMBSbige/BilibiliMangaAutoClockIn
+      commit: 336947dc4cacbe3d3c1b17ea2ae1628baac30176
+      context: .
+      dockerfile: Dockerfile
+      platform: linux/amd64
+      smoke:
+        timeout: 2m0s
+        run_for: 10s
+      distro_family: debian
+      language: c#
+    - id: f4d-icemic-search-bakery-moe
+      source: flake4dock
+      repo: https://github.com/Icemic/search.bakery.moe
+      commit: 28210e3082bd32f761c9b05c9a6f1662b1d99c3b
+      context: .
+      dockerfile: Dockerfile
+      platform: linux/amd64
+      smoke:
+        timeout: 2m0s
+        run_for: 10s
+      distro_family: alpine
+      language: javascript
+    - id: f4d-ideatosrl-idephix
+      source: flake4dock
+      repo: https://github.com/ideatosrl/Idephix
+      commit: 0a39a65ba9bef990b2477e83dd69c27c6543d1a1
+      context: .
+      dockerfile: Dockerfile
+      platform: linux/amd64
+      smoke:
+        timeout: 2m0s
+        run_for: 10s
+      distro_family: alpine
+      language: php
+    - id: f4d-jaymoulin-guzzlehttp-cloudflare
+      source: flake4dock
+      repo: https://github.com/jaymoulin/guzzlehttp-cloudflare
+      commit: 050ae3233a8e92fcd4ee791779e27a42cbbd0344
+      context: .
+      dockerfile: Dockerfile
+      platform: linux/amd64
+      smoke:
+        timeout: 2m0s
+        run_for: 10s
+      distro_family: alpine
+      language: php
+    - id: f4d-jeffreyksmithjr-galapagos-nao
+      source: flake4dock
+      repo: https://github.com/jeffreyksmithjr/galapagos_nao
+      commit: ad44b45a8c5756c8c307edbc58f3c075a0ba9500
+      context: .
+      dockerfile: Dockerfile
+      platform: linux/amd64
+      smoke:
+        timeout: 2m0s
+        run_for: 10s
+      distro_family: debian
+      language: elixir
+    - id: f4d-linux-china-mail-catcher
+      source: flake4dock
+      repo: https://github.com/linux-china/mail-catcher
+      commit: e42d5fb1743bc0d6e43f24e538701913f45d0f48
+      context: .
+      dockerfile: Dockerfile
+      platform: linux/amd64
+      smoke:
+        timeout: 2m0s
+        run_for: 10s
+      distro_family: debian
+      language: java
+    - id: f4d-minglecm-doc-to-dash
+      source: flake4dock
+      repo: https://github.com/minglecm/doc_to_dash
+      commit: 92fef15b5f195975940a304713f0780cbf6a7789
+      context: .
+      dockerfile: Dockerfile
+      platform: linux/amd64
+      smoke:
+        timeout: 2m0s
+        run_for: 10s
+      distro_family: debian
+      language: ruby
+    - id: f4d-mixcore-mix-core
+      source: flake4dock
+      repo: https://github.com/mixcore/mix.core
+      commit: 961610fe8ce0d2fe962f480111387996a846c38a
+      context: .
+      dockerfile: Dockerfile
+      platform: linux/amd64
+      smoke:
+        timeout: 2m0s
+        run_for: 10s
+      distro_family: debian
+      language: c#
+    - id: f4d-ponkotuy-myfleetgirls
+      source: flake4dock
+      repo: https://github.com/ponkotuy/MyFleetGirls
+      commit: 5cd7d84e3bd921488aa27c1ad5247a352e71427d
+      context: .
+      dockerfile: Dockerfile
+      platform: linux/amd64
+      smoke:
+        timeout: 2m0s
+        run_for: 10s
+      distro_family: alpine
+      language: scala
+    - id: f4d-robinmonjo-coincoin
+      source: flake4dock
+      repo: https://github.com/robinmonjo/coincoin
+      commit: 9d743e6d7740c19b544fa8d2f48fbbae27623b42
+      context: .
+      dockerfile: Dockerfile
+      platform: linux/amd64
+      smoke:
+        timeout: 2m0s
+        run_for: 10s
+      distro_family: alpine
+      language: elixir
+    - id: f4d-wyhaya-updns
+      source: flake4dock
+      repo: https://github.com/wyhaya/updns
+      commit: e1ddde391404e8a1ff686354acdcdea540e9c7ea
+      context: .
+      dockerfile: Dockerfile
+      platform: linux/amd64
+      smoke:
+        timeout: 2m0s
+        run_for: 10s
+      distro_family: ubuntu
+      language: rust
+    - id: f4d-joseki-jl-joseki-jl
+      source: flake4dock
+      repo: https://github.com/Joseki-jl/Joseki.jl
+      commit: 977b524c0fcdba7147ef6449056265ce1144ac44
+      context: .
+      dockerfile: Dockerfile
+      platform: linux/amd64
+      smoke:
+        timeout: 2m0s
+        run_for: 10s
+      distro_family: debian
+      language: julia
+    - id: f4d-ronanrodrigo-frisbee
+      source: flake4dock
+      repo: https://github.com/ronanrodrigo/Frisbee
+      commit: bb395468d4a7594ebd83b1dd14311f5449e81d04
+      context: .
+      dockerfile: Dockerfile
+      platform: linux/amd64
+      smoke:
+        timeout: 2m0s
+        run_for: 10s
+      distro_family: ubuntu
+      language: swift
+    - id: f4d-dotenv-linter-dotenv-linter
+      source: flake4dock
+      repo: https://github.com/dotenv-linter/dotenv-linter
+      commit: 933630e99128825258cc876d3959b03b01e97b41
+      context: .
+      dockerfile: Dockerfile
+      platform: linux/amd64
+      smoke:
+        timeout: 2m0s
+        run_for: 10s
+      distro_family: scratch
+      language: rust
+    - id: f4d-yixiangling-abp-ng-zorro
+      source: flake4dock
+      repo: https://github.com/yixiangling/abp-ng-Zorro
+      commit: e77f2310b56d4a3123122dc44ab8f6ac8fa58d71
+      context: .
+      dockerfile: Dockerfile
+      platform: linux/amd64
+      smoke:
+        timeout: 2m0s
+        run_for: 10s
+      distro_family: debian
+      language: typescript
+    - id: f4d-edgurgel-httparrot
+      source: flake4dock
+      repo: https://github.com/edgurgel/httparrot
+      commit: dec8d9a0398884c87f3ecfa98f7f3029132c5978
+      context: .
+      dockerfile: Dockerfile
+      platform: linux/amd64
+      smoke:
+        timeout: 2m0s
+        run_for: 10s
+      distro_family: alpine
+      language: elixir
+    - id: f4d-mbraceproject-fspickler
+      source: flake4dock
+      repo: https://github.com/mbraceproject/FsPickler
+      commit: 319774a62ba833a0264e5d0760a2f07bafae4527
+      context: .
+      dockerfile: Dockerfile
+      platform: linux/amd64
+      smoke:
+        timeout: 2m0s
+        run_for: 10s
+      distro_family: debian
+      language: f#
+    - id: f4d-faradayio-cage
+      source: flake4dock
+      repo: https://github.com/faradayio/cage
+      commit: 904cd5ea148da2dde2d1001da046f9a4408f44e2
+      context: .
+      dockerfile: Dockerfile
+      platform: linux/amd64
+      smoke:
+        timeout: 2m0s
+        run_for: 10s
+      distro_family: ubuntu
+      language: rust
+    - id: f4d-wassuphq-wassup
+      source: flake4dock
+      repo: https://github.com/wassuphq/wassup
+      commit: 346a7ec9a5cfb53d97fbcc406509962124ad2f3e
+      context: .
+      dockerfile: Dockerfile.prod
+      platform: linux/amd64
+      smoke:
+        timeout: 2m0s
+        run_for: 10s
+      distro_family: alpine
+      language: elixir
+    - id: f4d-fsprojects-fsharp-formatting
+      source: flake4dock
+      repo: https://github.com/fsprojects/FSharp.Formatting
+      commit: 35b757d0f9aa0b1f744eebb729bd168c4c996c3b
+      context: .
+      dockerfile: Dockerfile
+      platform: linux/amd64
+      smoke:
+        timeout: 2m0s
+        run_for: 10s
+      distro_family: debian
+      language: f#
+    - id: f4d-kpcyrd-mini-docker-rust
+      source: flake4dock
+      repo: https://github.com/kpcyrd/mini-docker-rust
+      commit: 09d85bfca79572dec68c8ca5440bf3ecdb2f9809
+      context: .
+      dockerfile: Dockerfile
+      platform: linux/amd64
+      smoke:
+        timeout: 2m0s
+        run_for: 10s
+      distro_family: alpine
+      language: rust
+    - id: f4d-poeticoding-phoenix-chat-example
+      source: flake4dock
+      repo: https://github.com/poeticoding/phoenix_chat_example
+      commit: 7119b81f795d820769ef5970315c0376b1836233
+      context: .
+      dockerfile: Dockerfile
+      platform: linux/amd64
+      smoke:
+        timeout: 2m0s
+        run_for: 10s
+      distro_family: alpine
+      language: elixir
+    - id: f4d-saltside-thrifter
+      source: flake4dock
+      repo: https://github.com/Saltside/thrifter
+      commit: a3ce6405eca6328a1dd98592743ce98113afa8b0
+      context: .
+      dockerfile: Dockerfile
+      platform: linux/amd64
+      smoke:
+        timeout: 2m0s
+        run_for: 10s
+      distro_family: debian
+      language: ruby
+    - id: f4d-izelnakri-paper-trail
+      source: flake4dock
+      repo: https://github.com/izelnakri/paper_trail
+      commit: f0981b9897412dacec05893eff1cc25f5d8bc56d
+      context: .
+      dockerfile: Dockerfile
+      platform: linux/amd64
+      smoke:
+        timeout: 2m0s
+        run_for: 10s
+      distro_family: alpine
+      language: elixir
+    - id: f4d-mschwartau-keycloak-custom-protocol-mapper-example
+      source: flake4dock
+      repo: https://github.com/mschwartau/keycloak-custom-protocol-mapper-example
+      commit: e765661c0d4465b39702f9d96876d2940bc0f8df
+      context: .
+      dockerfile: Dockerfile
+      platform: linux/amd64
+      smoke:
+        timeout: 2m0s
+        run_for: 10s
+      distro_family: redhat
+      language: java
+    - id: f4d-testlinkopensourcetrms-testlink-code
+      source: flake4dock
+      repo: https://github.com/TestLinkOpenSourceTRMS/testlink-code
+      commit: 187f8e188220802f4c9623b7fe9538b077450708
+      context: .
+      dockerfile: Dockerfile
+      platform: linux/amd64
+      smoke:
+        timeout: 2m0s
+        run_for: 10s
+      distro_family: ubuntu
+      language: php
+    - id: f4d-realestate-com-au-akamai-rspec
+      source: flake4dock
+      repo: https://github.com/realestate-com-au/akamai-rspec
+      commit: 05c35f46fc02fc4863067a34b921d1d16f3ef636
+      context: .
+      dockerfile: Dockerfile
+      platform: linux/amd64
+      smoke:
+        timeout: 2m0s
+        run_for: 10s
+      distro_family: debian
+      language: ruby
+    - id: f4d-elixir-waffle-waffle-ecto
+      source: flake4dock
+      repo: https://github.com/elixir-waffle/waffle_ecto
+      commit: 516d91cde756e9049e2695f803d2730e4cce04ea
+      context: .
+      dockerfile: Dockerfile
+      platform: linux/amd64
+      smoke:
+        timeout: 2m0s
+        run_for: 10s
+      distro_family: alpine
+      language: elixir
+    - id: f4d-zyclonite-nassh-relay
+      source: flake4dock
+      repo: https://github.com/zyclonite/nassh-relay
+      commit: 096c3e76939c9ae7604518c87a3e4245b53a799b
+      context: .
+      dockerfile: Dockerfile
+      platform: linux/amd64
+      smoke:
+        timeout: 2m0s
+        run_for: 10s
+      distro_family: debian
+      language: java
+    - id: f4d-matteosister-gitelephant
+      source: flake4dock
+      repo: https://github.com/matteosister/GitElephant
+      commit: 2e68725ea473360df614ab8b8b0ae4e4807a4031
+      context: .
+      dockerfile: Dockerfile
+      platform: linux/amd64
+      smoke:
+        timeout: 2m0s
+        run_for: 10s
+      distro_family: alpine
+      language: php
+    - id: f4d-ropensci-fishbaseapi
+      source: flake4dock
+      repo: https://github.com/ropensci/fishbaseapi
+      commit: 8b2db6ffcf7b9156d19d53ee48c143e9b0a64bb8
+      context: .
+      dockerfile: Dockerfile
+      platform: linux/amd64
+      smoke:
+        timeout: 2m0s
+        run_for: 10s
+      distro_family: debian
+      language: ruby
+    - id: f4d-kevoree-kevoree
+      source: flake4dock
+      repo: https://github.com/kevoree/kevoree
+      commit: 9a30020fe57f76a00e42753208b52ba4f5dc719e
+      context: .
+      dockerfile: Dockerfile
+      platform: linux/amd64
+      smoke:
+        timeout: 2m0s
+        run_for: 10s
+      distro_family: alpine
+      language: java
+    - id: f4d-dejalus-djlu
+      source: flake4dock
+      repo: https://github.com/DejaLus/DjLu
+      commit: f1738672d7ce1b648b0a8e1ebf7dd2780326de4c
+      context: .
+      dockerfile: Dockerfile
+      platform: linux/amd64
+      smoke:
+        timeout: 2m0s
+        run_for: 10s
+      distro_family: debian
+      language: php
+    - id: f4d-troessner-reek
+      source: flake4dock
+      repo: https://github.com/troessner/reek
+      commit: 82e35516ce33144fb7519fe30a8bae8fc17db9ea
+      context: .
+      dockerfile: Dockerfile
+      platform: linux/amd64
+      smoke:
+        timeout: 2m0s
+        run_for: 10s
+      distro_family: alpine
+      language: ruby
+    - id: f4d-zachsaw-binaron-serializer
+      source: flake4dock
+      repo: https://github.com/zachsaw/Binaron.Serializer
+      commit: 441bcb286768494aa5b3bfdc5db034298343abad
+      context: .
+      dockerfile: Dockerfile
+      platform: linux/amd64
+      smoke:
+        timeout: 2m0s
+        run_for: 10s
+      distro_family: ubuntu
+      language: c#
+    - id: f4d-vmware-wavefront-adapter-for-istio
+      source: flake4dock
+      repo: https://github.com/vmware/wavefront-adapter-for-istio
+      commit: 2797f4845bc97fb9e1759c7c074e21f32992ad1a
+      context: .
+      dockerfile: Dockerfile
+      platform: linux/amd64
+      smoke:
+        timeout: 2m0s
+        run_for: 10s
+      distro_family: photon
+      language: go
+    - id: f4d-cumulusrdf-cumulusrdf
+      source: flake4dock
+      repo: https://github.com/cumulusrdf/cumulusrdf
+      commit: d0d055de0630b2c44c1572bdea1a5a33a59990eb
+      context: .
+      dockerfile: Dockerfile
+      platform: linux/amd64
+      smoke:
+        timeout: 2m0s
+        run_for: 10s
+      distro_family: debian
+      language: java
+    - id: f4d-codejamninja-easyappointments-docker
+      source: flake4dock
+      repo: https://github.com/codejamninja/easyappointments-docker
+      commit: 3026e9bec823cf0f9618fcfa5dac04255eb234df
+      context: .
+      dockerfile: Dockerfile
+      platform: linux/amd64
+      smoke:
+        timeout: 2m0s
+        run_for: 10s
+      distro_family: alpine
+      language: php
+    - id: f4d-tdtds-amazon-auth-proxy
+      source: flake4dock
+      repo: https://github.com/tdtds/amazon-auth-proxy
+      commit: ff048c651798f2cd76c9cfcb8cbff4a0ea95a787
+      context: .
+      dockerfile: Dockerfile
+      platform: linux/amd64
+      smoke:
+        timeout: 2m0s
+        run_for: 10s
+      distro_family: debian
+      language: ruby
+    - id: f4d-azure-azure-relay-bridge
+      source: flake4dock
+      repo: https://github.com/Azure/azure-relay-bridge
+      commit: 6c94188224a12799ffc07c2cf140aed8e6a9cf6e
+      context: .
+      dockerfile: Dockerfile
+      platform: linux/amd64
+      smoke:
+        timeout: 2m0s
+        run_for: 10s
+      distro_family: debian
+      language: c#
+    - id: f4d-rnzsgh-eks-workshop-sample-api-service-go
+      source: flake4dock
+      repo: https://github.com/rnzsgh/eks-workshop-sample-api-service-go
+      commit: 3f29ddbff4cdbe497836d3d7edeb309f3677b11d
+      context: .
+      dockerfile: Dockerfile
+      platform: linux/amd64
+      smoke:
+        timeout: 2m0s
+        run_for: 10s
+      distro_family: scratch
+      language: go
+    - id: f4d-skx-markdownshare-com
+      source: flake4dock
+      repo: https://github.com/skx/markdownshare.com
+      commit: e750fcb5851a66922970506c2aa30362aa20cf71
+      context: .
+      dockerfile: Dockerfile
+      platform: linux/amd64
+      smoke:
+        timeout: 2m0s
+        run_for: 10s
+      distro_family: ubuntu
+      language: javascript
+    - id: f4d-volkszaehler-volkszaehler-org
+      source: flake4dock
+      repo: https://github.com/volkszaehler/volkszaehler.org
+      commit: 66102530da4c4755909e7e13ce3f379a328373e2
+      context: .
+      dockerfile: Dockerfile
+      platform: linux/amd64
+      smoke:
+        timeout: 2m0s
+        run_for: 10s
+      distro_family: alpine
+      language: php
+    - id: f4d-pzread-judge
+      source: flake4dock
+      repo: https://github.com/pzread/judge
+      commit: 2d526fdf2d9ecedd1de3c8af923092184a31666e
+      context: .
+      dockerfile: Dockerfile
+      platform: linux/amd64
+      smoke:
+        timeout: 2m0s
+        run_for: 10s
+      distro_family: ubuntu
+      language: python
+    - id: f4d-stripe-example-terminal-backend
+      source: flake4dock
+      repo: https://github.com/stripe/example-terminal-backend
+      commit: ea1987b015170c04e39c59e6dc95a9555b0e34a1
+      context: .
+      dockerfile: Dockerfile
+      platform: linux/amd64
+      smoke:
+        timeout: 2m0s
+        run_for: 10s
+      distro_family: alpine
+      language: ruby
+    - id: f4d-unleash-unleash-client-dotnet
+      source: flake4dock
+      repo: https://github.com/Unleash/unleash-client-dotnet
+      commit: 447b90085ad54f9eb828ac8babe7611e85f3868f
+      context: .
+      dockerfile: Dockerfile
+      platform: linux/amd64
+      smoke:
+        timeout: 2m0s
+        run_for: 10s
+      distro_family: debian
+      language: c#
+    - id: f4d-getnelson-slipway
+      source: flake4dock
+      repo: https://github.com/getnelson/slipway
+      commit: aa63e315d5a6ac534dd541c34636423439a7592d
+      context: .
+      dockerfile: Dockerfile
+      platform: linux/amd64
+      smoke:
+        timeout: 2m0s
+        run_for: 10s
+      distro_family: debian
+      language: go
+    - id: f4d-menezes-ssz-feature-express
+      source: flake4dock
+      repo: https://github.com/menezes-ssz/feature-express
+      commit: 59516b4cc16ea559edf8b40ea761fa29af0c3fac
+      context: .
+      dockerfile: Dockerfile
+      platform: linux/amd64
+      smoke:
+        timeout: 2m0s
+        run_for: 10s
+      distro_family: alpine
+      language: javascript
+    - id: f4d-driftphp-skeleton
+      source: flake4dock
+      repo: https://github.com/driftphp/skeleton
+      commit: fd5a906e17d28b40b7f6bf9dac9c97f70a74c48d
+      context: .
+      dockerfile: Dockerfile
+      platform: linux/amd64
+      smoke:
+        timeout: 2m0s
+        run_for: 10s
+      distro_family: alpine
+      language: php
+    - id: f4d-c4urself-bump2version
+      source: flake4dock
+      repo: https://github.com/c4urself/bump2version
+      commit: 1b06fc71223c79c78c5d2e569dca42e9f99f0b8c
+      context: .
+      dockerfile: Dockerfile
+      platform: linux/amd64
+      smoke:
+        timeout: 2m0s
+        run_for: 10s
+      distro_family: ubuntu
+      language: python
+    - id: f4d-geminabox-geminabox
+      source: flake4dock
+      repo: https://github.com/geminabox/geminabox
+      commit: 25c1e01dda3c4042cc50add2363e1a75912e9488
+      context: .
+      dockerfile: Dockerfile
+      platform: linux/amd64
+      smoke:
+        timeout: 2m0s
+        run_for: 10s
+      distro_family: debian
+      language: ruby
+    - id: f4d-senvardarsemih-generic-for-core
+      source: flake4dock
+      repo: https://github.com/senvardarsemih/generic-for-core
+      commit: 8a268b254e2524aa54943c8132580f67ddb29bbd
+      context: .
+      dockerfile: Dockerfile
+      platform: linux/amd64
+      smoke:
+        timeout: 2m0s
+        run_for: 10s
+      distro_family: debian
+      language: c#
+    - id: f4d-gbolo-aws-power-toggle
+      source: flake4dock
+      repo: https://github.com/gbolo/aws-power-toggle
+      commit: 26aa7b452c8656b98b107aea0be0bdd2ea251459
+      context: .
+      dockerfile: Dockerfile
+      platform: linux/amd64
+      smoke:
+        timeout: 2m0s
+        run_for: 10s
+      distro_family: alpine
+      language: go
+    - id: f4d-thecreazy-chiccocoin
+      source: flake4dock
+      repo: https://github.com/thecreazy/chiccocoin
+      commit: 228ec514cd5902539a0b142ae39ed89a777e9284
+      context: .
+      dockerfile: Dockerfile
+      platform: linux/amd64
+      smoke:
+        timeout: 2m0s
+        run_for: 10s
+      distro_family: alpine
+      language: javascript
+    - id: f4d-lepiaf-sapient-bundle
+      source: flake4dock
+      repo: https://github.com/lepiaf/sapient-bundle
+      commit: 0020a3cddfe3a45c0a28ade899141e58bb3cca98
+      context: .
+      dockerfile: Dockerfile
+      platform: linux/amd64
+      smoke:
+        timeout: 2m0s
+        run_for: 10s
+      distro_family: debian
+      language: php
+    - id: f4d-errbit-errbit
+      source: flake4dock
+      repo: https://github.com/errbit/errbit
+      commit: cd8e269b8346d96fee7c999795b0f54bc9f0dfed
+      context: .
+      dockerfile: Dockerfile
+      platform: linux/amd64
+      smoke:
+        timeout: 2m0s
+        run_for: 10s
+      distro_family: alpine
+      language: ruby
+    - id: f4d-aiursoftweb-tracer
+      source: flake4dock
+      repo: https://github.com/AiursoftWeb/Tracer
+      commit: 1949951df76fde74d54635c4f6c36413be984e35
+      context: .
+      dockerfile: Dockerfile
+      platform: linux/amd64
+      smoke:
+        timeout: 2m0s
+        run_for: 10s
+      distro_family: debian
+      language: c#
+    - id: f4d-kmlucy-docker-assistant-relay
+      source: flake4dock
+      repo: https://github.com/kmlucy/docker-assistant-relay
+      commit: 643a1d199d82cbd51a7969bdf4d22fa91113550e
+      context: .
+      dockerfile: Dockerfile
+      platform: linux/amd64
+      smoke:
+        timeout: 2m0s
+        run_for: 10s
+      distro_family: alpine
+      language: javascript
+    - id: f4d-malaohu-php-yahei-tz
+      source: flake4dock
+      repo: https://github.com/malaohu/php-yahei-tz
+      commit: f0cf766f1ed90e6ca7808820f0fce47adb77d413
+      context: .
+      dockerfile: Dockerfile
+      platform: linux/amd64
+      smoke:
+        timeout: 2m0s
+        run_for: 10s
+      distro_family: debian
+      language: php
+    - id: f4d-chloerei-alipay-demo
+      source: flake4dock
+      repo: https://github.com/chloerei/alipay-demo
+      commit: aec387269dc621283c5aae323ae149b8e3e94d05
+      context: .
+      dockerfile: Dockerfile
+      platform: linux/amd64
+      smoke:
+        timeout: 2m0s
+        run_for: 10s
+      distro_family: alpine
+      language: ruby
+    - id: f4d-snatch-dev-ntrada
+      source: flake4dock
+      repo: https://github.com/snatch-dev/Ntrada
+      commit: 5016fdbfa7b7361ca03973b3c23da51890ef8bba
+      context: .
+      dockerfile: Dockerfile
+      platform: linux/amd64
+      smoke:
+        timeout: 2m0s
+        run_for: 10s
+      distro_family: debian
+      language: c#
+    - id: f4d-thejf-antennas
+      source: flake4dock
+      repo: https://github.com/TheJF/antennas
+      commit: f6f1c1fad5e84ec05ff5765f6c8e872c2f2ba735
+      context: .
+      dockerfile: Dockerfile
+      platform: linux/amd64
+      smoke:
+        timeout: 2m0s
+        run_for: 10s
+      distro_family: alpine
+      language: javascript
+    - id: f4d-phpdave11-php-survey-builder
+      source: flake4dock
+      repo: https://github.com/phpdave11/php-survey-builder
+      commit: d8f3475daf329bb515ae97f6dbace3700e49d96e
+      context: .
+      dockerfile: Dockerfile
+      platform: linux/amd64
+      smoke:
+        timeout: 2m0s
+        run_for: 10s
+      distro_family: debian
+      language: php
+    - id: f4d-danieloliver-mssql-exporter
+      source: flake4dock
+      repo: https://github.com/DanielOliver/mssql_exporter
+      commit: 3baeafd663472d7afe711c61c77d2bc4cfb0907a
+      context: .
+      dockerfile: Dockerfile
+      platform: linux/amd64
+      smoke:
+        timeout: 2m0s
+        run_for: 10s
+      distro_family: debian
+      language: c#
+    - id: f4d-steffendx-gonorth
+      source: flake4dock
+      repo: https://github.com/steffendx/GoNorth
+      commit: c80d0012afd10cf470c6705613b47e9650f6e9cd
+      context: .
+      dockerfile: Dockerfile
+      platform: linux/amd64
+      smoke:
+        timeout: 2m0s
+        run_for: 10s
+      distro_family: debian
+      language: javascript
+    - id: f4d-nabeelio-phpvms
+      source: flake4dock
+      repo: https://github.com/nabeelio/phpvms
+      commit: 12848091a2c06e8cebcbffeb7060404b164ed4e0
+      context: .
+      dockerfile: Dockerfile
+      platform: linux/amd64
+      smoke:
+        timeout: 2m0s
+        run_for: 10s
+      distro_family: alpine
+      language: php
+    - id: f4d-gigas002-gtiff2tiles
+      source: flake4dock
+      repo: https://github.com/Gigas002/GTiff2Tiles
+      commit: a037da3a4e839697c27851f9ffc8e3f44a5453be
+      context: .
+      dockerfile: Dockerfile
+      platform: linux/amd64
+      smoke:
+        timeout: 2m0s
+        run_for: 10s
+      distro_family: debian
+      language: c#
+    - id: f4d-serebrov-emoji-mart-vue
+      source: flake4dock
+      repo: https://github.com/serebrov/emoji-mart-vue
+      commit: f3da016547b8511f5fcc3ff94616769402c2387e
+      context: .
+      dockerfile: Dockerfile
+      platform: linux/amd64
+      smoke:
+        timeout: 2m0s
+        run_for: 10s
+      distro_family: debian
+      language: javascript
+    - id: f4d-hanhan1978-docker-laravel54-skelton
+      source: flake4dock
+      repo: https://github.com/hanhan1978/docker-laravel54-skelton
+      commit: 04ae9da929d53ca1bb0b88214b52d799a6967bb0
+      context: .
+      dockerfile: Dockerfile
+      platform: linux/amd64
+      smoke:
+        timeout: 2m0s
+        run_for: 10s
+      distro_family: alpine
+      language: php
+    - id: f4d-rob3139-parse-server-example
+      source: flake4dock
+      repo: https://github.com/rob3139/parse-server-example
+      commit: 258924a4444a802308d077f630e6aebd4e8d7f85
+      context: .
+      dockerfile: Dockerfile
+      platform: linux/amd64
+      smoke:
+        timeout: 2m0s
+        run_for: 10s
+      distro_family: debian
+      language: javascript
+    - id: f4d-nanotools-nanonodemonitor
+      source: flake4dock
+      repo: https://github.com/NanoTools/nanoNodeMonitor
+      commit: 2de0b44f5a521f5cd69114bdecaf55137fddaa03
+      context: .
+      dockerfile: Dockerfile
+      platform: linux/amd64
+      smoke:
+        timeout: 2m0s
+        run_for: 10s
+      distro_family: debian
+      language: php
+    - id: f4d-nazar-pc-docker-phpmyadmin
+      source: flake4dock
+      repo: https://github.com/nazar-pc/docker-phpmyadmin
+      commit: 52c8ccd4032cd778b67ebccb33ace16942c1c1ee
+      context: .
+      dockerfile: Dockerfile
+      platform: linux/amd64
+      smoke:
+        timeout: 2m0s
+        run_for: 10s
+      distro_family: debian
+      language: php
+    - id: f4d-dmstr-docker-yii2-app
+      source: flake4dock
+      repo: https://github.com/dmstr/docker-yii2-app
+      commit: 5dad53c989a7c089f8ac73f123a150318fafadff
+      context: .
+      dockerfile: Dockerfile
+      platform: linux/amd64
+      smoke:
+        timeout: 2m0s
+        run_for: 10s
+      distro_family: debian
+      language: php
+    - id: f4d-dev-sec-example-puppet-hardening
+      source: flake4dock
+      repo: https://github.com/dev-sec/example-puppet-hardening
+      commit: 8200f2d45190391932e41d485911f781785e04db
+      context: .
+      dockerfile: Dockerfile
+      platform: linux/amd64
+      smoke:
+        timeout: 2m0s
+        run_for: 10s
+      distro_family: ubuntu
+    - id: f4d-l3m0n-ctf-tools
+      source: flake4dock
+      repo: https://github.com/l3m0n/ctf-tools
+      commit: 88d0645bf43d62ee9fe533bdc92884240b40bf2f
+      context: .
+      dockerfile: Dockerfile
+      platform: linux/amd64
+      smoke:
+        timeout: 2m0s
+        run_for: 10s
+      distro_family: ubuntu
+    - id: f4d-vgaidarji-android-github-actions-build
+      source: flake4dock
+      repo: https://github.com/vgaidarji/android-github-actions-build
+      commit: 0888eff41ad409a802aa4ccd7790a91891da9056
+      context: .
+      dockerfile: Dockerfile
+      platform: linux/amd64
+      smoke:
+        timeout: 2m0s
+        run_for: 10s
+      distro_family: ubuntu
+    - id: f4d-onfido-k8s-rabbit-pod-autoscaler
+      source: flake4dock
+      repo: https://github.com/onfido/k8s-rabbit-pod-autoscaler
+      commit: df49704a77c57853bdbb0b2ad334d41bbd181436
+      context: .
+      dockerfile: Dockerfile
+      platform: linux/amd64
+      smoke:
+        timeout: 2m0s
+        run_for: 10s
+      distro_family: alpine
+    - id: f4d-docker-hub-frolvlad-docker-alpine-python3
+      source: flake4dock
+      repo: https://github.com/Docker-Hub-frolvlad/docker-alpine-python3
+      commit: ffecbb00764a197c829bb777810298683bead796
+      context: .
+      dockerfile: Dockerfile
+      platform: linux/amd64
+      smoke:
+        timeout: 2m0s
+        run_for: 10s
+      distro_family: alpine
+    - id: f4d-kieranajp-k8s-php-fpm
+      source: flake4dock
+      repo: https://github.com/kieranajp/k8s-php-fpm
+      commit: 17a8da808a3fd9ad3b9da73c22149c6f666ebe8b
+      context: .
+      dockerfile: Dockerfile
+      platform: linux/amd64
+      smoke:
+        timeout: 2m0s
+        run_for: 10s
+      distro_family: alpine
+    - id: f4d-fortrabbit-phpco-docker
+      source: flake4dock
+      repo: https://github.com/fortrabbit/phpco-docker
+      commit: 3819c6e46edc037952c61050904b2253dc50726e
+      context: .
+      dockerfile: Dockerfile
+      platform: linux/amd64
+      smoke:
+        timeout: 2m0s
+        run_for: 10s
+      distro_family: alpine
+    - id: f4d-xaljer-docker-kodexplorer
+      source: flake4dock
+      repo: https://github.com/xaljer/docker-kodexplorer
+      commit: 513e4787ec77c4f78edf5bdd13e9a6c4c029c560
+      context: .
+      dockerfile: Dockerfile
+      platform: linux/amd64
+      smoke:
+        timeout: 2m0s
+        run_for: 10s
+      distro_family: alpine
+    - id: f4d-dwimberger-ldap-ad-it
+      source: flake4dock
+      repo: https://github.com/dwimberger/ldap-ad-it
+      commit: ec5c4f528260c540f2f7f7ccc02f3e68cccb74b7
+      context: .
+      dockerfile: Dockerfile
+      platform: linux/amd64
+      smoke:
+        timeout: 2m0s
+        run_for: 10s
+      distro_family: alpine
+    - id: f4d-headmelted-archie
+      source: flake4dock
+      repo: https://github.com/headmelted/archie
+      commit: 9ba42732e63ccf8f1a92fff02446f267c90622a4
+      context: .
+      dockerfile: Dockerfile
+      platform: linux/amd64
+      smoke:
+        timeout: 2m0s
+        run_for: 10s
+      distro_family: debian
+    - id: f4d-idoop-docker-apollo
+      source: flake4dock
+      repo: https://github.com/idoop/docker-apollo
+      commit: 039adae8bf73119d0805f24be73b7595a7210d16
+      context: .
+      dockerfile: Dockerfile
+      platform: linux/amd64
+      smoke:
+        timeout: 2m0s
+        run_for: 10s
+      distro_family: alpine
+    - id: f4d-jkuri-alpine-xfce4
+      source: flake4dock
+      repo: https://github.com/jkuri/alpine-xfce4
+      commit: bfadb16cd694cf869531f8052f158736f1fd970a
+      context: .
+      dockerfile: Dockerfile
+      platform: linux/amd64
+      smoke:
+        timeout: 2m0s
+        run_for: 10s
+      distro_family: alpine
+    - id: f4d-erikap-docker-ruby-sinatra
+      source: flake4dock
+      repo: https://github.com/erikap/docker-ruby-sinatra
+      commit: 3bf0b190e9b1e00e238f30487c3507ee28f45d72
+      context: .
+      dockerfile: Dockerfile
+      platform: linux/amd64
+      smoke:
+        timeout: 2m0s
+        run_for: 10s
+      distro_family: debian
+    - id: f4d-bump-sh-github-action
+      source: flake4dock
+      repo: https://github.com/bump-sh/github-action
+      commit: cd622b42e692a9664f299b8888be25c2679c41f8
+      context: .
+      dockerfile: Dockerfile
+      platform: linux/amd64
+      smoke:
+        timeout: 2m0s
+        run_for: 10s
+      distro_family: debian
+    - id: f4d-pamendoz-personaldockercompose
+      source: flake4dock
+      repo: https://github.com/pamendoz/personalDockerCompose
+      commit: 89b65a3d38429482b55624b2065cead2a2d956ef
+      context: .
+      dockerfile: Dockerfile
+      platform: linux/amd64
+      smoke:
+        timeout: 2m0s
+        run_for: 10s
+      distro_family: debian
