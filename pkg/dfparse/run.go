@@ -59,6 +59,23 @@ func (r RunCommand) Normalized() string {
 	return strings.Join(parts, "\n")
 }
 
+// SimpleCommands splits the command line and every heredoc body into simple
+// commands (the words between && || ; | & and newlines), each without what
+// can stand before its program (shell keywords, variable assignments,
+// wrappers such as sudo) and without redirections. Like PackageInstalls,
+// it is enough to tell what a RUN does, not a shell parser.
+func (r RunCommand) SimpleCommands() [][]string {
+	var out [][]string
+	for _, s := range r.scripts() {
+		for _, words := range splitCommands(s) {
+			if w := dropRedirections(stripCommandPrefixes(words)); len(w) > 0 {
+				out = append(out, w)
+			}
+		}
+	}
+	return out
+}
+
 // scripts is the text scanned for package installs: the command line and
 // every heredoc body. A heredoc can also feed a non-shell interpreter
 // (RUN python3 <<EOF), but install commands inside one are rare enough that
