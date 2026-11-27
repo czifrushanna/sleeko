@@ -21,6 +21,7 @@ import (
 	"encoding/hex"
 	"encoding/json"
 	"errors"
+	"fmt"
 	"os"
 	"os/exec"
 	"path/filepath"
@@ -58,7 +59,7 @@ func TestBuildArgs(t *testing.T) {
 		Target: "runtime", Tag: "sleeko-eval/x:c-w0-1", BuildArgs: map[string]string{"B": "2", "A": "1"},
 	}, "/work/img/image.tar")
 	require.Equal(t, []string{
-		"buildx", "build", "--pull", "--provenance=false", "--sbom=false",
+		"buildx", "build", "--pull", "--provenance=false", "--sbom=false", "--progress=plain",
 		"--platform", "linux/amd64", "--file", "/work/c/Dockerfile",
 		"--output", "type=docker,dest=/work/img/image.tar,name=sleeko-eval/x:c-w0-1",
 		"--target", "runtime",
@@ -162,7 +163,7 @@ func TestDockerBuilder(t *testing.T) {
 	out := t.TempDir()
 	rec := &recordingExec{answer: func(args []string) (execResult, error) {
 		if args[1] == "buildx" {
-			dest := strings.TrimPrefix(strings.Split(args[11], ",")[1], "dest=")
+			dest := strings.TrimPrefix(strings.Split(args[12], ",")[1], "dest=")
 			writeArchive(t, dest, map[string]any{"config": map[string]any{"User": "app"}}, []int64{100}, 1)
 		}
 		return execResult{}, nil
@@ -182,12 +183,30 @@ func TestDockerBuilder(t *testing.T) {
 }
 
 func TestDockerBuilder_BuildFailureCarriesTheReason(t *testing.T) {
+	// More lines than the message keeps: the whole log comes with the error.
+	var log strings.Builder
+	log.WriteString("#8 [2/3] RUN pip install nope\n#8 0.512 ERROR: the real cause\n")
+	for i := range 30 {
+		fmt.Fprintf(&log, "#8 0.9%02d noise %d\n", i, i)
+	}
+	log.WriteString("#8 ERROR: process \"/bin/sh -c pip install nope\" did not complete\n")
 	rec := &recordingExec{answer: func([]string) (execResult, error) {
-		return execResult{ExitCode: 1, Stderr: []byte("#8 ERROR: process \"/bin/sh -c pip install nope\" did not complete\n")}, nil
+		return execResult{ExitCode: 1, Stderr: []byte(log.String())}, nil
 	}}
 	_, err := (&DockerBuilder{exec: rec.run}).Build(context.Background(), BuildSpec{OutDir: t.TempDir(), Platform: "linux/amd64"})
 	require.ErrorContains(t, err, "docker build: exit code 1")
 	require.ErrorContains(t, err, "pip install nope")
+	require.NotContains(t, err.Error(), "the real cause", "the message keeps only the tail")
+	var be *BuildError
+	require.ErrorAs(t, err, &be)
+	require.Equal(t, log.String(), be.Log)
+	require.Contains(t, pipeline.ParseBuildLog(be.Log).Excerpt(), "ERROR: the real cause")
+
+	// Docker itself not running is no build failure.
+	rec = &recordingExec{answer: func([]string) (execResult, error) { return execResult{}, errors.New("exec: docker not found") }}
+	_, err = (&DockerBuilder{exec: rec.run}).Build(context.Background(), BuildSpec{OutDir: t.TempDir(), Platform: "linux/amd64"})
+	require.Error(t, err)
+	require.False(t, errors.As(err, &be))
 }
 
 func TestDockerSmoker(t *testing.T) {

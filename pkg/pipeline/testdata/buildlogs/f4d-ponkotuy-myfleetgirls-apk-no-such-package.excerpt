@@ -1,0 +1,9 @@
+The build failed at this instruction:
+    RUN apk add --no-cache openjdk8-jdk-headless curl
+Its output:
+    fetch http://dl-cdn.alpinelinux.org/alpine/v3.11/main/x86_64/APKINDEX.tar.gz
+    fetch http://dl-cdn.alpinelinux.org/alpine/v3.11/community/x86_64/APKINDEX.tar.gz
+    ERROR: unable to select packages:
+      openjdk8-jdk-headless (no such package):
+        required by: world[openjdk8-jdk-headless]
+Error: the command did not complete successfully: exit code: 1
