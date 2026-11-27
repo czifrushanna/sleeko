@@ -128,11 +128,13 @@ func TestMeasureTables(t *testing.T) {
 		{ID: "scratch", Repo: "scratch", Dockerfile: "Dockerfile"},
 		{ID: "broken", Repo: "broken", Dockerfile: "Dockerfile"},
 		{ID: "unclonable", Repo: "gone", Dockerfile: "Dockerfile"},
+		// a base measured already: its table, without measuring again
+		{ID: "dropping-too", Repo: "dropping", Dockerfile: "Dockerfile"},
 	}
 	var log []string
 	lines, err := MeasureTables(context.Background(), src, p, items, 2, func(f string, a ...any) { log = append(log, fmt.Sprintf(f, a...)) })
 	require.NoError(t, err)
-	require.Len(t, lines, 6)
+	require.Len(t, lines, 7)
 
 	require.False(t, lines[0].Retry)
 	require.Equal(t, "python:3.10-slim", lines[0].Table.Current.Ref)
@@ -156,6 +158,10 @@ func TestMeasureTables(t *testing.T) {
 	require.Equal(t, "clone failed", lines[5].Error)
 	require.Contains(t, strings.Join(log, "\n"), "flaky: measuring again (1 of 2)")
 
+	require.Same(t, lines[1].Table, lines[6].Table)
+	require.Equal(t, 3, p.calls["node:18"], "a base is measured for its first item only")
+	require.NotContains(t, strings.Join(log, "\n"), "dropping-too: measuring again")
+
 	// run --tables refuses the lines while an item failed to measure...
 	file := filepath.Join(t.TempDir(), "bases.jsonl")
 	write := func(ls []TableLine) {
@@ -172,7 +178,7 @@ func TestMeasureTables(t *testing.T) {
 	require.EqualError(t, err, "measuring the table failed for broken, unclonable; run sleeko-eval bases again")
 
 	// ...and replays them once every item has a table or never will.
-	write(lines[:4])
+	write(append(lines[:4:4], lines[6]))
 	tables, err := ReadTables(file)
 	require.NoError(t, err)
 	got, err := tables.Propose(context.Background(), "node:18")

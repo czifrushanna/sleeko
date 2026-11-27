@@ -143,15 +143,26 @@ func (t RecordedTables) Propose(_ context.Context, current string) (baseimage.Ta
 // MeasureTables measures each item's base image table, as the baseimage
 // stage would. An item whose measuring failed (Retry) or dropped candidates
 // is measured again, up to retries times; a dropped candidate that never
-// measures stays dropped, as the table records.
+// measures stays dropped, as the table records. Each base is measured for
+// its first item only, and later items with that base get the same table:
+// a replay keys tables by base and refuses two different ones.
 func MeasureTables(ctx context.Context, source Source, proposer pipeline.TableProposer, items []Item, retries int, logf func(string, ...any)) ([]TableLine, error) {
-	again := func(l TableLine) bool { return l.Retry || (l.Table != nil && len(l.Table.Dropped) > 0) }
+	measured := map[string]*baseimage.Table{}
+	again := func(l TableLine) bool {
+		if l.Table != nil && measured[l.Base] == l.Table {
+			return false // its base's table, measured and retried already
+		}
+		return l.Retry || (l.Table != nil && len(l.Table.Dropped) > 0)
+	}
 	lines := make([]TableLine, len(items))
 	for i, it := range items {
-		lines[i] = measureTable(ctx, source, proposer, it)
+		lines[i] = measureTable(ctx, source, proposer, measured, it)
 		for try := 1; try <= retries && again(lines[i]) && ctx.Err() == nil; try++ {
 			logf("%s: measuring again (%d of %d)", it.ID, try, retries)
-			lines[i] = measureTable(ctx, source, proposer, it)
+			lines[i] = measureTable(ctx, source, proposer, measured, it)
+		}
+		if t := lines[i].Table; t != nil {
+			measured[lines[i].Base] = t
 		}
 		if err := ctx.Err(); err != nil {
 			return nil, err
@@ -161,7 +172,7 @@ func MeasureTables(ctx context.Context, source Source, proposer pipeline.TablePr
 	return lines, nil
 }
 
-func measureTable(ctx context.Context, source Source, proposer pipeline.TableProposer, it Item) TableLine {
+func measureTable(ctx context.Context, source Source, proposer pipeline.TableProposer, measured map[string]*baseimage.Table, it Item) TableLine {
 	line := TableLine{Item: it.ID}
 	src, err := source.Checkout(ctx, it.Repo, it.Commit)
 	if err != nil {
@@ -182,6 +193,10 @@ func measureTable(ctx context.Context, source Source, proposer pipeline.TablePro
 		if tb, err := pipeline.StageBase(string(data), it.Target); err == nil && tb != line.Base {
 			line.TargetBase = tb
 		}
+	}
+	if t, ok := measured[line.Base]; ok {
+		line.Table = t
+		return line
 	}
 	t, err := proposer.Propose(ctx, line.Base)
 	if err != nil {
