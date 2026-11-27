@@ -259,6 +259,10 @@ type harness struct {
 	temperature *float64
 	seed        *int64
 	runner      *Runner
+	// gatewayCheck and logs, for the tests of waiting for the gateway.
+	gatewayCheck func(context.Context) error
+	logs         []string
+	logMu        sync.Mutex
 }
 
 func newHarness(t *testing.T, opt Optimizer) *harness {
@@ -278,6 +282,12 @@ func (h *harness) run(t *testing.T, items ...Item) []Record {
 		Weights: score.DefaultWeights, SizeTolerance: score.DefaultSizeTolerance,
 		Model: "test-model", PromptHash: "abc123", Temperature: h.temperature, Seed: h.seed,
 		Out: NewRecordWriter(&h.out), Done: h.done,
+		GatewayCheck: h.gatewayCheck, GatewayCheckInterval: time.Millisecond,
+		Logf: func(f string, a ...any) {
+			h.logMu.Lock()
+			h.logs = append(h.logs, fmt.Sprintf(f, a...))
+			h.logMu.Unlock()
+		},
 	}
 	require.NoError(t, h.runner.Run(context.Background(), items))
 	recs, err := DecodeRecords(&h.out)
@@ -1029,4 +1039,112 @@ func TestRun_AGatewayOutageIsRetriedAndNamed(t *testing.T) {
 	require.Equal(t, StatusInfraError, rec.Status)
 	require.Equal(t, "LLM gateway unreachable: llm gateway returned 502 Bad Gateway: <html>", rec.Error)
 	require.Equal(t, 1, h.w.buildCount(), "C is not built")
+}
+
+// flakyGatewayOptimizer finds the gateway unreachable on its first call,
+// as when the VPN session expires, and works afterwards.
+type flakyGatewayOptimizer struct {
+	mu    sync.Mutex
+	calls int
+}
+
+func (f *flakyGatewayOptimizer) Optimize(context.Context, OptimizeInput) (OptimizeOutput, error) {
+	f.mu.Lock()
+	defer f.mu.Unlock()
+	f.calls++
+	if f.calls == 1 {
+		return OptimizeOutput{GatewayUnreachable: true}, &net.OpError{Op: "dial", Net: "tcp", Err: errors.New("no route to host")}
+	}
+	return OptimizeOutput{Candidate: candidate("# vulns=CVE-3:low:\n# size=900"), LLMRounds: 1}, nil
+}
+
+// An attempt the gateway could not be reached for makes the next ones wait
+// until it answers again, checked by one goroutine; then the run goes on.
+func TestRun_WaitsForTheGateway(t *testing.T) {
+	var mu sync.Mutex
+	checks := 0
+	h := newHarness(t, &flakyGatewayOptimizer{})
+	h.reps = 3
+	h.gatewayCheck = func(context.Context) error {
+		mu.Lock()
+		defer mu.Unlock()
+		checks++
+		if checks < 3 {
+			return errors.New("dial tcp: no route to host")
+		}
+		return nil
+	}
+	recs := h.run(t)
+	require.Len(t, recs, 3)
+	require.Equal(t, StatusInfraError, recs[0].Status)
+	require.Equal(t, "LLM gateway unreachable: dial tcp: no route to host", recs[0].Error)
+	require.Equal(t, StatusMeasured, recs[1].Status)
+	require.Equal(t, StatusMeasured, recs[2].Status)
+	require.Equal(t, 3, checks, "checked until it answered, then not again")
+	logs := strings.Join(h.logs, "\n")
+	require.Contains(t, logs, "LLM gateway unreachable: no new attempt until it answers (checking every 1ms)")
+	require.Contains(t, logs, "LLM gateway answers again after")
+}
+
+// Without a check (a pipeline without a model), nothing waits.
+func TestRun_NoGatewayCheckNoWait(t *testing.T) {
+	h := newHarness(t, &flakyGatewayOptimizer{})
+	h.reps = 2
+	recs := h.run(t)
+	require.Equal(t, StatusInfraError, recs[0].Status)
+	require.Equal(t, StatusMeasured, recs[1].Status)
+}
+
+// A run cancelled while it waits stops: the attempts not started are left
+// for the resume.
+func TestRun_CancelledWhileWaitingForTheGateway(t *testing.T) {
+	h := newHarness(t, &flakyGatewayOptimizer{})
+	ctx, cancel := context.WithCancel(context.Background())
+	var out bytes.Buffer
+	r := &Runner{
+		Source: h.w, Builder: h.w, Scanner: h.w, Smoker: h.w, Optimizer: h.opt,
+		Cache: &Cache{Dir: h.cache}, WorkDir: h.work, Pipeline: "W0", Repetitions: 3, Concurrency: 1,
+		Weights: score.DefaultWeights, SizeTolerance: score.DefaultSizeTolerance,
+		Out: NewRecordWriter(&out),
+		GatewayCheck: func(context.Context) error {
+			cancel() // the user stops the run while the gateway is down
+			return errors.New("dial tcp: no route to host")
+		},
+		GatewayCheckInterval: time.Hour,
+	}
+	err := r.Run(ctx, []Item{testItem})
+	require.ErrorIs(t, err, context.Canceled)
+	recs, err := DecodeRecords(&out)
+	require.NoError(t, err)
+	require.Len(t, recs, 1, "only the attempt that found the gateway down")
+}
+
+// With items in parallel, one goroutine checks; every item waits for it.
+func TestRun_OneGatewayCheckForAllItems(t *testing.T) {
+	var mu sync.Mutex
+	checks := 0
+	opt := &flakyGatewayOptimizer{}
+	h := newHarness(t, opt)
+	h.reps = 2
+	h.gatewayCheck = func(context.Context) error {
+		mu.Lock()
+		defer mu.Unlock()
+		checks++
+		if checks < 5 {
+			return errors.New("dial tcp: no route to host")
+		}
+		return nil
+	}
+	other := testItem
+	other.ID = "flask-app-2"
+	recs := h.run(t, testItem, other)
+	require.Len(t, recs, 4)
+	require.Equal(t, 5, checks, "a single checker, not one per item")
+	infra := 0
+	for _, rec := range recs {
+		if rec.Status == StatusInfraError {
+			infra++
+		}
+	}
+	require.Equal(t, 1, infra)
 }

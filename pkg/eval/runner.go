@@ -86,6 +86,15 @@ type Runner struct {
 	// Logf reports progress; nil discards it.
 	Logf func(format string, args ...any)
 
+	// GatewayCheck tells whether the LLM gateway answers (nil) or is
+	// unreachable; with one, an attempt the gateway could not be reached for
+	// makes the next attempts wait until it answers again, checked every
+	// GatewayCheckInterval (DefaultGatewayCheckInterval when 0). Nil, for a
+	// pipeline without a model, never waits.
+	GatewayCheck         func(ctx context.Context) error
+	GatewayCheckInterval time.Duration
+	gate                 gatewayGate
+
 	// now is time.Now, replaceable in tests.
 	now func() time.Time
 }
@@ -195,11 +204,17 @@ func (r *Runner) runItem(ctx context.Context, it Item, reps []int, dbVersion str
 	}
 
 	for _, rep := range reps {
+		if err := r.waitForGateway(ctx); err != nil {
+			return err
+		}
 		rec := newRecord(rep)
 		rec.StartedAt = r.now()
 		orig := base.Image
 		rec.Original = &orig
 		r.attempt(ctx, it, src, oFile, string(original), string(report), base, &rec)
+		if rec.Status == StatusInfraError && strings.HasPrefix(rec.Error, gatewayUnreachable) {
+			r.gatewayDown()
+		}
 		r.logf("%s #%d: %s success=%v %s", it.ID, rep, rec.Status, rec.Success, rec.Error)
 		if err := r.Out.Write(rec); err != nil {
 			return fmt.Errorf("write record: %w", err)
@@ -358,6 +373,10 @@ func (r *Runner) build(ctx context.Context, spec BuildSpec) (Image, error) {
 	return img, err
 }
 
+// gatewayUnreachable opens the error of an attempt the LLM gateway could
+// not serve.
+const gatewayUnreachable = "LLM gateway unreachable"
+
 // buildTimeout is a build that took longer than the limit.
 type buildTimeout struct{ limit time.Duration }
 
@@ -391,7 +410,7 @@ func (r *Runner) attempt(ctx context.Context, it Item, src string, oFile *dfpars
 		// The LLM gateway could not be reached (off the network, an
 		// outage): the attempt measured nothing about the pipeline, so it
 		// is retried on resume rather than counted as its failure.
-		rec.Status, rec.Error = StatusInfraError, "LLM gateway unreachable"
+		rec.Status, rec.Error = StatusInfraError, gatewayUnreachable
 		switch {
 		case err != nil:
 			rec.Error += ": " + err.Error()
