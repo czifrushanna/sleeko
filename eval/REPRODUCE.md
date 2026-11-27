@@ -259,7 +259,13 @@ not failures). Then it runs every arm twice, the second pass retrying harness
 errors, and writes each arm's report and failures, and the comparisons
 `w0-vs-w2eol.md`, `rule-vs-rule-eol.md`, `rule-eol-vs-w2eol.md`,
 `w2eol-vs-hybrid.md`, `rule-eol-vs-hybrid.md` and `hybrid-vs-hybrid-b.md`.
-Running it again resumes it.
+Running it again resumes it. When the gateway cannot be reached (the VPN
+session to CERN's network expires after 12 hours), the run pauses, logging
+"LLM gateway unreachable: no new attempt until it answers", and carries on
+once it answers again; the attempt that found it unreachable is retried in
+the second pass. Every arm shares one O′ per project only while it is
+younger than `MAX_ORIGINAL_AGE` (96 hours), so finish the study within
+four days of starting it.
 
 ## Where the paper's numbers come from
 

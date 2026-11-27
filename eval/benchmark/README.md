@@ -213,7 +213,10 @@ gateway does not answer, runs w0.sh, w1.sh and w2.sh with
 more to retry harness errors. An attempt whose LLM call never reached the
 gateway (off the network, an outage) is a harness error, retried on resume,
 not a pipeline failure; that includes a repair call the pipeline would
-otherwise absorb.
+otherwise absorb. The run then starts no new attempt until the gateway
+answers again, checked once a minute, so an outage (an expired VPN
+session) pauses it instead of turning every remaining attempt into a
+harness error; renewing the session lets it carry on.
 After a study, `sleeko-eval analyze --out analysis.md w0.jsonl w1.jsonl
 w2.jsonl` runs the S9 analyses from the records: success under other
 definitions (with the strict G6, for records that have the refined one;

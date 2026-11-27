@@ -334,6 +334,20 @@ func runEval(ctx context.Context, args []string) error {
 		Done:           done,
 		Logf:           log.Printf,
 	}
+	if llm.Model != "" {
+		// An outage (off the network, the VPN session expired) pauses the
+		// run until the gateway answers again.
+		r.GatewayCheck = func(ctx context.Context) error {
+			ctx, cancel := context.WithTimeout(ctx, time.Minute)
+			defer cancel()
+			_, _, err := dockerfile.Chat(ctx, llm.APIBaseURL, llm.APIKey, llm.Model, []dockerfile.Message{{Role: "user", Content: "hi"}}, 1, dockerfile.Sampling{})
+			if err != nil && (dockerfile.Unreachable(err) || ctx.Err() != nil) {
+				return err
+			}
+			return nil
+		}
+	}
+
 	return r.Run(ctx, selected)
 }
 

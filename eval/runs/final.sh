@@ -38,7 +38,9 @@
 # G6; the reports also give it under the strict G6. Everything runs twice,
 # the second pass retrying harness errors; running the script again resumes
 # it and keeps a complete bases.jsonl. It refuses to start when the LLM
-# gateway does not answer. Run it from a committed tree.
+# gateway does not answer, and pauses while it cannot reach it (an expired
+# VPN session: renew it and the run carries on). Run it from a committed
+# tree.
 set -eu
 
 out=${1:?usage: eval/runs/final.sh RESULTS_DIR}
