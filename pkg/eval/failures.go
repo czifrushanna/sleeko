@@ -23,6 +23,7 @@ import (
 	"sort"
 	"strings"
 
+	"github.com/czifrushanna/sleeko/pkg/pipeline"
 	"github.com/czifrushanna/sleeko/pkg/score"
 )
 
@@ -78,6 +79,9 @@ func WriteFailures(w io.Writer, failures []Failure) error {
 		fmt.Fprintf(&b, "=== %s  %s #%d\n", r.Item, r.Pipeline, r.Repetition)
 		for _, g := range f.Failed {
 			fmt.Fprintf(&b, "%s: %s\n", g.ID, g.Reason)
+		}
+		for _, br := range r.BuildRounds {
+			b.WriteString(buildRoundLine(br) + "\n")
 		}
 		b.WriteString(LineDiff(r.OriginalDockerfile, r.CandidateDockerfile))
 		b.WriteString("\n")
@@ -151,4 +155,31 @@ func LineDiff(a, b string) string {
 		}
 	}
 	return out.String()
+}
+
+// buildRoundLine is one build stage round, in a line.
+func buildRoundLine(br pipeline.BuildRound) string {
+	var b strings.Builder
+	fmt.Fprintf(&b, "build round %d: ", br.Round)
+	switch {
+	case br.Unchanged:
+		b.WriteString("returned unchanged, the failure taken to come from the placeholders")
+	case !br.Tried:
+		b.WriteString("not built, failing more checks than the candidate it repairs")
+	case br.Built:
+		b.WriteString("built with placeholders")
+	case br.Failure != nil:
+		b.WriteString("did not build: " + br.Failure.Error)
+	default:
+		b.WriteString("did not build: " + br.Reason)
+	}
+	switch {
+	case br.Masked:
+		b.WriteString("; masked the failure, not taken")
+	case br.Deleted:
+		b.WriteString("; gave up the failing work (" + strings.Join(br.Dropped, ", ") + ")")
+	case len(br.Dropped) > 0:
+		b.WriteString("; gave up part of the failing work (" + strings.Join(br.Dropped, ", ") + ")")
+	}
+	return b.String()
 }

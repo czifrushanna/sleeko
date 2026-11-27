@@ -966,6 +966,11 @@ func runPrompts(args []string) error {
 			// the original and the table these calls are rebuilt from.
 			return fmt.Errorf("%s: the hybrid's (%s) calls are not reconstructed; its records carry the gateway's token usage", file, info.Stages)
 		}
+		if names := strings.Split(info.Stages, ","); slices.Contains(names, pipeline.BuildStageName) {
+			// Build repairs resend the conversation with the build's error,
+			// after verify's rounds: not rebuilt here either.
+			return fmt.Errorf("%s: the calls of a pipeline with a build stage (%s) are not reconstructed; its records carry the gateway's token usage", file, info.Stages)
+		}
 		budget := dockerfile.Budget{MaxTokens: info.MaxTokens, ContextWindow: info.ContextWindow}
 		recs, err := eval.ReadRecords(file)
 		if err != nil {

@@ -74,6 +74,8 @@ type PipelineReport struct {
 	Unmeasured int `json:"unmeasured"`
 	// Verify holds W1's metrics, for pipelines with a verify stage.
 	Verify *VerifyStats `json:"verify,omitempty"`
+	// Build is the build stage's metrics, when the pipeline has one.
+	Build *BuildStats `json:"build,omitempty"`
 	// Bases holds W2's metrics, for pipelines that offered base image tables.
 	Bases *BaseStats `json:"bases,omitempty"`
 }
@@ -146,6 +148,7 @@ func BuildReport(records []Record) []PipelineReport {
 			pr.Strict = &g
 		}
 		pr.Verify = verifyStats(counted)
+		pr.Build = buildStats(counted)
 		pr.Bases = baseStats(counted)
 		for distro, rs := range byDistro {
 			pr.ByDistro[distro] = group(rs)
@@ -331,6 +334,9 @@ func WriteMarkdown(w io.Writer, reports []PipelineReport) error {
 		writeEOSLStats(&b, pr.EOSL, pr.Strict != nil) // the breakage line is new since the refined G6
 		if pr.Verify != nil {
 			writeVerifyStats(&b, pr.Verify)
+		}
+		if pr.Build != nil {
+			writeBuildStats(&b, pr.Build)
 		}
 		if pr.Bases != nil {
 			writeBaseStats(&b, pr.Bases)
