@@ -42,8 +42,13 @@ manifest that stops parsing fails the build.
   FLAKE4DOCK's non-flaky Dockerfiles (`import/flake4dock`), weighted towards
   the ecosystems the benchmark is thin on; the dataset has no commits or
   paths, so each is recovered from git by matching the Dockerfile's content.
-- `v1.yaml`: the benchmark: candidates that built, passed their smoke test and
-  measured cleanly with a no-op pipeline, chosen by `import/select`.
+  The same seed with larger counts draws a superset, so the 2026-11-27 draw
+  (499 items) keeps the 2026-10-15 one (206) unchanged.
+- `v1.yaml`: the benchmark of the TDK report (57 items): candidates that
+  built, passed their smoke test and measured cleanly with a no-op pipeline,
+  chosen by `import/select`.
+- `v2.yaml`: v1 and 77 more FLAKE4DOCK items (134), for the final study. Its
+  header says what was tried and why the rest were left out.
 
 ## Selecting items
 
@@ -63,6 +68,29 @@ go run ./eval/benchmark/import/select -results filter.jsonl -out eval/benchmark/
   -keep eval/benchmark/v1.yaml -target 60 -max-per-language 9 \
   eval/benchmark/candidates/*.yaml
 ```
+
+v2 grew v1 the same way. It drew more FLAKE4DOCK items, filtered the
+untried ones and those cut short by harness errors into new files, and
+selected over all the results at once. `select` reads each item's last
+record, so the newer file goes last:
+
+```sh
+go run ./eval/benchmark/import/flake4dock -in repo_non_flaky_dataset.json.gz \
+  -out eval/benchmark/candidates/flake4dock.yaml -seed 1 \
+  -sample ruby=60,php=60,rust=40,java=60,dotnet=40,node=60,elixir=25,ubuntu=30,debian=30,alpine=30,other=45,python=25,golang=25
+bin/sleeko-eval run --pipeline noop --reps 1 --concurrency 3 --build-timeout 10m \
+  --manifest eval/benchmark/candidates/flake4dock.yaml --items f4d-...,f4d-... --out filter-v2.jsonl
+cat filter-v1.jsonl filter-v2.jsonl > filter.jsonl
+go run ./eval/benchmark/import/select -results filter.jsonl -out eval/benchmark/v2.yaml \
+  -keep eval/benchmark/v1.yaml -target 180 -max-per-language 25 -exclude ... \
+  eval/benchmark/candidates/*.yaml
+```
+
+On these old projects about one candidate in four passed (97 of 367 on
+2026-11-27): most of the rest failed to build (dead package mirrors, removed
+base image tags, builds over the 10-minute limit), and about a fifth failed
+the generic smoke test. The final study's six arms take about 14 minutes per
+item at concurrency 3, so v2's 134 items fit in about 31 hours.
 
 `select` favours variety over volume: the `-keep` manifest's passing items
 stay; the rest are added one at a time from the language with the fewest
