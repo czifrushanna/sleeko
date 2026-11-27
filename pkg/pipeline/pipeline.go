@@ -150,9 +150,7 @@ const RedactStageName = "redact"
 
 // Run removes likely secrets from Original, executes every stage in order and
 // stops at the first error, which is returned as a *StageError. The candidate
-// then gets back any parser directive of the original it lost (see
-// KeepDirectives) and, when secrets were removed, opens with a note saying
-// which, since the proposal cannot restore them (see pkg/secrets).
+// is then finished (Finish).
 func (p *Pipeline) Run(ctx context.Context, st *State) error {
 	var found []secrets.Redaction
 	st.Original, found = secrets.Redact(st.Original)
@@ -166,12 +164,23 @@ func (p *Pipeline) Run(ctx context.Context, st *State) error {
 		}
 	}
 	var fixed []string
-	st.Candidate, fixed = KeepDirectives(st.Original, st.Candidate)
+	st.Candidate, fixed = Finish(st, st.Candidate)
 	for _, m := range fixed {
 		st.Diagnostics = append(st.Diagnostics, Diagnostic{Stage: DirectivesName, Message: m})
 	}
-	st.Candidate = secrets.Annotate(st.Candidate, st.Redactions)
 	return nil
+}
+
+// Finish is what a candidate becomes once the stages are done: it gets back
+// any parser directive of the original it lost (see KeepDirectives) and,
+// when secrets were removed, opens with a note saying which, since the
+// proposal cannot restore them (see pkg/secrets). It also returns what
+// KeepDirectives restored. A stage that builds a candidate builds it
+// finished, so it builds what the pipeline returns: a restored
+// "# syntax=" changes the build.
+func Finish(st *State, candidate string) (string, []string) {
+	candidate, fixed := KeepDirectives(st.Original, candidate)
+	return secrets.Annotate(candidate, st.Redactions), fixed
 }
 
 // Names returns the stage names in execution order.
