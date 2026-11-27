@@ -164,17 +164,48 @@ func BuildPromptWith(promptPrefix, dockerfile, scanReport string, budget Budget,
 	return promptPrefix + dockerfile + scanReportHeading + condensed + extra
 }
 
-// Unreachable reports an error from a call that never reached the gateway:
-// the connection could not be made (no route, DNS failure, refused, timed
-// out while dialling). It says nothing about the request, so an evaluation
-// retries such an attempt rather than count it against the pipeline.
+// CallTimeout bounds one gateway call, the streamed answer included. A call
+// that takes longer fails, and an evaluation counts it against the
+// pipeline, so the bound is generous: a reasoning model answering a long
+// prompt from a shared server can take minutes. The caller's context (the
+// adapter's worker timeout) bounds the whole optimization.
+const CallTimeout = 5 * time.Minute
+
+// StatusError is a gateway's answer other than 2xx.
+type StatusError struct {
+	Status string // "502 Bad Gateway"
+	Code   int
+	Body   string
+}
+
+func (e *StatusError) Error() string {
+	return fmt.Sprintf("llm gateway returned %s: %s", e.Status, e.Body)
+}
+
+// Unreachable reports an error that says nothing about the request: the
+// call never reached the gateway (no route, DNS failure, refused, timed out
+// while dialling), or the gateway could not serve it (429 Too Many
+// Requests, 502, 503 or 504, its proxy or model server failing). An
+// evaluation retries such an attempt rather than count it against the
+// pipeline. Other answers (a 400 for a prompt too long, a 500) can come
+// from the request, and count.
 func Unreachable(err error) bool {
 	var op *net.OpError
 	if errors.As(err, &op) && op.Op == "dial" {
 		return true
 	}
 	var dns *net.DNSError
-	return errors.As(err, &dns)
+	if errors.As(err, &dns) {
+		return true
+	}
+	var status *StatusError
+	if errors.As(err, &status) {
+		switch status.Code {
+		case http.StatusTooManyRequests, http.StatusBadGateway, http.StatusServiceUnavailable, http.StatusGatewayTimeout:
+			return true
+		}
+	}
+	return false
 }
 
 // Chat sends a conversation to the gateway and returns the reply, streamed
@@ -204,7 +235,7 @@ func Chat(ctx context.Context, apiBaseURL, apiKey, model string, messages []Mess
 	req.Header.Set("Authorization", "Bearer "+apiKey)
 	req.Header.Set("Content-Type", "application/json")
 
-	client := &http.Client{Timeout: 90 * time.Second}
+	client := &http.Client{Timeout: CallTimeout}
 	resp, err := client.Do(req)
 	if err != nil {
 		return "", nil, err
@@ -216,7 +247,7 @@ func Chat(ctx context.Context, apiBaseURL, apiKey, model string, messages []Mess
 		if err != nil {
 			return "", nil, err
 		}
-		return "", nil, fmt.Errorf("llm gateway returned %s: %s", resp.Status, strings.TrimSpace(string(respBody)))
+		return "", nil, &StatusError{Status: resp.Status, Code: resp.StatusCode, Body: strings.TrimSpace(string(respBody))}
 	}
 
 	var optimized strings.Builder

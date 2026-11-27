@@ -130,9 +130,46 @@ gets that Dockerfile and a section saying the base is fixed instead of the
 table, and the verify stage's `kept_base` check fails a candidate that
 changes it. Without a table it is W0+W1. `sleeko-eval prompts` does not
 reconstruct its calls; its records carry the gateway's token usage.
+The build stage (`build`, after `verify`; Hybrid+B is the hybrid with it)
+builds the candidate as production would, where only the image is there,
+not its sources: with the item's platform, target and build arguments, but
+in a context holding an empty placeholder at each path the Dockerfile
+copies from it (`pipeline.Placeholders`), without the project's
+.dockerignore. When it does not build, the model is shown what failed (the
+failing instruction, the lines of its output that look like errors and its
+last ones, and the build's error, read from BuildKit's whole log by
+`pipeline.ParseBuildLog`; the record's G4 reason keeps only the log's tail,
+which often cuts the cause off), told that the files were placeholders so
+an error may come from them alone, and asked to fix the rest, or to return
+the Dockerfile unchanged when nothing else is wrong, which ends the stage,
+and never to make a command ignore its failure. Up to 2 rounds; a repair is
+first checked as verify checks, and built only when it fails no more checks
+than the candidate it repairs. It is taken when it builds, or when its
+build gets past the step that failed while keeping that step's work; one
+that masks the failure (`|| true`, `|| exit 0`, `set +e`: `masked`) or
+deletes the failing work is never taken, as its build says nothing about
+the real one. The first repair taken that builds ends the stage; otherwise
+the candidate is the last one taken, the original when none was. A build over the time limit is not repaired, and one
+the machine broke makes the attempt a harness error. The placeholder build
+is not measured: G4 builds C for real as for every pipeline. Records carry
+`build_rounds` (each build, the excerpt the model was shown, `accepted`,
+`masked`, `unchanged`, its time) and `build_ms`, the part of `latency_ms` spent building; the
+failed builds' whole logs and their placeholder contexts stay next to
+their candidates in the work directory. Each repair records what the
+failing instruction did that it no longer does (`dropped`: a RUN's programs
+and the packages it installs, by name, a COPY's or ADD's sources, a FROM's
+image) and `deleted` when that is all of it, judged against the candidate
+taken; the report counts the repairs masked, deleting and giving up part
+of the work, and sets the kept candidate's placeholder build against its
+real one (G4), which shows how often a production build would have judged
+it right. Only the harness
+can build: the adapter refuses the stage. The build log is shown as it is,
+so a build argument it echoes reaches the model; the benchmark's build
+arguments hold no secrets.
 `eval/runs/final.sh` is the final study: W0, the rule alone ignoring end of
-life (`Rebase`) and avoiding it (`Rebase-EOL`), W0+W1+W2-EOL and the hybrid,
-on one snapshot of the base images. `sleeko-eval bases` measures the tables
+life (`Rebase`) and avoiding it (`Rebase-EOL`), W0+W1+W2-EOL, the hybrid
+and the hybrid with the build stage (Hybrid+B), on one snapshot of the base
+images. `sleeko-eval bases` measures the tables
 once, before any arm, and every arm replays them (`run --tables` reads its
 output as well as records); `bases` measures a project again when measuring
 failed or dropped candidates, and fails when one still has no table for

@@ -75,7 +75,10 @@ type Record struct {
 	// Verification is W1's verify rounds: round 0 checks the generated
 	// candidate, round n the n-th repair. Empty for pipelines without verify.
 	Verification []pipeline.VerifyRound `json:"verification,omitempty"`
-	LLMRounds    int                    `json:"llm_rounds"`
+	// BuildRounds is the build stage's rounds: round 0 builds the candidate
+	// verify kept, round n the n-th repair. Empty for pipelines without it.
+	BuildRounds []pipeline.BuildRound `json:"build_rounds,omitempty"`
+	LLMRounds   int                   `json:"llm_rounds"`
 	// Usage is the token usage of each model call as the gateway reported
 	// it, one entry per round, null where it reported none. Absent in records
 	// written before it was recorded, whose token counts eval/plots/tokens.py
@@ -84,8 +87,11 @@ type Record struct {
 	// BaseImage is W2's base image table and what the candidate chose;
 	// absent when no table was offered.
 	BaseImage *BaseChoice `json:"base_image,omitempty"`
-	// LatencyMS is the pipeline's run time, in milliseconds.
+	// LatencyMS is the pipeline's run time, in milliseconds. BuildMS is the
+	// part the build stage spent building, so LatencyMS - BuildMS is the
+	// model's and the other stages'.
 	LatencyMS  int64  `json:"latency_ms"`
+	BuildMS    int64  `json:"build_ms,omitempty"`
 	Model      string `json:"model,omitempty"`
 	PromptHash string `json:"prompt_hash,omitempty"`
 	// Temperature and Seed are the LLM sampling of this attempt; absent

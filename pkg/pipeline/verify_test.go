@@ -58,6 +58,11 @@ func (g *scriptedGateway) serve(t *testing.T) *httptest.Server {
 			w.WriteHeader(http.StatusInternalServerError)
 			return
 		}
+		if reply == "502" { // the gateway's proxy failing
+			w.WriteHeader(http.StatusBadGateway)
+			fmt.Fprint(w, "<html>bad gateway</html>")
+			return
+		}
 		payload, _ := json.Marshal(map[string]any{"choices": []map[string]any{{"delta": map[string]string{"content": reply}}}})
 		usage, _ := json.Marshal(map[string]any{"choices": []any{},
 			"usage": map[string]int{"prompt_tokens": 100 * len(req.Messages), "completion_tokens": len(reply)}})

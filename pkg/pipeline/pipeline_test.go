@@ -96,7 +96,7 @@ func TestParseNames(t *testing.T) {
 		{"default", "generate", []string{"generate"}, ""},
 		{"whitespace and empty entries", " generate ,, ", []string{"generate"}, ""},
 		{"repeated stage is kept", "generate,generate", []string{"generate", "generate"}, ""},
-		{"unknown", "generate,nope", nil, `unknown stage "nope" (known: baseimage, generate, rebase, verify)`},
+		{"unknown", "generate,nope", nil, `unknown stage "nope" (known: baseimage, build, generate, rebase, verify)`},
 		{"empty", "", nil, "no stages configured"},
 		{"only separators", " , ", nil, "no stages configured"},
 	}
@@ -126,7 +126,7 @@ func TestNew(t *testing.T) {
 }
 
 func TestKnownNames(t *testing.T) {
-	require.Equal(t, []string{BaseImageStageName, GenerateStageName, RebaseStageName, VerifyStageName}, KnownNames())
+	require.Equal(t, []string{BaseImageStageName, BuildStageName, GenerateStageName, RebaseStageName, VerifyStageName}, KnownNames())
 }
 
 // A secret in the original never reaches the gateway, in the first request

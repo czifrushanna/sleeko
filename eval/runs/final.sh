@@ -1,6 +1,7 @@
 #!/bin/sh
-# The final study: the base image rule and the model, alone and combined, on
-# one snapshot of the base images and the same base image tables.
+# The final study: the base image rule and the model, alone and combined,
+# and the combination with build feedback, on one snapshot of the base
+# images and the same base image tables.
 #
 #   LLMGW_API_BASE_URL=... LLMGW_API_KEY=... LLMGW_MODEL=... eval/runs/final.sh RESULTS_DIR
 #
@@ -18,7 +19,12 @@
 #                   end-of-life release;
 #   hybrid.jsonl    Hybrid (baseimage,rebase,generate,verify), 3: the
 #                   end-of-life-aware rule chooses the base, and the model
-#                   adapts the rest and must keep it.
+#                   adapts the rest and must keep it;
+#   hybrid-b.jsonl  Hybrid+B (baseimage,rebase,generate,verify,build), 3: the
+#                   hybrid, then the candidate is built as production would,
+#                   with placeholders for the project's files, and when it
+#                   does not build the model is shown the build's error and
+#                   repairs what does not come from the placeholders.
 # The rule is deterministic, so its one repetition stands for three.
 #
 # The tables are measured once, before any arm (sleeko-eval bases, into
@@ -88,9 +94,11 @@ for pass in 1 2; do
 	run W0+W1+W2-EOL baseimage,generate,verify 3 w2eol.jsonl --base-eol avoid --tables "$out/bases.jsonl"
 	echo "=== pass $pass: Hybrid $(date)"
 	run Hybrid baseimage,rebase,generate,verify 3 hybrid.jsonl --base-eol avoid --tables "$out/bases.jsonl"
+	echo "=== pass $pass: Hybrid+B $(date)"
+	run Hybrid+B baseimage,rebase,generate,verify,build 3 hybrid-b.jsonl --base-eol avoid --tables "$out/bases.jsonl"
 done
 
-for arm in rule-eol rule w0 w2eol hybrid; do
+for arm in rule-eol rule w0 w2eol hybrid hybrid-b; do
 	"$out/sleeko-eval" report --out "$out/$arm-report.md" "$out/$arm.jsonl"
 	"$out/sleeko-eval" failures --out "$out/$arm-failures" "$out/$arm.jsonl" > "$out/$arm-failures.txt"
 done
@@ -102,4 +110,5 @@ compare Rebase Rebase-EOL rule.jsonl rule-eol.jsonl rule-vs-rule-eol.md
 compare Rebase-EOL W0+W1+W2-EOL rule-eol.jsonl w2eol.jsonl rule-eol-vs-w2eol.md
 compare W0+W1+W2-EOL Hybrid w2eol.jsonl hybrid.jsonl w2eol-vs-hybrid.md
 compare Rebase-EOL Hybrid rule-eol.jsonl hybrid.jsonl rule-eol-vs-hybrid.md
+compare Hybrid Hybrid+B hybrid.jsonl hybrid-b.jsonl hybrid-vs-hybrid-b.md
 echo "=== done $(date): reports $out/*-report.md, comparisons $out/*-vs-*.md"

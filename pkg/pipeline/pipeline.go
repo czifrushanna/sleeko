@@ -76,6 +76,8 @@ type State struct {
 	// the verify stage otherwise absorbs: an evaluation must not count such
 	// a run against the pipeline.
 	GatewayUnreachable bool
+	// GatewayError is the first such call's error, for the record.
+	GatewayError string
 	// SeedOffset is added to the configured base seed for every LLM call of
 	// this optimization; an evaluation sets it to the repetition number.
 	SeedOffset int64
@@ -95,6 +97,27 @@ type State struct {
 	// --target), when it is not the final one, for the verify stage to
 	// hold the candidate to (CheckStages).
 	Target string
+	// Builder builds candidates for the build stage. The evaluation harness
+	// sets one per optimization; the adapter has none.
+	Builder Builder
+	// BuildRounds records each round of the build stage.
+	BuildRounds []BuildRound
+	// BuilderUnavailable is set when a build could not tell whether the
+	// candidate builds (the machine broke it): an evaluation must not count
+	// such a run against the pipeline.
+	BuilderUnavailable bool
+}
+
+// gatewayFailed marks the state when a gateway call failed for the
+// gateway's reason, not the request's (see dockerfile.Unreachable).
+func (st *State) gatewayFailed(err error) {
+	if !dockerfile.Unreachable(err) {
+		return
+	}
+	st.GatewayUnreachable = true
+	if st.GatewayError == "" {
+		st.GatewayError = err.Error()
+	}
 }
 
 // VerifyRound is the verification of one candidate.
@@ -150,9 +173,7 @@ const RedactStageName = "redact"
 
 // Run removes likely secrets from Original, executes every stage in order and
 // stops at the first error, which is returned as a *StageError. The candidate
-// then gets back any parser directive of the original it lost (see
-// KeepDirectives) and, when secrets were removed, opens with a note saying
-// which, since the proposal cannot restore them (see pkg/secrets).
+// is then finished (Finish).
 func (p *Pipeline) Run(ctx context.Context, st *State) error {
 	var found []secrets.Redaction
 	st.Original, found = secrets.Redact(st.Original)
@@ -166,12 +187,23 @@ func (p *Pipeline) Run(ctx context.Context, st *State) error {
 		}
 	}
 	var fixed []string
-	st.Candidate, fixed = KeepDirectives(st.Original, st.Candidate)
+	st.Candidate, fixed = Finish(st, st.Candidate)
 	for _, m := range fixed {
 		st.Diagnostics = append(st.Diagnostics, Diagnostic{Stage: DirectivesName, Message: m})
 	}
-	st.Candidate = secrets.Annotate(st.Candidate, st.Redactions)
 	return nil
+}
+
+// Finish is what a candidate becomes once the stages are done: it gets back
+// any parser directive of the original it lost (see KeepDirectives) and,
+// when secrets were removed, opens with a note saying which, since the
+// proposal cannot restore them (see pkg/secrets). It also returns what
+// KeepDirectives restored. A stage that builds a candidate builds it
+// finished, so it builds what the pipeline returns: a restored
+// "# syntax=" changes the build.
+func Finish(st *State, candidate string) (string, []string) {
+	candidate, fixed := KeepDirectives(st.Original, candidate)
+	return secrets.Annotate(candidate, st.Redactions), fixed
 }
 
 // Names returns the stage names in execution order.
@@ -198,6 +230,12 @@ type Deps struct {
 	// AvoidEOL makes the baseimage stage's tables end-of-life-aware (see
 	// baseimage.Table.AvoidEOL), for the model and for rebase's rule.
 	AvoidEOL bool
+	// Builds says the caller gives each optimization a Builder (State), as
+	// the evaluation harness does; without it New refuses the build stage,
+	// so the adapter cannot be configured with one.
+	Builds bool
+	// MaxBuildRounds bounds the build stage's repair rounds.
+	MaxBuildRounds int
 }
 
 // constructors maps every stage name accepted in configuration to its
@@ -208,6 +246,9 @@ var constructors = map[string]func(Deps) Stage{
 	RebaseStageName:    func(Deps) Stage { return Rebase{} },
 	VerifyStageName: func(d Deps) Stage {
 		return &Verify{llm: d.LLM, verifier: d.Verifier, maxRounds: d.MaxRepairRounds}
+	},
+	BuildStageName: func(d Deps) Stage {
+		return &Build{llm: d.LLM, verifier: d.Verifier, maxRounds: d.MaxBuildRounds}
 	},
 }
 
@@ -258,6 +299,9 @@ func New(names []string, deps Deps) (*Pipeline, error) {
 		ctor, ok := constructors[n]
 		if !ok {
 			return nil, fmt.Errorf("unknown stage %q", n)
+		}
+		if n == BuildStageName && !deps.Builds {
+			return nil, fmt.Errorf("the %s stage builds candidates, which only the evaluation harness can do", n)
 		}
 		stages = append(stages, ctor(deps))
 	}

@@ -19,7 +19,10 @@ import (
 	"context"
 	"encoding/json"
 	"errors"
+	"fmt"
 	"net"
+	"net/http"
+	"net/http/httptest"
 	"os"
 	"path/filepath"
 	"sort"
@@ -33,6 +36,7 @@ import (
 
 	"github.com/czifrushanna/sleeko/pkg/dfparse"
 	"github.com/czifrushanna/sleeko/pkg/dockerfile"
+	"github.com/czifrushanna/sleeko/pkg/pipeline"
 	"github.com/czifrushanna/sleeko/pkg/score"
 	"github.com/czifrushanna/sleeko/pkg/verify"
 )
@@ -51,6 +55,7 @@ type world struct {
 	mu         sync.Mutex
 	content    map[string]string // digest -> Dockerfile
 	builds     []string          // Dockerfiles built, in order
+	contexts   []string          // their build contexts
 	scans      map[string]int    // digest -> scan calls
 	smokes     int
 	removed    []string
@@ -97,6 +102,7 @@ func (w *world) Build(ctx context.Context, spec BuildSpec) (Image, error) {
 
 	w.mu.Lock()
 	w.builds = append(w.builds, df)
+	w.contexts = append(w.contexts, spec.ContextDir)
 	w.mu.Unlock()
 
 	if _, slow := marker(df, "SLOWBUILD"); slow {
@@ -107,7 +113,9 @@ func (w *world) Build(ctx context.Context, spec BuildSpec) (Image, error) {
 		return Image{}, errors.New("failed to receive status: rpc error: code = Unavailable desc = error reading from server: EOF")
 	}
 	if _, fail := marker(df, "FAILBUILD"); fail {
-		return Image{}, errors.New("RUN failed: exit code 1")
+		// As DockerBuilder fails: the message, and the whole log.
+		return Image{}, &BuildError{Err: errors.New("RUN failed: exit code 1"),
+			Log: "#7 [2/2] RUN pip install -r requirements.txt\n#7 0.100 ERROR: no matching distribution\n#7 ERROR: process \"/bin/sh -c pip install -r requirements.txt\" did not complete successfully: exit code: 1\n"}
 	}
 	size := int64(1000)
 	if v, ok := marker(df, "size"); ok {
@@ -875,4 +883,150 @@ func TestRun_GatewayUnreachableIsInfraError(t *testing.T) {
 		require.False(t, rec.final(), "retried on resume")
 		require.Empty(t, rec.Gates, "nothing was measured")
 	}
+}
+
+// stagingOptimizer builds each of its candidates through the attempt's
+// builder, as a build stage does, and returns the last.
+type stagingOptimizer struct {
+	candidates  []string
+	unavailable bool
+	got         []error
+}
+
+func (s *stagingOptimizer) Optimize(ctx context.Context, in OptimizeInput) (OptimizeOutput, error) {
+	var rounds []pipeline.BuildRound
+	for i, c := range s.candidates {
+		err := in.Builder.Build(ctx, c)
+		s.got = append(s.got, err)
+		rounds = append(rounds, pipeline.BuildRound{Round: i, Tried: true, Built: err == nil, DurationMS: 5})
+	}
+	return OptimizeOutput{Candidate: s.candidates[len(s.candidates)-1], LLMRounds: len(s.candidates),
+		BuildRounds: rounds, BuilderUnavailable: s.unavailable}, nil
+}
+
+// The build stage builds with placeholders for the project's files, and
+// the attempt then builds C for real.
+func TestRun_TheBuildStageBuildsWithPlaceholders(t *testing.T) {
+	fails, builds := candidate("# FAILBUILD"), candidate("# vulns=CVE-3:low:\n# size=900")
+	opt := &stagingOptimizer{candidates: []string{fails, builds}}
+	h := newHarness(t, opt)
+	recs := h.run(t)
+	require.Len(t, recs, 1)
+	rec := recs[0]
+
+	require.Equal(t, 4, h.w.buildCount(), "O′, the stage's two builds, and C")
+	var failed *pipeline.BuildFailed
+	require.ErrorAs(t, opt.got[0], &failed)
+	require.Contains(t, failed.Log, "ERROR: no matching distribution")
+	require.NoError(t, opt.got[1])
+
+	// The stage's contexts: placeholders, an empty file for each copied
+	// source, and no .dockerignore beside the Dockerfile.
+	round := filepath.Join(h.work, "candidates", testItem.ID, "w0", "1", "build-1")
+	require.Equal(t, filepath.Join(round, "context"), h.w.contexts[2])
+	info, err := os.Stat(filepath.Join(round, "context", "requirements.txt"))
+	require.NoError(t, err)
+	require.Zero(t, info.Size(), "a placeholder")
+	require.NoFileExists(t, filepath.Join(round, "Dockerfile.dockerignore"))
+	// C is built from the real context.
+	require.Equal(t, filepath.Join(h.w.src, testItem.Context), h.w.contexts[3])
+
+	// The failed build's whole log is kept; the stage's image is removed.
+	log, err := os.ReadFile(filepath.Join(h.work, "candidates", testItem.ID, "w0", "1", "build-0", "build.log"))
+	require.NoError(t, err)
+	require.Equal(t, failed.Log, string(log))
+	require.Contains(t, h.w.removed, "sleeko-eval/flask-app:c-w0-1-b1")
+
+	require.Equal(t, pass, gateStatuses(rec)[score.G4Build])
+	require.True(t, rec.Success)
+	require.Len(t, rec.BuildRounds, 2)
+	require.Equal(t, int64(10), rec.BuildMS)
+}
+
+// G4 is C's real build, whatever the placeholder build said.
+func TestRun_G4IsTheRealBuild(t *testing.T) {
+	opt := &stagingOptimizer{candidates: []string{candidate("# FAILBUILD")}}
+	h := newHarness(t, opt)
+	rec := h.run(t)[0]
+	require.Equal(t, 3, h.w.buildCount(), "O′, the stage's build and C")
+	g4 := rec.Gates[3]
+	require.Equal(t, score.G4Build, g4.ID)
+	require.Equal(t, fail, g4.Status)
+	require.Equal(t, "RUN failed: exit code 1", g4.Reason)
+}
+
+func TestRun_TheBuildStageCannotTell(t *testing.T) {
+	// The machine broke the stage's build: neither the candidate's failure
+	// nor a log, and the attempt is retried on resume.
+	opt := &stagingOptimizer{candidates: []string{candidate("# OOMBUILD")}, unavailable: true}
+	h := newHarness(t, opt)
+	rec := h.run(t)[0]
+	var failed *pipeline.BuildFailed
+	require.False(t, errors.As(opt.got[0], &failed))
+	require.Equal(t, StatusInfraError, rec.Status)
+	require.Equal(t, "build stage: the build could not tell", rec.Error)
+	require.Empty(t, rec.Gates)
+
+	// A build over the limit is the candidate's failure, without a log.
+	opt = &stagingOptimizer{candidates: []string{candidate("# SLOWBUILD")}}
+	h = newHarness(t, opt)
+	rec = h.run(t)[0]
+	require.ErrorAs(t, opt.got[0], &failed)
+	require.Empty(t, failed.Log)
+	require.Equal(t, "the candidate does not build: build took longer than 50ms", failed.Error())
+	require.Equal(t, fail, gateStatuses(rec)[score.G4Build])
+}
+
+// The real pipeline's build stage builds the candidate finished, as the
+// pipeline returns it (here with the note on a removed secret), and the
+// attempt builds that very candidate for real.
+func TestRun_ThePipelinesBuildStage(t *testing.T) {
+	original := strings.Replace(originalDockerfile, "WORKDIR /app", "ENV API_TOKEN=s3cr3t-value-123\nWORKDIR /app", 1)
+	fails := strings.Replace(candidate("# FAILBUILD"), "WORKDIR /app", "ENV API_TOKEN=__REDACTED__\nWORKDIR /app", 1)
+	builds := strings.Replace(candidate("# vulns=CVE-3:low:\n# size=900"), "WORKDIR /app", "ENV API_TOKEN=__REDACTED__\nWORKDIR /app", 1)
+	replies := []string{fails, builds}
+	var mu sync.Mutex
+	srv := httptest.NewServer(http.HandlerFunc(func(w http.ResponseWriter, _ *http.Request) {
+		mu.Lock()
+		reply := replies[0]
+		replies = replies[1:]
+		mu.Unlock()
+		payload, _ := json.Marshal(map[string]any{"choices": []map[string]any{{"delta": map[string]string{"content": reply}}}})
+		fmt.Fprintf(w, "data: %s\ndata: [DONE]\n", payload)
+	}))
+	t.Cleanup(srv.Close)
+	p, err := pipeline.New([]string{pipeline.GenerateStageName, pipeline.BuildStageName}, pipeline.Deps{
+		LLM:    pipeline.LLM{APIBaseURL: srv.URL, APIKey: "k", Model: "m", Prompt: "optimize:\n"},
+		Builds: true, MaxBuildRounds: pipeline.DefaultMaxBuildRounds,
+	})
+	require.NoError(t, err)
+
+	h := &harness{w: newWorld(t, original), opt: &PipelineOptimizer{Pipeline: p}, cache: t.TempDir(), work: t.TempDir(), reps: 1}
+	rec := h.run(t)[0]
+	require.Equal(t, StatusMeasured, rec.Status, rec.Error)
+	require.Equal(t, 4, h.w.buildCount(), "O′, the stage's two builds, and C")
+	require.NotEqual(t, builds, rec.CandidateDockerfile, "finished: it carries the note")
+	require.Equal(t, rec.CandidateDockerfile, h.w.builds[2], "the stage built it finished")
+	require.Equal(t, rec.CandidateDockerfile, h.w.builds[3], "and C is that candidate")
+	require.Len(t, rec.BuildRounds, 2)
+	require.Contains(t, rec.BuildRounds[0].Excerpt, "ERROR: no matching distribution")
+	require.True(t, rec.BuildRounds[1].Built)
+	require.Equal(t, pass, gateStatuses(rec)[score.G4Build])
+}
+
+// proxyOutageOptimizer is a pipeline whose repair call hit the gateway's proxy
+// failing, which it absorbed.
+type proxyOutageOptimizer struct{}
+
+func (proxyOutageOptimizer) Optimize(context.Context, OptimizeInput) (OptimizeOutput, error) {
+	return OptimizeOutput{Candidate: candidate("# vulns="), LLMRounds: 2, GatewayUnreachable: true,
+		GatewayError: "llm gateway returned 502 Bad Gateway: <html>"}, nil
+}
+
+func TestRun_AGatewayOutageIsRetriedAndNamed(t *testing.T) {
+	h := newHarness(t, proxyOutageOptimizer{})
+	rec := h.run(t)[0]
+	require.Equal(t, StatusInfraError, rec.Status)
+	require.Equal(t, "LLM gateway unreachable: llm gateway returned 502 Bad Gateway: <html>", rec.Error)
+	require.Equal(t, 1, h.w.buildCount(), "C is not built")
 }

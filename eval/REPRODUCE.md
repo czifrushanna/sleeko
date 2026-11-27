@@ -245,18 +245,21 @@ bin/sleeko-eval db -replace     # a fresh database for the new study
 eval/runs/final.sh FINAL_DIR
 ```
 
-With the gateway variables of step 2, `final.sh` runs five arms over the
-benchmark (`MANIFEST`, by default `eval/benchmark/v1.yaml`) on one snapshot of the base images: W0 and W0+W1+W2-EOL (3
-repetitions each), the rule alone ignoring end of life (`Rebase`) and avoiding
-it (`Rebase-EOL`, 1 each, as the rule is deterministic), and the hybrid (3).
+With the gateway variables of step 2, `final.sh` runs six arms over the
+benchmark (`MANIFEST`, by default `eval/benchmark/v1.yaml`) on one snapshot
+of the base images: W0 and W0+W1+W2-EOL (3 repetitions each), the rule
+alone ignoring end of life (`Rebase`) and avoiding it (`Rebase-EOL`, 1 each,
+as the rule is deterministic), the hybrid, and the hybrid with the build
+stage, which builds with placeholders for the project's files as
+production would (`Hybrid+B`, 3 each).
 It first measures every base image table into `bases.jsonl`, which all arms
 replay, and stops before any arm when measuring failed for a project (run it
 again; the rule's own refusals, such as an image that is not official, are
 not failures). Then it runs every arm twice, the second pass retrying harness
 errors, and writes each arm's report and failures, and the comparisons
 `w0-vs-w2eol.md`, `rule-vs-rule-eol.md`, `rule-eol-vs-w2eol.md`,
-`w2eol-vs-hybrid.md` and `rule-eol-vs-hybrid.md`. Running it again resumes
-it.
+`w2eol-vs-hybrid.md`, `rule-eol-vs-hybrid.md` and `hybrid-vs-hybrid-b.md`.
+Running it again resumes it.
 
 ## Where the paper's numbers come from
 

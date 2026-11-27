@@ -74,7 +74,7 @@ func (v *Verify) Run(ctx context.Context, st *State) error {
 		st.LLMRounds++
 		st.Usage = append(st.Usage, usage)
 		if err != nil {
-			st.GatewayUnreachable = st.GatewayUnreachable || dockerfile.Unreachable(err)
+			st.gatewayFailed(err)
 			// Keep what we have: a failed repair call is not a failed run.
 			st.Diagnostics = append(st.Diagnostics, Diagnostic{Stage: VerifyStageName, Message: fmt.Sprintf("repair round %d failed: %v", round, err)})
 			break

@@ -105,3 +105,19 @@ func TestRunCommands_OnbuildLeftOut(t *testing.T) {
 	require.Len(t, runs, 1)
 	require.Equal(t, "true", runs[0].Command)
 }
+
+func TestRunCommand_SimpleCommands(t *testing.T) {
+	f, err := Parse("FROM alpine\nRUN sudo -E apt-get update && DEBIAN_FRONTEND=noninteractive apt-get install -y curl=7.1 \\\n    && cp /a /b > /dev/null\n")
+	require.NoError(t, err)
+	require.Equal(t, [][]string{
+		{"apt-get", "update"},
+		{"apt-get", "install", "-y", "curl=7.1"},
+		{"cp", "/a", "/b"},
+	}, f.RunCommands()[0].SimpleCommands())
+
+	// Heredoc bodies too.
+	runs := parseFixture(t, "heredoc.Dockerfile").RunCommands()
+	cmds := runs[0].SimpleCommands()
+	require.Contains(t, cmds, []string{"apt-get", "update"})
+	require.Contains(t, cmds, []string{"rm", "-rf", "/var/lib/apt/lists/*"})
+}

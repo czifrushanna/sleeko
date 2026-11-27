@@ -49,13 +49,15 @@ func (d *DockerBuilder) run(ctx context.Context, what string, args ...string) (e
 }
 
 // buildArgs is the buildx command line for a spec. --pull makes O′ and C
-// both start from the base images as they are today, and attestations are
-// left out so the archive holds just the image.
+// both start from the base images as they are today, attestations are left
+// out so the archive holds just the image, and the log is BuildKit's plain
+// one, which pipeline.ParseBuildLog reads.
 func buildArgs(spec BuildSpec, archive string) []string {
 	args := []string{
 		"buildx", "build",
 		"--pull",
 		"--provenance=false", "--sbom=false",
+		"--progress=plain",
 		"--platform", spec.Platform,
 		"--file", spec.Dockerfile,
 		"--output", fmt.Sprintf("type=docker,dest=%s,name=%s", archive, spec.Tag),
@@ -74,13 +76,28 @@ func buildArgs(spec BuildSpec, archive string) []string {
 	return append(args, spec.ContextDir)
 }
 
-// Build builds the image, reads it from the archive and loads it.
+// BuildError is a build that ran and failed. Its message is the command's,
+// with the tail of the log, as records keep it; Log is the whole log, for
+// telling the model what failed (pipeline.ParseBuildLog).
+type BuildError struct {
+	Err error
+	Log string
+}
+
+func (e *BuildError) Error() string { return e.Err.Error() }
+func (e *BuildError) Unwrap() error { return e.Err }
+
+// Build builds the image, reads it from the archive and loads it. A build
+// that fails returns a *BuildError.
 func (d *DockerBuilder) Build(ctx context.Context, spec BuildSpec) (Image, error) {
 	if err := os.MkdirAll(spec.OutDir, 0o755); err != nil {
 		return Image{}, err
 	}
 	archive := filepath.Join(spec.OutDir, "image.tar")
-	if _, err := d.run(ctx, "build", buildArgs(spec, archive)...); err != nil {
+	if res, err := d.run(ctx, "build", buildArgs(spec, archive)...); err != nil {
+		if res.ExitCode != 0 {
+			return Image{}, &BuildError{Err: err, Log: string(res.Stderr) + string(res.Stdout)}
+		}
 		return Image{}, err
 	}
 

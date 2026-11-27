@@ -1,0 +1,70 @@
+#0 building with "harbor-builder" instance using docker-container driver
+
+#1 [internal] load build definition from Dockerfile
+#1 transferring dockerfile:
+#1 transferring dockerfile: 1.28kB 0.1s done
+#1 DONE 0.6s
+
+#2 [internal] load metadata for docker.io/library/alpine:3.11
+#2 ...
+
+#3 [auth] library/alpine:pull token for registry-1.docker.io
+#3 DONE 0.0s
+
+#2 [internal] load metadata for docker.io/library/alpine:3.11
+#2 DONE 1.2s
+
+#4 [internal] load .dockerignore
+#4 DONE 0.0s
+
+#4 [internal] load .dockerignore
+#4 transferring context:
+#4 transferring context: 56B 0.1s done
+#4 DONE 6.8s
+
+#5 [internal] load build context
+#5 DONE 0.0s
+
+#6 [1/7] FROM docker.io/library/alpine:3.11@sha256:bcae378eacedab83da66079d9366c8f5df542d7ed9ab23bf487e3e1a8481375d
+#6 resolve docker.io/library/alpine:3.11@sha256:bcae378eacedab83da66079d9366c8f5df542d7ed9ab23bf487e3e1a8481375d 0.1s done
+#6 DONE 0.1s
+
+#5 [internal] load build context
+#5 ...
+
+#6 [1/7] FROM docker.io/library/alpine:3.11@sha256:bcae378eacedab83da66079d9366c8f5df542d7ed9ab23bf487e3e1a8481375d
+#6 CACHED
+
+#5 [internal] load build context
+#5 transferring context:
+#5 transferring context: 37.15kB 0.1s done
+#5 DONE 0.9s
+
+#7 [2/7] RUN apk add --no-cache openjdk8-jdk-headless curl
+#7 1.620 fetch http://dl-cdn.alpinelinux.org/alpine/v3.11/main/x86_64/APKINDEX.tar.gz
+#7 2.051 fetch http://dl-cdn.alpinelinux.org/alpine/v3.11/community/x86_64/APKINDEX.tar.gz
+#7 2.391 ERROR: unable to select packages:
+#7 2.403   openjdk8-jdk-headless (no such package):
+#7 2.403     required by: world[openjdk8-jdk-headless]
+#7 ERROR: process "/bin/sh -c apk add --no-cache openjdk8-jdk-headless curl" did not complete successfully: exit code: 1
+------
+ > [2/7] RUN apk add --no-cache openjdk8-jdk-headless curl:
+1.620 fetch http://dl-cdn.alpinelinux.org/alpine/v3.11/main/x86_64/APKINDEX.tar.gz
+2.051 fetch http://dl-cdn.alpinelinux.org/alpine/v3.11/community/x86_64/APKINDEX.tar.gz
+2.391 ERROR: unable to select packages:
+2.403   openjdk8-jdk-headless (no such package):
+2.403     required by: world[openjdk8-jdk-headless]
+------
+
+ [33m2 warnings found (use docker --debug to expand):
+[0m - MaintainerDeprecated: Maintainer instruction is deprecated in favor of using label (line 3)
+ - JSONArgsRecommended: JSON arguments recommended for CMD to prevent unintended behavior related to OS signals (line 26)
+Dockerfile:6
+--------------------
+   4 |     
+   5 |     # Change: Installed OpenJDK 8 and curl in a single layer to satisfy build dependencies while ensuring the base image provides a secure, updated musl libc
+   6 | >>> RUN apk add --no-cache openjdk8-jdk-headless curl
+   7 |     
+   8 |     # Change: Preserved original sbt installation logic using ~ path expansion to maintain runtime contract, merged with dependency removal to reduce layers
+--------------------
+ERROR: failed to build: failed to solve: process "/bin/sh -c apk add --no-cache openjdk8-jdk-headless curl" did not complete successfully: exit code: 1

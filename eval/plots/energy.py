@@ -31,10 +31,10 @@ ways, from figures the script does not assume:
   example from EcoLogits' methodology for a dense model of its parameter
   count, cross-checked with measurements such as the ML.ENERGY Leaderboard;
 - from the hardware: --gpu-watts, the average power of the GPUs serving the
-  model while it answers, times the proposal's latency. That is the whole
-  pipeline run, queueing at a shared server included, and measuring the base
-  image tables when they are not replayed (eval/runs/final.sh replays them),
-  so it is an upper bound.
+  model while it answers, times the proposal's latency less the build stage's
+  builds (`build_ms`). That is the rest of the pipeline run, queueing at a
+  shared server included, and measuring the base image tables when they are
+  not replayed (eval/runs/final.sh replays them), so it is an upper bound.
 
 Only the model's inference is counted, not the harness's builds and scans,
 which every pipeline, the rule included, pays alike.
@@ -48,7 +48,8 @@ from collections import defaultdict
 
 
 def proposals(files):
-    """Yields (pipeline, usage list, latency_ms) per counted attempt, the
+    """Yields (pipeline, usage list, latency_ms without the build stage's
+    builds) per counted attempt, the
     last record of an attempt winning as in the reports, and counts the
     attempts without usage per pipeline."""
     last = {}
@@ -73,7 +74,8 @@ def proposals(files):
         if rounds and (usage is None or any(u is None for u in usage)):
             missing[p] += 1
             continue
-        out.append((p, usage or [], r.get("latency_ms", 0)))
+        # The build stage's builds are the harness's, not the model's.
+        out.append((p, usage or [], r.get("latency_ms", 0) - r.get("build_ms", 0)))
     return out, missing
 
 

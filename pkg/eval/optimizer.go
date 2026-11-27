@@ -32,11 +32,12 @@ type PipelineOptimizer struct {
 // Optimize runs the pipeline. A pipeline error, or a run that produced no
 // candidate, is an optimizer failure: the attempt is unsuccessful.
 func (p *PipelineOptimizer) Optimize(ctx context.Context, in OptimizeInput) (OptimizeOutput, error) {
-	st := &pipeline.State{Original: in.Dockerfile, ScanReport: in.ScanReport, SeedOffset: int64(in.Repetition), Target: in.Target}
+	st := &pipeline.State{Original: in.Dockerfile, ScanReport: in.ScanReport, SeedOffset: int64(in.Repetition), Target: in.Target, Builder: in.Builder}
 	err := p.Pipeline.Run(ctx, st)
 
-	out := OptimizeOutput{Candidate: st.Candidate, LLMRounds: st.LLMRounds, Usage: st.Usage, Verification: st.Verification, BaseTable: st.BaseTable,
-		GatewayUnreachable: st.GatewayUnreachable}
+	out := OptimizeOutput{Candidate: st.Candidate, LLMRounds: st.LLMRounds, Usage: st.Usage, Verification: st.Verification, BuildRounds: st.BuildRounds,
+		BaseTable: st.BaseTable, GatewayUnreachable: st.GatewayUnreachable, BuilderUnavailable: st.BuilderUnavailable,
+		GatewayError: st.GatewayError}
 	for _, d := range st.Diagnostics {
 		out.Diagnostics = append(out.Diagnostics, d.Stage+": "+d.Message)
 	}

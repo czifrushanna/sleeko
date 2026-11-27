@@ -273,6 +273,7 @@ func runEval(ctx context.Context, args []string) error {
 		Seed:              llm.Sampling.Seed,
 		MaxRepairRounds:   vcfg.maxRepairRounds,
 		Lint:              vcfg.lint,
+		MaxBuildRounds:    vcfg.maxBuildRounds,
 		MaxBaseCandidates: vcfg.maxBaseCandidates,
 		BaseEOL:           vcfg.baseEOL,
 		Tables:            *tablesFile,
@@ -451,6 +452,7 @@ const g3Checks = "base image tags (any registry), apt pins (Debian, Ubuntu), pip
 type verifyConfig struct {
 	maxRepairRounds   int
 	lint              string
+	maxBuildRounds    int
 	maxBaseCandidates int
 	baseEOL           string
 }
@@ -483,7 +485,7 @@ func buildOptimizer(stages, hadolintImage string, proposer pipeline.TablePropose
 	}
 	// A pipeline without an LLM stage (the rule-based baseline) needs no
 	// gateway, and must not record a model, prompt or sampling it never used.
-	if !slices.Contains(names, pipeline.GenerateStageName) && !slices.Contains(names, pipeline.VerifyStageName) {
+	if !slices.Contains(names, pipeline.GenerateStageName) && !slices.Contains(names, pipeline.VerifyStageName) && !slices.Contains(names, pipeline.BuildStageName) {
 		p, err := pipeline.New(names, pipeline.Deps{Proposer: proposer, AvoidEOL: avoidEOL})
 		if err != nil {
 			return nil, pipeline.LLM{}, verifyConfig{}, err
@@ -515,6 +517,9 @@ func buildOptimizer(stages, hadolintImage string, proposer pipeline.TablePropose
 			vcfg.maxBaseCandidates = maxBases
 			vcfg.baseEOL = eolMode(avoidEOL)
 		}
+		if n == pipeline.BuildStageName {
+			vcfg.maxBuildRounds = pipeline.DefaultMaxBuildRounds
+		}
 		if n != pipeline.VerifyStageName {
 			continue
 		}
@@ -529,7 +534,9 @@ func buildOptimizer(stages, hadolintImage string, proposer pipeline.TablePropose
 		}
 	}
 
-	p, err := pipeline.New(names, pipeline.Deps{LLM: llm, Verifier: verifier, MaxRepairRounds: cfg.MaxRepairRounds, Proposer: proposer, AvoidEOL: avoidEOL})
+	// The harness gives the build stage a builder per attempt (eval.Runner).
+	p, err := pipeline.New(names, pipeline.Deps{LLM: llm, Verifier: verifier, MaxRepairRounds: cfg.MaxRepairRounds, Proposer: proposer, AvoidEOL: avoidEOL,
+		Builds: true, MaxBuildRounds: pipeline.DefaultMaxBuildRounds})
 	if err != nil {
 		return nil, pipeline.LLM{}, verifyConfig{}, err
 	}
@@ -958,6 +965,11 @@ func runPrompts(args []string) error {
 			// The model was sent the rebased draft and the fixed base, not
 			// the original and the table these calls are rebuilt from.
 			return fmt.Errorf("%s: the hybrid's (%s) calls are not reconstructed; its records carry the gateway's token usage", file, info.Stages)
+		}
+		if names := strings.Split(info.Stages, ","); slices.Contains(names, pipeline.BuildStageName) {
+			// Build repairs resend the conversation with the build's error,
+			// after verify's rounds: not rebuilt here either.
+			return fmt.Errorf("%s: the calls of a pipeline with a build stage (%s) are not reconstructed; its records carry the gateway's token usage", file, info.Stages)
 		}
 		budget := dockerfile.Budget{MaxTokens: info.MaxTokens, ContextWindow: info.ContextWindow}
 		recs, err := eval.ReadRecords(file)
