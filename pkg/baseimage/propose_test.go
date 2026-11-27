@@ -108,15 +108,19 @@ func TestPropose_Errors(t *testing.T) {
 	p := proposer()
 	_, err := p.Propose(context.Background(), "python@sha256:"+string(make([]byte, 0))+"0000000000000000000000000000000000000000000000000000000000000000")
 	require.ErrorContains(t, err, "pinned by digest")
+	require.ErrorIs(t, err, ErrNoRule)
 
+	// Measuring failed: a retry may succeed, so it is not the rule's refusal.
 	_, err = p.Propose(context.Background(), "python:3.99")
 	require.ErrorContains(t, err, "measure python:3.99")
+	require.NotErrorIs(t, err, ErrNoRule)
 
 	_, err = p.Propose(context.Background(), "ghcr.io/astral-sh/uv:python3.11-bookworm-slim")
 	require.EqualError(t, err, "ghcr.io/astral-sh/uv:python3.11-bookworm-slim is not an official image, whose tags the candidate rule knows")
+	require.ErrorIs(t, err, ErrNoRule)
 
 	_, err = p.Propose(context.Background(), "${BASE}")
-	require.Error(t, err)
+	require.ErrorIs(t, err, ErrNoRule)
 }
 
 func TestPropose_UntaggedBase(t *testing.T) {

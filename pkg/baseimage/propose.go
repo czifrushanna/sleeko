@@ -16,6 +16,7 @@ package baseimage
 
 import (
 	"context"
+	"errors"
 	"fmt"
 	"sort"
 	"strings"
@@ -176,19 +177,33 @@ func Official(ref lookup.ImageRef) bool {
 	return false
 }
 
+// ErrNoRule matches the errors of a base image the candidate rule makes no
+// table for, whenever it is asked (a reference it cannot read, one pinned by
+// digest, or not an official image), as opposed to one it could not measure
+// this time (a registry or scanner failure), which a retry may fix.
+var ErrNoRule = errors.New("the candidate rule makes no table for this image")
+
+// noRuleError keeps its own message and matches ErrNoRule.
+type noRuleError struct{ err error }
+
+func (e noRuleError) Error() string      { return e.err.Error() }
+func (e noRuleError) Unwrap() error      { return e.err }
+func (noRuleError) Is(target error) bool { return target == ErrNoRule }
+
 // Propose measures the current base image and its candidates. It returns a
 // table with no candidates when there is nothing to propose; an error only
-// when the current image itself cannot be measured.
+// when the current image itself cannot be measured, or the rule makes no
+// table for it (ErrNoRule).
 func (p *Proposer) Propose(ctx context.Context, current string) (Table, error) {
 	ref, err := lookup.ParseImageRef(current)
 	if err != nil {
-		return Table{}, err
+		return Table{}, noRuleError{err}
 	}
 	if strings.HasPrefix(ref.Reference, "sha256:") {
-		return Table{}, fmt.Errorf("%s is pinned by digest", current)
+		return Table{}, noRuleError{fmt.Errorf("%s is pinned by digest", current)}
 	}
 	if !Official(ref) {
-		return Table{}, fmt.Errorf("%s is not an official image, whose tags the candidate rule knows", current)
+		return Table{}, noRuleError{fmt.Errorf("%s is not an official image, whose tags the candidate rule knows", current)}
 	}
 	cur, err := p.measure(ctx, current)
 	if err != nil {

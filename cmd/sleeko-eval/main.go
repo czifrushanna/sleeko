@@ -239,11 +239,7 @@ func runEval(ctx context.Context, args []string) error {
 			return err
 		}
 		tablesSHA = fmt.Sprintf("%x", sha256.Sum256(data))
-		recs, err := eval.ReadRecords(*tablesFile)
-		if err != nil {
-			return fmt.Errorf("read %s: %w", *tablesFile, err)
-		}
-		if proposer, err = eval.LoadRecordedTables(recs); err != nil {
+		if proposer, err = eval.ReadTables(*tablesFile); err != nil {
 			return fmt.Errorf("%s: %w", *tablesFile, err)
 		}
 	}
@@ -341,8 +337,11 @@ func runEval(ctx context.Context, args []string) error {
 }
 
 // runBases measures each item's base image table, as the baseimage stage
-// will: it fills the scan cache before a W2 run, so the run's latency is the
-// pipeline's and not the first scans', and shows which items get a table.
+// would, so every pipeline can replay the same tables (run --tables) and no
+// run's latency includes measuring them. An item whose measuring failed (a
+// checkout, the registry, the scanner) or dropped candidates is measured
+// again, up to --retries times; the command fails when one still has no
+// table for such a reason, and run --tables refuses its output.
 func runBases(ctx context.Context, args []string) error {
 	fs := flag.NewFlagSet("bases", flag.ExitOnError)
 	var common commonFlags
@@ -351,6 +350,7 @@ func runBases(ctx context.Context, args []string) error {
 	items := fs.String("items", "", "comma-separated item ids (default: all)")
 	maxBases := fs.Int("max-base-candidates", baseimage.DefaultMaxCandidates, "base image candidates per table")
 	out := fs.String("out", "", "JSONL file to write the tables to (default: none)")
+	retries := fs.Int("retries", 2, "measure an item again this many times when measuring failed or dropped candidates")
 	fs.Parse(args)
 
 	if *manifestFile == "" {
@@ -379,84 +379,60 @@ func runBases(ctx context.Context, args []string) error {
 	proposer := newProposer(scanner, dbVersion, &eval.Cache{Dir: filepath.Join(work, "cache")}, work, *maxBases)
 	source := &eval.GitSource{Dir: filepath.Join(work, "src")}
 
-	var enc *json.Encoder
-	if *out != "" {
-		f, err := os.Create(*out)
-		if err != nil {
-			return err
-		}
-		defer f.Close()
-		enc = json.NewEncoder(f)
+	lines, err := eval.MeasureTables(ctx, source, proposer, selected, *retries, log.Printf)
+	if err != nil {
+		return err
 	}
-	var tables, empty, none int
-	for _, it := range selected {
-		if ctx.Err() != nil {
-			return ctx.Err()
+
+	var tables, empty, none, failed int
+	for _, line := range lines {
+		if line.TargetBase != "" {
+			log.Printf("%s: the built target builds on %s, not the final stage's %s", line.Item, line.TargetBase, line.Base)
 		}
-		line := struct {
-			Item string `json:"item"`
-			Base string `json:"base,omitempty"`
-			// TargetBase is the built target's base when it differs from
-			// the final stage's: the table then offers the wrong image.
-			TargetBase string           `json:"target_base,omitempty"`
-			Table      *baseimage.Table `json:"table,omitempty"`
-			Error      string           `json:"error,omitempty"`
-		}{Item: it.ID}
-		func() {
-			src, err := source.Checkout(ctx, it.Repo, it.Commit)
-			if err != nil {
-				line.Error = err.Error()
-				return
-			}
-			data, err := os.ReadFile(filepath.Join(src, it.Dockerfile))
-			if err != nil {
-				line.Error = err.Error()
-				return
-			}
-			if line.Base, err = pipeline.FinalBase(string(data)); err != nil {
-				line.Error = err.Error()
-				return
-			}
-			if it.Target != "" {
-				if tb, err := pipeline.StageBase(string(data), it.Target); err == nil && tb != line.Base {
-					line.TargetBase = tb
-					log.Printf("%s: target %s builds on %s, not the final stage's %s", it.ID, it.Target, tb, line.Base)
-				}
-			}
-			t, err := proposer.Propose(ctx, line.Base)
-			if err != nil {
-				line.Error = err.Error()
-				return
-			}
-			line.Table = &t
-		}()
 		switch {
+		case line.Retry:
+			failed++
+			log.Printf("%s: no table, measuring failed: %s", line.Item, line.Error)
 		case line.Error != "":
 			none++
-			log.Printf("%s: no table: %s", it.ID, line.Error)
+			log.Printf("%s: no table: %s", line.Item, line.Error)
 		case len(line.Table.Candidates) == 0:
 			empty++
-			log.Printf("%s: %s (V %d%s): no candidates", it.ID, line.Base, line.Table.Current.V, eolMark(line.Table.Current))
+			log.Printf("%s: %s (V %d%s): no candidates", line.Item, line.Base, line.Table.Current.V, eolMark(line.Table.Current))
 		default:
 			tables++
 			var cs []string
 			for _, c := range line.Table.Candidates {
 				cs = append(cs, fmt.Sprintf("%s (V %d%s)", c.Ref, c.V, eolMark(c)))
 			}
-			log.Printf("%s: %s (V %d%s) → %s", it.ID, line.Base, line.Table.Current.V, eolMark(line.Table.Current), strings.Join(cs, ", "))
+			log.Printf("%s: %s (V %d%s) → %s", line.Item, line.Base, line.Table.Current.V, eolMark(line.Table.Current), strings.Join(cs, ", "))
 		}
 		if line.Table != nil {
 			for _, d := range line.Table.Dropped {
-				log.Printf("%s: candidate not measured: %s", it.ID, d)
-			}
-		}
-		if enc != nil {
-			if err := enc.Encode(line); err != nil {
-				return err
+				log.Printf("%s: candidate not measured: %s", line.Item, d)
 			}
 		}
 	}
-	log.Printf("%d items: %d with a table, %d with no candidates, %d with no table", len(selected), tables, empty, none)
+	if *out != "" {
+		f, err := os.Create(*out)
+		if err != nil {
+			return err
+		}
+		enc := json.NewEncoder(f)
+		for _, line := range lines {
+			if err := enc.Encode(line); err != nil {
+				f.Close()
+				return err
+			}
+		}
+		if err := f.Close(); err != nil {
+			return err
+		}
+	}
+	log.Printf("%d items: %d with a table, %d with no candidates, %d with no table, %d failed to measure", len(selected), tables, empty, none, failed)
+	if failed > 0 {
+		return fmt.Errorf("measuring failed for %d items; run bases again", failed)
+	}
 	return nil
 }
 
