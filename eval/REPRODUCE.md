@@ -143,6 +143,20 @@ to C, and compares each rebuilt O′ with the study's O′ scan. Without
 `-inventory`, it bounds the effect from the scans alone. The paper rebuilt
 the 28 projects with a G6 failure in any pipeline, on 29 October 2026.
 
+Runs since the paper need neither step: every scan lists all packages of
+the image (`Packages` in each saved scan), and each record carries G6 twice.
+`G6_no_new_severe` is the strict G6 above, the paper's; `G6_new_packages` is
+the refined one, which success uses: a new critical or high finding counts
+only in a package new to C, one O′ does not have under its name, its source
+package (`libssl1.1` and `libssl3` are both `openssl`), a small table of
+libraries renamed between releases, or another version line of a source
+that carries its line in its name (`gcc-6` and `gcc-8`, `mariadb-10.1` and
+`mariadb-10.3`) when C no longer has O′'s line, so C replaced it rather
+than added the other beside it; or one O′ has only at a newer version (C
+downgraded it). `report` adds success under the strict G6 to its table, and
+`analyze` a rule for it, so new results stay comparable with the paper's;
+for records from before, which have only the strict G6, both are unchanged.
+
 `prompts` reconstructs every model call of every attempt from the records,
 the run info and O′'s saved scan, with the code and settings of the run;
 `tokens.py` counts their tokens with the study model's tokenizer
@@ -154,6 +168,12 @@ the gateway's own count instead: each record's `usage` lists the prompt and
 completion tokens of every model call, in order, and is `null` for a call the
 gateway reported none for. The pipeline asks for it with the
 chat-completions `stream_options.include_usage` field.
+`python3 eval/plots/energy.py RESULTS.jsonl...` gives, per pipeline, the
+calls, tokens and latency of a proposal from that usage, and the energy of
+the model's inference from figures it is given rather than assumes:
+`--wh-per-1k-output` (and `--wh-per-1k-input`) per 1000 tokens, for example
+from EcoLogits' methodology for the serving model's size, or `--gpu-watts`,
+the serving GPUs' power, times the latency (an upper bound).
 
 ## 6. Quality of service across ecosystems
 
@@ -217,6 +237,26 @@ Each output is identical to its committed copy; `analyze` needs the pinned
 Hadolint container for G7 (its first run takes about 20 minutes), and
 `figures.py` rewrites `eval/results/2026-10-21/figures/`, the paper's
 figures.
+
+## 9. Run the final study
+
+```sh
+bin/sleeko-eval db -replace     # a fresh database for the new study
+eval/runs/final.sh FINAL_DIR
+```
+
+With the gateway variables of step 2, `final.sh` runs five arms over the
+benchmark (`MANIFEST`, by default `eval/benchmark/v1.yaml`) on one snapshot of the base images: W0 and W0+W1+W2-EOL (3
+repetitions each), the rule alone ignoring end of life (`Rebase`) and avoiding
+it (`Rebase-EOL`, 1 each, as the rule is deterministic), and the hybrid (3).
+It first measures every base image table into `bases.jsonl`, which all arms
+replay, and stops before any arm when measuring failed for a project (run it
+again; the rule's own refusals, such as an image that is not official, are
+not failures). Then it runs every arm twice, the second pass retrying harness
+errors, and writes each arm's report and failures, and the comparisons
+`w0-vs-w2eol.md`, `rule-vs-rule-eol.md`, `rule-eol-vs-w2eol.md`,
+`w2eol-vs-hybrid.md` and `rule-eol-vs-hybrid.md`. Running it again resumes
+it.
 
 ## Where the paper's numbers come from
 

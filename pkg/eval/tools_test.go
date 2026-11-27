@@ -25,6 +25,8 @@ import (
 	"os/exec"
 	"path/filepath"
 	"strings"
+	"sync"
+	"sync/atomic"
 	"testing"
 	"time"
 
@@ -277,8 +279,9 @@ func TestTrivyScanner_Container(t *testing.T) {
 	require.Len(t, out.Result.Vulnerabilities, 1)
 	require.Equal(t, []string{"docker", "run", "--rm",
 		"-v", "/work/trivy-cache:/trivy-cache", "-v", "/work/images/x/o-1:/input:ro", DefaultTrivyImage,
-		"image", "--quiet", "--format", "json", "--scanners", "vuln", "--skip-db-update", "--skip-java-db-update",
+		"image", "--quiet", "--format", "json", "--scanners", "vuln", "--list-all-pkgs", "--skip-db-update", "--skip-java-db-update",
 		"--input", "/input/image.tar", "--cache-dir", "/trivy-cache"}, rec.calls[1])
+	require.True(t, out.PackagesListed, "every scan lists the packages")
 
 	require.NoError(t, s.DownloadDB(context.Background()))
 	require.Contains(t, rec.calls[2], "--download-db-only")
@@ -290,7 +293,7 @@ func TestTrivyScanner_Binary(t *testing.T) {
 	s := &TrivyScanner{CacheDir: "/cache", exec: rec.run}
 	_, err := s.Scan(context.Background(), Image{Archive: "/a/image.tar"})
 	require.NoError(t, err)
-	require.Equal(t, []string{"trivy", "image", "--quiet", "--format", "json", "--scanners", "vuln",
+	require.Equal(t, []string{"trivy", "image", "--quiet", "--format", "json", "--scanners", "vuln", "--list-all-pkgs",
 		"--skip-db-update", "--skip-java-db-update", "--input", "/a/image.tar", "--cache-dir", "/cache"}, rec.calls[0])
 }
 
@@ -309,6 +312,78 @@ func TestTrivyScanner_Errors(t *testing.T) {
 	}}
 	_, err = (&TrivyScanner{CacheDir: "/c", exec: failing.run}).Scan(context.Background(), Image{Archive: "/a/x.tar"})
 	require.ErrorContains(t, err, "FATAL: no such file")
+}
+
+// TestTrivyScanner_OneRunPerCache: scans sharing a cache directory run one
+// at a time, as Trivy's cache lock allows, instead of failing on it.
+func TestTrivyScanner_OneRunPerCache(t *testing.T) {
+	var running, most atomic.Int32
+	run := func(context.Context, string, string, ...string) (execResult, error) {
+		n := running.Add(1)
+		defer running.Add(-1)
+		for m := most.Load(); n > m && !most.CompareAndSwap(m, n); m = most.Load() {
+		}
+		time.Sleep(20 * time.Millisecond)
+		return execResult{Stdout: []byte(trivyOutput)}, nil
+	}
+	s := &TrivyScanner{CacheDir: "/one-cache", exec: run}
+	var wg sync.WaitGroup
+	for range 4 {
+		wg.Add(1)
+		go func() {
+			defer wg.Done()
+			_, err := s.Scan(context.Background(), Image{Archive: "/a/image.tar"})
+			require.NoError(t, err)
+		}()
+	}
+	wg.Wait()
+	require.Equal(t, int32(1), most.Load())
+
+	// A cancelled run stops waiting for the cache.
+	lock := cacheLock("/one-cache")
+	lock <- struct{}{}
+	ctx, cancel := context.WithCancel(context.Background())
+	cancel()
+	_, err := s.Scan(ctx, Image{Archive: "/a/image.tar"})
+	<-lock
+	require.ErrorIs(t, err, context.Canceled)
+}
+
+// TestTrivyScanner_RetriesACacheHeldElsewhere: Trivy failing on a cache
+// another process holds runs again, up to a limit; other failures do not.
+func TestTrivyScanner_RetriesACacheHeldElsewhere(t *testing.T) {
+	saved := cacheRetryDelays
+	cacheRetryDelays = []time.Duration{time.Millisecond, time.Millisecond}
+	defer func() { cacheRetryDelays = saved }()
+	held := execResult{ExitCode: 1, Stderr: []byte("FATAL\tFatal error\trun error: image scan error: scan error: unable to initialize a scan service: " +
+		"unable to initialize cache: unable to initialize fs cache: cache may be in use by another process: timeout")}
+
+	failsThen := func(n int) *recordingExec {
+		return &recordingExec{answer: func([]string) (execResult, error) {
+			if n > 0 {
+				n--
+				return held, nil
+			}
+			return execResult{Stdout: []byte(trivyOutput)}, nil
+		}}
+	}
+	rec := failsThen(2)
+	out, err := (&TrivyScanner{CacheDir: "/c", exec: rec.run}).Scan(context.Background(), Image{Archive: "/a/x.tar"})
+	require.NoError(t, err)
+	require.Equal(t, "debian 12.8", out.OS)
+	require.Len(t, rec.calls, 3)
+
+	rec = failsThen(3)
+	_, err = (&TrivyScanner{CacheDir: "/c", exec: rec.run}).Scan(context.Background(), Image{Archive: "/a/x.tar"})
+	require.ErrorContains(t, err, "cache may be in use by another process")
+	require.Len(t, rec.calls, 3, "it gives up after the last delay")
+
+	other := &recordingExec{answer: func([]string) (execResult, error) {
+		return execResult{ExitCode: 1, Stderr: []byte("FATAL: no such file")}, nil
+	}}
+	_, err = (&TrivyScanner{CacheDir: "/c", exec: other.run}).Scan(context.Background(), Image{Archive: "/a/x.tar"})
+	require.ErrorContains(t, err, "FATAL: no such file")
+	require.Len(t, other.calls, 1)
 }
 
 func TestGitSource(t *testing.T) {

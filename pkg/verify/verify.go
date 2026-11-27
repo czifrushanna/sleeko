@@ -32,6 +32,7 @@ import (
 	"sort"
 	"strings"
 
+	"github.com/czifrushanna/sleeko/pkg/baseimage"
 	"github.com/czifrushanna/sleeko/pkg/dfparse"
 	"github.com/czifrushanna/sleeko/pkg/lookup"
 	"github.com/czifrushanna/sleeko/pkg/score"
@@ -42,6 +43,7 @@ import (
 const (
 	CheckParse      = "parse"
 	CheckContext    = "context_copies"
+	CheckStages     = "kept_stages"
 	CheckDroppedRun = "dropped_run"
 	CheckBaseTag    = "base_tag_exists"
 	CheckAptVersion = "apt_version_exists"
@@ -49,10 +51,23 @@ const (
 	CheckFixVersion = "fix_version"
 	CheckContract   = "runtime_contract"
 	CheckLint       = "hadolint"
+	// CheckEOLBase runs only with an end-of-life-aware base image table.
+	CheckEOLBase = "eol_base"
+	// CheckKeptBase runs only when the rule fixed the base (the hybrid).
+	CheckKeptBase = "kept_base"
 )
 
 // AllChecks lists the checks in the order they run.
-var AllChecks = []string{CheckParse, CheckContext, CheckDroppedRun, CheckBaseTag, CheckAptVersion, CheckPipVersion, CheckFixVersion, CheckContract, CheckLint}
+var AllChecks = []string{CheckParse, CheckContext, CheckStages, CheckDroppedRun, CheckBaseTag, CheckAptVersion, CheckPipVersion, CheckFixVersion, CheckContract, CheckLint, CheckEOLBase, CheckKeptBase}
+
+// Conditional reports whether reports leave a check out where it never
+// failed: a check that runs only in some pipelines (with an
+// end-of-life-aware table, or with the base the hybrid fixes), or one added
+// after the runs of the TDK report (CheckStages), so that runs which never
+// had it report as they did before it existed.
+func Conditional(check string) bool {
+	return check == CheckEOLBase || check == CheckKeptBase || check == CheckStages
+}
 
 // Severity says whether a finding fails the candidate.
 type Severity string
@@ -148,6 +163,16 @@ type Input struct {
 	Candidate string
 	// Scan is O′'s scan: the vulnerabilities the candidate is meant to fix.
 	Scan score.ScanResult
+	// BaseTable is the base image table offered, if any: with AvoidEOL,
+	// a final base on an end-of-life release fails when it offers a
+	// supported one (CheckEOLBase).
+	BaseTable *baseimage.Table
+	// FixedBase is the final stage's base the rule fixed (the hybrid); the
+	// candidate must keep it (CheckKeptBase). Empty when none was.
+	FixedBase string
+	// Target is the stage the image is built from (docker build --target);
+	// empty for the final stage.
+	Target string
 }
 
 // Verifier runs the checks.
@@ -174,11 +199,12 @@ func (v *Verifier) Verify(ctx context.Context, in Input) Result {
 	oFile, err := dfparse.Parse(in.Original)
 	if err != nil {
 		// Nothing to compare against; the original is the benchmark's.
-		for _, c := range []string{CheckContext, CheckDroppedRun, CheckContract} {
+		for _, c := range []string{CheckContext, CheckStages, CheckDroppedRun, CheckContract} {
 			res.skip(c, "the original Dockerfile does not parse")
 		}
 	} else {
 		checkContext(&res, oFile, cFile)
+		checkStages(&res, oFile, cFile, in.Target)
 		checkDroppedRuns(&res, oFile, cFile)
 		checkContract(&res, oFile, cFile)
 	}
@@ -188,7 +214,75 @@ func (v *Verifier) Verify(ctx context.Context, in Input) Result {
 	v.checkPins(ctx, &res, in, oFile, cFile, pins)
 	checkFixVersions(&res, in.Scan, pins)
 	v.checkLint(ctx, &res, in)
+	checkEOLBase(&res, in.BaseTable, cFile)
+	checkKeptBase(&res, in.FixedBase, cFile)
 	return res
+}
+
+// checkStages fails a candidate that removed a stage of the original it
+// still needs: one a FROM or COPY --from still names, which BuildKit would
+// then pull as an image of that name, or the stage the image is built from.
+// A name that was never one of the original's stages is an image (COPY
+// --from=nginx:1.27) and is left alone, as is a removed stage nothing uses:
+// merging stages is a legitimate change.
+func checkStages(res *Result, o, c *dfparse.File, target string) {
+	had, has := o.StageNames(), c.StageNames()
+	for _, u := range c.StageUses() {
+		if had[u.Name] && !has[u.Name] {
+			what := "FROM " + u.Name
+			if u.Instruction == "copy" {
+				what = "COPY --from=" + u.Name
+			}
+			res.add(CheckStages, Fail, u.Line, "%s names the original's stage %s, which the candidate no longer has, so the build would look for an image called %s; keep that stage, or take the files from a stage the candidate has", what, u.Name, u.Name)
+		}
+	}
+	if t := strings.ToLower(target); t != "" && had[t] && !has[t] {
+		res.add(CheckStages, Fail, 0, "the image is built from the stage %s (--target %s), which the candidate no longer has; keep that stage", t, target)
+	}
+}
+
+// checkKeptBase fails a candidate whose final stage is no longer on the base
+// the rule fixed: in the hybrid the rule chooses the base and the model
+// adapts the rest.
+func checkKeptBase(res *Result, fixed string, c *dfparse.File) {
+	if fixed == "" {
+		return
+	}
+	ref, err := c.BaseRef("")
+	if err != nil {
+		res.add(CheckKeptBase, Fail, 0, "the final stage must stay on %s, the base the rule fixed: %v", fixed, err)
+		return
+	}
+	if ref.Image != fixed {
+		res.add(CheckKeptBase, Fail, ref.Line, "the final stage's base is %s, but it must stay %s, the base the rule fixed; change the rest of the Dockerfile instead", ref.Image, fixed)
+	}
+}
+
+// checkEOLBase fails a final base on an end-of-life release when the table
+// offered a supported one: the release no longer receives advisories, so
+// its findings are missing, not fixed. A base the table does not have is
+// left to the other checks.
+func checkEOLBase(res *Result, t *baseimage.Table, c *dfparse.File) {
+	if t == nil || !t.AvoidEOL || !t.HasSupported() {
+		return
+	}
+	ref, err := c.BaseRef("")
+	if err != nil {
+		res.skip(CheckEOLBase, err.Error())
+		return
+	}
+	row, ok := t.Find(ref.Image)
+	if !ok || !row.EOSL {
+		return
+	}
+	var supported []string
+	for _, m := range append([]baseimage.Measurement{t.Current}, t.Candidates...) {
+		if !m.EOSL {
+			supported = append(supported, m.Ref)
+		}
+	}
+	res.add(CheckEOLBase, Fail, ref.Line, "the final stage's base %s is on an end-of-life release, which no longer receives security advisories, so its vulnerabilities go unreported rather than fixed; choose one of the supported images the table offers: %s",
+		ref.Image, strings.Join(supported, ", "))
 }
 
 func checkContext(res *Result, o, c *dfparse.File) {

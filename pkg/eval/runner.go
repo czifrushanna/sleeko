@@ -232,11 +232,13 @@ func (r *Runner) baseline(ctx context.Context, it Item, src, dbVersion string) (
 		return nil, err
 	} else if ok && b.Image.EOSL == nil {
 		r.logf("%s: cached O′ predates the end-of-life flag, rebuilding", it.ID)
+	} else if ok && !b.PackagesListed {
+		r.logf("%s: cached O′ predates its package list, rebuilding", it.ID)
 	} else if ok {
 		age := r.now().Sub(b.Image.BuiltAt)
 		if r.MaxOriginalAge <= 0 || age <= r.MaxOriginalAge {
 			r.logf("%s: O′ from cache (built %s)", it.ID, b.Image.BuiltAt.Format(time.RFC3339))
-			return &b, r.saveScan(b.Image.Digest, ScanOutput{Result: b.Scan, OS: b.Image.OS, EOSL: b.Image.EOSL})
+			return &b, r.saveScan(b.Image.Digest, b.scanOutput())
 		}
 		r.logf("%s: cached O′ is %s old, rebuilding", it.ID, age.Round(time.Minute))
 	}
@@ -266,8 +268,10 @@ func (r *Runner) baseline(ctx context.Context, it Item, src, dbVersion string) (
 			Digest: img.Digest, Size: img.Size, Severities: severityCounts(scan.Result),
 			OS: scan.OS, EOSL: scan.EOSL, User: img.Contract.User, BuiltAt: r.now(),
 		},
-		Scan:     scan.Result,
-		Contract: img.Contract,
+		Scan:           scan.Result,
+		Packages:       scan.Packages,
+		PackagesListed: scan.PackagesListed,
+		Contract:       img.Contract,
 	}
 	if err := r.Smoker.Smoke(ctx, img, it.Platform, it.Smoke); err != nil {
 		b.SmokeError = err.Error()
@@ -284,7 +288,7 @@ func (r *Runner) scan(ctx context.Context, img Image, dbVersion string) (ScanOut
 	var out ScanOutput
 	if ok, err := r.Cache.get("scan", key, &out); err != nil {
 		return out, err
-	} else if ok && out.EOSL != nil {
+	} else if ok && out.EOSL != nil && out.PackagesListed {
 		return out, nil
 	}
 	out, err := r.Scanner.Scan(ctx, img)
@@ -367,7 +371,7 @@ func (r *Runner) remove(img Image) {
 func (r *Runner) attempt(ctx context.Context, it Item, src string, oFile *dfparse.File, original, report string, base *baseline, rec *Record) {
 	rec.OriginalDockerfile = original
 	start := r.now()
-	out, err := r.Optimizer.Optimize(ctx, OptimizeInput{Dockerfile: original, ScanReport: report, Repetition: rec.Repetition})
+	out, err := r.Optimizer.Optimize(ctx, OptimizeInput{Dockerfile: original, ScanReport: report, Repetition: rec.Repetition, Target: it.Target})
 	rec.LatencyMS = r.now().Sub(start).Milliseconds()
 	rec.LLMRounds = out.LLMRounds
 	rec.Usage = out.Usage
@@ -460,8 +464,14 @@ func (r *Runner) attempt(ctx context.Context, it Item, src string, oFile *dfpars
 		OS: scan.OS, EOSL: scan.EOSL, User: img.Contract.User, BuiltAt: r.now(),
 	}
 
-	gates[score.G5Behaviour] = score.CheckBehaviour(r.Smoker.Smoke(ctx, img, it.Platform, it.Smoke), base.Contract, img.Contract)
+	gates[score.G5Behaviour] = score.CheckBehaviour(r.Smoker.Smoke(ctx, img, it.Platform, it.Smoke),
+		score.ImageContract(base.Contract), score.ImageContract(img.Contract))
 	gates[score.G6NoNewSevere] = score.CheckNoNewSevere(base.Scan, scan.Result)
+	if base.PackagesListed && scan.PackagesListed {
+		gates[score.G6NewPackages] = score.CheckNewPackages(base.Scan, base.Packages, scan.Result, scan.Packages)
+	} else {
+		gates[score.G6NewPackages] = score.Gate{ID: score.G6NewPackages, Status: score.NotChecked, Reason: "the package lists of O′ and C are needed"}
+	}
 
 	vO, vC := r.Weights.V(base.Scan), r.Weights.V(scan.Result)
 	dS, err := score.DeltaS(base.Image.Size, img.Size)

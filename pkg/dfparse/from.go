@@ -123,3 +123,40 @@ func sortedSet[V any](m map[string]V) []string {
 	sort.Strings(keys)
 	return keys
 }
+
+// BaseRef is the FROM a stage's image comes from: the named stage's (the
+// final stage's when target is empty), followed through FROM <stage> back to
+// an image. A stage built FROM scratch, or on a base with unresolved
+// variables, has none.
+func (f *File) BaseRef(target string) (FromRef, error) {
+	refs, err := f.FromRefs(nil)
+	if err != nil {
+		return FromRef{}, err
+	}
+	if len(refs) == 0 {
+		return FromRef{}, fmt.Errorf("no FROM")
+	}
+	i := len(refs) - 1
+	if target != "" {
+		i = -1
+		for j, s := range f.Stages {
+			if s.Name == strings.ToLower(target) {
+				i = j
+			}
+		}
+		if i < 0 {
+			return FromRef{}, fmt.Errorf("no stage named %s", target)
+		}
+	}
+	for refs[i].BaseStage >= 0 {
+		i = refs[i].BaseStage
+	}
+	switch r := refs[i]; {
+	case r.Scratch:
+		return FromRef{}, fmt.Errorf("the final stage is built FROM scratch")
+	case len(r.Unresolved) > 0:
+		return FromRef{}, fmt.Errorf("the final stage's base %s uses unresolved variables", r.Raw)
+	default:
+		return r, nil
+	}
+}

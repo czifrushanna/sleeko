@@ -23,13 +23,23 @@ const DefaultSizeTolerance = 0.10
 // gate is present and passed, except G3, which is NotChecked when the
 // harness runs without version lookups (records from before G3 was checked).
 // Any other NotChecked gate means the attempt was not fully measured, so it
-// cannot count as a success.
+// cannot count as a success. G6 is the refined one (G6NewPackages) when the
+// record has it, and the strict one otherwise, as in the records from before
+// it: the strict G6 of a record with both is reported, not required (see
+// StrictSuccess).
 func GatesPassed(gates []Gate) bool {
 	byID := map[GateID]Gate{}
 	for _, g := range gates {
 		byID[g.ID] = g
 	}
+	g6 := G6NoNewSevere
+	if _, ok := byID[G6NewPackages]; ok {
+		g6 = G6NewPackages
+	}
 	for _, id := range AllGates {
+		if (id == G6NoNewSevere || id == G6NewPackages) && id != g6 {
+			continue
+		}
 		g, ok := byID[id]
 		switch {
 		case !ok, g.Status == Fail:
@@ -39,6 +49,32 @@ func GatesPassed(gates []Gate) bool {
 		}
 	}
 	return true
+}
+
+// HasRefinedG6 reports whether a record's gates include the refined G6.
+func HasRefinedG6(gates []Gate) bool {
+	for _, g := range gates {
+		if g.ID == G6NewPackages {
+			return true
+		}
+	}
+	return false
+}
+
+// StrictSuccess is Success with the strict G6 required as well: the TDK
+// report's definition, reported next to the refined one. The refined G6
+// never fails where the strict one passes, so this is Success and a passed
+// strict G6.
+func StrictSuccess(gates []Gate, deltaV, deltaS, tol float64) bool {
+	if !Success(gates, deltaV, deltaS, tol) {
+		return false
+	}
+	for _, g := range gates {
+		if g.ID == G6NoNewSevere {
+			return g.Status == Pass
+		}
+	}
+	return false
 }
 
 // Success is the schedule's success rule with size tolerance tol:

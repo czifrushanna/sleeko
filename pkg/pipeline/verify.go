@@ -60,7 +60,7 @@ func (v *Verify) Run(ctx context.Context, st *State) error {
 		st.Diagnostics = append(st.Diagnostics, Diagnostic{Stage: VerifyStageName, Message: "scan report unreadable: " + err.Error()})
 	}
 	check := func(candidate string) verify.Result {
-		return v.verifier.Verify(ctx, verify.Input{Original: st.Original, Candidate: candidate, Scan: scan})
+		return v.verifier.Verify(ctx, verify.Input{Original: st.Original, Candidate: candidate, Scan: scan, BaseTable: st.BaseTable, FixedBase: st.FixedBase, Target: st.Target})
 	}
 
 	best, bestRes := st.Candidate, check(st.Candidate)

@@ -94,7 +94,13 @@ e.g. `--pipeline generate --name W0`; `eval/runs/w0.sh` is the W0 measurement
 as one command, and `eval/runs/w1.sh` (`generate,verify`) is W0+W1, to run
 right after it so both use the same O′ builds. W1 records each verify round
 per attempt; the report adds per-check failure rates before and after repair
-and the repair rounds used. `eval/runs/w2.sh` (`baseimage,generate,verify`)
+and the repair rounds used. Since the TDK report, its `kept_stages` check
+fails a candidate that removed a stage of the original which a `FROM` or
+`COPY --from` still names (BuildKit would then pull an image of that name),
+or the stage the item builds (`target`), so the repair round restores it;
+over the study's candidates it flags 3, all of which failed G4. Reports
+leave the check out where it never failed, so the study's read as before.
+`eval/runs/w2.sh` (`baseimage,generate,verify`)
 is W0+W1+W2: first `sleeko-eval bases` measures each item's base image table
 (official images only; same image, distribution family and major version, no
 older than the current base; up to 4 candidates, the current release line
@@ -106,11 +112,60 @@ off-table and lowest-V choices. Every scanned image (O′, C, table rows) record
 `eosl`: Trivy reports its distribution release past its end of life, where
 advisories stop and V reads low (31 of the 57 items' O′). The report splits
 results by O′ end of life / supported and counts candidates that moved off an
-end-of-life release, or onto one; V, the gates and the prompt are unchanged.
+end-of-life release, or onto one. `--base-eol avoid`, the default since the
+TDK report, makes the tables end-of-life-aware: they mark the rows on an
+end-of-life release and tell the model to choose a supported one when the
+table has one, even at a higher V, since an end-of-life image's V reads low;
+rebase's rule (`Table.Best`) does the same, and the verify stage's `eol_base`
+check fails a final base still on an end-of-life release when the table
+offered a supported one, so the repair round moves it. `--base-eol ignore`
+keeps the report's tables and rule, choosing by V alone, for the ablation;
+the run info records which. For records since the refined G6, the report
+also gives the cost of such moves: the attempts on an end-of-life O′ whose
+candidate does not build (G4) or fails G5.
+The hybrid (`baseimage,rebase,generate,verify`) lets the rule choose the base
+and the model adapt the rest: `rebase` moves the final stage to the table's
+best candidate (or keeps the current base when none is better), the model
+gets that Dockerfile and a section saying the base is fixed instead of the
+table, and the verify stage's `kept_base` check fails a candidate that
+changes it. Without a table it is W0+W1. `sleeko-eval prompts` does not
+reconstruct its calls; its records carry the gateway's token usage.
+`eval/runs/final.sh` is the final study: W0, the rule alone ignoring end of
+life (`Rebase`) and avoiding it (`Rebase-EOL`), W0+W1+W2-EOL and the hybrid,
+on one snapshot of the base images. `sleeko-eval bases` measures the tables
+once, before any arm, and every arm replays them (`run --tables` reads its
+output as well as records); `bases` measures a project again when measuring
+failed or dropped candidates, and fails when one still has no table for
+such a reason, which `run --tables` refuses, so no arm runs a project
+without the table the others had.
 G3 checks that the candidate's base image tags and apt/pip pins exist
 (`pkg/verify`'s existence checks; pins are skipped when the Dockerfile adds
 package sources). A G3 failure fails the attempt, but C is still built and
 measured, so G3's own mistakes would show as "G3 fails, C builds".
+G6 is recorded twice: strict (`G6_no_new_severe`, the TDK report's: no
+critical or high ID O′'s scan does not report) and refined
+(`G6_new_packages`: no such ID in a package new to C, so a finding the
+scanner only now reports in a package O′ already had, typically after
+moving off an end-of-life release, does not count). Success uses the
+refined G6; the report and the analyses also give success under the strict
+one. Records from before the refined G6 have only the strict, which their
+success used. The refined G6 does not know which packages pip and npm
+vendor inside themselves (pip's `urllib3` and `msgpack`, npm's `undici`) or
+an interpreter image bundles (`setuptools`; Ruby's default gems, as from
+Ruby 2.5 `date`, `stringio`, `webrick` and `zlib` carry a gemspec the
+scanner reads, where Ruby 2.3 ships the same libraries without one): when
+C's newer base brings a pip, npm or interpreter whose bundled packages the
+scanner lists and O′'s did not, their findings count as new to C, though
+neither the model nor the rule added them. In a seven-project smoke run of
+the end-of-life-aware rule alone, this failed three of its moves.
+G5 reads a working directory the image config leaves unset as `/`, where
+Docker starts the container, so a newer base that sets `/` explicitly does
+not change the contract. The TDK report's records compared them as
+written: three of their G5 failures are `WORKDIR "" -> "/"` alone
+(`d3-projectdiscovery-httpx` repetition 1 in W0, W0+W1 and the baseline);
+the W0 and W0+W1 ones would otherwise succeed, though the project counts as
+solved in both through its other repetitions. Their records, and reports
+from them, keep the gate as it was measured.
 The run scripts fix the LLM's sampling (`LLMGW_TEMPERATURE` 0.7,
 `LLMGW_SEED` 1000); repetition n of an attempt uses seed 1000 + n for all its
 LLM calls, so repetitions differ but every attempt can be replayed. Records
@@ -124,9 +179,9 @@ not a pipeline failure; that includes a repair call the pipeline would
 otherwise absorb.
 After a study, `sleeko-eval analyze --out analysis.md w0.jsonl w1.jsonl
 w2.jsonl` runs the S9 analyses from the records: success under other
-definitions (with G7, a lint gate computed afterwards with the pinned
-Hadolint; without G6; a softer G6; G5 accepting shell/exec forms of the same
-command), each with pass@3 and McNemar per pipeline pair; G3 failures with
+definitions (with the strict G6, for records that have the refined one;
+with G7, a lint gate computed afterwards with the pinned Hadolint; without
+G6; a softer G6; G5 accepting shell/exec forms of the same command), each with pass@3 and McNemar per pipeline pair; G3 failures with
 paired tests; and an audit of G5's runtime-contract failures. It first checks
 that recomputing the recorded success reproduces it exactly. Figures for the
 paper: `python3 eval/plots/figures.py RESULTS_DIR` (requirements in
@@ -155,7 +210,8 @@ What a run leaves next to `--out results/w0.jsonl`:
   resume whose code, pipeline, model, prompt, budget, manifest or DB differs
   from the first is refused (`--allow-mixed-runs` overrides).
 - `w0-scans/<digest>.json`: the full scan of every O′ and C the records refer
-  to, so results can be analysed per CVE without the work directory.
+  to, with every package of the image, so results can be analysed per CVE
+  and per package without the work directory.
 - `report` and `failures` derive the rest from these files. Runs need git and Docker with buildx;
 Trivy runs from its pinned container image unless `--trivy-image ""` selects a
 local `trivy` binary. The working directory (`--work`) defaults to the user

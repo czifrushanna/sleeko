@@ -297,3 +297,79 @@ func TestGatewayUnreachable(t *testing.T) {
 	stOK, _ := runVerify(t, 2, "```dockerfile\n"+invented+"```", "ERROR")
 	require.False(t, stOK.GatewayUnreachable)
 }
+
+// With an end-of-life-aware table, a candidate left on the end-of-life base
+// fails eol_base and the repair round moves it to a supported one.
+func TestVerify_RepairsAnEndOfLifeBase(t *testing.T) {
+	const original = "FROM python:3.12-slim-bullseye\nCOPY app /app\nCMD [\"/app\"]\n"
+	stayed := "FROM python:3.12-slim-bullseye\nCOPY app /app\nCMD [\"/app\"]\n"
+	moved := "FROM python:3.12-slim-bookworm\nCOPY app /app\nCMD [\"/app\"]\n"
+	gw := &scriptedGateway{replies: []string{stayed, moved}}
+	srv := gw.serve(t)
+	p, err := New([]string{BaseImageStageName, GenerateStageName, VerifyStageName}, Deps{
+		LLM:             LLM{APIBaseURL: srv.URL, APIKey: "k", Model: "m", Prompt: "optimize:\n"},
+		Verifier:        &verify.Verifier{},
+		MaxRepairRounds: 1,
+		Proposer:        stubProposer("3.12-slim-bullseye", "3.12-slim-bookworm", "3.13-slim-bookworm"),
+		AvoidEOL:        true,
+	})
+	require.NoError(t, err)
+	st := &State{Original: original, ScanReport: `{"vulnerabilities": []}`}
+	require.NoError(t, p.Run(context.Background(), st))
+
+	require.Equal(t, [][]string{{verify.CheckEOLBase}, nil}, failed(st))
+	require.Contains(t, gw.sent[1][2].Content, "python:3.12-slim-bullseye is on an end-of-life release")
+	require.Equal(t, moved, st.Candidate)
+}
+
+// A candidate that drops the stage the image is built from fails
+// kept_stages, and the repair round brings it back.
+func TestVerify_RepairsARemovedTargetStage(t *testing.T) {
+	const original = "FROM node:22 AS development\nCOPY app /app\nCMD [\"node\", \"/app\"]\nFROM development AS production\n"
+	merged := "FROM node:22-slim\nCOPY app /app\nCMD [\"node\", \"/app\"]\n"
+	kept := "FROM node:22-slim AS development\nCOPY app /app\nCMD [\"node\", \"/app\"]\n"
+	gw := &scriptedGateway{replies: []string{merged, kept}}
+	srv := gw.serve(t)
+	p, err := New([]string{GenerateStageName, VerifyStageName}, Deps{
+		LLM:             LLM{APIBaseURL: srv.URL, APIKey: "k", Model: "m", Prompt: "optimize:\n"},
+		Verifier:        &verify.Verifier{},
+		MaxRepairRounds: 1,
+	})
+	require.NoError(t, err)
+	st := &State{Original: original, ScanReport: `{"vulnerabilities": []}`, Target: "development"}
+	require.NoError(t, p.Run(context.Background(), st))
+
+	require.Equal(t, [][]string{{verify.CheckStages}, nil}, failed(st))
+	require.Contains(t, gw.sent[1][2].Content, "the image is built from the stage development")
+	require.Equal(t, kept, st.Candidate)
+}
+
+// The hybrid: the rule moves the base, the model gets the rebased draft and
+// the fixed base, and a candidate that changes the base fails kept_base
+// until the repair round restores it.
+func TestHybrid_KeepsTheRulesBase(t *testing.T) {
+	const original = "FROM python:3.12-slim-bullseye\nCOPY app /app\nCMD [\"/app\"]\n"
+	changedBase := "FROM python:3.13-slim-bookworm\nCOPY app /app\nCMD [\"/app\"]\n"
+	kept := "FROM python:3.12-slim-bookworm\nCOPY app /app\nCMD [\"/app\"]\n"
+	gw := &scriptedGateway{replies: []string{changedBase, kept}}
+	srv := gw.serve(t)
+	p, err := New([]string{BaseImageStageName, RebaseStageName, GenerateStageName, VerifyStageName}, Deps{
+		LLM:             LLM{APIBaseURL: srv.URL, APIKey: "k", Model: "m", Prompt: "optimize:\n"},
+		Verifier:        &verify.Verifier{},
+		MaxRepairRounds: 1,
+		Proposer:        stubProposer("3.12-slim-bullseye", "3.12-slim-bookworm", "3.13-slim-bookworm"),
+		AvoidEOL:        true,
+	})
+	require.NoError(t, err)
+	st := &State{Original: original, ScanReport: `{"vulnerabilities": []}`}
+	require.NoError(t, p.Run(context.Background(), st))
+
+	first := gw.sent[0][0].Content
+	require.Contains(t, first, "FROM python:3.12-slim-bookworm\nCOPY app /app", "the model starts from the rebased draft")
+	require.NotContains(t, first, "FROM python:3.12-slim-bullseye\nCOPY app")
+	require.NotContains(t, first, "| Base image |")
+	require.Contains(t, first, "The final stage's base image is fixed")
+	require.Equal(t, [][]string{{verify.CheckKeptBase}, nil}, failed(st))
+	require.Contains(t, gw.sent[1][2].Content, "it must stay python:3.12-slim-bookworm")
+	require.Equal(t, kept, st.Candidate)
+}

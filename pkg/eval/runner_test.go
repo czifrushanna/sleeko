@@ -17,6 +17,7 @@ package eval
 import (
 	"bytes"
 	"context"
+	"encoding/json"
 	"errors"
 	"net"
 	"os"
@@ -145,8 +146,20 @@ func (w *world) Scan(_ context.Context, img Image) (ScanOutput, error) {
 			})
 		}
 	}
+	// The image holds each vulnerable package, and those a "# pkgs=name@version,..."
+	// marker lists.
+	var pkgs []score.Package
+	for _, v := range vulns {
+		pkgs = append(pkgs, score.Package{Name: v.Package, Version: v.InstalledVersion})
+	}
+	if v, ok := marker(w.content[img.Digest], "pkgs"); ok && v != "" {
+		for _, f := range strings.Split(v, ",") {
+			name, version, _ := strings.Cut(f, "@")
+			pkgs = append(pkgs, score.Package{Name: name, Version: version})
+		}
+	}
 	_, eosl := marker(w.content[img.Digest], "EOSL")
-	return ScanOutput{Result: score.NewScanResult(vulns), OS: "debian 12.8", EOSL: &eosl}, nil
+	return ScanOutput{Result: score.NewScanResult(vulns), OS: "debian 12.8", EOSL: &eosl, Packages: pkgs, PackagesListed: true}, nil
 }
 
 func (w *world) DBVersion(context.Context) (string, error) { return w.dbVersion, nil }
@@ -182,12 +195,14 @@ type fakeOptimizer struct {
 	candidate string
 	err       error
 	calls     int
+	targets   []string
 	mu        sync.Mutex
 }
 
 func (f *fakeOptimizer) Optimize(_ context.Context, in OptimizeInput) (OptimizeOutput, error) {
 	f.mu.Lock()
 	f.calls++
+	f.targets = append(f.targets, in.Target)
 	f.mu.Unlock()
 	if !strings.Contains(in.ScanReport, `"vulnerabilities"`) {
 		return OptimizeOutput{}, errors.New("optimizer did not get a Harbor-shape report")
@@ -270,10 +285,12 @@ func gateStatuses(rec Record) map[score.GateID]score.Status {
 	return out
 }
 
+// allGates is every gate's status, with g6 for both the strict and the
+// refined G6.
 func allGates(g1, g2, g3, g4, g5, g6 score.Status) map[score.GateID]score.Status {
 	return map[score.GateID]score.Status{
 		score.G1Parse: g1, score.G2NoInvention: g2, score.G3Versions: g3,
-		score.G4Build: g4, score.G5Behaviour: g5, score.G6NoNewSevere: g6,
+		score.G4Build: g4, score.G5Behaviour: g5, score.G6NoNewSevere: g6, score.G6NewPackages: g6,
 	}
 }
 
@@ -400,6 +417,44 @@ func TestRun_GateFailures(t *testing.T) {
 			require.NotEmpty(t, rec.CandidateDockerfile)
 		})
 	}
+}
+
+// TestRun_RefinedG6: a new high finding in a package O′ already had fails
+// the strict G6 only; success follows the refined one, and the strict
+// outcome stays in the record.
+func TestRun_RefinedG6(t *testing.T) {
+	h := newHarness(t, &fakeOptimizer{candidate: candidate("# vulns=CVE-9:high:\n# size=900")})
+	writeOriginal(h, originalDockerfile+"# pkgs=pkg-CVE-9@\n")
+	recs := h.run(t)
+	require.Len(t, recs, 1)
+	rec := recs[0]
+	require.Equal(t, StatusMeasured, rec.Status, rec.Error)
+	statuses := gateStatuses(rec)
+	require.Equal(t, fail, statuses[score.G6NoNewSevere])
+	require.Equal(t, pass, statuses[score.G6NewPackages])
+	require.True(t, rec.Success)
+	require.False(t, score.StrictSuccess(rec.Gates, rec.Components.DeltaV, rec.Components.DeltaS, score.DefaultSizeTolerance))
+}
+
+// TestRun_PassesTheBuildTarget: the optimizer learns which stage the item
+// builds, for verify to hold the candidate to it.
+func TestRun_PassesTheBuildTarget(t *testing.T) {
+	opt := &fakeOptimizer{candidate: candidate("# vulns=")}
+	it := testItem
+	it.Target = "builder"
+	newHarness(t, opt).run(t, it)
+	require.Equal(t, []string{"builder"}, opt.targets)
+}
+
+// TestRun_UnsetWorkdirIsRoot: an O′ whose config sets no working directory
+// runs in "/", so a C whose new base sets "/" keeps its contract.
+func TestRun_UnsetWorkdirIsRoot(t *testing.T) {
+	h := newHarness(t, &fakeOptimizer{candidate: strings.Replace(candidate("# vulns="), "WORKDIR /app", "WORKDIR /", 1)})
+	writeOriginal(h, strings.Replace(originalDockerfile, "WORKDIR /app\n", "", 1))
+	recs := h.run(t)
+	require.Len(t, recs, 1)
+	require.Equal(t, StatusMeasured, recs[0].Status, recs[0].Error)
+	require.Equal(t, pass, gateStatuses(recs[0])[score.G5Behaviour])
 }
 
 func TestRun_OptimizerFailure(t *testing.T) {
@@ -653,6 +708,10 @@ func TestRun_SavesTheScansItRefersTo(t *testing.T) {
 		data, err := os.ReadFile(filepath.Join(scans, strings.ReplaceAll(digest, ":", "-")+".json"))
 		require.NoError(t, err, digest)
 		require.Contains(t, string(data), "CVE-")
+		var saved ScanOutput
+		require.NoError(t, json.Unmarshal(data, &saved))
+		require.True(t, saved.PackagesListed, "saved with every package")
+		require.NotEmpty(t, saved.Packages)
 	}
 	entries, err := os.ReadDir(scans)
 	require.NoError(t, err)
@@ -686,6 +745,37 @@ func TestRun_RebuildsBaselineCachedWithoutEOSL(t *testing.T) {
 	h.runner.Pipeline = "other"
 	require.NoError(t, h.runner.Run(context.Background(), []Item{testItem}))
 	require.Equal(t, 4, h.w.buildCount(), "O′ rebuilt")
+}
+
+// TestRun_RedoesWhatWasCachedWithoutPackages: an O′ or a scan cached before
+// the package lists were recorded cannot decide the refined G6; O′ is
+// rebuilt and the scan redone.
+func TestRun_RedoesWhatWasCachedWithoutPackages(t *testing.T) {
+	h := newHarness(t, NoopOptimizer{})
+	h.run(t)
+	require.Equal(t, 2, h.w.buildCount())
+
+	key := baselineKey(testItem, "db-1")
+	var b baseline
+	ok, err := h.runner.Cache.get("baseline", key, &b)
+	require.NoError(t, err)
+	require.True(t, ok)
+	require.True(t, b.PackagesListed)
+	b.Packages, b.PackagesListed = nil, false
+	require.NoError(t, h.runner.Cache.put("baseline", key, b))
+
+	h.runner.Pipeline = "other"
+	require.NoError(t, h.runner.Run(context.Background(), []Item{testItem}))
+	require.Equal(t, 4, h.w.buildCount(), "O′ rebuilt")
+
+	// A cached scan without packages is scanned again.
+	img := Image{Digest: "sha256:cached"}
+	require.NoError(t, h.runner.Cache.put("scan", scanKey(img.Digest, "db-1"), ScanOutput{OS: "debian 12.8", EOSL: ptr(false)}))
+	before := h.w.scans[img.Digest]
+	out, err := h.runner.scan(context.Background(), img, "db-1")
+	require.NoError(t, err)
+	require.True(t, out.PackagesListed)
+	require.Equal(t, before+1, h.w.scans[img.Digest])
 }
 
 // stubVersions fails every candidate pinning python:3.12-slim.

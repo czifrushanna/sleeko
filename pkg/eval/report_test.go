@@ -167,7 +167,7 @@ func TestReport_EndOfLife(t *testing.T) {
 		rec("d", 1, nil, &no, true),    // record without the flag
 	}
 	pr := BuildReport(recs)[0]
-	require.Equal(t, EOSLStats{Scanned: 3, OriginalEOSL: 2, MovedOff: 1, MovedOnto: 1}, pr.EOSL)
+	require.Equal(t, EOSLStats{Scanned: 3, OriginalEOSL: 2, MovedOff: 1, MovedOnto: 1, OnEOL: 2}, pr.EOSL)
 	require.Equal(t, 2, pr.ByOriginalEOSL[eoslYes].Attempts)
 	require.Equal(t, 0.5, pr.ByOriginalEOSL[eoslYes].AttemptRate)
 	require.Equal(t, 1, pr.ByOriginalEOSL[eoslYes].Solved)
@@ -185,4 +185,50 @@ func TestReport_EndOfLife(t *testing.T) {
 	buf.Reset()
 	require.NoError(t, WriteMarkdown(&buf, BuildReport([]Record{rec("x", 1, nil, nil, false)})))
 	require.NotContains(t, buf.String(), "End of life", "nothing to say without flags")
+}
+
+// Records with the refined G6 also report success under the strict one,
+// and the refined gate's failures; records from before it report neither.
+func TestReport_RefinedG6(t *testing.T) {
+	recs := []Record{refined("x", "A", 1, 0.5, true), refined("y", "A", 1, 0.5, false)}
+	reports := BuildReport(recs)
+	require.Len(t, reports, 1)
+	require.Equal(t, 2, reports[0].All.Solved)
+	require.NotNil(t, reports[0].Strict)
+	require.Equal(t, 1, reports[0].Strict.Solved)
+	var b strings.Builder
+	require.NoError(t, WriteMarkdown(&b, reports))
+	require.Contains(t, b.String(), "| all, strict G6 (TDK report) | 2 | 2 | 1 (50.0%)")
+	require.Contains(t, b.String(), "| G6_new_packages |")
+
+	old := BuildReport([]Record{measured("x", "A", 1, 0.5, score.G6NoNewSevere)})
+	require.Nil(t, old[0].Strict)
+	b.Reset()
+	require.NoError(t, WriteMarkdown(&b, old))
+	require.NotContains(t, b.String(), "strict G6")
+	require.NotContains(t, b.String(), "G6_new_packages")
+}
+
+// For records with the refined G6, the report says what moving off end of
+// life cost: candidates on an end-of-life O′ that do not build or fail G5.
+func TestReport_EOLBreakage(t *testing.T) {
+	onEOL := func(item string, failed score.GateID) Record {
+		r := refined(item, "W2", 1, 0.5, false)
+		r.Original.EOSL, r.Candidate.EOSL = ptr(true), ptr(false)
+		for i := range r.Gates {
+			if r.Gates[i].ID == failed {
+				r.Gates[i].Status = score.Fail
+			}
+		}
+		r.Success = score.Success(r.Gates, 0.5, 0, score.DefaultSizeTolerance)
+		return r
+	}
+	recs := []Record{onEOL("a", score.G4Build), onEOL("b", score.G5Behaviour), onEOL("c", ""), onEOL("d", "")}
+	pr := BuildReport(recs)[0]
+	require.Equal(t, 4, pr.EOSL.OnEOL)
+	require.Equal(t, 1, pr.EOSL.Unbuilt)
+	require.Equal(t, 1, pr.EOSL.Broken)
+	var b strings.Builder
+	require.NoError(t, WriteMarkdown(&b, []PipelineReport{pr}))
+	require.Contains(t, b.String(), "On an end-of-life O′ (4 attempts), C does not build (G4) in 1 (25.0%) and builds but fails G5 in 1 (25.0%).")
 }

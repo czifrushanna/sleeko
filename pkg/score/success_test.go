@@ -35,6 +35,28 @@ func gatesWith(overrides ...Gate) []Gate {
 	return gates
 }
 
+// withoutRefined drops the refined G6, as in the records from before it.
+func withoutRefined(gates []Gate) []Gate {
+	var out []Gate
+	for _, g := range gates {
+		if g.ID != G6NewPackages {
+			out = append(out, g)
+		}
+	}
+	return out
+}
+
+func TestStrictSuccess(t *testing.T) {
+	const tol = DefaultSizeTolerance
+	strictFailed := gatesWith(Gate{ID: G6NoNewSevere, Status: Fail})
+	require.True(t, Success(strictFailed, 0.3, 0, tol), "the refined G6 passed")
+	require.False(t, StrictSuccess(strictFailed, 0.3, 0, tol), "the strict G6 did not")
+	require.True(t, StrictSuccess(gatesWith(), 0.3, 0, tol))
+	require.False(t, StrictSuccess(gatesWith(), 0, 0, tol), "no improvement is no success either way")
+	require.True(t, HasRefinedG6(gatesWith()))
+	require.False(t, HasRefinedG6(withoutRefined(gatesWith())))
+}
+
 func TestGatesPassed(t *testing.T) {
 	cases := []struct {
 		name  string
@@ -43,7 +65,12 @@ func TestGatesPassed(t *testing.T) {
 	}{
 		{"all passed", gatesWith(), true},
 		{"G3 not checked yet is allowed", gatesWith(Gate{ID: G3Versions, Status: NotChecked}), true},
-		{"any failure", gatesWith(Gate{ID: G6NoNewSevere, Status: Fail}), false},
+		{"any failure", gatesWith(Gate{ID: G4Build, Status: Fail}), false},
+		{"a failed refined G6", gatesWith(Gate{ID: G6NewPackages, Status: Fail}), false},
+		{"the refined G6 decides: a strict G6 failure alone does not fail", gatesWith(Gate{ID: G6NoNewSevere, Status: Fail}), true},
+		{"the refined G6 not checked", gatesWith(Gate{ID: G6NewPackages, Status: NotChecked}), false},
+		{"a record from before the refined G6: the strict one decides", withoutRefined(gatesWith(Gate{ID: G6NoNewSevere, Status: Fail})), false},
+		{"a record from before the refined G6, all passed", withoutRefined(gatesWith()), true},
 		{"a failed G3", gatesWith(Gate{ID: G3Versions, Status: Fail}), false},
 		{"another gate not checked means not fully measured", gatesWith(Gate{ID: G5Behaviour, Status: NotChecked}), false},
 		{"a missing gate", gatesWith()[1:], false},

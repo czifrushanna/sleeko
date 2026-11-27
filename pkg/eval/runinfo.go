@@ -59,6 +59,10 @@ type RunInfo struct {
 	G3 string `json:"g3,omitempty"`
 	// MaxBaseCandidates configures the baseimage stage, when there is one.
 	MaxBaseCandidates int `json:"max_base_candidates,omitempty"`
+	// BaseEOL is how the base image tables treat end-of-life releases
+	// ("avoid" or "ignore", --base-eol), when there is a baseimage stage;
+	// empty in runs from before, which ignored them.
+	BaseEOL string `json:"base_eol,omitempty"`
 	// Tables names the records whose base image tables were replayed
 	// instead of measured, with their checksum; empty when measured.
 	Tables       string `json:"tables,omitempty"`
@@ -102,6 +106,7 @@ func conflicts(first, next RunInfo) []string {
 	check("max_repair_rounds", first.MaxRepairRounds, next.MaxRepairRounds)
 	check("lint", first.Lint, next.Lint)
 	check("max_base_candidates", first.MaxBaseCandidates, next.MaxBaseCandidates)
+	check("base_eol", first.BaseEOL, next.BaseEOL)
 	check("tables_sha256", first.TablesSHA256, next.TablesSHA256)
 	check("g3", first.G3, next.G3)
 	check("manifest_sha256", first.ManifestSHA256, next.ManifestSHA256)

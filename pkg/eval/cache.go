@@ -39,10 +39,18 @@ type Cache struct {
 type baseline struct {
 	Image ImageInfo        `json:"image"`
 	Scan  score.ScanResult `json:"scan"`
+	// Packages is every package in O′ (see ScanOutput.Packages).
+	Packages       []score.Package `json:"packages,omitempty"`
+	PackagesListed bool            `json:"packages_listed,omitempty"`
 	// Contract is O′'s runtime contract from its image config.
 	Contract score.Contract `json:"contract"`
 	// SmokeError is why O′ failed its smoke test; empty when it passed.
 	SmokeError string `json:"smoke_error,omitempty"`
+}
+
+// scanOutput is O′'s scan as the runner saves it.
+func (b baseline) scanOutput() ScanOutput {
+	return ScanOutput{Result: b.Scan, OS: b.Image.OS, EOSL: b.Image.EOSL, Packages: b.Packages, PackagesListed: b.PackagesListed}
 }
 
 // baselineKey identifies an O′ build: everything that determines it.

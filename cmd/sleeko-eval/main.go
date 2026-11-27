@@ -194,8 +194,12 @@ func runEval(ctx context.Context, args []string) error {
 	hadolintImage := fs.String("hadolint-image", verify.DefaultHadolintImage, "Hadolint container image for the verify stage's lint check; empty uses hadolint on PATH, or skips lint without it")
 	maxBases := fs.Int("max-base-candidates", baseimage.DefaultMaxCandidates, "base image candidates the baseimage stage offers besides the current base")
 	tablesFile := fs.String("tables", "", "records (JSONL) whose base image tables the baseimage stage replays instead of measuring new ones")
+	baseEOL := fs.String("base-eol", "avoid", `base image tables and rebase's rule: "avoid" end-of-life releases when a supported one is offered, or "ignore" them, choosing by V alone as in the TDK report`)
 	tolerance := fs.Float64("size-tolerance", score.DefaultSizeTolerance, "size tolerance of the success rule")
 	fs.Parse(args)
+	if *baseEOL != "avoid" && *baseEOL != "ignore" {
+		return fmt.Errorf("--base-eol is avoid or ignore, not %q", *baseEOL)
+	}
 
 	if *manifestFile == "" || *stages == "" {
 		return errors.New("--manifest and --pipeline are required")
@@ -235,15 +239,11 @@ func runEval(ctx context.Context, args []string) error {
 			return err
 		}
 		tablesSHA = fmt.Sprintf("%x", sha256.Sum256(data))
-		recs, err := eval.ReadRecords(*tablesFile)
-		if err != nil {
-			return fmt.Errorf("read %s: %w", *tablesFile, err)
-		}
-		if proposer, err = eval.LoadRecordedTables(recs); err != nil {
+		if proposer, err = eval.ReadTables(*tablesFile); err != nil {
 			return fmt.Errorf("%s: %w", *tablesFile, err)
 		}
 	}
-	optimizer, llm, vcfg, err := buildOptimizer(*stages, *hadolintImage, proposer, *maxBases)
+	optimizer, llm, vcfg, err := buildOptimizer(*stages, *hadolintImage, proposer, *maxBases, *baseEOL == "avoid")
 	if err != nil {
 		return err
 	}
@@ -274,6 +274,7 @@ func runEval(ctx context.Context, args []string) error {
 		MaxRepairRounds:   vcfg.maxRepairRounds,
 		Lint:              vcfg.lint,
 		MaxBaseCandidates: vcfg.maxBaseCandidates,
+		BaseEOL:           vcfg.baseEOL,
 		Tables:            *tablesFile,
 		TablesSHA256:      tablesSHA,
 		G3:                g3Checks,
@@ -336,8 +337,11 @@ func runEval(ctx context.Context, args []string) error {
 }
 
 // runBases measures each item's base image table, as the baseimage stage
-// will: it fills the scan cache before a W2 run, so the run's latency is the
-// pipeline's and not the first scans', and shows which items get a table.
+// would, so every pipeline can replay the same tables (run --tables) and no
+// run's latency includes measuring them. An item whose measuring failed (a
+// checkout, the registry, the scanner) or dropped candidates is measured
+// again, up to --retries times; the command fails when one still has no
+// table for such a reason, and run --tables refuses its output.
 func runBases(ctx context.Context, args []string) error {
 	fs := flag.NewFlagSet("bases", flag.ExitOnError)
 	var common commonFlags
@@ -346,6 +350,7 @@ func runBases(ctx context.Context, args []string) error {
 	items := fs.String("items", "", "comma-separated item ids (default: all)")
 	maxBases := fs.Int("max-base-candidates", baseimage.DefaultMaxCandidates, "base image candidates per table")
 	out := fs.String("out", "", "JSONL file to write the tables to (default: none)")
+	retries := fs.Int("retries", 2, "measure an item again this many times when measuring failed or dropped candidates")
 	fs.Parse(args)
 
 	if *manifestFile == "" {
@@ -374,84 +379,60 @@ func runBases(ctx context.Context, args []string) error {
 	proposer := newProposer(scanner, dbVersion, &eval.Cache{Dir: filepath.Join(work, "cache")}, work, *maxBases)
 	source := &eval.GitSource{Dir: filepath.Join(work, "src")}
 
-	var enc *json.Encoder
-	if *out != "" {
-		f, err := os.Create(*out)
-		if err != nil {
-			return err
-		}
-		defer f.Close()
-		enc = json.NewEncoder(f)
+	lines, err := eval.MeasureTables(ctx, source, proposer, selected, *retries, log.Printf)
+	if err != nil {
+		return err
 	}
-	var tables, empty, none int
-	for _, it := range selected {
-		if ctx.Err() != nil {
-			return ctx.Err()
+
+	var tables, empty, none, failed int
+	for _, line := range lines {
+		if line.TargetBase != "" {
+			log.Printf("%s: the built target builds on %s, not the final stage's %s", line.Item, line.TargetBase, line.Base)
 		}
-		line := struct {
-			Item string `json:"item"`
-			Base string `json:"base,omitempty"`
-			// TargetBase is the built target's base when it differs from
-			// the final stage's: the table then offers the wrong image.
-			TargetBase string           `json:"target_base,omitempty"`
-			Table      *baseimage.Table `json:"table,omitempty"`
-			Error      string           `json:"error,omitempty"`
-		}{Item: it.ID}
-		func() {
-			src, err := source.Checkout(ctx, it.Repo, it.Commit)
-			if err != nil {
-				line.Error = err.Error()
-				return
-			}
-			data, err := os.ReadFile(filepath.Join(src, it.Dockerfile))
-			if err != nil {
-				line.Error = err.Error()
-				return
-			}
-			if line.Base, err = pipeline.FinalBase(string(data)); err != nil {
-				line.Error = err.Error()
-				return
-			}
-			if it.Target != "" {
-				if tb, err := pipeline.StageBase(string(data), it.Target); err == nil && tb != line.Base {
-					line.TargetBase = tb
-					log.Printf("%s: target %s builds on %s, not the final stage's %s", it.ID, it.Target, tb, line.Base)
-				}
-			}
-			t, err := proposer.Propose(ctx, line.Base)
-			if err != nil {
-				line.Error = err.Error()
-				return
-			}
-			line.Table = &t
-		}()
 		switch {
+		case line.Retry:
+			failed++
+			log.Printf("%s: no table, measuring failed: %s", line.Item, line.Error)
 		case line.Error != "":
 			none++
-			log.Printf("%s: no table: %s", it.ID, line.Error)
+			log.Printf("%s: no table: %s", line.Item, line.Error)
 		case len(line.Table.Candidates) == 0:
 			empty++
-			log.Printf("%s: %s (V %d%s): no candidates", it.ID, line.Base, line.Table.Current.V, eolMark(line.Table.Current))
+			log.Printf("%s: %s (V %d%s): no candidates", line.Item, line.Base, line.Table.Current.V, eolMark(line.Table.Current))
 		default:
 			tables++
 			var cs []string
 			for _, c := range line.Table.Candidates {
 				cs = append(cs, fmt.Sprintf("%s (V %d%s)", c.Ref, c.V, eolMark(c)))
 			}
-			log.Printf("%s: %s (V %d%s) → %s", it.ID, line.Base, line.Table.Current.V, eolMark(line.Table.Current), strings.Join(cs, ", "))
+			log.Printf("%s: %s (V %d%s) → %s", line.Item, line.Base, line.Table.Current.V, eolMark(line.Table.Current), strings.Join(cs, ", "))
 		}
 		if line.Table != nil {
 			for _, d := range line.Table.Dropped {
-				log.Printf("%s: candidate not measured: %s", it.ID, d)
-			}
-		}
-		if enc != nil {
-			if err := enc.Encode(line); err != nil {
-				return err
+				log.Printf("%s: candidate not measured: %s", line.Item, d)
 			}
 		}
 	}
-	log.Printf("%d items: %d with a table, %d with no candidates, %d with no table", len(selected), tables, empty, none)
+	if *out != "" {
+		f, err := os.Create(*out)
+		if err != nil {
+			return err
+		}
+		enc := json.NewEncoder(f)
+		for _, line := range lines {
+			if err := enc.Encode(line); err != nil {
+				f.Close()
+				return err
+			}
+		}
+		if err := f.Close(); err != nil {
+			return err
+		}
+	}
+	log.Printf("%d items: %d with a table, %d with no candidates, %d with no table, %d failed to measure", len(selected), tables, empty, none, failed)
+	if failed > 0 {
+		return fmt.Errorf("measuring failed for %d items; run bases again", failed)
+	}
 	return nil
 }
 
@@ -471,6 +452,7 @@ type verifyConfig struct {
 	maxRepairRounds   int
 	lint              string
 	maxBaseCandidates int
+	baseEOL           string
 }
 
 // newProposer measures base images as the harness measures O′ and C: the
@@ -490,7 +472,7 @@ func newProposer(scanner *eval.TrivyScanner, dbVersion string, cache *eval.Cache
 // differs, running Hadolint from its container image, which the adapter's
 // image cannot (D2), and the baseimage stage has the harness's scanner,
 // which the adapter has none of (D2).
-func buildOptimizer(stages, hadolintImage string, proposer pipeline.TableProposer, maxBases int) (eval.Optimizer, pipeline.LLM, verifyConfig, error) {
+func buildOptimizer(stages, hadolintImage string, proposer pipeline.TableProposer, maxBases int, avoidEOL bool) (eval.Optimizer, pipeline.LLM, verifyConfig, error) {
 	if stages == "noop" {
 		return eval.NoopOptimizer{}, pipeline.LLM{}, verifyConfig{}, nil
 	}
@@ -502,13 +484,14 @@ func buildOptimizer(stages, hadolintImage string, proposer pipeline.TablePropose
 	// A pipeline without an LLM stage (the rule-based baseline) needs no
 	// gateway, and must not record a model, prompt or sampling it never used.
 	if !slices.Contains(names, pipeline.GenerateStageName) && !slices.Contains(names, pipeline.VerifyStageName) {
-		p, err := pipeline.New(names, pipeline.Deps{Proposer: proposer})
+		p, err := pipeline.New(names, pipeline.Deps{Proposer: proposer, AvoidEOL: avoidEOL})
 		if err != nil {
 			return nil, pipeline.LLM{}, verifyConfig{}, err
 		}
 		var vcfg verifyConfig
 		if slices.Contains(names, pipeline.BaseImageStageName) {
 			vcfg.maxBaseCandidates = maxBases
+			vcfg.baseEOL = eolMode(avoidEOL)
 		}
 		return &eval.PipelineOptimizer{Pipeline: p}, pipeline.LLM{}, vcfg, nil
 	}
@@ -530,6 +513,7 @@ func buildOptimizer(stages, hadolintImage string, proposer pipeline.TablePropose
 	for _, n := range names {
 		if n == pipeline.BaseImageStageName {
 			vcfg.maxBaseCandidates = maxBases
+			vcfg.baseEOL = eolMode(avoidEOL)
 		}
 		if n != pipeline.VerifyStageName {
 			continue
@@ -545,11 +529,19 @@ func buildOptimizer(stages, hadolintImage string, proposer pipeline.TablePropose
 		}
 	}
 
-	p, err := pipeline.New(names, pipeline.Deps{LLM: llm, Verifier: verifier, MaxRepairRounds: cfg.MaxRepairRounds, Proposer: proposer})
+	p, err := pipeline.New(names, pipeline.Deps{LLM: llm, Verifier: verifier, MaxRepairRounds: cfg.MaxRepairRounds, Proposer: proposer, AvoidEOL: avoidEOL})
 	if err != nil {
 		return nil, pipeline.LLM{}, verifyConfig{}, err
 	}
 	return &eval.PipelineOptimizer{Pipeline: p}, llm, vcfg, nil
+}
+
+// eolMode is --base-eol's value, for the run info.
+func eolMode(avoid bool) string {
+	if avoid {
+		return "avoid"
+	}
+	return "ignore"
 }
 
 // codeVersion is the commit this binary was built from, as `go build`
@@ -962,6 +954,11 @@ func runPrompts(args []string) error {
 			return fmt.Errorf("%s.runs.jsonl: %v", base, err)
 		}
 		info := infos[0]
+		if names := strings.Split(info.Stages, ","); slices.Contains(names, pipeline.RebaseStageName) && slices.Contains(names, pipeline.GenerateStageName) {
+			// The model was sent the rebased draft and the fixed base, not
+			// the original and the table these calls are rebuilt from.
+			return fmt.Errorf("%s: the hybrid's (%s) calls are not reconstructed; its records carry the gateway's token usage", file, info.Stages)
+		}
 		budget := dockerfile.Budget{MaxTokens: info.MaxTokens, ContextWindow: info.ContextWindow}
 		recs, err := eval.ReadRecords(file)
 		if err != nil {

@@ -19,6 +19,7 @@ import (
 	"errors"
 	"os"
 	"path/filepath"
+	"strings"
 	"testing"
 
 	"github.com/stretchr/testify/require"
@@ -41,12 +42,16 @@ func (s stubRegistry) ImageSize(_ context.Context, ref string) (lookup.ImageSize
 	return lookup.ImageSize{Digest: "d:" + ref, Size: int64(40e6 + len(ref))}, nil
 }
 
-// stubScanner finds one high per image, none in trixie.
+// stubScanner finds one high per image, none in trixie, and none in
+// bullseye, whose release is past its end of life: its V reads low.
 type stubScanner struct{}
 
 func (stubScanner) ScanImage(_ context.Context, ref, _ string) (baseimage.ImageScan, error) {
 	if ref == "python:3.12-slim-trixie" {
 		return baseimage.ImageScan{Result: score.NewScanResult(nil)}, nil
+	}
+	if strings.Contains(ref, "bullseye") {
+		return baseimage.ImageScan{Result: score.NewScanResult(nil), EOSL: true}, nil
 	}
 	return baseimage.ImageScan{Result: score.NewScanResult([]score.Vulnerability{{ID: "CVE-1", Package: "p", Severity: score.SeverityHigh}})}, nil
 }
@@ -157,4 +162,84 @@ func TestGenerate_PromptWithTableGolden(t *testing.T) {
 	require.Equal(t, readTestdata(t, "generate_prompt_table.golden"), sent.Messages[0].Content)
 	require.Equal(t, readTestdata(t, "generate_prompt.golden")+st.BaseTable.Render(), sent.Messages[0].Content,
 		"the table follows the baseline prompt unchanged (the report fits either way)")
+}
+
+// With AvoidEOL the stage's tables mark end-of-life rows and state the rule
+// that avoids them; without it the table is as before.
+func TestBaseImage_AvoidEOL(t *testing.T) {
+	run := func(avoid bool) *State {
+		st := &State{Original: "FROM python:3.12-slim-bullseye\n"}
+		stage, err := New([]string{BaseImageStageName}, Deps{Proposer: stubProposer("3.12-slim-bullseye", "3.12-slim-bookworm", "3.13-slim-bookworm"), AvoidEOL: avoid})
+		require.NoError(t, err)
+		require.NoError(t, stage.Run(context.Background(), st))
+		require.NotNil(t, st.BaseTable, "%v", st.Diagnostics)
+		return st
+	}
+	st := run(true)
+	require.True(t, st.BaseTable.AvoidEOL)
+	require.Contains(t, st.PromptSections[0], "| python:3.12-slim-bullseye (current) | 40.0 MB | 0 | 0 | 0 | 0 | 0 | yes |")
+	require.Contains(t, st.PromptSections[0], "move off an end-of-life current base")
+
+	st = run(false)
+	require.False(t, st.BaseTable.AvoidEOL)
+	require.NotContains(t, st.PromptSections[0], "End of life")
+}
+
+// TestGenerate_PromptWithEOLTableGolden pins the prompt with an
+// end-of-life-aware table.
+func TestGenerate_PromptWithEOLTableGolden(t *testing.T) {
+	var sent sentRequest
+	gw := fakeGateway(t, "FROM python:3.12-slim\n", &sent)
+	st := &State{
+		Original:   strings.Replace(readTestdata(t, "generate_input.Dockerfile"), "FROM python:3.11-slim", "FROM python:3.12-slim-bullseye", 1),
+		ScanReport: readTestdata(t, "generate_scanreport.json"),
+	}
+	p, err := New([]string{BaseImageStageName, GenerateStageName}, Deps{
+		LLM: LLM{
+			APIBaseURL: gw.URL, APIKey: "key", Model: "test-model",
+			Prompt: dockerfile.DefaultPrompt,
+			Budget: dockerfile.Budget{MaxTokens: 4096, ContextWindow: 32768},
+		},
+		Proposer: stubProposer("3.12-slim-bullseye", "3.12-slim-bookworm", "3.13-slim-bookworm"),
+		AvoidEOL: true,
+	})
+	require.NoError(t, err)
+	require.NoError(t, p.Run(context.Background(), st))
+	require.NotNil(t, st.BaseTable, "%v", st.Diagnostics)
+	require.True(t, st.BaseTable.Current.EOSL, "the current base is the end-of-life row")
+
+	golden := filepath.Join("testdata", "generate_prompt_table_eol.golden")
+	if *update {
+		require.NoError(t, os.WriteFile(golden, []byte(sent.Messages[0].Content), 0o644))
+	}
+	require.Equal(t, readTestdata(t, "generate_prompt_table_eol.golden"), sent.Messages[0].Content)
+}
+
+// TestGenerate_PromptHybridGolden pins the hybrid's prompt: the draft on the
+// base the rule chose, and the fixed-base section instead of the table.
+func TestGenerate_PromptHybridGolden(t *testing.T) {
+	var sent sentRequest
+	gw := fakeGateway(t, "FROM python:3.12-slim-bookworm\n", &sent)
+	st := &State{
+		Original:   strings.Replace(readTestdata(t, "generate_input.Dockerfile"), "FROM python:3.11-slim", "FROM python:3.12-slim-bullseye", 1),
+		ScanReport: readTestdata(t, "generate_scanreport.json"),
+	}
+	p, err := New([]string{BaseImageStageName, RebaseStageName, GenerateStageName}, Deps{
+		LLM: LLM{
+			APIBaseURL: gw.URL, APIKey: "key", Model: "test-model",
+			Prompt: dockerfile.DefaultPrompt,
+			Budget: dockerfile.Budget{MaxTokens: 4096, ContextWindow: 32768},
+		},
+		Proposer: stubProposer("3.12-slim-bullseye", "3.12-slim-bookworm", "3.13-slim-bookworm"),
+		AvoidEOL: true,
+	})
+	require.NoError(t, err)
+	require.NoError(t, p.Run(context.Background(), st))
+	require.Equal(t, "python:3.12-slim-bookworm", st.FixedBase, "%v", st.Diagnostics)
+
+	golden := filepath.Join("testdata", "generate_prompt_hybrid.golden")
+	if *update {
+		require.NoError(t, os.WriteFile(golden, []byte(sent.Messages[0].Content), 0o644))
+	}
+	require.Equal(t, readTestdata(t, "generate_prompt_hybrid.golden"), sent.Messages[0].Content)
 }

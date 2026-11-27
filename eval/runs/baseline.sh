@@ -16,7 +16,9 @@
 # each pipeline of the study does. Like eval/runs/study.sh, it runs twice,
 # the second pass retrying the attempts the machine broke (a registry rate
 # limit). Base image pulls go through the Docker login (Docker Hub limits
-# pulls per hour). Run from a committed tree.
+# pulls per hour). The rule ignores end of life, as in the TDK report
+# (BASE_EOL=ignore); eval/runs/final.sh runs the end-of-life-aware rule. Run
+# from a committed tree.
 set -eu
 
 out=${1:?usage: eval/runs/baseline.sh RESULTS_DIR W2_RECORDS}
@@ -32,6 +34,7 @@ for pass in 1 2; do
 	"$out/sleeko-eval" run \
 		--manifest eval/benchmark/v1.yaml \
 		--pipeline baseimage,rebase --name Rebase --reps 1 --tables "$tables" \
+		--base-eol "${BASE_EOL:-ignore}" \
 		--concurrency "$concurrency" --build-timeout 10m \
 		--max-original-age "${MAX_ORIGINAL_AGE:-12h}" \
 		--out "$out/baseline.jsonl"

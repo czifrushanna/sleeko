@@ -17,7 +17,6 @@ package pipeline
 import (
 	"context"
 	"fmt"
-	"strings"
 
 	"github.com/czifrushanna/sleeko/pkg/baseimage"
 	"github.com/czifrushanna/sleeko/pkg/dfparse"
@@ -34,6 +33,8 @@ const BaseImageStageName = "baseimage"
 // diagnostic and the prompt stays as it is.
 type BaseImage struct {
 	proposer TableProposer
+	// avoidEOL sets each table's AvoidEOL.
+	avoidEOL bool
 }
 
 // TableProposer gives the base image table for a current base image.
@@ -67,6 +68,7 @@ func (b *BaseImage) Run(ctx context.Context, st *State) error {
 	if len(table.Candidates) == 0 {
 		return skip("%s has no newer image in its family", base)
 	}
+	table.AvoidEOL = b.avoidEOL
 	st.BaseTable = &table
 	st.PromptSections = append(st.PromptSections, table.Render())
 	return nil
@@ -97,31 +99,9 @@ func baseRef(dockerfile, target string) (*dfparse.File, dfparse.FromRef, error) 
 	if err != nil {
 		return nil, dfparse.FromRef{}, err
 	}
-	refs, err := f.FromRefs(nil)
+	ref, err := f.BaseRef(target)
 	if err != nil {
 		return nil, dfparse.FromRef{}, err
 	}
-	i := len(refs) - 1
-	if target != "" {
-		i = -1
-		for j, s := range f.Stages {
-			if s.Name == strings.ToLower(target) {
-				i = j
-			}
-		}
-		if i < 0 {
-			return nil, dfparse.FromRef{}, fmt.Errorf("no stage named %s", target)
-		}
-	}
-	for refs[i].BaseStage >= 0 {
-		i = refs[i].BaseStage
-	}
-	switch r := refs[i]; {
-	case r.Scratch:
-		return nil, dfparse.FromRef{}, fmt.Errorf("the final stage is built FROM scratch")
-	case len(r.Unresolved) > 0:
-		return nil, dfparse.FromRef{}, fmt.Errorf("the final stage's base %s uses unresolved variables", r.Raw)
-	default:
-		return f, r, nil
-	}
+	return f, ref, nil
 }

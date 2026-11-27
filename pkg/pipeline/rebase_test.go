@@ -103,3 +103,62 @@ func TestRebase_AfterBaseImage(t *testing.T) {
 	require.Equal(t, "FROM python:3.12-slim-trixie\nCMD [\"app\"]\n", st.Candidate)
 	require.Empty(t, st.Diagnostics)
 }
+
+// TestRebase_AvoidsEOL: the rule leaves an end-of-life base for a supported
+// one, though the end-of-life image's V reads lower; ignoring end of life,
+// it keeps the end-of-life base.
+func TestRebase_AvoidsEOL(t *testing.T) {
+	run := func(avoid bool) *State {
+		p, err := New([]string{BaseImageStageName, RebaseStageName}, Deps{Proposer: stubProposer("3.12-slim-bullseye", "3.12-slim-bookworm", "3.13-slim-bookworm"), AvoidEOL: avoid})
+		require.NoError(t, err)
+		st := &State{Original: "FROM python:3.12-slim-bullseye\nCMD [\"app\"]\n"}
+		require.NoError(t, p.Run(context.Background(), st))
+		return st
+	}
+	require.Equal(t, "FROM python:3.12-slim-bookworm\nCMD [\"app\"]\n", run(true).Candidate, "the smaller of the two supported candidates")
+	st := run(false)
+	require.Equal(t, "FROM python:3.12-slim-bullseye\nCMD [\"app\"]\n", st.Candidate)
+	require.Equal(t, []Diagnostic{{Stage: RebaseStageName, Message: "original kept: no candidate is better than python:3.12-slim-bullseye"}}, st.Diagnostics)
+}
+
+// In the hybrid, rebase hands the model its choice: the rebased draft, the
+// fixed base for verify, and the fixed-base section in place of the table.
+func TestRebase_FixesTheBaseForTheModel(t *testing.T) {
+	m := func(ref string, v int, eol bool) baseimage.Measurement {
+		return baseimage.Measurement{Ref: ref, V: v, Size: 10, EOSL: eol}
+	}
+	const original = "FROM python:3.12-slim-bullseye\nCMD [\"app\"]\n"
+	table := &baseimage.Table{AvoidEOL: true, Current: m("python:3.12-slim-bullseye", 3, true), Candidates: []baseimage.Measurement{m("python:3.12-slim-bookworm", 20, false)}}
+
+	st := &State{Original: original, BaseTable: table, PromptSections: []string{"other", table.Render()}}
+	require.NoError(t, Rebase{}.Run(context.Background(), st))
+	require.Equal(t, "FROM python:3.12-slim-bookworm\nCMD [\"app\"]\n", st.Draft)
+	require.Equal(t, st.Draft, st.Candidate)
+	require.Equal(t, "python:3.12-slim-bookworm", st.FixedBase)
+	require.Len(t, st.PromptSections, 2)
+	require.Equal(t, "other", st.PromptSections[0])
+	require.NotContains(t, st.PromptSections[1], "| Base image |", "the table gives way")
+	require.Contains(t, st.PromptSections[1], "changed from python:3.12-slim-bullseye to python:3.12-slim-bookworm")
+	require.Contains(t, st.PromptSections[1], "(V = 10×critical + 5×high + 2×medium + 1×low: 3 for python:3.12-slim-bullseye, 20 for python:3.12-slim-bookworm)")
+	require.Contains(t, st.PromptSections[1], "python:3.12-slim-bullseye is on an end-of-life release")
+	require.Contains(t, st.PromptSections[1], "Keep the final stage's FROM python:3.12-slim-bookworm exactly as written")
+
+	// No better candidate: the current base is fixed.
+	kept := &baseimage.Table{Current: m("python:3.12-slim-bookworm", 5, false), Candidates: []baseimage.Measurement{m("python:3.13-slim-bookworm", 9, false)}}
+	st = &State{Original: "FROM python:3.12-slim-bookworm\n", BaseTable: kept, PromptSections: []string{kept.Render()}}
+	require.NoError(t, Rebase{}.Run(context.Background(), st))
+	require.Equal(t, "python:3.12-slim-bookworm", st.FixedBase)
+	require.Equal(t, st.Original, st.Draft)
+	require.Contains(t, st.PromptSections[0], "measured candidates offered none better than python:3.12-slim-bookworm")
+
+	// No table, or a FROM rebase cannot rewrite: nothing is fixed.
+	st = &State{Original: original}
+	require.NoError(t, Rebase{}.Run(context.Background(), st))
+	require.Empty(t, st.FixedBase)
+	require.Empty(t, st.Draft)
+	multiline := "FROM \\\n  python:3.12-slim-bullseye\nCMD [\"app\"]\n"
+	st = &State{Original: multiline, BaseTable: table, PromptSections: []string{table.Render()}}
+	require.NoError(t, Rebase{}.Run(context.Background(), st))
+	require.Empty(t, st.FixedBase)
+	require.Equal(t, []string{table.Render()}, st.PromptSections, "the model gets the table, as in W2")
+}

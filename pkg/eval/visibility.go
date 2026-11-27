@@ -269,9 +269,9 @@ func Visibility(records []Record, pipelines []string, scanDirs map[string]string
 			}
 			decide := map[string]bool{
 				VisibilityRules[0]: successWith(v, tol, nil, false),
-				VisibilityRules[1]: successWith(v, tol, map[score.GateID]func(Record) score.Status{score.G6NoNewSevere: func(Record) score.Status { return low }}, false),
-				VisibilityRules[2]: successWith(v, tol, map[score.GateID]func(Record) score.Status{score.G6NoNewSevere: func(Record) score.Status { return high }}, false),
-				VisibilityRules[3]: successWith(v, tol, map[score.GateID]func(Record) score.Status{score.G6NoNewSevere: func(Record) score.Status { return score.Pass }}, false),
+				VisibilityRules[1]: successWith(v, tol, bothG6(func(Record) score.Status { return low }), false),
+				VisibilityRules[2]: successWith(v, tol, bothG6(func(Record) score.Status { return high }), false),
+				VisibilityRules[3]: successWith(v, tol, bothG6(func(Record) score.Status { return score.Pass }), false),
 			}
 			for rule, ok := range decide {
 				o := per[rule][r.Item]

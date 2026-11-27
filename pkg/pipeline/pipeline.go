@@ -84,6 +84,17 @@ type State struct {
 	PromptSections []string
 	// BaseTable is the base image candidate table offered, if any.
 	BaseTable *baseimage.Table
+	// Draft is the Dockerfile generate asks the model to improve, when an
+	// earlier stage prepared one (rebase, in the hybrid: Original on the
+	// base the rule chose); generate uses Original otherwise.
+	Draft string
+	// FixedBase is the final stage's base the rule fixed, for the verify
+	// stage to hold the model to (CheckKeptBase); empty when none was.
+	FixedBase string
+	// Target is the stage of Original the image is built from (docker build
+	// --target), when it is not the final one, for the verify stage to
+	// hold the candidate to (CheckStages).
+	Target string
 }
 
 // VerifyRound is the verification of one candidate.
@@ -184,13 +195,16 @@ type Deps struct {
 	// or tables recorded by an earlier run); without one the
 	// baseimage stage is skipped (the adapter has no scanner, D2).
 	Proposer TableProposer
+	// AvoidEOL makes the baseimage stage's tables end-of-life-aware (see
+	// baseimage.Table.AvoidEOL), for the model and for rebase's rule.
+	AvoidEOL bool
 }
 
 // constructors maps every stage name accepted in configuration to its
 // constructor.
 var constructors = map[string]func(Deps) Stage{
 	GenerateStageName:  func(d Deps) Stage { return NewGenerate(d.LLM) },
-	BaseImageStageName: func(d Deps) Stage { return &BaseImage{proposer: d.Proposer} },
+	BaseImageStageName: func(d Deps) Stage { return &BaseImage{proposer: d.Proposer, avoidEOL: d.AvoidEOL} },
 	RebaseStageName:    func(Deps) Stage { return Rebase{} },
 	VerifyStageName: func(d Deps) Stage {
 		return &Verify{llm: d.LLM, verifier: d.Verifier, maxRounds: d.MaxRepairRounds}

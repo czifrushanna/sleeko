@@ -137,19 +137,3 @@ func TestNewSevereWithInventory(t *testing.T) {
 		"CVE-SAME": Certain, "CVE-OLDER": Probable, "CVE-ADDED": Absent, "CVE-DOWN": New,
 	}, newSevere(o, c, inv))
 }
-
-func TestTrivyPackages(t *testing.T) {
-	report := []byte(`{"SchemaVersion": 2, "Results": [
-	  {"Target": "x (debian 12.8)", "Class": "os-pkgs", "Packages": [
-	    {"Name": "zlib1g", "Version": "1.2.13.dfsg", "Release": "1", "Epoch": 1},
-	    {"Name": "libc6", "Version": "2.36", "Release": "9+deb12u9"}]},
-	  {"Target": "Python", "Class": "lang-pkgs", "Packages": [
-	    {"Name": "urllib3", "Version": "2.2.3"}]}]}`)
-	pkgs, err := trivyPackages(report)
-	require.NoError(t, err)
-	require.Equal(t, []InstalledPackage{
-		{Name: "zlib1g", Version: "1:1.2.13.dfsg-1"},
-		{Name: "libc6", Version: "2.36-9+deb12u9"},
-		{Name: "urllib3", Version: "2.2.3"},
-	}, pkgs)
-}

@@ -76,6 +76,12 @@ type ScanOutput struct {
 	// so findings disclosed since are missing. Nil in scans cached before
 	// it was recorded, which are scanned again.
 	EOSL *bool
+	// Packages is every package in the image, vulnerable or not, so a
+	// finding can be told apart as new to C or only newly reported (the
+	// refined G6). PackagesListed says the scan listed them: scans saved
+	// before it was recorded have none, and cached ones are scanned again.
+	Packages       []score.Package `json:",omitempty"`
+	PackagesListed bool            `json:",omitempty"`
 }
 
 // Scanner scans images with a fixed scanner version and database.
@@ -101,6 +107,8 @@ type OptimizeInput struct {
 	// Repetition is the attempt's repetition number, added to the LLM's
 	// base seed so repetitions sample differently.
 	Repetition int
+	// Target is the item's build stage (--target); empty for the final one.
+	Target string
 }
 
 // OptimizeOutput is one pipeline run's result.

@@ -64,7 +64,11 @@ func NewGenerate(llm LLM) *Generate {
 func (g *Generate) Name() string { return GenerateStageName }
 
 func (g *Generate) Run(ctx context.Context, st *State) error {
-	prompt := dockerfile.BuildPromptWith(g.llm.Prompt, st.Original, st.ScanReport, g.llm.Budget, strings.Join(st.PromptSections, ""))
+	input := st.Original
+	if st.Draft != "" {
+		input = st.Draft
+	}
+	prompt := dockerfile.BuildPromptWith(g.llm.Prompt, input, st.ScanReport, g.llm.Budget, strings.Join(st.PromptSections, ""))
 	messages := []dockerfile.Message{{Role: "user", Content: prompt}}
 	optimized, usage, err := dockerfile.Chat(ctx, g.llm.APIBaseURL, g.llm.APIKey, g.llm.Model, messages, g.llm.Budget.MaxTokens, g.llm.sampling(st))
 	st.LLMRounds++
