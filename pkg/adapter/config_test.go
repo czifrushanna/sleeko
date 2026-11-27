@@ -187,6 +187,7 @@ func TestLoadConfig_Pipeline(t *testing.T) {
 		{"spaces and empty entries are ignored", " generate , ", []string{"generate"}, ""},
 		{"unknown stage refuses to start", "generate,verfiy", nil, `unknown stage "verfiy"`},
 		{"only separators", ",", nil, "no stages configured"},
+		{"the build stage refuses to start: the adapter cannot build", "generate,verify,build", nil, "only the evaluation harness can do"},
 	}
 	for _, c := range cases {
 		t.Run(c.name, func(t *testing.T) {

@@ -9,6 +9,7 @@ package adapter
 import (
 	"fmt"
 	"os"
+	"slices"
 	"strconv"
 	"time"
 
@@ -152,6 +153,9 @@ func LoadConfig() (*Config, error) {
 		names, err := pipeline.ParseNames(v)
 		if err != nil {
 			return nil, fmt.Errorf("invalid %s %q: %w", envPipeline, v, err)
+		}
+		if slices.Contains(names, pipeline.BuildStageName) {
+			return nil, fmt.Errorf("invalid %s %q: the %s stage builds candidates, which only the evaluation harness can do", envPipeline, v, pipeline.BuildStageName)
 		}
 		cfg.Pipeline = names
 	}

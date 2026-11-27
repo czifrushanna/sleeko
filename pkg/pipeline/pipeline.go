@@ -95,6 +95,15 @@ type State struct {
 	// --target), when it is not the final one, for the verify stage to
 	// hold the candidate to (CheckStages).
 	Target string
+	// Builder builds candidates for the build stage. The evaluation harness
+	// sets one per optimization; the adapter has none.
+	Builder Builder
+	// BuildRounds records each round of the build stage.
+	BuildRounds []BuildRound
+	// BuilderUnavailable is set when a build could not tell whether the
+	// candidate builds (the machine broke it): an evaluation must not count
+	// such a run against the pipeline.
+	BuilderUnavailable bool
 }
 
 // VerifyRound is the verification of one candidate.
@@ -207,6 +216,12 @@ type Deps struct {
 	// AvoidEOL makes the baseimage stage's tables end-of-life-aware (see
 	// baseimage.Table.AvoidEOL), for the model and for rebase's rule.
 	AvoidEOL bool
+	// Builds says the caller gives each optimization a Builder (State), as
+	// the evaluation harness does; without it New refuses the build stage,
+	// so the adapter cannot be configured with one.
+	Builds bool
+	// MaxBuildRounds bounds the build stage's repair rounds.
+	MaxBuildRounds int
 }
 
 // constructors maps every stage name accepted in configuration to its
@@ -217,6 +232,9 @@ var constructors = map[string]func(Deps) Stage{
 	RebaseStageName:    func(Deps) Stage { return Rebase{} },
 	VerifyStageName: func(d Deps) Stage {
 		return &Verify{llm: d.LLM, verifier: d.Verifier, maxRounds: d.MaxRepairRounds}
+	},
+	BuildStageName: func(d Deps) Stage {
+		return &Build{llm: d.LLM, verifier: d.Verifier, maxRounds: d.MaxBuildRounds}
 	},
 }
 
@@ -267,6 +285,9 @@ func New(names []string, deps Deps) (*Pipeline, error) {
 		ctor, ok := constructors[n]
 		if !ok {
 			return nil, fmt.Errorf("unknown stage %q", n)
+		}
+		if n == BuildStageName && !deps.Builds {
+			return nil, fmt.Errorf("the %s stage builds candidates, which only the evaluation harness can do", n)
 		}
 		stages = append(stages, ctor(deps))
 	}
