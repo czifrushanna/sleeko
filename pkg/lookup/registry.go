@@ -104,6 +104,12 @@ var digestRef = regexp.MustCompile(`^sha256:[0-9a-f]{64}$`)
 // pulled.
 var ErrBadDigest = errors.New("bad digest")
 
+// ErrNoTagList is a repository whose tags the registry does not list (it
+// answers 404): retired repositories such as mcr.microsoft.com/dotnet/core/*,
+// whose images can still be pulled. It is the registry's answer, not a
+// failure a retry may fix.
+var ErrNoTagList = errors.New("the registry does not list its tags")
+
 func ParseImageRef(ref string) (ImageRef, error) {
 	ref = strings.TrimSpace(ref)
 	if ref == "" || strings.ContainsAny(ref, "$ ") {
@@ -342,6 +348,9 @@ func (c *Client) ListTags(ctx context.Context, ref string) ([]string, error) {
 		link := resp.Header.Get("Link")
 		status := resp.Status
 		resp.Body.Close()
+		if resp.StatusCode == http.StatusNotFound {
+			return nil, fmt.Errorf("list tags of %s: %s: %w", r.Repository, status, ErrNoTagList)
+		}
 		if resp.StatusCode != http.StatusOK {
 			return nil, fmt.Errorf("list tags of %s: %s", r.Repository, status)
 		}

@@ -17,6 +17,7 @@ package baseimage
 import (
 	"context"
 	"errors"
+	"fmt"
 	"testing"
 
 	"github.com/stretchr/testify/require"
@@ -27,11 +28,12 @@ import (
 
 // fakeRegistry serves tags and sizes; a ref mapped to size 0 fails.
 type fakeRegistry struct {
-	tags  []string
-	sizes map[string]lookup.ImageSize
+	tags    []string
+	tagsErr error
+	sizes   map[string]lookup.ImageSize
 }
 
-func (f *fakeRegistry) ListTags(context.Context, string) ([]string, error) { return f.tags, nil }
+func (f *fakeRegistry) ListTags(context.Context, string) ([]string, error) { return f.tags, f.tagsErr }
 
 func (f *fakeRegistry) ImageSize(_ context.Context, ref string) (lookup.ImageSize, error) {
 	s, ok := f.sizes[ref]
@@ -121,6 +123,18 @@ func TestPropose_Errors(t *testing.T) {
 
 	_, err = p.Propose(context.Background(), "${BASE}")
 	require.ErrorIs(t, err, ErrNoRule)
+
+	// A repository whose tags the registry does not list (a retired one, still
+	// pullable): the rule's refusal; another listing failure may pass.
+	reg := p.Registry.(*fakeRegistry)
+	reg.tagsErr = fmt.Errorf("list tags of dotnet/core/aspnet: 404 Not Found: %w", lookup.ErrNoTagList)
+	_, err = p.Propose(context.Background(), "python:3.10-slim")
+	require.ErrorIs(t, err, ErrNoRule)
+	require.ErrorContains(t, err, "list tags of python:3.10-slim")
+	reg.tagsErr = errors.New("list tags of library/python: 503 Service Unavailable")
+	_, err = p.Propose(context.Background(), "python:3.10-slim")
+	require.Error(t, err)
+	require.NotErrorIs(t, err, ErrNoRule)
 }
 
 func TestPropose_UntaggedBase(t *testing.T) {

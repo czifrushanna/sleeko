@@ -179,7 +179,8 @@ func Official(ref lookup.ImageRef) bool {
 
 // ErrNoRule matches the errors of a base image the candidate rule makes no
 // table for, whenever it is asked (a reference it cannot read, one pinned by
-// digest, or not an official image), as opposed to one it could not measure
+// digest, not an official image, or a repository whose tags the registry
+// does not list), as opposed to one it could not measure
 // this time (a registry or scanner failure), which a retry may fix.
 var ErrNoRule = errors.New("the candidate rule makes no table for this image")
 
@@ -214,6 +215,9 @@ func (p *Proposer) Propose(ctx context.Context, current string) (Table, error) {
 
 	tags, err := p.Registry.ListTags(ctx, current)
 	if err != nil {
+		if errors.Is(err, lookup.ErrNoTagList) {
+			return Table{}, noRuleError{fmt.Errorf("list tags of %s: %w", current, err)}
+		}
 		return Table{}, fmt.Errorf("list tags of %s: %w", current, err)
 	}
 	max := p.Max
