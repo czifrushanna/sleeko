@@ -134,6 +134,7 @@ func TestListTags(t *testing.T) {
 
 	_, err = c.ListTags(ctx, host+"/library/nothere")
 	require.ErrorContains(t, err, "404 Not Found")
+	require.ErrorIs(t, err, ErrNoTagList, "a 404 is the registry's answer")
 	_, err = c.ListTags(ctx, "python:${TAG}")
 	require.Error(t, err)
 }

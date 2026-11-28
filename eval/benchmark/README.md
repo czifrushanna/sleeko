@@ -130,10 +130,12 @@ over the study's candidates it flags 3, all of which failed G4. Reports
 leave the check out where it never failed, so the study's read as before.
 `eval/runs/w2.sh` (`baseimage,generate,verify`)
 is W0+W1+W2: first `sleeko-eval bases` measures each item's base image table
-(official images only; same image, distribution family and major version, no
-older than the current base; up to 4 candidates, the current release line
-first) with the same Trivy and database, pulling by digest through the Docker
-login, and caching scans by digest; then the run offers each table in the
+(official images only, and none for a retired repository whose tags the
+registry no longer lists, such as `mcr.microsoft.com/dotnet/core/*`; same
+image, distribution family and major version, no older than the current
+base; up to 4 candidates, the current release line first) with the same
+Trivy and database, pulling by digest through the Docker login, and caching
+scans by digest; then the run offers each table in the
 prompt. Records carry `base_image` (the table, the chosen final base of the
 built target, `changed`, `off_table`), and the report counts kept, from-table,
 off-table and lowest-V choices. Every scanned image (O′, C, table rows) records
