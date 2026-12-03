@@ -16,7 +16,10 @@
 
     python3 eval/plots/build_failures.py RESULTS_DIR [--baseline BASELINE_DIR] [OUT.md]
 
-reads the G4_build reasons of the records and sorts each failure into one
+reads the G4_build reasons of the records (benchmark v1: w0, w1 and w2, with
+the baseline from --baseline; the final study on benchmark v2, when
+RESULTS_DIR has no w1.jsonl: its six arms, rule, rule-eol, w0, w2eol, hybrid
+and hybrid-b) and sorts each failure into one
 cause by fixed rules, the first that matches. The records keep only the tail
 of the build log, so for a long install command the error itself may be cut
 off; the step that failed is always kept, and a failure is then classified by
@@ -31,6 +34,8 @@ import sys
 from collections import Counter
 
 PIPELINES = [("w0", "W0"), ("w1", "W0+W1"), ("w2", "W0+W1+W2")]
+FINAL_ARMS = [("rule", "Rebase"), ("rule-eol", "Rebase-EOL"), ("w0", "W0"),
+              ("w2eol", "W0+W1+W2-EOL"), ("hybrid", "Hybrid"), ("hybrid-b", "Hybrid+B")]
 
 # Causes, in the order they are tried and shown.
 CAUSES = [
@@ -150,7 +155,8 @@ def main():
     results = args[0]
     out = args[1] if len(args) == 2 else os.path.join(results, "build-failures.md")
 
-    sources = [(name, os.path.join(results, f"{key}.jsonl")) for key, name in PIPELINES]
+    arms = PIPELINES if os.path.exists(os.path.join(results, "w1.jsonl")) else FINAL_ARMS
+    sources = [(name, os.path.join(results, f"{key}.jsonl")) for key, name in arms]
     if baseline:
         sources.append(("Baseline", os.path.join(baseline, "baseline.jsonl")))
     counts, rows = {}, []
