@@ -1,9 +1,9 @@
-# Results of the paper's study
+# Results on benchmark v1
 
 The data behind every number and figure of the TDK paper *Automated
 Generation of Optimized Dockerfiles in Harbor* (BME VIK, 2026). How it was
 produced, and how to recreate the outputs from it, is in
-[`../REPRODUCE.md`](../REPRODUCE.md).
+[`../../REPRODUCE.md`](../../REPRODUCE.md).
 
 | Directory | Content |
 |---|---|

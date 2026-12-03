@@ -9,7 +9,7 @@ branch (`pipeline`).
 ## The paper's results
 
 Everything the paper reports was computed from the files in
-[`eval/results/`](results/README.md): the records of every attempt, the
+[`eval/results/benchmark-v1/`](results/benchmark-v1/README.md): the records of every attempt, the
 scans of every image, the run logs, the reports and analyses, and the
 figures. They can be recreated from these files directly, without running
 the study again; the commands of [step 8](#8-recreate-the-papers-results)
@@ -195,7 +195,7 @@ Repeat it on the records of later runs to compare.
 ## 7. Secrets in the original Dockerfiles
 
 ```sh
-bin/sleeko-eval secrets -out eval/results/secrets.md \
+bin/sleeko-eval secrets -out eval/results/benchmark-v1/secrets.md \
   RESULTS_DIR/w0.jsonl RESULTS_DIR/w1.jsonl RESULTS_DIR/w2.jsonl
 ```
 
@@ -212,7 +212,7 @@ With the committed results, the paper's outputs are recreated without
 running anything against a registry or a model:
 
 ```sh
-D=eval/results
+D=eval/results/benchmark-v1
 bin/sleeko-eval report --out OUT/w2-report.md $D/2026-10-21/w2.jsonl          # and w0, w1, the baseline
 bin/sleeko-eval compare --a W0 --b W0+W1+W2 --out OUT/w0-vs-w2.md \
   $D/2026-10-21/w0.jsonl $D/2026-10-21/w2.jsonl
@@ -235,7 +235,7 @@ classified by, so each decision can be checked.
 
 Each output is identical to its committed copy; `analyze` needs the pinned
 Hadolint container for G7 (its first run takes about 20 minutes), and
-`figures.py` rewrites `eval/results/2026-10-21/figures/`, the paper's
+`figures.py` rewrites `eval/results/benchmark-v1/2026-10-21/figures/`, the paper's
 figures.
 
 ## 9. Run the final study
