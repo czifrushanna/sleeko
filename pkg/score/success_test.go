@@ -46,13 +46,11 @@ func withoutRefined(gates []Gate) []Gate {
 	return out
 }
 
-func TestStrictSuccess(t *testing.T) {
+// A record with both G6 IDs is decided by G6_new_packages alone.
+func TestSuccess_RefinedG6Decides(t *testing.T) {
 	const tol = DefaultSizeTolerance
-	strictFailed := gatesWith(Gate{ID: G6NoNewSevere, Status: Fail})
-	require.True(t, Success(strictFailed, 0.3, 0, tol), "the refined G6 passed")
-	require.False(t, StrictSuccess(strictFailed, 0.3, 0, tol), "the strict G6 did not")
-	require.True(t, StrictSuccess(gatesWith(), 0.3, 0, tol))
-	require.False(t, StrictSuccess(gatesWith(), 0, 0, tol), "no improvement is no success either way")
+	require.True(t, Success(gatesWith(Gate{ID: G6NoNewSevere, Status: Fail}), 0.3, 0, tol))
+	require.False(t, Success(gatesWith(Gate{ID: G6NewPackages, Status: Fail}), 0.3, 0, tol))
 	require.True(t, HasRefinedG6(gatesWith()))
 	require.False(t, HasRefinedG6(withoutRefined(gatesWith())))
 }

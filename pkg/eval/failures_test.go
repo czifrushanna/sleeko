@@ -68,4 +68,13 @@ func TestFailures(t *testing.T) {
 	gates, err := os.ReadFile(filepath.Join(dir, "a-w0-2", "gates.json"))
 	require.NoError(t, err)
 	require.Contains(t, string(gates), `"G2_no_invention"`)
+
+	// With G6_new_packages, a G6_no_new_severe failure is not a failure.
+	both := []Record{{Item: "d", Pipeline: "W0", Repetition: 1, Status: StatusMeasured, Gates: []score.Gate{
+		g(score.G6NoNewSevere, score.Fail, "CVE-1"), g(score.G6NewPackages, score.Pass, "")}}}
+	require.Empty(t, Failures(both, ""))
+	both[0].Gates[1].Status = score.Fail
+	got := Failures(both, "")
+	require.Len(t, got, 1)
+	require.Equal(t, []score.Gate{both[0].Gates[1]}, got[0].Failed)
 }

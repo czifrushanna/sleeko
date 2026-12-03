@@ -34,8 +34,8 @@
 # stops before any arm runs; run it again. Each arm applies its own
 # end-of-life setting to the replayed tables. Every arm shares one O′ per
 # project (MAX_ORIGINAL_AGE=96h) and the vulnerability database already
-# downloaded (sleeko-eval db), which no run updates. Success uses the refined
-# G6; the reports also give it under the strict G6. Everything runs twice,
+# downloaded (sleeko-eval db), which no run updates. Success, and the reports,
+# use the refined G6 (G6_new_packages). Everything runs twice,
 # the second pass retrying harness errors; running the script again resumes
 # it and keeps a complete bases.jsonl. It refuses to start when the LLM
 # gateway does not answer, and pauses while it cannot reach it (an expired

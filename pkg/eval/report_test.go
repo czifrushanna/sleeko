@@ -187,25 +187,25 @@ func TestReport_EndOfLife(t *testing.T) {
 	require.NotContains(t, buf.String(), "End of life", "nothing to say without flags")
 }
 
-// Records with the refined G6 also report success under the strict one,
-// and the refined gate's failures; records from before it report neither.
+// Records with the refined G6 report its failures as G6's and nothing of
+// G6_no_new_severe; records from before it report G6_no_new_severe only.
 func TestReport_RefinedG6(t *testing.T) {
 	recs := []Record{refined("x", "A", 1, 0.5, true), refined("y", "A", 1, 0.5, false)}
 	reports := BuildReport(recs)
 	require.Len(t, reports, 1)
 	require.Equal(t, 2, reports[0].All.Solved)
-	require.NotNil(t, reports[0].Strict)
-	require.Equal(t, 1, reports[0].Strict.Solved)
+	require.True(t, reports[0].RefinedG6)
 	var b strings.Builder
 	require.NoError(t, WriteMarkdown(&b, reports))
-	require.Contains(t, b.String(), "| all, strict G6 (TDK report) | 2 | 2 | 1 (50.0%)")
 	require.Contains(t, b.String(), "| G6_new_packages |")
+	require.NotContains(t, b.String(), "G6_no_new_severe")
+	require.NotContains(t, b.String(), "strict")
 
 	old := BuildReport([]Record{measured("x", "A", 1, 0.5, score.G6NoNewSevere)})
-	require.Nil(t, old[0].Strict)
+	require.False(t, old[0].RefinedG6)
 	b.Reset()
 	require.NoError(t, WriteMarkdown(&b, old))
-	require.NotContains(t, b.String(), "strict G6")
+	require.Contains(t, b.String(), "| G6_no_new_severe |")
 	require.NotContains(t, b.String(), "G6_new_packages")
 }
 

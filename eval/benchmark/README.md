@@ -209,13 +209,14 @@ G3 checks that the candidate's base image tags and apt/pip pins exist
 (`pkg/verify`'s existence checks; pins are skipped when the Dockerfile adds
 package sources). A G3 failure fails the attempt, but C is still built and
 measured, so G3's own mistakes would show as "G3 fails, C builds".
-G6 is recorded twice: strict (`G6_no_new_severe`, the TDK report's: no
-critical or high ID O′'s scan does not report) and refined
-(`G6_new_packages`: no such ID in a package new to C, so a finding the
-scanner only now reports in a package O′ already had, typically after
-moving off an end-of-life release, does not count). Success uses the
-refined G6; the report and the analyses also give success under the strict
-one. Records from before the refined G6 have only the strict, which their
+G6 is recorded under two IDs: `G6_new_packages` (no critical or high ID in
+a package new to C, so a finding the scanner only now reports in a package
+O′ already had, typically after moving off an end-of-life release, does not
+count) and `G6_no_new_severe` (the TDK report's: no critical or high ID O′'s
+scan does not report). Success, the reports, the analyses and the failure
+listings use `G6_new_packages` only; `G6_no_new_severe` stays in the records
+but is not used, since it counts those end-of-life findings as new. Records
+from before `G6_new_packages` have only `G6_no_new_severe`, which their
 success used. The refined G6 does not know which packages pip and npm
 vendor inside themselves (pip's `urllib3` and `msgpack`, npm's `undici`) or
 an interpreter image bundles (`setuptools`; Ruby's default gems, as from
@@ -249,8 +250,7 @@ session) pauses it instead of turning every remaining attempt into a
 harness error; renewing the session lets it carry on.
 After a study, `sleeko-eval analyze --out analysis.md w0.jsonl w1.jsonl
 w2.jsonl` runs the S9 analyses from the records: success under other
-definitions (with the strict G6, for records that have the refined one;
-with G7, a lint gate computed afterwards with the pinned Hadolint; without
+definitions (with G7, a lint gate computed afterwards with the pinned Hadolint; without
 G6; a softer G6; G5 accepting shell/exec forms of the same command), each with pass@3 and McNemar per pipeline pair; G3 failures with
 paired tests; and an audit of G5's runtime-contract failures. It first checks
 that recomputing the recorded success reproduces it exactly. Figures for the

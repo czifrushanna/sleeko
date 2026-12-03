@@ -185,10 +185,10 @@ func (l *lockedLinter) n() int {
 }
 
 // refined is measured with the refined G6 as well, as records are since;
-// strictFails fails the strict G6 alone.
-func refined(item, pipelineName string, rep int, dv float64, strictFails bool) Record {
+// oldG6Fails fails G6_no_new_severe alone.
+func refined(item, pipelineName string, rep int, dv float64, oldG6Fails bool) Record {
 	var fail []score.GateID
-	if strictFails {
+	if oldG6Fails {
 		fail = append(fail, score.G6NoNewSevere)
 	}
 	r := measured(item, pipelineName, rep, dv, fail...)
@@ -197,9 +197,8 @@ func refined(item, pipelineName string, rep int, dv float64, strictFails bool) R
 	return r
 }
 
-// With the refined G6, a strict G6 failure alone succeeds as measured, and
-// the strict G6 is reported as a rule of its own; records from before it
-// get no such rule.
+// With the refined G6, a G6_no_new_severe failure alone succeeds as
+// measured, and no rule reports G6_no_new_severe on its own.
 func TestAnalyze_RefinedG6(t *testing.T) {
 	recs := []Record{refined("x", "A", 1, 0.5, true), refined("y", "A", 1, 0.5, false)}
 	a, err := Analyze(context.Background(), recs, []string{"A"}, nil, score.DefaultSizeTolerance)
@@ -207,14 +206,14 @@ func TestAnalyze_RefinedG6(t *testing.T) {
 	require.Zero(t, a.Mismatches)
 	require.True(t, a.RefinedG6)
 	require.Equal(t, 2, a.Rules["as measured (G1–G6)"]["A"].Solved)
-	require.Equal(t, 1, a.Rules["with strict G6 (TDK report)"]["A"].Solved)
+	require.Equal(t, 2, a.Rules["without G6"]["A"].Solved)
 
 	var b strings.Builder
 	require.NoError(t, WriteAnalysis(&b, a))
-	require.Contains(t, b.String(), "| with strict G6 (TDK report) | 1/2 (50.0%)")
+	require.NotContains(t, b.String(), "strict")
 
 	old, err := Analyze(context.Background(), []Record{measured("x", "A", 1, 0.5, score.G6NoNewSevere)}, []string{"A"}, nil, score.DefaultSizeTolerance)
 	require.NoError(t, err)
 	require.False(t, old.RefinedG6)
-	require.NotContains(t, old.Rules, "with strict G6 (TDK report)")
+	require.Equal(t, 0, old.Rules["as measured (G1–G6)"]["A"].Solved, "records from before it: G6_no_new_severe decides")
 }
