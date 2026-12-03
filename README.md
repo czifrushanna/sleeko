@@ -329,8 +329,12 @@ docker build -t sleeko:dev .   # static binary on scratch, listens on :8080
 ## Evaluation
 
 `cmd/sleeko-eval` measures the optimization pipelines on the benchmark in
-`eval/benchmark/`. [`eval/REPRODUCE.md`](eval/REPRODUCE.md) describes how to
-reproduce the evaluation of the TDK paper, from the runs to the figures.
+`eval/benchmark/`. The final study, six pipelines on the 134 projects of
+benchmark v2, is in
+[`eval/results/benchmark-v2/`](eval/results/benchmark-v2/README.md), and
+[`eval/REPRODUCE.md`](eval/REPRODUCE.md) describes how to run it and recreate
+its reports, analyses and figures (and those of the earlier study on
+benchmark v1).
 
 ## Limitations
 

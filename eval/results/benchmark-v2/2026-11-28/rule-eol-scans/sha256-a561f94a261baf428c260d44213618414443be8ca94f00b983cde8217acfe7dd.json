@@ -1,0 +1,140 @@
+{
+ "Result": {
+  "Vulnerabilities": [
+   {
+    "ID": "CVE-2019-14697",
+    "Package": "musl",
+    "InstalledVersion": "1.1.19-r10",
+    "FixedVersion": "1.1.19-r11",
+    "Severity": 4
+   },
+   {
+    "ID": "CVE-2019-14697",
+    "Package": "musl-utils",
+    "InstalledVersion": "1.1.19-r10",
+    "FixedVersion": "1.1.19-r11",
+    "Severity": 4
+   }
+  ]
+ },
+ "OS": "alpine 3.8.2",
+ "EOSL": true,
+ "Packages": [
+  {
+   "name": "alpine-baselayout",
+   "version": "3.1.0-r0",
+   "source": "alpine-baselayout"
+  },
+  {
+   "name": "alpine-keys",
+   "version": "2.1-r1",
+   "source": "alpine-keys"
+  },
+  {
+   "name": "apk-tools",
+   "version": "2.10.1-r0",
+   "source": "apk-tools"
+  },
+  {
+   "name": "bash",
+   "version": "4.4.19-r1",
+   "source": "bash"
+  },
+  {
+   "name": "busybox",
+   "version": "1.28.4-r3",
+   "source": "busybox"
+  },
+  {
+   "name": "ca-certificates",
+   "version": "20171114-r3",
+   "source": "ca-certificates"
+  },
+  {
+   "name": "glibc",
+   "version": "2.29-r0",
+   "source": "glibc"
+  },
+  {
+   "name": "glibc-bin",
+   "version": "2.29-r0",
+   "source": "glibc"
+  },
+  {
+   "name": "libc-utils",
+   "version": "0.7.1-r0",
+   "source": "libc-dev"
+  },
+  {
+   "name": "libgcc",
+   "version": "6.4.0-r9",
+   "source": "gcc"
+  },
+  {
+   "name": "libressl2.7-libcrypto",
+   "version": "2.7.4-r0",
+   "source": "libressl"
+  },
+  {
+   "name": "libressl2.7-libssl",
+   "version": "2.7.4-r0",
+   "source": "libressl"
+  },
+  {
+   "name": "libressl2.7-libtls",
+   "version": "2.7.4-r0",
+   "source": "libressl"
+  },
+  {
+   "name": "libstdc++",
+   "version": "6.4.0-r9",
+   "source": "gcc"
+  },
+  {
+   "name": "musl",
+   "version": "1.1.19-r10",
+   "source": "musl"
+  },
+  {
+   "name": "musl-utils",
+   "version": "1.1.19-r10",
+   "source": "musl"
+  },
+  {
+   "name": "ncurses-libs",
+   "version": "6.1_p20180818-r1",
+   "source": "ncurses"
+  },
+  {
+   "name": "ncurses-terminfo",
+   "version": "6.1_p20180818-r1",
+   "source": "ncurses"
+  },
+  {
+   "name": "ncurses-terminfo-base",
+   "version": "6.1_p20180818-r1",
+   "source": "ncurses"
+  },
+  {
+   "name": "readline",
+   "version": "7.0.003-r0",
+   "source": "readline"
+  },
+  {
+   "name": "scanelf",
+   "version": "1.2.3-r0",
+   "source": "pax-utils"
+  },
+  {
+   "name": "ssl_client",
+   "version": "1.28.4-r3",
+   "source": "busybox"
+  },
+  {
+   "name": "zlib",
+   "version": "1.2.11-r1",
+   "source": "zlib"
+  }
+ ],
+ "PackagesListed": true
+}

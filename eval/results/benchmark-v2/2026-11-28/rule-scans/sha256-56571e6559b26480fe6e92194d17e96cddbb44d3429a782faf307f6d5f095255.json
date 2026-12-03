@@ -1,0 +1,867 @@
+{
+ "Result": {
+  "Vulnerabilities": [
+   {
+    "ID": "CVE-2016-2779",
+    "Package": "bsdutils",
+    "InstalledVersion": "1:2.29.2-1+deb9u1",
+    "FixedVersion": "",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2016-2779",
+    "Package": "libblkid1",
+    "InstalledVersion": "2.29.2-1+deb9u1",
+    "FixedVersion": "",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2016-2779",
+    "Package": "libfdisk1",
+    "InstalledVersion": "2.29.2-1+deb9u1",
+    "FixedVersion": "",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2016-2779",
+    "Package": "libmount1",
+    "InstalledVersion": "2.29.2-1+deb9u1",
+    "FixedVersion": "",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2016-2779",
+    "Package": "libsmartcols1",
+    "InstalledVersion": "2.29.2-1+deb9u1",
+    "FixedVersion": "",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2016-2779",
+    "Package": "libuuid1",
+    "InstalledVersion": "2.29.2-1+deb9u1",
+    "FixedVersion": "",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2016-2779",
+    "Package": "mount",
+    "InstalledVersion": "2.29.2-1+deb9u1",
+    "FixedVersion": "",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2016-2779",
+    "Package": "util-linux",
+    "InstalledVersion": "2.29.2-1+deb9u1",
+    "FixedVersion": "",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2016-2781",
+    "Package": "coreutils",
+    "InstalledVersion": "8.26-3",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2018-1000858",
+    "Package": "gpgv",
+    "InstalledVersion": "2.1.18-8~deb9u4",
+    "FixedVersion": "",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2018-12886",
+    "Package": "gcc-6-base",
+    "InstalledVersion": "6.3.0-18+deb9u1",
+    "FixedVersion": "",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2018-12886",
+    "Package": "libgcc1",
+    "InstalledVersion": "1:6.3.0-18+deb9u1",
+    "FixedVersion": "",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2018-12886",
+    "Package": "libstdc++6",
+    "InstalledVersion": "6.3.0-18+deb9u1",
+    "FixedVersion": "",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2018-16888",
+    "Package": "libsystemd0",
+    "InstalledVersion": "232-25+deb9u13",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2018-16888",
+    "Package": "libudev1",
+    "InstalledVersion": "232-25+deb9u13",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2018-19211",
+    "Package": "libncursesw5",
+    "InstalledVersion": "6.0+20161126-1+deb9u2",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2018-19211",
+    "Package": "libtinfo5",
+    "InstalledVersion": "6.0+20161126-1+deb9u2",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2018-19211",
+    "Package": "ncurses-base",
+    "InstalledVersion": "6.0+20161126-1+deb9u2",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2018-19211",
+    "Package": "ncurses-bin",
+    "InstalledVersion": "6.0+20161126-1+deb9u2",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2018-6954",
+    "Package": "libsystemd0",
+    "InstalledVersion": "232-25+deb9u13",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2018-6954",
+    "Package": "libudev1",
+    "InstalledVersion": "232-25+deb9u13",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2018-7169",
+    "Package": "login",
+    "InstalledVersion": "1:4.4-4.1+deb9u1",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2018-7169",
+    "Package": "passwd",
+    "InstalledVersion": "1:4.4-4.1+deb9u1",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2018-9234",
+    "Package": "gpgv",
+    "InstalledVersion": "2.1.18-8~deb9u4",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2019-12900",
+    "Package": "libbz2-1.0",
+    "InstalledVersion": "1.0.6-8.1",
+    "FixedVersion": "",
+    "Severity": 4
+   },
+   {
+    "ID": "CVE-2019-13627",
+    "Package": "libgcrypt20",
+    "InstalledVersion": "1.7.6-2+deb9u4",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2019-14855",
+    "Package": "gpgv",
+    "InstalledVersion": "2.1.18-8~deb9u4",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2019-17543",
+    "Package": "liblz4-1",
+    "InstalledVersion": "0.0~r131-2+deb9u1",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2019-17594",
+    "Package": "libncursesw5",
+    "InstalledVersion": "6.0+20161126-1+deb9u2",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2019-17594",
+    "Package": "libtinfo5",
+    "InstalledVersion": "6.0+20161126-1+deb9u2",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2019-17594",
+    "Package": "ncurses-base",
+    "InstalledVersion": "6.0+20161126-1+deb9u2",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2019-17594",
+    "Package": "ncurses-bin",
+    "InstalledVersion": "6.0+20161126-1+deb9u2",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2019-17595",
+    "Package": "libncursesw5",
+    "InstalledVersion": "6.0+20161126-1+deb9u2",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2019-17595",
+    "Package": "libtinfo5",
+    "InstalledVersion": "6.0+20161126-1+deb9u2",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2019-17595",
+    "Package": "ncurses-base",
+    "InstalledVersion": "6.0+20161126-1+deb9u2",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2019-17595",
+    "Package": "ncurses-bin",
+    "InstalledVersion": "6.0+20161126-1+deb9u2",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2019-3843",
+    "Package": "libsystemd0",
+    "InstalledVersion": "232-25+deb9u13",
+    "FixedVersion": "",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2019-3843",
+    "Package": "libudev1",
+    "InstalledVersion": "232-25+deb9u13",
+    "FixedVersion": "",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2019-3844",
+    "Package": "libsystemd0",
+    "InstalledVersion": "232-25+deb9u13",
+    "FixedVersion": "",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2019-3844",
+    "Package": "libudev1",
+    "InstalledVersion": "232-25+deb9u13",
+    "FixedVersion": "",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2019-8457",
+    "Package": "libdb5.3",
+    "InstalledVersion": "5.3.28-12+deb9u1",
+    "FixedVersion": "",
+    "Severity": 4
+   },
+   {
+    "ID": "CVE-2020-14155",
+    "Package": "libpcre3",
+    "InstalledVersion": "2:8.39-3",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2020-16156",
+    "Package": "perl-base",
+    "InstalledVersion": "5.24.1-3+deb9u7",
+    "FixedVersion": "",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2020-1712",
+    "Package": "libsystemd0",
+    "InstalledVersion": "232-25+deb9u13",
+    "FixedVersion": "232-25+deb9u14",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2020-1712",
+    "Package": "libudev1",
+    "InstalledVersion": "232-25+deb9u13",
+    "FixedVersion": "232-25+deb9u14",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2021-33560",
+    "Package": "libgcrypt20",
+    "InstalledVersion": "1.7.6-2+deb9u4",
+    "FixedVersion": "",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2021-36084",
+    "Package": "libsepol1",
+    "InstalledVersion": "2.6-2",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2021-36085",
+    "Package": "libsepol1",
+    "InstalledVersion": "2.6-2",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2021-36086",
+    "Package": "libsepol1",
+    "InstalledVersion": "2.6-2",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2021-36087",
+    "Package": "libsepol1",
+    "InstalledVersion": "2.6-2",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2021-37600",
+    "Package": "bsdutils",
+    "InstalledVersion": "1:2.29.2-1+deb9u1",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2021-37600",
+    "Package": "libblkid1",
+    "InstalledVersion": "2.29.2-1+deb9u1",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2021-37600",
+    "Package": "libfdisk1",
+    "InstalledVersion": "2.29.2-1+deb9u1",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2021-37600",
+    "Package": "libmount1",
+    "InstalledVersion": "2.29.2-1+deb9u1",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2021-37600",
+    "Package": "libsmartcols1",
+    "InstalledVersion": "2.29.2-1+deb9u1",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2021-37600",
+    "Package": "libuuid1",
+    "InstalledVersion": "2.29.2-1+deb9u1",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2021-37600",
+    "Package": "mount",
+    "InstalledVersion": "2.29.2-1+deb9u1",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2021-37600",
+    "Package": "util-linux",
+    "InstalledVersion": "2.29.2-1+deb9u1",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2021-3997",
+    "Package": "libsystemd0",
+    "InstalledVersion": "232-25+deb9u13",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2021-3997",
+    "Package": "libudev1",
+    "InstalledVersion": "232-25+deb9u13",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2022-1304",
+    "Package": "e2fslibs",
+    "InstalledVersion": "1.43.4-2+deb9u2",
+    "FixedVersion": "",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2022-1304",
+    "Package": "e2fsprogs",
+    "InstalledVersion": "1.43.4-2+deb9u2",
+    "FixedVersion": "",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2022-1304",
+    "Package": "libcomerr2",
+    "InstalledVersion": "1.43.4-2+deb9u2",
+    "FixedVersion": "",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2022-1304",
+    "Package": "libss2",
+    "InstalledVersion": "1.43.4-2+deb9u2",
+    "FixedVersion": "",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2022-29458",
+    "Package": "libncursesw5",
+    "InstalledVersion": "6.0+20161126-1+deb9u2",
+    "FixedVersion": "",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2022-29458",
+    "Package": "libtinfo5",
+    "InstalledVersion": "6.0+20161126-1+deb9u2",
+    "FixedVersion": "",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2022-29458",
+    "Package": "ncurses-base",
+    "InstalledVersion": "6.0+20161126-1+deb9u2",
+    "FixedVersion": "",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2022-29458",
+    "Package": "ncurses-bin",
+    "InstalledVersion": "6.0+20161126-1+deb9u2",
+    "FixedVersion": "",
+    "Severity": 3
+   }
+  ]
+ },
+ "OS": "debian 9.13",
+ "EOSL": true,
+ "Packages": [
+  {
+   "name": "adduser",
+   "version": "3.115",
+   "source": "adduser"
+  },
+  {
+   "name": "apt",
+   "version": "1.4.11",
+   "source": "apt"
+  },
+  {
+   "name": "base-files",
+   "version": "9.9+deb9u13",
+   "source": "base-files"
+  },
+  {
+   "name": "base-passwd",
+   "version": "3.5.43",
+   "source": "base-passwd"
+  },
+  {
+   "name": "bash",
+   "version": "4.4-5",
+   "source": "bash"
+  },
+  {
+   "name": "bsdutils",
+   "version": "1:2.29.2-1+deb9u1",
+   "source": "util-linux"
+  },
+  {
+   "name": "coreutils",
+   "version": "8.26-3",
+   "source": "coreutils"
+  },
+  {
+   "name": "dash",
+   "version": "0.5.8-2.4",
+   "source": "dash"
+  },
+  {
+   "name": "debconf",
+   "version": "1.5.61",
+   "source": "debconf"
+  },
+  {
+   "name": "debian-archive-keyring",
+   "version": "2017.5+deb9u2",
+   "source": "debian-archive-keyring"
+  },
+  {
+   "name": "debianutils",
+   "version": "4.8.1.1",
+   "source": "debianutils"
+  },
+  {
+   "name": "diffutils",
+   "version": "1:3.5-3",
+   "source": "diffutils"
+  },
+  {
+   "name": "dpkg",
+   "version": "1.18.26",
+   "source": "dpkg"
+  },
+  {
+   "name": "e2fslibs",
+   "version": "1.43.4-2+deb9u2",
+   "source": "e2fsprogs"
+  },
+  {
+   "name": "e2fsprogs",
+   "version": "1.43.4-2+deb9u2",
+   "source": "e2fsprogs"
+  },
+  {
+   "name": "findutils",
+   "version": "4.6.0+git+20161106-2",
+   "source": "findutils"
+  },
+  {
+   "name": "gcc-6-base",
+   "version": "6.3.0-18+deb9u1",
+   "source": "gcc-6"
+  },
+  {
+   "name": "gpgv",
+   "version": "2.1.18-8~deb9u4",
+   "source": "gnupg2"
+  },
+  {
+   "name": "grep",
+   "version": "2.27-2",
+   "source": "grep"
+  },
+  {
+   "name": "gzip",
+   "version": "1.6-5+deb9u1",
+   "source": "gzip"
+  },
+  {
+   "name": "hostname",
+   "version": "3.18+b1",
+   "source": "hostname"
+  },
+  {
+   "name": "init-system-helpers",
+   "version": "1.48",
+   "source": "init-system-helpers"
+  },
+  {
+   "name": "libacl1",
+   "version": "2.2.52-3+b1",
+   "source": "acl"
+  },
+  {
+   "name": "libapt-pkg5.0",
+   "version": "1.4.11",
+   "source": "apt"
+  },
+  {
+   "name": "libattr1",
+   "version": "1:2.4.47-2+b2",
+   "source": "attr"
+  },
+  {
+   "name": "libaudit-common",
+   "version": "1:2.6.7-2",
+   "source": "audit"
+  },
+  {
+   "name": "libaudit1",
+   "version": "1:2.6.7-2",
+   "source": "audit"
+  },
+  {
+   "name": "libblkid1",
+   "version": "2.29.2-1+deb9u1",
+   "source": "util-linux"
+  },
+  {
+   "name": "libbz2-1.0",
+   "version": "1.0.6-8.1",
+   "source": "bzip2"
+  },
+  {
+   "name": "libc-bin",
+   "version": "2.24-11+deb9u4",
+   "source": "glibc"
+  },
+  {
+   "name": "libc6",
+   "version": "2.24-11+deb9u4",
+   "source": "glibc"
+  },
+  {
+   "name": "libcap-ng0",
+   "version": "0.7.7-3+b1",
+   "source": "libcap-ng"
+  },
+  {
+   "name": "libcomerr2",
+   "version": "1.43.4-2+deb9u2",
+   "source": "e2fsprogs"
+  },
+  {
+   "name": "libdb5.3",
+   "version": "5.3.28-12+deb9u1",
+   "source": "db5.3"
+  },
+  {
+   "name": "libdebconfclient0",
+   "version": "0.227",
+   "source": "cdebconf"
+  },
+  {
+   "name": "libfdisk1",
+   "version": "2.29.2-1+deb9u1",
+   "source": "util-linux"
+  },
+  {
+   "name": "libgcc1",
+   "version": "1:6.3.0-18+deb9u1",
+   "source": "gcc-6"
+  },
+  {
+   "name": "libgcrypt20",
+   "version": "1.7.6-2+deb9u4",
+   "source": "libgcrypt20"
+  },
+  {
+   "name": "libgpg-error0",
+   "version": "1.26-2",
+   "source": "libgpg-error"
+  },
+  {
+   "name": "liblz4-1",
+   "version": "0.0~r131-2+deb9u1",
+   "source": "lz4"
+  },
+  {
+   "name": "liblzma5",
+   "version": "5.2.2-1.2+deb9u1",
+   "source": "xz-utils"
+  },
+  {
+   "name": "libmount1",
+   "version": "2.29.2-1+deb9u1",
+   "source": "util-linux"
+  },
+  {
+   "name": "libncursesw5",
+   "version": "6.0+20161126-1+deb9u2",
+   "source": "ncurses"
+  },
+  {
+   "name": "libpam-modules",
+   "version": "1.1.8-3.6",
+   "source": "pam"
+  },
+  {
+   "name": "libpam-modules-bin",
+   "version": "1.1.8-3.6",
+   "source": "pam"
+  },
+  {
+   "name": "libpam-runtime",
+   "version": "1.1.8-3.6",
+   "source": "pam"
+  },
+  {
+   "name": "libpam0g",
+   "version": "1.1.8-3.6",
+   "source": "pam"
+  },
+  {
+   "name": "libpcre3",
+   "version": "2:8.39-3",
+   "source": "pcre3"
+  },
+  {
+   "name": "libselinux1",
+   "version": "2.6-3+b3",
+   "source": "libselinux"
+  },
+  {
+   "name": "libsemanage-common",
+   "version": "2.6-2",
+   "source": "libsemanage"
+  },
+  {
+   "name": "libsemanage1",
+   "version": "2.6-2",
+   "source": "libsemanage"
+  },
+  {
+   "name": "libsepol1",
+   "version": "2.6-2",
+   "source": "libsepol"
+  },
+  {
+   "name": "libsmartcols1",
+   "version": "2.29.2-1+deb9u1",
+   "source": "util-linux"
+  },
+  {
+   "name": "libss2",
+   "version": "1.43.4-2+deb9u2",
+   "source": "e2fsprogs"
+  },
+  {
+   "name": "libstdc++6",
+   "version": "6.3.0-18+deb9u1",
+   "source": "gcc-6"
+  },
+  {
+   "name": "libsystemd0",
+   "version": "232-25+deb9u13",
+   "source": "systemd"
+  },
+  {
+   "name": "libtinfo5",
+   "version": "6.0+20161126-1+deb9u2",
+   "source": "ncurses"
+  },
+  {
+   "name": "libudev1",
+   "version": "232-25+deb9u13",
+   "source": "systemd"
+  },
+  {
+   "name": "libustr-1.0-1",
+   "version": "1.0.4-6",
+   "source": "ustr"
+  },
+  {
+   "name": "libuuid1",
+   "version": "2.29.2-1+deb9u1",
+   "source": "util-linux"
+  },
+  {
+   "name": "login",
+   "version": "1:4.4-4.1+deb9u1",
+   "source": "shadow"
+  },
+  {
+   "name": "lsb-base",
+   "version": "9.20161125",
+   "source": "lsb"
+  },
+  {
+   "name": "mawk",
+   "version": "1.3.3-17+b3",
+   "source": "mawk"
+  },
+  {
+   "name": "mount",
+   "version": "2.29.2-1+deb9u1",
+   "source": "util-linux"
+  },
+  {
+   "name": "multiarch-support",
+   "version": "2.24-11+deb9u4",
+   "source": "glibc"
+  },
+  {
+   "name": "ncurses-base",
+   "version": "6.0+20161126-1+deb9u2",
+   "source": "ncurses"
+  },
+  {
+   "name": "ncurses-bin",
+   "version": "6.0+20161126-1+deb9u2",
+   "source": "ncurses"
+  },
+  {
+   "name": "passwd",
+   "version": "1:4.4-4.1+deb9u1",
+   "source": "shadow"
+  },
+  {
+   "name": "perl-base",
+   "version": "5.24.1-3+deb9u7",
+   "source": "perl"
+  },
+  {
+   "name": "sed",
+   "version": "4.4-1",
+   "source": "sed"
+  },
+  {
+   "name": "sensible-utils",
+   "version": "0.0.9+deb9u1",
+   "source": "sensible-utils"
+  },
+  {
+   "name": "sysvinit-utils",
+   "version": "2.88dsf-59.9",
+   "source": "sysvinit"
+  },
+  {
+   "name": "tar",
+   "version": "1.29b-1.1+deb9u1",
+   "source": "tar"
+  },
+  {
+   "name": "tzdata",
+   "version": "2021a-0+deb9u4",
+   "source": "tzdata"
+  },
+  {
+   "name": "util-linux",
+   "version": "2.29.2-1+deb9u1",
+   "source": "util-linux"
+  },
+  {
+   "name": "zlib1g",
+   "version": "1:1.2.8.dfsg-5+deb9u1",
+   "source": "zlib"
+  }
+ ],
+ "PackagesListed": true
+}

@@ -152,13 +152,11 @@ type view struct {
 type SuccessRule struct {
 	Name string
 	ok   func(v view, tol float64) bool
-	// refinedOnly: the rule differs from "as measured" only for records
-	// with the refined G6, so it is left out for records from before it.
-	refinedOnly bool
 }
 
-// bothG6 overrides both G6s, strict and refined, with one decision: a rule
-// that replaces G6 replaces whichever the record's success uses.
+// bothG6 overrides both G6 gate IDs with one decision: a rule that replaces
+// G6 replaces whichever the record's success uses (G6_new_packages, or
+// G6_no_new_severe in records from before it).
 func bothG6(f func(Record) score.Status) map[score.GateID]func(Record) score.Status {
 	return map[score.GateID]func(Record) score.Status{score.G6NoNewSevere: f, score.G6NewPackages: f}
 }
@@ -185,9 +183,6 @@ func successWith(v view, tol float64, override map[score.GateID]func(Record) sco
 // SuccessRules are the definitions compared: as measured first.
 var SuccessRules = []SuccessRule{
 	{Name: "as measured (G1–G6)", ok: func(v view, tol float64) bool { return successWith(v, tol, nil, false) }},
-	{Name: "with strict G6 (TDK report)", refinedOnly: true, ok: func(v view, tol float64) bool {
-		return successWith(v, tol, nil, false) && gateStatus(v.Record, score.G6NoNewSevere) == score.Pass
-	}},
 	{Name: "with G7 (lint)", ok: func(v view, tol float64) bool { return successWith(v, tol, nil, true) }},
 	{Name: "without G6", ok: func(v view, tol float64) bool {
 		return successWith(v, tol, bothG6(func(Record) score.Status { return score.Pass }), false)
@@ -202,13 +197,7 @@ var SuccessRules = []SuccessRule{
 
 // successRules are the rules that apply to the records analysed.
 func (a *Analysis) successRules() []SuccessRule {
-	var out []SuccessRule
-	for _, r := range SuccessRules {
-		if !r.refinedOnly || a.RefinedG6 {
-			out = append(out, r)
-		}
-	}
-	return out
+	return SuccessRules
 }
 
 // softG6 passes when C has no more critical + high findings than O′, new
@@ -371,8 +360,8 @@ type Analysis struct {
 	// the McNemar tests between consecutive pipelines and first and last.
 	Rules map[string]map[string]RuleResult
 	Pairs map[string][]PairResult
-	// RefinedG6: some record has the refined G6, so "as measured" uses it
-	// and the strict G6 is a rule of its own.
+	// RefinedG6: some record has the refined G6, which "as measured" then
+	// uses; records from before it have only G6_no_new_severe.
 	RefinedG6 bool
 	// Mismatches counts attempts whose recomputed "as measured" success
 	// differs from the recorded one: a check that the recomputation is

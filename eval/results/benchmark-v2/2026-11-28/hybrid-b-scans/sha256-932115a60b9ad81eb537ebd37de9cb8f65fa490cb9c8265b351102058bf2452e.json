@@ -1,0 +1,4453 @@
+{
+ "Result": {
+  "Vulnerabilities": [
+   {
+    "ID": "CVE-2025-15366",
+    "Package": "pyc",
+    "InstalledVersion": "3.12.16-r0",
+    "FixedVersion": "3.14.7-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2025-15366",
+    "Package": "python3",
+    "InstalledVersion": "3.12.16-r0",
+    "FixedVersion": "3.14.7-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2025-15366",
+    "Package": "python3-pyc",
+    "InstalledVersion": "3.12.16-r0",
+    "FixedVersion": "3.14.7-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2025-15366",
+    "Package": "python3-pycache-pyc0",
+    "InstalledVersion": "3.12.16-r0",
+    "FixedVersion": "3.14.7-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2025-55480",
+    "Package": "cups-libs",
+    "InstalledVersion": "2.4.18-r0",
+    "FixedVersion": "2.4.20-r0",
+    "Severity": 0
+   },
+   {
+    "ID": "CVE-2025-68276",
+    "Package": "avahi-libs",
+    "InstalledVersion": "0.8-r23",
+    "FixedVersion": "0.8-r25",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2025-68468",
+    "Package": "avahi-libs",
+    "InstalledVersion": "0.8-r23",
+    "FixedVersion": "0.8-r25",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2025-68471",
+    "Package": "avahi-libs",
+    "InstalledVersion": "0.8-r23",
+    "FixedVersion": "0.8-r25",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-0864",
+    "Package": "pyc",
+    "InstalledVersion": "3.12.16-r0",
+    "FixedVersion": "3.14.7-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-0864",
+    "Package": "python3",
+    "InstalledVersion": "3.12.16-r0",
+    "FixedVersion": "3.14.7-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-0864",
+    "Package": "python3-pyc",
+    "InstalledVersion": "3.12.16-r0",
+    "FixedVersion": "3.14.7-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-0864",
+    "Package": "python3-pycache-pyc0",
+    "InstalledVersion": "3.12.16-r0",
+    "FixedVersion": "3.14.7-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-0964",
+    "Package": "libssh",
+    "InstalledVersion": "0.11.4-r0",
+    "FixedVersion": "0.12.0-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-0965",
+    "Package": "libssh",
+    "InstalledVersion": "0.11.4-r0",
+    "FixedVersion": "0.12.0-r0",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2026-0966",
+    "Package": "libssh",
+    "InstalledVersion": "0.11.4-r0",
+    "FixedVersion": "0.12.0-r0",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-0967",
+    "Package": "libssh",
+    "InstalledVersion": "0.11.4-r0",
+    "FixedVersion": "0.12.0-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-0968",
+    "Package": "libssh",
+    "InstalledVersion": "0.11.4-r0",
+    "FixedVersion": "0.12.0-r0",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2026-0989",
+    "Package": "libxml2",
+    "InstalledVersion": "2.13.9-r2",
+    "FixedVersion": "2.13.9-r5",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2026-0990",
+    "Package": "libxml2",
+    "InstalledVersion": "2.13.9-r2",
+    "FixedVersion": "2.13.9-r4",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-0992",
+    "Package": "libxml2",
+    "InstalledVersion": "2.13.9-r2",
+    "FixedVersion": "2.13.9-r4",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2026-100231",
+    "Package": "gst-plugins-bad",
+    "InstalledVersion": "1.26.9-r0",
+    "FixedVersion": "1.28.9-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-105326",
+    "Package": "cups-libs",
+    "InstalledVersion": "2.4.18-r0",
+    "FixedVersion": "2.4.20-r0",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2026-107891",
+    "Package": "musl",
+    "InstalledVersion": "1.2.5-r24",
+    "FixedVersion": "1.2.6-r6",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-107891",
+    "Package": "musl-utils",
+    "InstalledVersion": "1.2.5-r24",
+    "FixedVersion": "1.2.6-r6",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-109088",
+    "Package": "libxtst",
+    "InstalledVersion": "1.2.5-r0",
+    "FixedVersion": "1.2.6-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-109089",
+    "Package": "libxi",
+    "InstalledVersion": "1.8.2-r0",
+    "FixedVersion": "1.8.4-r0",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-109090",
+    "Package": "libxi",
+    "InstalledVersion": "1.8.2-r0",
+    "FixedVersion": "1.8.4-r0",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-109091",
+    "Package": "xorg-server-common",
+    "InstalledVersion": "21.1.23-r0",
+    "FixedVersion": "21.1.26-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-109091",
+    "Package": "xvfb",
+    "InstalledVersion": "21.1.23-r0",
+    "FixedVersion": "21.1.26-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-109092",
+    "Package": "xorg-server-common",
+    "InstalledVersion": "21.1.23-r0",
+    "FixedVersion": "21.1.26-r0",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-109092",
+    "Package": "xvfb",
+    "InstalledVersion": "21.1.23-r0",
+    "FixedVersion": "21.1.26-r0",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-109093",
+    "Package": "xorg-server-common",
+    "InstalledVersion": "21.1.23-r0",
+    "FixedVersion": "21.1.26-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-109093",
+    "Package": "xvfb",
+    "InstalledVersion": "21.1.23-r0",
+    "FixedVersion": "21.1.26-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-109094",
+    "Package": "xorg-server-common",
+    "InstalledVersion": "21.1.23-r0",
+    "FixedVersion": "21.1.26-r0",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-109094",
+    "Package": "xvfb",
+    "InstalledVersion": "21.1.23-r0",
+    "FixedVersion": "21.1.26-r0",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-109095",
+    "Package": "xorg-server-common",
+    "InstalledVersion": "21.1.23-r0",
+    "FixedVersion": "21.1.26-r0",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-109095",
+    "Package": "xvfb",
+    "InstalledVersion": "21.1.23-r0",
+    "FixedVersion": "21.1.26-r0",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-109096",
+    "Package": "xorg-server-common",
+    "InstalledVersion": "21.1.23-r0",
+    "FixedVersion": "21.1.26-r0",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-109096",
+    "Package": "xvfb",
+    "InstalledVersion": "21.1.23-r0",
+    "FixedVersion": "21.1.26-r0",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-109903",
+    "Package": "xorg-server-common",
+    "InstalledVersion": "21.1.23-r0",
+    "FixedVersion": "21.1.26-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-109903",
+    "Package": "xvfb",
+    "InstalledVersion": "21.1.23-r0",
+    "FixedVersion": "21.1.26-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-109904",
+    "Package": "xorg-server-common",
+    "InstalledVersion": "21.1.23-r0",
+    "FixedVersion": "21.1.26-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-109904",
+    "Package": "xvfb",
+    "InstalledVersion": "21.1.23-r0",
+    "FixedVersion": "21.1.26-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-109909",
+    "Package": "libxfont2",
+    "InstalledVersion": "2.0.7-r0",
+    "FixedVersion": "2.0.10-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-109920",
+    "Package": "libxfont2",
+    "InstalledVersion": "2.0.7-r0",
+    "FixedVersion": "2.0.10-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-111183",
+    "Package": "gst-plugins-base",
+    "InstalledVersion": "1.26.9-r0",
+    "FixedVersion": "1.28.9-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-114583",
+    "Package": "pyc",
+    "InstalledVersion": "3.12.16-r0",
+    "FixedVersion": "3.14.10-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-114583",
+    "Package": "python3",
+    "InstalledVersion": "3.12.16-r0",
+    "FixedVersion": "3.14.10-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-114583",
+    "Package": "python3-pyc",
+    "InstalledVersion": "3.12.16-r0",
+    "FixedVersion": "3.14.10-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-114583",
+    "Package": "python3-pycache-pyc0",
+    "InstalledVersion": "3.12.16-r0",
+    "FixedVersion": "3.14.10-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-115488",
+    "Package": "mbedtls",
+    "InstalledVersion": "3.6.8-r0",
+    "FixedVersion": "4.1.2-r0",
+    "Severity": 0
+   },
+   {
+    "ID": "CVE-2026-115489",
+    "Package": "mbedtls",
+    "InstalledVersion": "3.6.8-r0",
+    "FixedVersion": "4.1.2-r0",
+    "Severity": 0
+   },
+   {
+    "ID": "CVE-2026-115490",
+    "Package": "mbedtls",
+    "InstalledVersion": "3.6.8-r0",
+    "FixedVersion": "4.1.2-r0",
+    "Severity": 0
+   },
+   {
+    "ID": "CVE-2026-115491",
+    "Package": "mbedtls",
+    "InstalledVersion": "3.6.8-r0",
+    "FixedVersion": "4.1.2-r0",
+    "Severity": 0
+   },
+   {
+    "ID": "CVE-2026-115557",
+    "Package": "pyc",
+    "InstalledVersion": "3.12.16-r0",
+    "FixedVersion": "3.14.10-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-115557",
+    "Package": "python3",
+    "InstalledVersion": "3.12.16-r0",
+    "FixedVersion": "3.14.10-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-115557",
+    "Package": "python3-pyc",
+    "InstalledVersion": "3.12.16-r0",
+    "FixedVersion": "3.14.10-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-115557",
+    "Package": "python3-pycache-pyc0",
+    "InstalledVersion": "3.12.16-r0",
+    "FixedVersion": "3.14.10-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-116375",
+    "Package": "mbedtls",
+    "InstalledVersion": "3.6.8-r0",
+    "FixedVersion": "4.1.2-r0",
+    "Severity": 0
+   },
+   {
+    "ID": "CVE-2026-116462",
+    "Package": "mbedtls",
+    "InstalledVersion": "3.6.8-r0",
+    "FixedVersion": "4.1.2-r0",
+    "Severity": 0
+   },
+   {
+    "ID": "CVE-2026-116611",
+    "Package": "gst-plugins-bad",
+    "InstalledVersion": "1.26.9-r0",
+    "FixedVersion": "1.28.9-r0",
+    "Severity": 0
+   },
+   {
+    "ID": "CVE-2026-11940",
+    "Package": "pyc",
+    "InstalledVersion": "3.12.16-r0",
+    "FixedVersion": "3.14.7-r0",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-11940",
+    "Package": "python3",
+    "InstalledVersion": "3.12.16-r0",
+    "FixedVersion": "3.14.7-r0",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-11940",
+    "Package": "python3-pyc",
+    "InstalledVersion": "3.12.16-r0",
+    "FixedVersion": "3.14.7-r0",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-11940",
+    "Package": "python3-pycache-pyc0",
+    "InstalledVersion": "3.12.16-r0",
+    "FixedVersion": "3.14.7-r0",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-11972",
+    "Package": "pyc",
+    "InstalledVersion": "3.12.16-r0",
+    "FixedVersion": "3.14.7-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-11972",
+    "Package": "python3",
+    "InstalledVersion": "3.12.16-r0",
+    "FixedVersion": "3.14.7-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-11972",
+    "Package": "python3-pyc",
+    "InstalledVersion": "3.12.16-r0",
+    "FixedVersion": "3.14.7-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-11972",
+    "Package": "python3-pycache-pyc0",
+    "InstalledVersion": "3.12.16-r0",
+    "FixedVersion": "3.14.7-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-11979",
+    "Package": "libxml2",
+    "InstalledVersion": "2.13.9-r2",
+    "FixedVersion": "2.13.9-r5",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-121601",
+    "Package": "gst-plugins-bad",
+    "InstalledVersion": "1.26.9-r0",
+    "FixedVersion": "1.28.9-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-121611",
+    "Package": "gst-plugins-bad",
+    "InstalledVersion": "1.26.9-r0",
+    "FixedVersion": "1.28.9-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-12345",
+    "Package": "pyc",
+    "InstalledVersion": "3.12.16-r0",
+    "FixedVersion": "3.14.9-r2",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-12345",
+    "Package": "python3",
+    "InstalledVersion": "3.12.16-r0",
+    "FixedVersion": "3.14.9-r2",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-12345",
+    "Package": "python3-pyc",
+    "InstalledVersion": "3.12.16-r0",
+    "FixedVersion": "3.14.9-r2",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-12345",
+    "Package": "python3-pycache-pyc0",
+    "InstalledVersion": "3.12.16-r0",
+    "FixedVersion": "3.14.9-r2",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-12706",
+    "Package": "ffmpeg-libavcodec",
+    "InstalledVersion": "8.0.1-r1",
+    "FixedVersion": "9.0.2-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-12706",
+    "Package": "ffmpeg-libavfilter",
+    "InstalledVersion": "8.0.1-r1",
+    "FixedVersion": "9.0.2-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-12706",
+    "Package": "ffmpeg-libavformat",
+    "InstalledVersion": "8.0.1-r1",
+    "FixedVersion": "9.0.2-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-12706",
+    "Package": "ffmpeg-libavutil",
+    "InstalledVersion": "8.0.1-r1",
+    "FixedVersion": "9.0.2-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-12706",
+    "Package": "ffmpeg-libswresample",
+    "InstalledVersion": "8.0.1-r1",
+    "FixedVersion": "9.0.2-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-12706",
+    "Package": "ffmpeg-libswscale",
+    "InstalledVersion": "8.0.1-r1",
+    "FixedVersion": "9.0.2-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-15308",
+    "Package": "pyc",
+    "InstalledVersion": "3.12.16-r0",
+    "FixedVersion": "3.14.7-r0",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-15308",
+    "Package": "python3",
+    "InstalledVersion": "3.12.16-r0",
+    "FixedVersion": "3.14.7-r0",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-15308",
+    "Package": "python3-pyc",
+    "InstalledVersion": "3.12.16-r0",
+    "FixedVersion": "3.14.7-r0",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-15308",
+    "Package": "python3-pycache-pyc0",
+    "InstalledVersion": "3.12.16-r0",
+    "FixedVersion": "3.14.7-r0",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-15310",
+    "Package": "pyc",
+    "InstalledVersion": "3.12.16-r0",
+    "FixedVersion": "3.14.8-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-15310",
+    "Package": "python3",
+    "InstalledVersion": "3.12.16-r0",
+    "FixedVersion": "3.14.8-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-15310",
+    "Package": "python3-pyc",
+    "InstalledVersion": "3.12.16-r0",
+    "FixedVersion": "3.14.8-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-15310",
+    "Package": "python3-pycache-pyc0",
+    "InstalledVersion": "3.12.16-r0",
+    "FixedVersion": "3.14.8-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-15370",
+    "Package": "libssh",
+    "InstalledVersion": "0.11.4-r0",
+    "FixedVersion": "0.12.1-r0",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-15806",
+    "Package": "pyc",
+    "InstalledVersion": "3.12.16-r0",
+    "FixedVersion": "3.14.8-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-15806",
+    "Package": "python3",
+    "InstalledVersion": "3.12.16-r0",
+    "FixedVersion": "3.14.8-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-15806",
+    "Package": "python3-pyc",
+    "InstalledVersion": "3.12.16-r0",
+    "FixedVersion": "3.14.8-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-15806",
+    "Package": "python3-pycache-pyc0",
+    "InstalledVersion": "3.12.16-r0",
+    "FixedVersion": "3.14.8-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-17084",
+    "Package": "pyc",
+    "InstalledVersion": "3.12.16-r0",
+    "FixedVersion": "3.14.8-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-17084",
+    "Package": "python3",
+    "InstalledVersion": "3.12.16-r0",
+    "FixedVersion": "3.14.8-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-17084",
+    "Package": "python3-pyc",
+    "InstalledVersion": "3.12.16-r0",
+    "FixedVersion": "3.14.8-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-17084",
+    "Package": "python3-pycache-pyc0",
+    "InstalledVersion": "3.12.16-r0",
+    "FixedVersion": "3.14.8-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-1757",
+    "Package": "libxml2",
+    "InstalledVersion": "2.13.9-r2",
+    "FixedVersion": "2.13.9-r5",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-1861",
+    "Package": "libvpx",
+    "InstalledVersion": "1.15.2-r1",
+    "FixedVersion": "1.16.0-r0",
+    "Severity": 0
+   },
+   {
+    "ID": "CVE-2026-19445",
+    "Package": "pyc",
+    "InstalledVersion": "3.12.16-r0",
+    "FixedVersion": "3.14.8-r0",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-19445",
+    "Package": "python3",
+    "InstalledVersion": "3.12.16-r0",
+    "FixedVersion": "3.14.8-r0",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-19445",
+    "Package": "python3-pyc",
+    "InstalledVersion": "3.12.16-r0",
+    "FixedVersion": "3.14.8-r0",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-19445",
+    "Package": "python3-pycache-pyc0",
+    "InstalledVersion": "3.12.16-r0",
+    "FixedVersion": "3.14.8-r0",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-19553",
+    "Package": "pyc",
+    "InstalledVersion": "3.12.16-r0",
+    "FixedVersion": "3.14.8-r0",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-19553",
+    "Package": "python3",
+    "InstalledVersion": "3.12.16-r0",
+    "FixedVersion": "3.14.8-r0",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-19553",
+    "Package": "python3-pyc",
+    "InstalledVersion": "3.12.16-r0",
+    "FixedVersion": "3.14.8-r0",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-19553",
+    "Package": "python3-pycache-pyc0",
+    "InstalledVersion": "3.12.16-r0",
+    "FixedVersion": "3.14.8-r0",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-19672",
+    "Package": "pyc",
+    "InstalledVersion": "3.12.16-r0",
+    "FixedVersion": "3.14.8-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-19672",
+    "Package": "python3",
+    "InstalledVersion": "3.12.16-r0",
+    "FixedVersion": "3.14.8-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-19672",
+    "Package": "python3-pyc",
+    "InstalledVersion": "3.12.16-r0",
+    "FixedVersion": "3.14.8-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-19672",
+    "Package": "python3-pycache-pyc0",
+    "InstalledVersion": "3.12.16-r0",
+    "FixedVersion": "3.14.8-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-2297",
+    "Package": "pyc",
+    "InstalledVersion": "3.12.16-r0",
+    "FixedVersion": "3.14.5-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-2297",
+    "Package": "python3",
+    "InstalledVersion": "3.12.16-r0",
+    "FixedVersion": "3.14.5-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-2297",
+    "Package": "python3-pyc",
+    "InstalledVersion": "3.12.16-r0",
+    "FixedVersion": "3.14.5-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-2297",
+    "Package": "python3-pycache-pyc0",
+    "InstalledVersion": "3.12.16-r0",
+    "FixedVersion": "3.14.5-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-24401",
+    "Package": "avahi-libs",
+    "InstalledVersion": "0.8-r23",
+    "FixedVersion": "0.8-r25",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-25832",
+    "Package": "mbedtls",
+    "InstalledVersion": "3.6.8-r0",
+    "FixedVersion": "4.1.1-r0",
+    "Severity": 0
+   },
+   {
+    "ID": "CVE-2026-30997",
+    "Package": "ffmpeg-libavcodec",
+    "InstalledVersion": "8.0.1-r1",
+    "FixedVersion": "9.0.2-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-30997",
+    "Package": "ffmpeg-libavfilter",
+    "InstalledVersion": "8.0.1-r1",
+    "FixedVersion": "9.0.2-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-30997",
+    "Package": "ffmpeg-libavformat",
+    "InstalledVersion": "8.0.1-r1",
+    "FixedVersion": "9.0.2-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-30997",
+    "Package": "ffmpeg-libavutil",
+    "InstalledVersion": "8.0.1-r1",
+    "FixedVersion": "9.0.2-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-30997",
+    "Package": "ffmpeg-libswresample",
+    "InstalledVersion": "8.0.1-r1",
+    "FixedVersion": "9.0.2-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-30997",
+    "Package": "ffmpeg-libswscale",
+    "InstalledVersion": "8.0.1-r1",
+    "FixedVersion": "9.0.2-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-30998",
+    "Package": "ffmpeg-libavcodec",
+    "InstalledVersion": "8.0.1-r1",
+    "FixedVersion": "9.0.2-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-30998",
+    "Package": "ffmpeg-libavfilter",
+    "InstalledVersion": "8.0.1-r1",
+    "FixedVersion": "9.0.2-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-30998",
+    "Package": "ffmpeg-libavformat",
+    "InstalledVersion": "8.0.1-r1",
+    "FixedVersion": "9.0.2-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-30998",
+    "Package": "ffmpeg-libavutil",
+    "InstalledVersion": "8.0.1-r1",
+    "FixedVersion": "9.0.2-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-30998",
+    "Package": "ffmpeg-libswresample",
+    "InstalledVersion": "8.0.1-r1",
+    "FixedVersion": "9.0.2-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-30998",
+    "Package": "ffmpeg-libswscale",
+    "InstalledVersion": "8.0.1-r1",
+    "FixedVersion": "9.0.2-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-30999",
+    "Package": "ffmpeg-libavcodec",
+    "InstalledVersion": "8.0.1-r1",
+    "FixedVersion": "9.0.2-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-30999",
+    "Package": "ffmpeg-libavfilter",
+    "InstalledVersion": "8.0.1-r1",
+    "FixedVersion": "9.0.2-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-30999",
+    "Package": "ffmpeg-libavformat",
+    "InstalledVersion": "8.0.1-r1",
+    "FixedVersion": "9.0.2-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-30999",
+    "Package": "ffmpeg-libavutil",
+    "InstalledVersion": "8.0.1-r1",
+    "FixedVersion": "9.0.2-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-30999",
+    "Package": "ffmpeg-libswresample",
+    "InstalledVersion": "8.0.1-r1",
+    "FixedVersion": "9.0.2-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-30999",
+    "Package": "ffmpeg-libswscale",
+    "InstalledVersion": "8.0.1-r1",
+    "FixedVersion": "9.0.2-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-3276",
+    "Package": "pyc",
+    "InstalledVersion": "3.12.16-r0",
+    "FixedVersion": "3.14.7-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-3276",
+    "Package": "python3",
+    "InstalledVersion": "3.12.16-r0",
+    "FixedVersion": "3.14.7-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-3276",
+    "Package": "python3-pyc",
+    "InstalledVersion": "3.12.16-r0",
+    "FixedVersion": "3.14.7-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-3276",
+    "Package": "python3-pycache-pyc0",
+    "InstalledVersion": "3.12.16-r0",
+    "FixedVersion": "3.14.7-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-33164",
+    "Package": "libde265",
+    "InstalledVersion": "1.0.16-r0",
+    "FixedVersion": "1.0.18-r0",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-33165",
+    "Package": "libde265",
+    "InstalledVersion": "1.0.16-r0",
+    "FixedVersion": "1.0.18-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-34933",
+    "Package": "avahi-libs",
+    "InstalledVersion": "0.8-r23",
+    "FixedVersion": "0.8-r26",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-3644",
+    "Package": "pyc",
+    "InstalledVersion": "3.12.16-r0",
+    "FixedVersion": "3.14.5-r0",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-3644",
+    "Package": "python3",
+    "InstalledVersion": "3.12.16-r0",
+    "FixedVersion": "3.14.5-r0",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-3644",
+    "Package": "python3-pyc",
+    "InstalledVersion": "3.12.16-r0",
+    "FixedVersion": "3.14.5-r0",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-3644",
+    "Package": "python3-pycache-pyc0",
+    "InstalledVersion": "3.12.16-r0",
+    "FixedVersion": "3.14.5-r0",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-40200",
+    "Package": "musl",
+    "InstalledVersion": "1.2.5-r24",
+    "FixedVersion": "1.2.6-r2",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-40200",
+    "Package": "musl-utils",
+    "InstalledVersion": "1.2.5-r24",
+    "FixedVersion": "1.2.6-r2",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-4224",
+    "Package": "pyc",
+    "InstalledVersion": "3.12.16-r0",
+    "FixedVersion": "3.14.5-r0",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-4224",
+    "Package": "python3",
+    "InstalledVersion": "3.12.16-r0",
+    "FixedVersion": "3.14.5-r0",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-4224",
+    "Package": "python3-pyc",
+    "InstalledVersion": "3.12.16-r0",
+    "FixedVersion": "3.14.5-r0",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-4224",
+    "Package": "python3-pycache-pyc0",
+    "InstalledVersion": "3.12.16-r0",
+    "FixedVersion": "3.14.5-r0",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-4360",
+    "Package": "pyc",
+    "InstalledVersion": "3.12.16-r0",
+    "FixedVersion": "3.14.7-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-4360",
+    "Package": "python3",
+    "InstalledVersion": "3.12.16-r0",
+    "FixedVersion": "3.14.7-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-4360",
+    "Package": "python3-pyc",
+    "InstalledVersion": "3.12.16-r0",
+    "FixedVersion": "3.14.7-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-4360",
+    "Package": "python3-pycache-pyc0",
+    "InstalledVersion": "3.12.16-r0",
+    "FixedVersion": "3.14.7-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-44842",
+    "Package": "yaml",
+    "InstalledVersion": "0.2.5-r2",
+    "FixedVersion": "0.2.7-r0",
+    "Severity": 0
+   },
+   {
+    "ID": "CVE-2026-44950",
+    "Package": "libxfont2",
+    "InstalledVersion": "2.0.7-r0",
+    "FixedVersion": "2.0.10-r0",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-45382",
+    "Package": "libde265",
+    "InstalledVersion": "1.0.16-r0",
+    "FixedVersion": "1.1.1-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-45383",
+    "Package": "libde265",
+    "InstalledVersion": "1.0.16-r0",
+    "FixedVersion": "1.1.1-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-4897",
+    "Package": "polkit",
+    "InstalledVersion": "126-r1",
+    "FixedVersion": "128-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-4897",
+    "Package": "polkit-common",
+    "InstalledVersion": "126-r1",
+    "FixedVersion": "128-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-4897",
+    "Package": "polkit-noelogind-libs",
+    "InstalledVersion": "126-r1",
+    "FixedVersion": "128-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-49295",
+    "Package": "libde265",
+    "InstalledVersion": "1.0.16-r0",
+    "FixedVersion": "1.1.1-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-49300",
+    "Package": "mbedtls",
+    "InstalledVersion": "3.6.8-r0",
+    "FixedVersion": "4.1.1-r0",
+    "Severity": 0
+   },
+   {
+    "ID": "CVE-2026-49337",
+    "Package": "libde265",
+    "InstalledVersion": "1.0.16-r0",
+    "FixedVersion": "1.1.1-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-49346",
+    "Package": "libde265",
+    "InstalledVersion": "1.0.16-r0",
+    "FixedVersion": "1.1.1-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-50579",
+    "Package": "mbedtls",
+    "InstalledVersion": "3.6.8-r0",
+    "FixedVersion": "4.1.1-r0",
+    "Severity": 0
+   },
+   {
+    "ID": "CVE-2026-50580",
+    "Package": "mbedtls",
+    "InstalledVersion": "3.6.8-r0",
+    "FixedVersion": "4.1.1-r0",
+    "Severity": 0
+   },
+   {
+    "ID": "CVE-2026-50581",
+    "Package": "mbedtls",
+    "InstalledVersion": "3.6.8-r0",
+    "FixedVersion": "4.1.1-r0",
+    "Severity": 0
+   },
+   {
+    "ID": "CVE-2026-50585",
+    "Package": "mbedtls",
+    "InstalledVersion": "3.6.8-r0",
+    "FixedVersion": "4.1.1-r0",
+    "Severity": 0
+   },
+   {
+    "ID": "CVE-2026-50586",
+    "Package": "mbedtls",
+    "InstalledVersion": "3.6.8-r0",
+    "FixedVersion": "4.1.1-r0",
+    "Severity": 0
+   },
+   {
+    "ID": "CVE-2026-50588",
+    "Package": "mbedtls",
+    "InstalledVersion": "3.6.8-r0",
+    "FixedVersion": "4.1.1-r0",
+    "Severity": 0
+   },
+   {
+    "ID": "CVE-2026-50640",
+    "Package": "mbedtls",
+    "InstalledVersion": "3.6.8-r0",
+    "FixedVersion": "4.1.1-r0",
+    "Severity": 0
+   },
+   {
+    "ID": "CVE-2026-54240",
+    "Package": "libde265",
+    "InstalledVersion": "1.0.16-r0",
+    "FixedVersion": "1.1.1-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-54241",
+    "Package": "libde265",
+    "InstalledVersion": "1.0.16-r0",
+    "FixedVersion": "1.1.1-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-54441",
+    "Package": "mbedtls",
+    "InstalledVersion": "3.6.8-r0",
+    "FixedVersion": "4.1.1-r0",
+    "Severity": 0
+   },
+   {
+    "ID": "CVE-2026-55453",
+    "Package": "cups-libs",
+    "InstalledVersion": "2.4.18-r0",
+    "FixedVersion": "2.4.20-r0",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-55467",
+    "Package": "cups-libs",
+    "InstalledVersion": "2.4.18-r0",
+    "FixedVersion": "2.4.20-r0",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2026-55999",
+    "Package": "xorg-server-common",
+    "InstalledVersion": "21.1.23-r0",
+    "FixedVersion": "21.1.24-r0",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-55999",
+    "Package": "xvfb",
+    "InstalledVersion": "21.1.23-r0",
+    "FixedVersion": "21.1.24-r0",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-56000",
+    "Package": "xorg-server-common",
+    "InstalledVersion": "21.1.23-r0",
+    "FixedVersion": "21.1.24-r0",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-56000",
+    "Package": "xvfb",
+    "InstalledVersion": "21.1.23-r0",
+    "FixedVersion": "21.1.24-r0",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-56001",
+    "Package": "libxfont2",
+    "InstalledVersion": "2.0.7-r0",
+    "FixedVersion": "2.0.8-r0",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-56002",
+    "Package": "libxfont2",
+    "InstalledVersion": "2.0.7-r0",
+    "FixedVersion": "2.0.8-r0",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-56003",
+    "Package": "libxfont2",
+    "InstalledVersion": "2.0.7-r0",
+    "FixedVersion": "2.0.8-r0",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-58055",
+    "Package": "nghttp2-libs",
+    "InstalledVersion": "1.69.0-r0",
+    "FixedVersion": "1.70.0-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-59183",
+    "Package": "openexr-libiex",
+    "InstalledVersion": "3.4.13-r0",
+    "FixedVersion": "3.4.15-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-59183",
+    "Package": "openexr-libilmthread",
+    "InstalledVersion": "3.4.13-r0",
+    "FixedVersion": "3.4.15-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-59183",
+    "Package": "openexr-libopenexr",
+    "InstalledVersion": "3.4.13-r0",
+    "FixedVersion": "3.4.15-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-59183",
+    "Package": "openexr-libopenexrcore",
+    "InstalledVersion": "3.4.13-r0",
+    "FixedVersion": "3.4.15-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-59184",
+    "Package": "openexr-libiex",
+    "InstalledVersion": "3.4.13-r0",
+    "FixedVersion": "3.4.15-r0",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-59184",
+    "Package": "openexr-libilmthread",
+    "InstalledVersion": "3.4.13-r0",
+    "FixedVersion": "3.4.15-r0",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-59184",
+    "Package": "openexr-libopenexr",
+    "InstalledVersion": "3.4.13-r0",
+    "FixedVersion": "3.4.15-r0",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-59184",
+    "Package": "openexr-libopenexrcore",
+    "InstalledVersion": "3.4.13-r0",
+    "FixedVersion": "3.4.15-r0",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-59186",
+    "Package": "openexr-libiex",
+    "InstalledVersion": "3.4.13-r0",
+    "FixedVersion": "3.4.15-r0",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-59186",
+    "Package": "openexr-libilmthread",
+    "InstalledVersion": "3.4.13-r0",
+    "FixedVersion": "3.4.15-r0",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-59186",
+    "Package": "openexr-libopenexr",
+    "InstalledVersion": "3.4.13-r0",
+    "FixedVersion": "3.4.15-r0",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-59186",
+    "Package": "openexr-libopenexrcore",
+    "InstalledVersion": "3.4.13-r0",
+    "FixedVersion": "3.4.15-r0",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-59187",
+    "Package": "openexr-libiex",
+    "InstalledVersion": "3.4.13-r0",
+    "FixedVersion": "3.4.15-r0",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-59187",
+    "Package": "openexr-libilmthread",
+    "InstalledVersion": "3.4.13-r0",
+    "FixedVersion": "3.4.15-r0",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-59187",
+    "Package": "openexr-libopenexr",
+    "InstalledVersion": "3.4.13-r0",
+    "FixedVersion": "3.4.15-r0",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-59187",
+    "Package": "openexr-libopenexrcore",
+    "InstalledVersion": "3.4.13-r0",
+    "FixedVersion": "3.4.15-r0",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-59189",
+    "Package": "openexr-libiex",
+    "InstalledVersion": "3.4.13-r0",
+    "FixedVersion": "3.4.15-r0",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-59189",
+    "Package": "openexr-libilmthread",
+    "InstalledVersion": "3.4.13-r0",
+    "FixedVersion": "3.4.15-r0",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-59189",
+    "Package": "openexr-libopenexr",
+    "InstalledVersion": "3.4.13-r0",
+    "FixedVersion": "3.4.15-r0",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-59189",
+    "Package": "openexr-libopenexrcore",
+    "InstalledVersion": "3.4.13-r0",
+    "FixedVersion": "3.4.15-r0",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-59679",
+    "Package": "libxfont2",
+    "InstalledVersion": "2.0.7-r0",
+    "FixedVersion": "2.0.10-r0",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-59842",
+    "Package": "libssh",
+    "InstalledVersion": "0.11.4-r0",
+    "FixedVersion": "0.12.1-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-59843",
+    "Package": "libssh",
+    "InstalledVersion": "0.11.4-r0",
+    "FixedVersion": "0.12.1-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-59844",
+    "Package": "libssh",
+    "InstalledVersion": "0.11.4-r0",
+    "FixedVersion": "0.12.1-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-59845",
+    "Package": "libssh",
+    "InstalledVersion": "0.11.4-r0",
+    "FixedVersion": "0.12.1-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-59846",
+    "Package": "libssh",
+    "InstalledVersion": "0.11.4-r0",
+    "FixedVersion": "0.12.1-r0",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2026-59847",
+    "Package": "libssh",
+    "InstalledVersion": "0.11.4-r0",
+    "FixedVersion": "0.12.1-r0",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-59848",
+    "Package": "libssh",
+    "InstalledVersion": "0.11.4-r0",
+    "FixedVersion": "0.12.1-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-59849",
+    "Package": "libssh",
+    "InstalledVersion": "0.11.4-r0",
+    "FixedVersion": "0.12.1-r0",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-59850",
+    "Package": "libssh",
+    "InstalledVersion": "0.11.4-r0",
+    "FixedVersion": "0.12.1-r0",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-59851",
+    "Package": "libssh",
+    "InstalledVersion": "0.11.4-r0",
+    "FixedVersion": "0.12.1-r0",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-59981",
+    "Package": "openexr-libiex",
+    "InstalledVersion": "3.4.13-r0",
+    "FixedVersion": "3.4.15-r0",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-59981",
+    "Package": "openexr-libilmthread",
+    "InstalledVersion": "3.4.13-r0",
+    "FixedVersion": "3.4.15-r0",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-59981",
+    "Package": "openexr-libopenexr",
+    "InstalledVersion": "3.4.13-r0",
+    "FixedVersion": "3.4.15-r0",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-59981",
+    "Package": "openexr-libopenexrcore",
+    "InstalledVersion": "3.4.13-r0",
+    "FixedVersion": "3.4.15-r0",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-59982",
+    "Package": "openexr-libiex",
+    "InstalledVersion": "3.4.13-r0",
+    "FixedVersion": "3.4.15-r0",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-59982",
+    "Package": "openexr-libilmthread",
+    "InstalledVersion": "3.4.13-r0",
+    "FixedVersion": "3.4.15-r0",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-59982",
+    "Package": "openexr-libopenexr",
+    "InstalledVersion": "3.4.13-r0",
+    "FixedVersion": "3.4.15-r0",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-59982",
+    "Package": "openexr-libopenexrcore",
+    "InstalledVersion": "3.4.13-r0",
+    "FixedVersion": "3.4.15-r0",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-59983",
+    "Package": "openexr-libiex",
+    "InstalledVersion": "3.4.13-r0",
+    "FixedVersion": "3.4.15-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-59983",
+    "Package": "openexr-libilmthread",
+    "InstalledVersion": "3.4.13-r0",
+    "FixedVersion": "3.4.15-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-59983",
+    "Package": "openexr-libopenexr",
+    "InstalledVersion": "3.4.13-r0",
+    "FixedVersion": "3.4.15-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-59983",
+    "Package": "openexr-libopenexrcore",
+    "InstalledVersion": "3.4.13-r0",
+    "FixedVersion": "3.4.15-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-59984",
+    "Package": "openexr-libiex",
+    "InstalledVersion": "3.4.13-r0",
+    "FixedVersion": "3.4.15-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-59984",
+    "Package": "openexr-libilmthread",
+    "InstalledVersion": "3.4.13-r0",
+    "FixedVersion": "3.4.15-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-59984",
+    "Package": "openexr-libopenexr",
+    "InstalledVersion": "3.4.13-r0",
+    "FixedVersion": "3.4.15-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-59984",
+    "Package": "openexr-libopenexrcore",
+    "InstalledVersion": "3.4.13-r0",
+    "FixedVersion": "3.4.15-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-59985",
+    "Package": "openexr-libiex",
+    "InstalledVersion": "3.4.13-r0",
+    "FixedVersion": "3.4.15-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-59985",
+    "Package": "openexr-libilmthread",
+    "InstalledVersion": "3.4.13-r0",
+    "FixedVersion": "3.4.15-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-59985",
+    "Package": "openexr-libopenexr",
+    "InstalledVersion": "3.4.13-r0",
+    "FixedVersion": "3.4.15-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-59985",
+    "Package": "openexr-libopenexrcore",
+    "InstalledVersion": "3.4.13-r0",
+    "FixedVersion": "3.4.15-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-6042",
+    "Package": "musl",
+    "InstalledVersion": "1.2.5-r24",
+    "FixedVersion": "1.2.6-r1",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-6042",
+    "Package": "musl-utils",
+    "InstalledVersion": "1.2.5-r24",
+    "FixedVersion": "1.2.6-r1",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-61555",
+    "Package": "openexr-libiex",
+    "InstalledVersion": "3.4.13-r0",
+    "FixedVersion": "3.4.15-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-61555",
+    "Package": "openexr-libilmthread",
+    "InstalledVersion": "3.4.13-r0",
+    "FixedVersion": "3.4.15-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-61555",
+    "Package": "openexr-libopenexr",
+    "InstalledVersion": "3.4.13-r0",
+    "FixedVersion": "3.4.15-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-61555",
+    "Package": "openexr-libopenexrcore",
+    "InstalledVersion": "3.4.13-r0",
+    "FixedVersion": "3.4.15-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-61702",
+    "Package": "cups-libs",
+    "InstalledVersion": "2.4.18-r0",
+    "FixedVersion": "2.4.20-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-61703",
+    "Package": "openexr-libiex",
+    "InstalledVersion": "3.4.13-r0",
+    "FixedVersion": "3.4.15-r0",
+    "Severity": 0
+   },
+   {
+    "ID": "CVE-2026-61703",
+    "Package": "openexr-libilmthread",
+    "InstalledVersion": "3.4.13-r0",
+    "FixedVersion": "3.4.15-r0",
+    "Severity": 0
+   },
+   {
+    "ID": "CVE-2026-61703",
+    "Package": "openexr-libopenexr",
+    "InstalledVersion": "3.4.13-r0",
+    "FixedVersion": "3.4.15-r0",
+    "Severity": 0
+   },
+   {
+    "ID": "CVE-2026-61703",
+    "Package": "openexr-libopenexrcore",
+    "InstalledVersion": "3.4.13-r0",
+    "FixedVersion": "3.4.15-r0",
+    "Severity": 0
+   },
+   {
+    "ID": "CVE-2026-62986",
+    "Package": "openexr-libiex",
+    "InstalledVersion": "3.4.13-r0",
+    "FixedVersion": "3.4.15-r0",
+    "Severity": 0
+   },
+   {
+    "ID": "CVE-2026-62986",
+    "Package": "openexr-libilmthread",
+    "InstalledVersion": "3.4.13-r0",
+    "FixedVersion": "3.4.15-r0",
+    "Severity": 0
+   },
+   {
+    "ID": "CVE-2026-62986",
+    "Package": "openexr-libopenexr",
+    "InstalledVersion": "3.4.13-r0",
+    "FixedVersion": "3.4.15-r0",
+    "Severity": 0
+   },
+   {
+    "ID": "CVE-2026-62986",
+    "Package": "openexr-libopenexrcore",
+    "InstalledVersion": "3.4.13-r0",
+    "FixedVersion": "3.4.15-r0",
+    "Severity": 0
+   },
+   {
+    "ID": "CVE-2026-66038",
+    "Package": "ffmpeg-libavcodec",
+    "InstalledVersion": "8.0.1-r1",
+    "FixedVersion": "9.0.2-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-66038",
+    "Package": "ffmpeg-libavfilter",
+    "InstalledVersion": "8.0.1-r1",
+    "FixedVersion": "9.0.2-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-66038",
+    "Package": "ffmpeg-libavformat",
+    "InstalledVersion": "8.0.1-r1",
+    "FixedVersion": "9.0.2-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-66038",
+    "Package": "ffmpeg-libavutil",
+    "InstalledVersion": "8.0.1-r1",
+    "FixedVersion": "9.0.2-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-66038",
+    "Package": "ffmpeg-libswresample",
+    "InstalledVersion": "8.0.1-r1",
+    "FixedVersion": "9.0.2-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-66038",
+    "Package": "ffmpeg-libswscale",
+    "InstalledVersion": "8.0.1-r1",
+    "FixedVersion": "9.0.2-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-68513",
+    "Package": "openexr-libiex",
+    "InstalledVersion": "3.4.13-r0",
+    "FixedVersion": "3.4.15-r0",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-68513",
+    "Package": "openexr-libilmthread",
+    "InstalledVersion": "3.4.13-r0",
+    "FixedVersion": "3.4.15-r0",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-68513",
+    "Package": "openexr-libopenexr",
+    "InstalledVersion": "3.4.13-r0",
+    "FixedVersion": "3.4.15-r0",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-68513",
+    "Package": "openexr-libopenexrcore",
+    "InstalledVersion": "3.4.13-r0",
+    "FixedVersion": "3.4.15-r0",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-68514",
+    "Package": "openexr-libiex",
+    "InstalledVersion": "3.4.13-r0",
+    "FixedVersion": "3.4.15-r0",
+    "Severity": 0
+   },
+   {
+    "ID": "CVE-2026-68514",
+    "Package": "openexr-libilmthread",
+    "InstalledVersion": "3.4.13-r0",
+    "FixedVersion": "3.4.15-r0",
+    "Severity": 0
+   },
+   {
+    "ID": "CVE-2026-68514",
+    "Package": "openexr-libopenexr",
+    "InstalledVersion": "3.4.13-r0",
+    "FixedVersion": "3.4.15-r0",
+    "Severity": 0
+   },
+   {
+    "ID": "CVE-2026-68514",
+    "Package": "openexr-libopenexrcore",
+    "InstalledVersion": "3.4.13-r0",
+    "FixedVersion": "3.4.15-r0",
+    "Severity": 0
+   },
+   {
+    "ID": "CVE-2026-6879",
+    "Package": "pyc",
+    "InstalledVersion": "3.12.16-r0",
+    "FixedVersion": "3.14.7-r0",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2026-6879",
+    "Package": "python3",
+    "InstalledVersion": "3.12.16-r0",
+    "FixedVersion": "3.14.7-r0",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2026-6879",
+    "Package": "python3-pyc",
+    "InstalledVersion": "3.12.16-r0",
+    "FixedVersion": "3.14.7-r0",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2026-6879",
+    "Package": "python3-pycache-pyc0",
+    "InstalledVersion": "3.12.16-r0",
+    "FixedVersion": "3.14.7-r0",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2026-70629",
+    "Package": "ffmpeg-libavcodec",
+    "InstalledVersion": "8.0.1-r1",
+    "FixedVersion": "9.0.2-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-70629",
+    "Package": "ffmpeg-libavfilter",
+    "InstalledVersion": "8.0.1-r1",
+    "FixedVersion": "9.0.2-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-70629",
+    "Package": "ffmpeg-libavformat",
+    "InstalledVersion": "8.0.1-r1",
+    "FixedVersion": "9.0.2-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-70629",
+    "Package": "ffmpeg-libavutil",
+    "InstalledVersion": "8.0.1-r1",
+    "FixedVersion": "9.0.2-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-70629",
+    "Package": "ffmpeg-libswresample",
+    "InstalledVersion": "8.0.1-r1",
+    "FixedVersion": "9.0.2-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-70629",
+    "Package": "ffmpeg-libswscale",
+    "InstalledVersion": "8.0.1-r1",
+    "FixedVersion": "9.0.2-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-70631",
+    "Package": "ffmpeg-libavcodec",
+    "InstalledVersion": "8.0.1-r1",
+    "FixedVersion": "9.0.2-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-70631",
+    "Package": "ffmpeg-libavfilter",
+    "InstalledVersion": "8.0.1-r1",
+    "FixedVersion": "9.0.2-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-70631",
+    "Package": "ffmpeg-libavformat",
+    "InstalledVersion": "8.0.1-r1",
+    "FixedVersion": "9.0.2-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-70631",
+    "Package": "ffmpeg-libavutil",
+    "InstalledVersion": "8.0.1-r1",
+    "FixedVersion": "9.0.2-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-70631",
+    "Package": "ffmpeg-libswresample",
+    "InstalledVersion": "8.0.1-r1",
+    "FixedVersion": "9.0.2-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-70631",
+    "Package": "ffmpeg-libswscale",
+    "InstalledVersion": "8.0.1-r1",
+    "FixedVersion": "9.0.2-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-7210",
+    "Package": "pyc",
+    "InstalledVersion": "3.12.16-r0",
+    "FixedVersion": "3.14.7-r0",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-7210",
+    "Package": "python3",
+    "InstalledVersion": "3.12.16-r0",
+    "FixedVersion": "3.14.7-r0",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-7210",
+    "Package": "python3-pyc",
+    "InstalledVersion": "3.12.16-r0",
+    "FixedVersion": "3.14.7-r0",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-7210",
+    "Package": "python3-pycache-pyc0",
+    "InstalledVersion": "3.12.16-r0",
+    "FixedVersion": "3.14.7-r0",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-76642",
+    "Package": "libblkid",
+    "InstalledVersion": "2.41.6-r1",
+    "FixedVersion": "2.42.3-r0",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-76642",
+    "Package": "libmount",
+    "InstalledVersion": "2.41.6-r1",
+    "FixedVersion": "2.42.3-r0",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-76642",
+    "Package": "libuuid",
+    "InstalledVersion": "2.41.6-r1",
+    "FixedVersion": "2.42.3-r0",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-7774",
+    "Package": "pyc",
+    "InstalledVersion": "3.12.16-r0",
+    "FixedVersion": "3.14.7-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-7774",
+    "Package": "python3",
+    "InstalledVersion": "3.12.16-r0",
+    "FixedVersion": "3.14.7-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-7774",
+    "Package": "python3-pyc",
+    "InstalledVersion": "3.12.16-r0",
+    "FixedVersion": "3.14.7-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-7774",
+    "Package": "python3-pycache-pyc0",
+    "InstalledVersion": "3.12.16-r0",
+    "FixedVersion": "3.14.7-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-78408",
+    "Package": "libblkid",
+    "InstalledVersion": "2.41.6-r1",
+    "FixedVersion": "2.42.3-r1",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-78408",
+    "Package": "libmount",
+    "InstalledVersion": "2.41.6-r1",
+    "FixedVersion": "2.42.3-r1",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-78408",
+    "Package": "libuuid",
+    "InstalledVersion": "2.41.6-r1",
+    "FixedVersion": "2.42.3-r1",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-78409",
+    "Package": "libblkid",
+    "InstalledVersion": "2.41.6-r1",
+    "FixedVersion": "2.42.3-r0",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-78409",
+    "Package": "libmount",
+    "InstalledVersion": "2.41.6-r1",
+    "FixedVersion": "2.42.3-r0",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-78409",
+    "Package": "libuuid",
+    "InstalledVersion": "2.41.6-r1",
+    "FixedVersion": "2.42.3-r0",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-78410",
+    "Package": "libblkid",
+    "InstalledVersion": "2.41.6-r1",
+    "FixedVersion": "2.42.3-r0",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-78410",
+    "Package": "libmount",
+    "InstalledVersion": "2.41.6-r1",
+    "FixedVersion": "2.42.3-r0",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-78410",
+    "Package": "libuuid",
+    "InstalledVersion": "2.41.6-r1",
+    "FixedVersion": "2.42.3-r0",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-82049",
+    "Package": "pyc",
+    "InstalledVersion": "3.12.16-r0",
+    "FixedVersion": "3.14.8-r0",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-82049",
+    "Package": "python3",
+    "InstalledVersion": "3.12.16-r0",
+    "FixedVersion": "3.14.8-r0",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-82049",
+    "Package": "python3-pyc",
+    "InstalledVersion": "3.12.16-r0",
+    "FixedVersion": "3.14.8-r0",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-82049",
+    "Package": "python3-pycache-pyc0",
+    "InstalledVersion": "3.12.16-r0",
+    "FixedVersion": "3.14.8-r0",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-8328",
+    "Package": "pyc",
+    "InstalledVersion": "3.12.16-r0",
+    "FixedVersion": "3.14.7-r0",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-8328",
+    "Package": "python3",
+    "InstalledVersion": "3.12.16-r0",
+    "FixedVersion": "3.14.7-r0",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-8328",
+    "Package": "python3-pyc",
+    "InstalledVersion": "3.12.16-r0",
+    "FixedVersion": "3.14.7-r0",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-8328",
+    "Package": "python3-pycache-pyc0",
+    "InstalledVersion": "3.12.16-r0",
+    "FixedVersion": "3.14.7-r0",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-8461",
+    "Package": "ffmpeg-libavcodec",
+    "InstalledVersion": "8.0.1-r1",
+    "FixedVersion": "8.1.2-r0",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-8461",
+    "Package": "ffmpeg-libavfilter",
+    "InstalledVersion": "8.0.1-r1",
+    "FixedVersion": "8.1.2-r0",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-8461",
+    "Package": "ffmpeg-libavformat",
+    "InstalledVersion": "8.0.1-r1",
+    "FixedVersion": "8.1.2-r0",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-8461",
+    "Package": "ffmpeg-libavutil",
+    "InstalledVersion": "8.0.1-r1",
+    "FixedVersion": "8.1.2-r0",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-8461",
+    "Package": "ffmpeg-libswresample",
+    "InstalledVersion": "8.0.1-r1",
+    "FixedVersion": "8.1.2-r0",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-8461",
+    "Package": "ffmpeg-libswscale",
+    "InstalledVersion": "8.0.1-r1",
+    "FixedVersion": "8.1.2-r0",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-85498",
+    "Package": "polkit",
+    "InstalledVersion": "126-r1",
+    "FixedVersion": "128-r0",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2026-85498",
+    "Package": "polkit-common",
+    "InstalledVersion": "126-r1",
+    "FixedVersion": "128-r0",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2026-85498",
+    "Package": "polkit-noelogind-libs",
+    "InstalledVersion": "126-r1",
+    "FixedVersion": "128-r0",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2026-86137",
+    "Package": "libxml2",
+    "InstalledVersion": "2.13.9-r2",
+    "FixedVersion": "2.13.9-r4",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-86138",
+    "Package": "libxml2",
+    "InstalledVersion": "2.13.9-r2",
+    "FixedVersion": "2.13.9-r4",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-86139",
+    "Package": "libxml2",
+    "InstalledVersion": "2.13.9-r2",
+    "FixedVersion": "2.13.9-r4",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-86140",
+    "Package": "libxml2",
+    "InstalledVersion": "2.13.9-r2",
+    "FixedVersion": "2.13.9-r4",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-86141",
+    "Package": "libxml2",
+    "InstalledVersion": "2.13.9-r2",
+    "FixedVersion": "2.13.9-r4",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2026-86142",
+    "Package": "libxml2",
+    "InstalledVersion": "2.13.9-r2",
+    "FixedVersion": "2.13.9-r4",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-86143",
+    "Package": "libxml2",
+    "InstalledVersion": "2.13.9-r2",
+    "FixedVersion": "2.13.9-r4",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-86144",
+    "Package": "libxml2",
+    "InstalledVersion": "2.13.9-r2",
+    "FixedVersion": "2.13.9-r3",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-86476",
+    "Package": "gst-plugins-base",
+    "InstalledVersion": "1.26.9-r0",
+    "FixedVersion": "1.28.9-r0",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-86476",
+    "Package": "gstreamer",
+    "InstalledVersion": "1.26.9-r0",
+    "FixedVersion": "1.28.9-r0",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-86476",
+    "Package": "gstreamer-ptp-helper",
+    "InstalledVersion": "1.26.9-r0",
+    "FixedVersion": "1.28.9-r0",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-87875",
+    "Package": "cups-libs",
+    "InstalledVersion": "2.4.18-r0",
+    "FixedVersion": "2.4.20-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-87876",
+    "Package": "cups-libs",
+    "InstalledVersion": "2.4.18-r0",
+    "FixedVersion": "2.4.20-r0",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2026-88806",
+    "Package": "libx11",
+    "InstalledVersion": "1.8.12-r1",
+    "FixedVersion": "1.8.14-r0",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-88807",
+    "Package": "libxrender",
+    "InstalledVersion": "0.9.12-r0",
+    "FixedVersion": "0.9.13-r0",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-88812",
+    "Package": "xorg-server-common",
+    "InstalledVersion": "21.1.23-r0",
+    "FixedVersion": "21.1.25-r0",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-88812",
+    "Package": "xvfb",
+    "InstalledVersion": "21.1.23-r0",
+    "FixedVersion": "21.1.25-r0",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-90469",
+    "Package": "mbedtls",
+    "InstalledVersion": "3.6.8-r0",
+    "FixedVersion": "4.1.2-r0",
+    "Severity": 0
+   },
+   {
+    "ID": "CVE-2026-90470",
+    "Package": "mbedtls",
+    "InstalledVersion": "3.6.8-r0",
+    "FixedVersion": "4.1.2-r0",
+    "Severity": 0
+   },
+   {
+    "ID": "CVE-2026-90471",
+    "Package": "mbedtls",
+    "InstalledVersion": "3.6.8-r0",
+    "FixedVersion": "4.1.2-r0",
+    "Severity": 0
+   },
+   {
+    "ID": "CVE-2026-90475",
+    "Package": "mbedtls",
+    "InstalledVersion": "3.6.8-r0",
+    "FixedVersion": "4.1.2-r0",
+    "Severity": 0
+   },
+   {
+    "ID": "CVE-2026-93515",
+    "Package": "xorg-server-common",
+    "InstalledVersion": "21.1.23-r0",
+    "FixedVersion": "21.1.25-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-93515",
+    "Package": "xvfb",
+    "InstalledVersion": "21.1.23-r0",
+    "FixedVersion": "21.1.25-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-93516",
+    "Package": "xorg-server-common",
+    "InstalledVersion": "21.1.23-r0",
+    "FixedVersion": "21.1.25-r0",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-93516",
+    "Package": "xvfb",
+    "InstalledVersion": "21.1.23-r0",
+    "FixedVersion": "21.1.25-r0",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-93517",
+    "Package": "xorg-server-common",
+    "InstalledVersion": "21.1.23-r0",
+    "FixedVersion": "21.1.25-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-93517",
+    "Package": "xvfb",
+    "InstalledVersion": "21.1.23-r0",
+    "FixedVersion": "21.1.25-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-93518",
+    "Package": "xorg-server-common",
+    "InstalledVersion": "21.1.23-r0",
+    "FixedVersion": "21.1.25-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-93518",
+    "Package": "xvfb",
+    "InstalledVersion": "21.1.23-r0",
+    "FixedVersion": "21.1.25-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-93519",
+    "Package": "xorg-server-common",
+    "InstalledVersion": "21.1.23-r0",
+    "FixedVersion": "21.1.25-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-93519",
+    "Package": "xvfb",
+    "InstalledVersion": "21.1.23-r0",
+    "FixedVersion": "21.1.25-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-93520",
+    "Package": "xorg-server-common",
+    "InstalledVersion": "21.1.23-r0",
+    "FixedVersion": "21.1.25-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-93520",
+    "Package": "xvfb",
+    "InstalledVersion": "21.1.23-r0",
+    "FixedVersion": "21.1.25-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-93521",
+    "Package": "xorg-server-common",
+    "InstalledVersion": "21.1.23-r0",
+    "FixedVersion": "21.1.25-r0",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-93521",
+    "Package": "xvfb",
+    "InstalledVersion": "21.1.23-r0",
+    "FixedVersion": "21.1.25-r0",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-93522",
+    "Package": "xorg-server-common",
+    "InstalledVersion": "21.1.23-r0",
+    "FixedVersion": "21.1.25-r0",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-93522",
+    "Package": "xvfb",
+    "InstalledVersion": "21.1.23-r0",
+    "FixedVersion": "21.1.25-r0",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-93523",
+    "Package": "xorg-server-common",
+    "InstalledVersion": "21.1.23-r0",
+    "FixedVersion": "21.1.25-r0",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-93523",
+    "Package": "xvfb",
+    "InstalledVersion": "21.1.23-r0",
+    "FixedVersion": "21.1.25-r0",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-93524",
+    "Package": "xorg-server-common",
+    "InstalledVersion": "21.1.23-r0",
+    "FixedVersion": "21.1.25-r0",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2026-93524",
+    "Package": "xvfb",
+    "InstalledVersion": "21.1.23-r0",
+    "FixedVersion": "21.1.25-r0",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2026-93536",
+    "Package": "xorg-server-common",
+    "InstalledVersion": "21.1.23-r0",
+    "FixedVersion": "21.1.25-r0",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2026-93536",
+    "Package": "xvfb",
+    "InstalledVersion": "21.1.23-r0",
+    "FixedVersion": "21.1.25-r0",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2026-93541",
+    "Package": "libxi",
+    "InstalledVersion": "1.8.2-r0",
+    "FixedVersion": "1.8.4-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-93542",
+    "Package": "libxi",
+    "InstalledVersion": "1.8.2-r0",
+    "FixedVersion": "1.8.4-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-93543",
+    "Package": "libxi",
+    "InstalledVersion": "1.8.2-r0",
+    "FixedVersion": "1.8.4-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-93544",
+    "Package": "libxi",
+    "InstalledVersion": "1.8.2-r0",
+    "FixedVersion": "1.8.4-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-93545",
+    "Package": "libxi",
+    "InstalledVersion": "1.8.2-r0",
+    "FixedVersion": "1.8.4-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-93776",
+    "Package": "mbedtls",
+    "InstalledVersion": "3.6.8-r0",
+    "FixedVersion": "4.1.2-r0",
+    "Severity": 0
+   },
+   {
+    "ID": "CVE-2026-93777",
+    "Package": "mbedtls",
+    "InstalledVersion": "3.6.8-r0",
+    "FixedVersion": "4.1.2-r0",
+    "Severity": 0
+   },
+   {
+    "ID": "CVE-2026-93831",
+    "Package": "mbedtls",
+    "InstalledVersion": "3.6.8-r0",
+    "FixedVersion": "4.1.2-r0",
+    "Severity": 0
+   },
+   {
+    "ID": "CVE-2026-93843",
+    "Package": "mbedtls",
+    "InstalledVersion": "3.6.8-r0",
+    "FixedVersion": "4.1.2-r0",
+    "Severity": 0
+   },
+   {
+    "ID": "CVE-2026-93844",
+    "Package": "mbedtls",
+    "InstalledVersion": "3.6.8-r0",
+    "FixedVersion": "4.1.2-r0",
+    "Severity": 0
+   },
+   {
+    "ID": "CVE-2026-94281",
+    "Package": "libxi",
+    "InstalledVersion": "1.8.2-r0",
+    "FixedVersion": "1.8.4-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-94282",
+    "Package": "libxi",
+    "InstalledVersion": "1.8.2-r0",
+    "FixedVersion": "1.8.4-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-94283",
+    "Package": "libx11",
+    "InstalledVersion": "1.8.12-r1",
+    "FixedVersion": "1.8.14-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-94284",
+    "Package": "libx11",
+    "InstalledVersion": "1.8.12-r1",
+    "FixedVersion": "1.8.14-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-94285",
+    "Package": "libx11",
+    "InstalledVersion": "1.8.12-r1",
+    "FixedVersion": "1.8.14-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-94286",
+    "Package": "libxtst",
+    "InstalledVersion": "1.2.5-r0",
+    "FixedVersion": "1.2.6-r0",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-94422",
+    "Package": "xdg-dbus-proxy",
+    "InstalledVersion": "0.1.7-r0",
+    "FixedVersion": "0.1.9-r0",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-96512",
+    "Package": "sudo",
+    "InstalledVersion": "1.9.17_p2-r0",
+    "FixedVersion": "1.9.17_p2-r4",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-9669",
+    "Package": "pyc",
+    "InstalledVersion": "3.12.16-r0",
+    "FixedVersion": "3.14.7-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-9669",
+    "Package": "python3",
+    "InstalledVersion": "3.12.16-r0",
+    "FixedVersion": "3.14.7-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-9669",
+    "Package": "python3-pyc",
+    "InstalledVersion": "3.12.16-r0",
+    "FixedVersion": "3.14.7-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-9669",
+    "Package": "python3-pycache-pyc0",
+    "InstalledVersion": "3.12.16-r0",
+    "FixedVersion": "3.14.7-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "GHSA-5gf7-wjfm-vmvm",
+    "Package": "libass",
+    "InstalledVersion": "0.17.4-r0",
+    "FixedVersion": "0.17.5-r0",
+    "Severity": 0
+   },
+   {
+    "ID": "GHSA-fr7f-m8jv-4qcm",
+    "Package": "pkgconf",
+    "InstalledVersion": "2.5.1-r0",
+    "FixedVersion": "3.0.11-r0",
+    "Severity": 0
+   },
+   {
+    "ID": "GHSA-pjjp-65r7-ppgm",
+    "Package": "libass",
+    "InstalledVersion": "0.17.4-r0",
+    "FixedVersion": "0.17.5-r0",
+    "Severity": 0
+   },
+   {
+    "ID": "GHSA-qcp5-98c5-hvh7",
+    "Package": "pkgconf",
+    "InstalledVersion": "2.5.1-r0",
+    "FixedVersion": "3.0.11-r0",
+    "Severity": 0
+   }
+  ]
+ },
+ "OS": "alpine 3.23.8",
+ "EOSL": false,
+ "Packages": [
+  {
+   "name": "acl-libs",
+   "version": "2.3.2-r1",
+   "source": "acl"
+  },
+  {
+   "name": "alpine-baselayout",
+   "version": "3.7.2-r0",
+   "source": "alpine-baselayout"
+  },
+  {
+   "name": "alpine-baselayout-data",
+   "version": "3.7.2-r0",
+   "source": "alpine-baselayout"
+  },
+  {
+   "name": "alpine-keys",
+   "version": "2.6-r0",
+   "source": "alpine-keys"
+  },
+  {
+   "name": "alpine-release",
+   "version": "3.23.8-r0",
+   "source": "alpine-base"
+  },
+  {
+   "name": "alsa-lib",
+   "version": "1.2.14-r2",
+   "source": "alsa-lib"
+  },
+  {
+   "name": "aom-libs",
+   "version": "3.14.1-r0",
+   "source": "aom"
+  },
+  {
+   "name": "apk-tools",
+   "version": "3.0.9-r0",
+   "source": "apk-tools"
+  },
+  {
+   "name": "at-spi2-core",
+   "version": "2.58.3-r0",
+   "source": "at-spi2-core"
+  },
+  {
+   "name": "at-spi2-core-libs",
+   "version": "2.58.3-r0",
+   "source": "at-spi2-core"
+  },
+  {
+   "name": "avahi-libs",
+   "version": "0.8-r23",
+   "source": "avahi"
+  },
+  {
+   "name": "bash",
+   "version": "5.3.3-r1",
+   "source": "bash"
+  },
+  {
+   "name": "brotli-libs",
+   "version": "1.2.1-r0",
+   "source": "brotli"
+  },
+  {
+   "name": "bubblewrap",
+   "version": "0.12.0-r0",
+   "source": "bubblewrap"
+  },
+  {
+   "name": "busybox",
+   "version": "1.37.0-r30",
+   "source": "busybox"
+  },
+  {
+   "name": "busybox-binsh",
+   "version": "1.37.0-r30",
+   "source": "busybox"
+  },
+  {
+   "name": "c-ares",
+   "version": "1.34.9-r0",
+   "source": "c-ares"
+  },
+  {
+   "name": "ca-certificates",
+   "version": "20261020-r0",
+   "source": "ca-certificates"
+  },
+  {
+   "name": "ca-certificates-bundle",
+   "version": "20261020-r0",
+   "source": "ca-certificates"
+  },
+  {
+   "name": "cairo",
+   "version": "1.18.4-r0",
+   "source": "cairo"
+  },
+  {
+   "name": "cairo-gobject",
+   "version": "1.18.4-r0",
+   "source": "cairo"
+  },
+  {
+   "name": "cdparanoia-libs",
+   "version": "10.2-r14",
+   "source": "cdparanoia"
+  },
+  {
+   "name": "cjson",
+   "version": "1.7.19-r1",
+   "source": "cjson"
+  },
+  {
+   "name": "cups-libs",
+   "version": "2.4.18-r0",
+   "source": "cups"
+  },
+  {
+   "name": "curl",
+   "version": "8.23.0-r0",
+   "source": "curl"
+  },
+  {
+   "name": "dbus",
+   "version": "1.16.2-r1",
+   "source": "dbus"
+  },
+  {
+   "name": "dbus-daemon-launch-helper",
+   "version": "1.16.2-r1",
+   "source": "dbus"
+  },
+  {
+   "name": "dbus-libs",
+   "version": "1.16.2-r1",
+   "source": "dbus"
+  },
+  {
+   "name": "dbus-x11",
+   "version": "1.16.2-r1",
+   "source": "dbus"
+  },
+  {
+   "name": "desktop-file-utils",
+   "version": "0.28-r0",
+   "source": "desktop-file-utils"
+  },
+  {
+   "name": "directfb",
+   "version": "1.7.7-r8",
+   "source": "directfb"
+  },
+  {
+   "name": "duktape-libs",
+   "version": "2.7.0-r2",
+   "source": "duktape"
+  },
+  {
+   "name": "enchant2-libs",
+   "version": "2.8.14-r0",
+   "source": "enchant2"
+  },
+  {
+   "name": "encodings",
+   "version": "1.1.0-r0",
+   "source": "encodings"
+  },
+  {
+   "name": "eudev-libs",
+   "version": "3.2.14-r6",
+   "source": "eudev"
+  },
+  {
+   "name": "exo",
+   "version": "4.20.0-r0",
+   "source": "exo"
+  },
+  {
+   "name": "exo-libs",
+   "version": "4.20.0-r0",
+   "source": "exo"
+  },
+  {
+   "name": "faac",
+   "version": "1.31.1-r0",
+   "source": "faac"
+  },
+  {
+   "name": "faenza-icon-theme",
+   "version": "1.3.1-r6",
+   "source": "faenza-icon-theme"
+  },
+  {
+   "name": "faenza-icon-theme-bash",
+   "version": "1.3.1-r6",
+   "source": "faenza-icon-theme"
+  },
+  {
+   "name": "faenza-icon-theme-thunar",
+   "version": "1.3.1-r6",
+   "source": "faenza-icon-theme"
+  },
+  {
+   "name": "faenza-icon-theme-xfce4-appfinder",
+   "version": "1.3.1-r6",
+   "source": "faenza-icon-theme"
+  },
+  {
+   "name": "faenza-icon-theme-xfce4-panel",
+   "version": "1.3.1-r6",
+   "source": "faenza-icon-theme"
+  },
+  {
+   "name": "fdk-aac",
+   "version": "2.0.2-r4",
+   "source": "fdk-aac"
+  },
+  {
+   "name": "ffmpeg-libavcodec",
+   "version": "8.0.1-r1",
+   "source": "ffmpeg"
+  },
+  {
+   "name": "ffmpeg-libavfilter",
+   "version": "8.0.1-r1",
+   "source": "ffmpeg"
+  },
+  {
+   "name": "ffmpeg-libavformat",
+   "version": "8.0.1-r1",
+   "source": "ffmpeg"
+  },
+  {
+   "name": "ffmpeg-libavutil",
+   "version": "8.0.1-r1",
+   "source": "ffmpeg"
+  },
+  {
+   "name": "ffmpeg-libswresample",
+   "version": "8.0.1-r1",
+   "source": "ffmpeg"
+  },
+  {
+   "name": "ffmpeg-libswscale",
+   "version": "8.0.1-r1",
+   "source": "ffmpeg"
+  },
+  {
+   "name": "ffmpegthumbnailer",
+   "version": "2.2.4-r0",
+   "source": "ffmpegthumbnailer"
+  },
+  {
+   "name": "flite",
+   "version": "2.2-r5",
+   "source": "flite"
+  },
+  {
+   "name": "font-alias",
+   "version": "1.0.5-r0",
+   "source": "font-alias"
+  },
+  {
+   "name": "font-cursor-misc",
+   "version": "1.0.4-r1",
+   "source": "font-cursor-misc"
+  },
+  {
+   "name": "font-dejavu",
+   "version": "2.37-r6",
+   "source": "font-dejavu"
+  },
+  {
+   "name": "font-misc-misc",
+   "version": "1.1.3-r1",
+   "source": "font-misc-misc"
+  },
+  {
+   "name": "fontconfig",
+   "version": "2.17.1-r0",
+   "source": "fontconfig"
+  },
+  {
+   "name": "freetype",
+   "version": "2.14.3-r0",
+   "source": "freetype"
+  },
+  {
+   "name": "fribidi",
+   "version": "1.0.16-r2",
+   "source": "fribidi"
+  },
+  {
+   "name": "garcon",
+   "version": "4.20.0-r0",
+   "source": "garcon"
+  },
+  {
+   "name": "gcr",
+   "version": "3.41.2-r2",
+   "source": "gcr"
+  },
+  {
+   "name": "gcr-base",
+   "version": "3.41.2-r2",
+   "source": "gcr"
+  },
+  {
+   "name": "gdbm",
+   "version": "1.26-r0",
+   "source": "gdbm"
+  },
+  {
+   "name": "gdk-pixbuf",
+   "version": "2.44.4-r0",
+   "source": "gdk-pixbuf"
+  },
+  {
+   "name": "glib",
+   "version": "2.86.5-r0",
+   "source": "glib"
+  },
+  {
+   "name": "glib-networking",
+   "version": "2.80.1-r2",
+   "source": "glib-networking"
+  },
+  {
+   "name": "glslang-libs",
+   "version": "1.4.321.0-r0",
+   "source": "glslang"
+  },
+  {
+   "name": "gmp",
+   "version": "6.3.0-r4",
+   "source": "gmp"
+  },
+  {
+   "name": "gnome-keyring",
+   "version": "48.0-r2",
+   "source": "gnome-keyring"
+  },
+  {
+   "name": "gnome-keyring-pam",
+   "version": "48.0-r2",
+   "source": "gnome-keyring"
+  },
+  {
+   "name": "gnutls",
+   "version": "3.8.14-r0",
+   "source": "gnutls"
+  },
+  {
+   "name": "gobject-introspection",
+   "version": "1.86.0-r0",
+   "source": "gobject-introspection"
+  },
+  {
+   "name": "graphene",
+   "version": "1.10.8-r5",
+   "source": "graphene"
+  },
+  {
+   "name": "graphite2",
+   "version": "1.3.14-r6",
+   "source": "graphite2"
+  },
+  {
+   "name": "gsettings-desktop-schemas",
+   "version": "49.1-r0",
+   "source": "gsettings-desktop-schemas"
+  },
+  {
+   "name": "gsm",
+   "version": "1.0.23-r0",
+   "source": "gsm"
+  },
+  {
+   "name": "gst-plugins-bad",
+   "version": "1.26.9-r0",
+   "source": "gst-plugins-bad"
+  },
+  {
+   "name": "gst-plugins-base",
+   "version": "1.26.9-r0",
+   "source": "gst-plugins-base"
+  },
+  {
+   "name": "gstreamer",
+   "version": "1.26.9-r0",
+   "source": "gstreamer"
+  },
+  {
+   "name": "gstreamer-ptp-helper",
+   "version": "1.26.9-r0",
+   "source": "gstreamer"
+  },
+  {
+   "name": "gtk+3.0",
+   "version": "3.24.51-r0",
+   "source": "gtk+3.0"
+  },
+  {
+   "name": "gtk-layer-shell",
+   "version": "0.10.0-r0",
+   "source": "gtk-layer-shell"
+  },
+  {
+   "name": "gtk-update-icon-cache",
+   "version": "3.24.51-r0",
+   "source": "gtk+3.0"
+  },
+  {
+   "name": "harfbuzz",
+   "version": "12.2.0-r0",
+   "source": "harfbuzz"
+  },
+  {
+   "name": "harfbuzz-icu",
+   "version": "12.2.0-r0",
+   "source": "harfbuzz"
+  },
+  {
+   "name": "hicolor-icon-theme",
+   "version": "0.18-r0",
+   "source": "hicolor-icon-theme"
+  },
+  {
+   "name": "hidapi",
+   "version": "0.15.0-r0",
+   "source": "hidapi"
+  },
+  {
+   "name": "hwdata-pci",
+   "version": "0.401-r0",
+   "source": "hwdata"
+  },
+  {
+   "name": "hyphen",
+   "version": "2.8.8-r3",
+   "source": "hyphen"
+  },
+  {
+   "name": "iceauth",
+   "version": "1.0.10-r0",
+   "source": "iceauth"
+  },
+  {
+   "name": "icu-data-en",
+   "version": "76.1-r1",
+   "source": "icu"
+  },
+  {
+   "name": "icu-libs",
+   "version": "76.1-r1",
+   "source": "icu"
+  },
+  {
+   "name": "imath",
+   "version": "3.1.12-r0",
+   "source": "imath"
+  },
+  {
+   "name": "iso-codes",
+   "version": "4.19.0-r0",
+   "source": "iso-codes"
+  },
+  {
+   "name": "json-glib",
+   "version": "1.10.8-r0",
+   "source": "json-glib"
+  },
+  {
+   "name": "lame-libs",
+   "version": "3.100-r5",
+   "source": "lame"
+  },
+  {
+   "name": "lcms2",
+   "version": "2.19-r0",
+   "source": "lcms2"
+  },
+  {
+   "name": "libSvtAv1Enc",
+   "version": "3.1.2-r0",
+   "source": "svt-av1"
+  },
+  {
+   "name": "libapk",
+   "version": "3.0.9-r0",
+   "source": "apk-tools"
+  },
+  {
+   "name": "libarchive",
+   "version": "3.8.11-r0",
+   "source": "libarchive"
+  },
+  {
+   "name": "libass",
+   "version": "0.17.4-r0",
+   "source": "libass"
+  },
+  {
+   "name": "libatk-1.0",
+   "version": "2.58.3-r0",
+   "source": "at-spi2-core"
+  },
+  {
+   "name": "libatk-bridge-2.0",
+   "version": "2.58.3-r0",
+   "source": "at-spi2-core"
+  },
+  {
+   "name": "libatomic",
+   "version": "15.2.0-r2",
+   "source": "gcc"
+  },
+  {
+   "name": "libavif",
+   "version": "1.3.0-r0",
+   "source": "libavif"
+  },
+  {
+   "name": "libblkid",
+   "version": "2.41.6-r1",
+   "source": "util-linux"
+  },
+  {
+   "name": "libbluray",
+   "version": "1.4.0-r0",
+   "source": "libbluray"
+  },
+  {
+   "name": "libbsd",
+   "version": "0.12.2-r0",
+   "source": "libbsd"
+  },
+  {
+   "name": "libbz2",
+   "version": "1.0.8-r6",
+   "source": "bzip2"
+  },
+  {
+   "name": "libcap-ng",
+   "version": "0.8.5-r0",
+   "source": "libcap-ng"
+  },
+  {
+   "name": "libcap2",
+   "version": "2.78-r0",
+   "source": "libcap"
+  },
+  {
+   "name": "libcrypto3",
+   "version": "3.5.9-r1",
+   "source": "openssl"
+  },
+  {
+   "name": "libcurl",
+   "version": "8.23.0-r0",
+   "source": "curl"
+  },
+  {
+   "name": "libdav1d",
+   "version": "1.5.2-r0",
+   "source": "dav1d"
+  },
+  {
+   "name": "libdbusmenu-glib",
+   "version": "16.04.0-r6",
+   "source": "libdbusmenu-glib"
+  },
+  {
+   "name": "libdbusmenu-gtk3",
+   "version": "16.04.0-r6",
+   "source": "libdbusmenu-glib"
+  },
+  {
+   "name": "libdc1394",
+   "version": "2.2.7-r0",
+   "source": "libdc1394"
+  },
+  {
+   "name": "libde265",
+   "version": "1.0.16-r0",
+   "source": "libde265"
+  },
+  {
+   "name": "libdeflate",
+   "version": "1.25-r0",
+   "source": "libdeflate"
+  },
+  {
+   "name": "libdisplay-info",
+   "version": "0.3.0-r0",
+   "source": "libdisplay-info"
+  },
+  {
+   "name": "libdovi",
+   "version": "3.3.2-r0",
+   "source": "libdovi"
+  },
+  {
+   "name": "libdrm",
+   "version": "2.4.131-r0",
+   "source": "libdrm"
+  },
+  {
+   "name": "libeconf",
+   "version": "0.8.3-r0",
+   "source": "libeconf"
+  },
+  {
+   "name": "libelf",
+   "version": "0.194-r0",
+   "source": "elfutils"
+  },
+  {
+   "name": "libepoxy",
+   "version": "1.5.10-r1",
+   "source": "libepoxy"
+  },
+  {
+   "name": "libevdev",
+   "version": "1.13.6-r0",
+   "source": "libevdev"
+  },
+  {
+   "name": "libexif",
+   "version": "0.6.26-r0",
+   "source": "libexif"
+  },
+  {
+   "name": "libexpat",
+   "version": "2.11.0-r0",
+   "source": "expat"
+  },
+  {
+   "name": "libffi",
+   "version": "3.8.2-r0",
+   "source": "libffi"
+  },
+  {
+   "name": "libflac",
+   "version": "1.4.3-r2",
+   "source": "flac"
+  },
+  {
+   "name": "libfontenc",
+   "version": "1.1.10-r0",
+   "source": "libfontenc"
+  },
+  {
+   "name": "libfreeaptx",
+   "version": "0.2.2-r0",
+   "source": "libfreeaptx"
+  },
+  {
+   "name": "libgcc",
+   "version": "15.2.0-r2",
+   "source": "gcc"
+  },
+  {
+   "name": "libgcrypt",
+   "version": "1.11.2-r0",
+   "source": "libgcrypt"
+  },
+  {
+   "name": "libgepub",
+   "version": "0.7.1-r1",
+   "source": "libgepub"
+  },
+  {
+   "name": "libgomp",
+   "version": "15.2.0-r2",
+   "source": "gcc"
+  },
+  {
+   "name": "libgpg-error",
+   "version": "1.55-r0",
+   "source": "libgpg-error"
+  },
+  {
+   "name": "libgsf",
+   "version": "1.14.55-r0",
+   "source": "libgsf"
+  },
+  {
+   "name": "libgtop",
+   "version": "2.41.3-r1",
+   "source": "libgtop"
+  },
+  {
+   "name": "libgudev",
+   "version": "238-r1",
+   "source": "libgudev"
+  },
+  {
+   "name": "libhwy",
+   "version": "1.3.0-r0",
+   "source": "highway"
+  },
+  {
+   "name": "libice",
+   "version": "1.1.2-r0",
+   "source": "libice"
+  },
+  {
+   "name": "libidn2",
+   "version": "2.3.8-r0",
+   "source": "libidn2"
+  },
+  {
+   "name": "libintl",
+   "version": "0.24.1-r1",
+   "source": "gettext"
+  },
+  {
+   "name": "libjpeg-turbo",
+   "version": "3.1.2-r0",
+   "source": "libjpeg-turbo"
+  },
+  {
+   "name": "libjxl",
+   "version": "0.11.2-r0",
+   "source": "libjxl"
+  },
+  {
+   "name": "libldac",
+   "version": "2.0.2.3-r1",
+   "source": "libldac"
+  },
+  {
+   "name": "libmanette",
+   "version": "0.2.12-r0",
+   "source": "libmanette"
+  },
+  {
+   "name": "libmd",
+   "version": "1.1.0-r0",
+   "source": "libmd"
+  },
+  {
+   "name": "libmodplug",
+   "version": "0.8.9.0-r3",
+   "source": "libmodplug"
+  },
+  {
+   "name": "libmount",
+   "version": "2.41.6-r1",
+   "source": "util-linux"
+  },
+  {
+   "name": "libncursesw",
+   "version": "6.5_p20251123-r0",
+   "source": "ncurses"
+  },
+  {
+   "name": "libnice",
+   "version": "0.1.22-r0",
+   "source": "libnice"
+  },
+  {
+   "name": "libnotify",
+   "version": "0.8.8-r0",
+   "source": "libnotify"
+  },
+  {
+   "name": "libogg",
+   "version": "1.3.6-r0",
+   "source": "libogg"
+  },
+  {
+   "name": "libopenmpt",
+   "version": "0.8.6-r0",
+   "source": "libopenmpt"
+  },
+  {
+   "name": "libopenraw",
+   "version": "0.3.7-r1",
+   "source": "libopenraw"
+  },
+  {
+   "name": "libpanelw",
+   "version": "6.5_p20251123-r0",
+   "source": "ncurses"
+  },
+  {
+   "name": "libpciaccess",
+   "version": "0.18.1-r1",
+   "source": "libpciaccess"
+  },
+  {
+   "name": "libplacebo",
+   "version": "7.351.0-r0",
+   "source": "libplacebo"
+  },
+  {
+   "name": "libpng",
+   "version": "1.6.59-r0",
+   "source": "libpng"
+  },
+  {
+   "name": "libproc2",
+   "version": "4.0.5-r0",
+   "source": "procps-ng"
+  },
+  {
+   "name": "libproxy",
+   "version": "0.5.12-r0",
+   "source": "libproxy"
+  },
+  {
+   "name": "libpsl",
+   "version": "0.21.5-r3",
+   "source": "libpsl"
+  },
+  {
+   "name": "libraw1394",
+   "version": "2.1.2-r5",
+   "source": "libraw1394"
+  },
+  {
+   "name": "librist",
+   "version": "0.2.10-r1",
+   "source": "librist"
+  },
+  {
+   "name": "librsvg",
+   "version": "2.61.2-r0",
+   "source": "librsvg"
+  },
+  {
+   "name": "librtmp",
+   "version": "2.4_git20190330-r5",
+   "source": "rtmpdump"
+  },
+  {
+   "name": "libseccomp",
+   "version": "2.6.1-r0",
+   "source": "libseccomp"
+  },
+  {
+   "name": "libsecret",
+   "version": "0.21.7-r0",
+   "source": "libsecret"
+  },
+  {
+   "name": "libsharpyuv",
+   "version": "1.6.0-r0",
+   "source": "libwebp"
+  },
+  {
+   "name": "libsm",
+   "version": "1.2.6-r0",
+   "source": "libsm"
+  },
+  {
+   "name": "libsndfile",
+   "version": "1.2.2-r2",
+   "source": "libsndfile"
+  },
+  {
+   "name": "libsodium",
+   "version": "1.0.20-r1",
+   "source": "libsodium"
+  },
+  {
+   "name": "libsoup3",
+   "version": "3.6.5-r1",
+   "source": "libsoup3"
+  },
+  {
+   "name": "libsrt",
+   "version": "1.5.3-r1",
+   "source": "libsrt"
+  },
+  {
+   "name": "libsrtp",
+   "version": "2.7.0-r0",
+   "source": "libsrtp"
+  },
+  {
+   "name": "libssh",
+   "version": "0.11.4-r0",
+   "source": "libssh"
+  },
+  {
+   "name": "libssl3",
+   "version": "3.5.9-r1",
+   "source": "openssl"
+  },
+  {
+   "name": "libstdc++",
+   "version": "15.2.0-r2",
+   "source": "gcc"
+  },
+  {
+   "name": "libtasn1",
+   "version": "4.21.0-r0",
+   "source": "libtasn1"
+  },
+  {
+   "name": "libtheora",
+   "version": "1.2.0-r0",
+   "source": "libtheora"
+  },
+  {
+   "name": "libudfread",
+   "version": "1.2.0-r0",
+   "source": "libudfread"
+  },
+  {
+   "name": "libunibreak",
+   "version": "6.1-r0",
+   "source": "libunibreak"
+  },
+  {
+   "name": "libunistring",
+   "version": "1.4.1-r0",
+   "source": "libunistring"
+  },
+  {
+   "name": "libusb",
+   "version": "1.0.29-r0",
+   "source": "libusb"
+  },
+  {
+   "name": "libuuid",
+   "version": "2.41.6-r1",
+   "source": "util-linux"
+  },
+  {
+   "name": "libva",
+   "version": "2.22.0-r1",
+   "source": "libva"
+  },
+  {
+   "name": "libvdpau",
+   "version": "1.5-r4",
+   "source": "libvdpau"
+  },
+  {
+   "name": "libvncserver",
+   "version": "0.9.15-r0",
+   "source": "libvncserver"
+  },
+  {
+   "name": "libvorbis",
+   "version": "1.3.7-r2",
+   "source": "libvorbis"
+  },
+  {
+   "name": "libvpl",
+   "version": "2.15.0-r1",
+   "source": "libvpl"
+  },
+  {
+   "name": "libvpx",
+   "version": "1.15.2-r1",
+   "source": "libvpx"
+  },
+  {
+   "name": "libwebp",
+   "version": "1.6.0-r0",
+   "source": "libwebp"
+  },
+  {
+   "name": "libwebpdemux",
+   "version": "1.6.0-r0",
+   "source": "libwebp"
+  },
+  {
+   "name": "libwebpmux",
+   "version": "1.6.0-r0",
+   "source": "libwebp"
+  },
+  {
+   "name": "libwnck3",
+   "version": "43.3-r0",
+   "source": "libwnck3"
+  },
+  {
+   "name": "libwoff2common",
+   "version": "1.0.2-r4",
+   "source": "woff2"
+  },
+  {
+   "name": "libwoff2enc",
+   "version": "1.0.2-r4",
+   "source": "woff2"
+  },
+  {
+   "name": "libx11",
+   "version": "1.8.12-r1",
+   "source": "libx11"
+  },
+  {
+   "name": "libxau",
+   "version": "1.0.12-r0",
+   "source": "libxau"
+  },
+  {
+   "name": "libxcb",
+   "version": "1.17.0-r1",
+   "source": "libxcb"
+  },
+  {
+   "name": "libxcomposite",
+   "version": "0.4.6-r5",
+   "source": "libxcomposite"
+  },
+  {
+   "name": "libxcursor",
+   "version": "1.2.3-r0",
+   "source": "libxcursor"
+  },
+  {
+   "name": "libxdamage",
+   "version": "1.1.6-r5",
+   "source": "libxdamage"
+  },
+  {
+   "name": "libxdmcp",
+   "version": "1.1.5-r1",
+   "source": "libxdmcp"
+  },
+  {
+   "name": "libxext",
+   "version": "1.3.6-r2",
+   "source": "libxext"
+  },
+  {
+   "name": "libxfce4panel",
+   "version": "4.20.4-r0",
+   "source": "xfce4-panel"
+  },
+  {
+   "name": "libxfce4ui",
+   "version": "4.20.1-r1",
+   "source": "libxfce4ui"
+  },
+  {
+   "name": "libxfce4util",
+   "version": "4.20.1-r0",
+   "source": "libxfce4util"
+  },
+  {
+   "name": "libxfce4windowing",
+   "version": "4.20.3-r1",
+   "source": "libxfce4windowing"
+  },
+  {
+   "name": "libxfixes",
+   "version": "6.0.2-r0",
+   "source": "libxfixes"
+  },
+  {
+   "name": "libxfont2",
+   "version": "2.0.7-r0",
+   "source": "libxfont2"
+  },
+  {
+   "name": "libxft",
+   "version": "2.3.9-r0",
+   "source": "libxft"
+  },
+  {
+   "name": "libxi",
+   "version": "1.8.2-r0",
+   "source": "libxi"
+  },
+  {
+   "name": "libxinerama",
+   "version": "1.1.5-r4",
+   "source": "libxinerama"
+  },
+  {
+   "name": "libxkbcommon",
+   "version": "1.12.2-r0",
+   "source": "libxkbcommon"
+  },
+  {
+   "name": "libxkbcommon-x11",
+   "version": "1.12.2-r0",
+   "source": "libxkbcommon"
+  },
+  {
+   "name": "libxkbfile",
+   "version": "1.1.3-r0",
+   "source": "libxkbfile"
+  },
+  {
+   "name": "libxklavier",
+   "version": "5.4-r8",
+   "source": "libxklavier"
+  },
+  {
+   "name": "libxml2",
+   "version": "2.13.9-r2",
+   "source": "libxml2"
+  },
+  {
+   "name": "libxpresent",
+   "version": "1.0.2-r0",
+   "source": "libxpresent"
+  },
+  {
+   "name": "libxrandr",
+   "version": "1.5.4-r1",
+   "source": "libxrandr"
+  },
+  {
+   "name": "libxrender",
+   "version": "0.9.12-r0",
+   "source": "libxrender"
+  },
+  {
+   "name": "libxres",
+   "version": "1.2.3-r0",
+   "source": "libxres"
+  },
+  {
+   "name": "libxshmfence",
+   "version": "1.3.3-r0",
+   "source": "libxshmfence"
+  },
+  {
+   "name": "libxslt",
+   "version": "1.1.43-r4",
+   "source": "libxslt"
+  },
+  {
+   "name": "libxtst",
+   "version": "1.2.5-r0",
+   "source": "libxtst"
+  },
+  {
+   "name": "libxv",
+   "version": "1.0.13-r0",
+   "source": "libxv"
+  },
+  {
+   "name": "libxxf86vm",
+   "version": "1.1.7-r0",
+   "source": "libxxf86vm"
+  },
+  {
+   "name": "libyuv",
+   "version": "0.0.1887.20251502-r1",
+   "source": "libyuv"
+  },
+  {
+   "name": "libzbar",
+   "version": "0.23.93-r1",
+   "source": "zbar"
+  },
+  {
+   "name": "libzmq",
+   "version": "4.3.5-r2",
+   "source": "zeromq"
+  },
+  {
+   "name": "lilv-libs",
+   "version": "0.24.26-r0",
+   "source": "lilv"
+  },
+  {
+   "name": "linux-pam",
+   "version": "1.7.1-r2",
+   "source": "linux-pam"
+  },
+  {
+   "name": "llvm21-libs",
+   "version": "21.1.2-r1",
+   "source": "llvm21"
+  },
+  {
+   "name": "lz4-libs",
+   "version": "1.10.0-r0",
+   "source": "lz4"
+  },
+  {
+   "name": "lzo",
+   "version": "2.10-r5",
+   "source": "lzo"
+  },
+  {
+   "name": "mbedtls",
+   "version": "3.6.8-r0",
+   "source": "mbedtls"
+  },
+  {
+   "name": "mesa",
+   "version": "25.2.7-r1",
+   "source": "mesa"
+  },
+  {
+   "name": "mesa-egl",
+   "version": "25.2.7-r1",
+   "source": "mesa"
+  },
+  {
+   "name": "mesa-gbm",
+   "version": "25.2.7-r1",
+   "source": "mesa"
+  },
+  {
+   "name": "mesa-gl",
+   "version": "25.2.7-r1",
+   "source": "mesa"
+  },
+  {
+   "name": "mesa-gles",
+   "version": "25.2.7-r1",
+   "source": "mesa"
+  },
+  {
+   "name": "mkfontscale",
+   "version": "1.2.3-r1",
+   "source": "mkfontscale"
+  },
+  {
+   "name": "mpdecimal",
+   "version": "4.0.1-r0",
+   "source": "mpdecimal"
+  },
+  {
+   "name": "mpg123-libs",
+   "version": "1.33.3-r0",
+   "source": "mpg123"
+  },
+  {
+   "name": "musl",
+   "version": "1.2.5-r24",
+   "source": "musl"
+  },
+  {
+   "name": "musl-utils",
+   "version": "1.2.5-r24",
+   "source": "musl"
+  },
+  {
+   "name": "ncurses-terminfo-base",
+   "version": "6.5_p20251123-r0",
+   "source": "ncurses"
+  },
+  {
+   "name": "neon",
+   "version": "0.35.0-r0",
+   "source": "neon"
+  },
+  {
+   "name": "nettle",
+   "version": "3.10.2-r0",
+   "source": "nettle"
+  },
+  {
+   "name": "nghttp2-libs",
+   "version": "1.69.0-r0",
+   "source": "nghttp2"
+  },
+  {
+   "name": "nspr",
+   "version": "4.36-r0",
+   "source": "nspr"
+  },
+  {
+   "name": "nss",
+   "version": "3.123.1-r0",
+   "source": "nss"
+  },
+  {
+   "name": "numactl",
+   "version": "2.0.18-r0",
+   "source": "numactl"
+  },
+  {
+   "name": "openal-soft-libs",
+   "version": "1.24.3-r0",
+   "source": "openal-soft"
+  },
+  {
+   "name": "openexr-libiex",
+   "version": "3.4.13-r0",
+   "source": "openexr"
+  },
+  {
+   "name": "openexr-libilmthread",
+   "version": "3.4.13-r0",
+   "source": "openexr"
+  },
+  {
+   "name": "openexr-libopenexr",
+   "version": "3.4.13-r0",
+   "source": "openexr"
+  },
+  {
+   "name": "openexr-libopenexrcore",
+   "version": "3.4.13-r0",
+   "source": "openexr"
+  },
+  {
+   "name": "openh264",
+   "version": "2.6.0-r0",
+   "source": "openh264"
+  },
+  {
+   "name": "openjpeg",
+   "version": "2.5.4-r2",
+   "source": "openjpeg"
+  },
+  {
+   "name": "openssl",
+   "version": "3.5.9-r1",
+   "source": "openssl"
+  },
+  {
+   "name": "opus",
+   "version": "1.5.2-r1",
+   "source": "opus"
+  },
+  {
+   "name": "orc",
+   "version": "0.4.41-r0",
+   "source": "orc"
+  },
+  {
+   "name": "p11-kit",
+   "version": "0.26.2-r0",
+   "source": "p11-kit"
+  },
+  {
+   "name": "pango",
+   "version": "1.56.4-r0",
+   "source": "pango"
+  },
+  {
+   "name": "pcre2",
+   "version": "10.49-r0",
+   "source": "pcre2"
+  },
+  {
+   "name": "pixman",
+   "version": "0.46.4-r0",
+   "source": "pixman"
+  },
+  {
+   "name": "pkgconf",
+   "version": "2.5.1-r0",
+   "source": "pkgconf"
+  },
+  {
+   "name": "polkit",
+   "version": "126-r1",
+   "source": "polkit"
+  },
+  {
+   "name": "polkit-common",
+   "version": "126-r1",
+   "source": "polkit"
+  },
+  {
+   "name": "polkit-noelogind-libs",
+   "version": "126-r1",
+   "source": "polkit"
+  },
+  {
+   "name": "poppler",
+   "version": "25.12.0-r0",
+   "source": "poppler"
+  },
+  {
+   "name": "poppler-glib",
+   "version": "25.12.0-r0",
+   "source": "poppler"
+  },
+  {
+   "name": "procps-ng",
+   "version": "4.0.5-r0",
+   "source": "procps-ng"
+  },
+  {
+   "name": "pyc",
+   "version": "3.12.16-r0",
+   "source": "python3"
+  },
+  {
+   "name": "python3",
+   "version": "3.12.16-r0",
+   "source": "python3"
+  },
+  {
+   "name": "python3-pyc",
+   "version": "3.12.16-r0",
+   "source": "python3"
+  },
+  {
+   "name": "python3-pycache-pyc0",
+   "version": "3.12.16-r0",
+   "source": "python3"
+  },
+  {
+   "name": "rav1e-libs",
+   "version": "0.8.1-r0",
+   "source": "rav1e"
+  },
+  {
+   "name": "readline",
+   "version": "8.3.1-r0",
+   "source": "readline"
+  },
+  {
+   "name": "sbc",
+   "version": "2.1-r0",
+   "source": "sbc"
+  },
+  {
+   "name": "scanelf",
+   "version": "1.3.8-r2",
+   "source": "pax-utils"
+  },
+  {
+   "name": "serd-libs",
+   "version": "0.32.4-r0",
+   "source": "serd"
+  },
+  {
+   "name": "shaderc",
+   "version": "2025.3-r0",
+   "source": "shaderc"
+  },
+  {
+   "name": "shared-mime-info",
+   "version": "2.4-r6",
+   "source": "shared-mime-info"
+  },
+  {
+   "name": "skalibs-libs",
+   "version": "2.14.4.0-r0",
+   "source": "skalibs"
+  },
+  {
+   "name": "sord-libs",
+   "version": "0.16.18-r0",
+   "source": "sord"
+  },
+  {
+   "name": "soundtouch",
+   "version": "2.3.3-r0",
+   "source": "soundtouch"
+  },
+  {
+   "name": "soxr",
+   "version": "0.1.3-r7",
+   "source": "soxr"
+  },
+  {
+   "name": "spandsp",
+   "version": "0.0.6-r5",
+   "source": "spandsp"
+  },
+  {
+   "name": "spirv-tools",
+   "version": "1.4.321.0-r1",
+   "source": "spirv-tools"
+  },
+  {
+   "name": "sqlite-libs",
+   "version": "3.53.4-r0",
+   "source": "sqlite"
+  },
+  {
+   "name": "sratom",
+   "version": "0.6.18-r0",
+   "source": "sratom"
+  },
+  {
+   "name": "ssl_client",
+   "version": "1.37.0-r30",
+   "source": "busybox"
+  },
+  {
+   "name": "startup-notification",
+   "version": "0.12-r8",
+   "source": "startup-notification"
+  },
+  {
+   "name": "sudo",
+   "version": "1.9.17_p2-r0",
+   "source": "sudo"
+  },
+  {
+   "name": "thunar",
+   "version": "4.20.6-r0",
+   "source": "thunar"
+  },
+  {
+   "name": "thunar-volman",
+   "version": "4.20.0-r0",
+   "source": "thunar-volman"
+  },
+  {
+   "name": "tiff",
+   "version": "4.7.2-r0",
+   "source": "tiff"
+  },
+  {
+   "name": "tslib",
+   "version": "1.23-r0",
+   "source": "tslib"
+  },
+  {
+   "name": "tumbler",
+   "version": "4.20.0-r0",
+   "source": "tumbler"
+  },
+  {
+   "name": "upower",
+   "version": "1.91.0-r1",
+   "source": "upower"
+  },
+  {
+   "name": "util-macros",
+   "version": "1.20.2-r0",
+   "source": "util-macros"
+  },
+  {
+   "name": "utmps-libs",
+   "version": "0.1.3.1-r0",
+   "source": "utmps"
+  },
+  {
+   "name": "vidstab",
+   "version": "1.1.1-r0",
+   "source": "vidstab"
+  },
+  {
+   "name": "vo-aacenc",
+   "version": "0.1.3-r3",
+   "source": "vo-aacenc"
+  },
+  {
+   "name": "vo-amrwbenc",
+   "version": "0.1.3-r3",
+   "source": "vo-amrwbenc"
+  },
+  {
+   "name": "vulkan-loader",
+   "version": "1.4.321.0-r0",
+   "source": "vulkan-loader"
+  },
+  {
+   "name": "wayland-libs-client",
+   "version": "1.24.0-r0",
+   "source": "wayland"
+  },
+  {
+   "name": "wayland-libs-cursor",
+   "version": "1.24.0-r0",
+   "source": "wayland"
+  },
+  {
+   "name": "wayland-libs-egl",
+   "version": "1.24.0-r0",
+   "source": "wayland"
+  },
+  {
+   "name": "wayland-libs-server",
+   "version": "1.24.0-r0",
+   "source": "wayland"
+  },
+  {
+   "name": "webkit2gtk-4.1",
+   "version": "2.48.1-r2",
+   "source": "webkit2gtk-4.1"
+  },
+  {
+   "name": "x11vnc",
+   "version": "0.9.17-r0",
+   "source": "x11vnc"
+  },
+  {
+   "name": "x264-libs",
+   "version": "0.164.3108-r1",
+   "source": "x264"
+  },
+  {
+   "name": "x265-libs",
+   "version": "4.1-r0",
+   "source": "x265"
+  },
+  {
+   "name": "xcb-util",
+   "version": "0.4.1-r3",
+   "source": "xcb-util"
+  },
+  {
+   "name": "xdg-dbus-proxy",
+   "version": "0.1.7-r0",
+   "source": "xdg-dbus-proxy"
+  },
+  {
+   "name": "xfce4",
+   "version": "4.20-r0",
+   "source": "xfce4"
+  },
+  {
+   "name": "xfce4-appfinder",
+   "version": "4.20.0-r0",
+   "source": "xfce4-appfinder"
+  },
+  {
+   "name": "xfce4-panel",
+   "version": "4.20.4-r0",
+   "source": "xfce4-panel"
+  },
+  {
+   "name": "xfce4-power-manager",
+   "version": "4.20.0-r1",
+   "source": "xfce4-power-manager"
+  },
+  {
+   "name": "xfce4-session",
+   "version": "4.20.2-r0",
+   "source": "xfce4-session"
+  },
+  {
+   "name": "xfce4-settings",
+   "version": "4.20.1-r0",
+   "source": "xfce4-settings"
+  },
+  {
+   "name": "xfconf",
+   "version": "4.20.0-r2",
+   "source": "xfconf"
+  },
+  {
+   "name": "xfdesktop",
+   "version": "4.20.1-r0",
+   "source": "xfdesktop"
+  },
+  {
+   "name": "xfwm4",
+   "version": "4.20.0-r1",
+   "source": "xfwm4"
+  },
+  {
+   "name": "xkbcomp",
+   "version": "1.5.0-r0",
+   "source": "xkbcomp"
+  },
+  {
+   "name": "xkeyboard-config",
+   "version": "2.46-r0",
+   "source": "xkeyboard-config"
+  },
+  {
+   "name": "xorg-server-common",
+   "version": "21.1.23-r0",
+   "source": "xorg-server"
+  },
+  {
+   "name": "xvfb",
+   "version": "21.1.23-r0",
+   "source": "xorg-server"
+  },
+  {
+   "name": "xvidcore",
+   "version": "1.3.7-r2",
+   "source": "xvidcore"
+  },
+  {
+   "name": "xz-libs",
+   "version": "5.8.4-r0",
+   "source": "xz"
+  },
+  {
+   "name": "yaml",
+   "version": "0.2.5-r2",
+   "source": "yaml"
+  },
+  {
+   "name": "zimg",
+   "version": "3.0.6-r0",
+   "source": "zimg"
+  },
+  {
+   "name": "zix-libs",
+   "version": "0.6.2-r0",
+   "source": "zix"
+  },
+  {
+   "name": "zlib",
+   "version": "1.4-r0",
+   "source": "zlib"
+  },
+  {
+   "name": "zstd-libs",
+   "version": "1.6.0-r1",
+   "source": "zstd"
+  }
+ ],
+ "PackagesListed": true
+}

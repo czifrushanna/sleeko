@@ -38,9 +38,9 @@ const (
 	G6NewPackages GateID = "G6_new_packages"
 )
 
-// AllGates lists the gates in order. G6 is recorded twice: strict, as the
-// TDK report defined it, and refined (G6NewPackages), which success uses
-// since; records from before the refined one have only the strict.
+// AllGates lists the gates in order. G6 is recorded under two IDs: success
+// and the reports use G6NewPackages; G6NoNewSevere is kept because records
+// from before G6NewPackages (benchmark v1) have only it.
 var AllGates = []GateID{G1Parse, G2NoInvention, G3Versions, G4Build, G5Behaviour, G6NoNewSevere, G6NewPackages}
 
 // Status is a gate's outcome.

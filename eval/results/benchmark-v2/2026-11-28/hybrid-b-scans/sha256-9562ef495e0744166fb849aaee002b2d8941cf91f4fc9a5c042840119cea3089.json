@@ -1,0 +1,7230 @@
+{
+ "Result": {
+  "Vulnerabilities": [
+   {
+    "ID": "CVE-2016-1000027",
+    "Package": "org.springframework:spring-web",
+    "InstalledVersion": "5.3.7",
+    "FixedVersion": "6.0.0",
+    "Severity": 4
+   },
+   {
+    "ID": "CVE-2016-10735",
+    "Package": "org.webjars:bootstrap",
+    "InstalledVersion": "3.3.7-1",
+    "FixedVersion": "3.4.0, 4.0.0-beta.2",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2018-14040",
+    "Package": "org.webjars:bootstrap",
+    "InstalledVersion": "3.3.7-1",
+    "FixedVersion": "4.1.2, 3.4.0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2018-14042",
+    "Package": "org.webjars:bootstrap",
+    "InstalledVersion": "3.3.7-1",
+    "FixedVersion": "4.1.2, 3.4.0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2018-20676",
+    "Package": "org.webjars:bootstrap",
+    "InstalledVersion": "3.3.7-1",
+    "FixedVersion": "3.4.0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2018-20677",
+    "Package": "org.webjars:bootstrap",
+    "InstalledVersion": "3.3.7-1",
+    "FixedVersion": "3.4.0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2019-8331",
+    "Package": "org.webjars:bootstrap",
+    "InstalledVersion": "3.3.7-1",
+    "FixedVersion": "3.4.1, 4.3.1",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2020-36518",
+    "Package": "com.fasterxml.jackson.core:jackson-databind",
+    "InstalledVersion": "2.12.3",
+    "FixedVersion": "2.13.2.1, 2.12.6.1",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2020-8908",
+    "Package": "com.google.guava:guava",
+    "InstalledVersion": "25.1-android",
+    "FixedVersion": "32.0.0-android",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2021-22060",
+    "Package": "org.springframework:spring-core",
+    "InstalledVersion": "5.3.7",
+    "FixedVersion": "5.3.14, 5.2.19",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2021-22096",
+    "Package": "org.springframework:spring-core",
+    "InstalledVersion": "5.3.7",
+    "FixedVersion": "5.3.11, 5.2.18",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2021-31879",
+    "Package": "wget",
+    "InstalledVersion": "1.21.2-2ubuntu1",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2021-42550",
+    "Package": "ch.qos.logback:logback-core",
+    "InstalledVersion": "1.2.3",
+    "FixedVersion": "1.2.9",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2021-43466",
+    "Package": "org.thymeleaf:thymeleaf-spring5",
+    "InstalledVersion": "3.0.12.RELEASE",
+    "FixedVersion": "3.0.13.RELEASE",
+    "Severity": 4
+   },
+   {
+    "ID": "CVE-2021-46848",
+    "Package": "libtasn1-6",
+    "InstalledVersion": "4.18.0-4build1",
+    "FixedVersion": "4.18.0-4ubuntu0.2",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2021-46877",
+    "Package": "com.fasterxml.jackson.core:jackson-databind",
+    "InstalledVersion": "2.12.3",
+    "FixedVersion": "2.12.6, 2.13.1",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2022-1471",
+    "Package": "org.yaml:snakeyaml",
+    "InstalledVersion": "1.28",
+    "FixedVersion": "2.0",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2022-22950",
+    "Package": "org.springframework:spring-expression",
+    "InstalledVersion": "5.3.7",
+    "FixedVersion": "5.3.17, 5.2.20.RELEASE",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2022-22965",
+    "Package": "org.springframework:spring-beans",
+    "InstalledVersion": "5.3.7",
+    "FixedVersion": "5.2.20.RELEASE, 5.3.18",
+    "Severity": 4
+   },
+   {
+    "ID": "CVE-2022-22965",
+    "Package": "org.springframework:spring-webmvc",
+    "InstalledVersion": "5.3.7",
+    "FixedVersion": "5.2.20.RELEASE, 5.3.18",
+    "Severity": 4
+   },
+   {
+    "ID": "CVE-2022-22968",
+    "Package": "org.springframework:spring-context",
+    "InstalledVersion": "5.3.7",
+    "FixedVersion": "5.3.19, 5.2.21.RELEASE",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2022-22970",
+    "Package": "org.springframework:spring-beans",
+    "InstalledVersion": "5.3.7",
+    "FixedVersion": "5.2.22.RELEASE, 5.3.20",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2022-25857",
+    "Package": "org.yaml:snakeyaml",
+    "InstalledVersion": "1.28",
+    "FixedVersion": "1.31",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2022-27943",
+    "Package": "gcc-12-base",
+    "InstalledVersion": "12.3.0-1ubuntu1~22.04",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2022-27943",
+    "Package": "libgcc-s1",
+    "InstalledVersion": "12.3.0-1ubuntu1~22.04",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2022-27943",
+    "Package": "libstdc++6",
+    "InstalledVersion": "12.3.0-1ubuntu1~22.04",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2022-3715",
+    "Package": "bash",
+    "InstalledVersion": "5.1-6ubuntu1",
+    "FixedVersion": "5.1-6ubuntu1.1",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2022-38749",
+    "Package": "org.yaml:snakeyaml",
+    "InstalledVersion": "1.28",
+    "FixedVersion": "1.31",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2022-38750",
+    "Package": "org.yaml:snakeyaml",
+    "InstalledVersion": "1.28",
+    "FixedVersion": "1.31",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2022-38751",
+    "Package": "org.yaml:snakeyaml",
+    "InstalledVersion": "1.28",
+    "FixedVersion": "1.31",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2022-38752",
+    "Package": "org.yaml:snakeyaml",
+    "InstalledVersion": "1.28",
+    "FixedVersion": "1.32",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2022-40735",
+    "Package": "libssl3",
+    "InstalledVersion": "3.0.2-0ubuntu1.12",
+    "FixedVersion": "3.0.2-0ubuntu1.16",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2022-40735",
+    "Package": "openssl",
+    "InstalledVersion": "3.0.2-0ubuntu1.12",
+    "FixedVersion": "3.0.2-0ubuntu1.16",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2022-41409",
+    "Package": "libpcre2-8-0",
+    "InstalledVersion": "10.39-3ubuntu0.1",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2022-41854",
+    "Package": "org.yaml:snakeyaml",
+    "InstalledVersion": "1.28",
+    "FixedVersion": "1.32",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2022-42003",
+    "Package": "com.fasterxml.jackson.core:jackson-databind",
+    "InstalledVersion": "2.12.3",
+    "FixedVersion": "2.12.7.1, 2.13.4.2",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2022-42004",
+    "Package": "com.fasterxml.jackson.core:jackson-databind",
+    "InstalledVersion": "2.12.3",
+    "FixedVersion": "2.12.7.1, 2.13.4",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2022-42252",
+    "Package": "org.apache.tomcat.embed:tomcat-embed-core",
+    "InstalledVersion": "9.0.46",
+    "FixedVersion": "8.5.83, 9.0.68, 10.0.27, 10.1.1",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2022-45143",
+    "Package": "org.apache.tomcat.embed:tomcat-embed-core",
+    "InstalledVersion": "9.0.46",
+    "FixedVersion": "8.5.84, 9.0.69, 10.1.2",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2022-4899",
+    "Package": "libzstd1",
+    "InstalledVersion": "1.4.8+dfsg-3build1",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2023-20860",
+    "Package": "org.springframework:spring-webmvc",
+    "InstalledVersion": "5.3.7",
+    "FixedVersion": "6.0.7, 5.3.26",
+    "Severity": 4
+   },
+   {
+    "ID": "CVE-2023-20861",
+    "Package": "org.springframework:spring-expression",
+    "InstalledVersion": "5.3.7",
+    "FixedVersion": "6.0.7, 5.3.26, 5.2.23.RELEASE",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2023-20863",
+    "Package": "org.springframework:spring-expression",
+    "InstalledVersion": "5.3.7",
+    "FixedVersion": "6.0.8, 5.3.27, 5.2.24.RELEASE",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2023-20883",
+    "Package": "org.springframework.boot:spring-boot-autoconfigure",
+    "InstalledVersion": "2.5.0",
+    "FixedVersion": "3.0.7, 2.7.12, 2.6.15, 2.5.15",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2023-24998",
+    "Package": "org.apache.tomcat.embed:tomcat-embed-core",
+    "InstalledVersion": "9.0.46",
+    "FixedVersion": "10.1.5, 11.0.0-M5, 8.5.88, 9.0.71",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2023-29383",
+    "Package": "login",
+    "InstalledVersion": "1:4.8.1-2ubuntu2.1",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2023-29383",
+    "Package": "passwd",
+    "InstalledVersion": "1:4.8.1-2ubuntu2.1",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2023-2953",
+    "Package": "libldap-2.5-0",
+    "InstalledVersion": "2.5.16+dfsg-0ubuntu0.22.04.1",
+    "FixedVersion": "2.5.16+dfsg-0ubuntu0.22.04.2",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2023-2976",
+    "Package": "com.google.guava:guava",
+    "InstalledVersion": "25.1-android",
+    "FixedVersion": "32.0.0-android",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2023-4039",
+    "Package": "gcc-12-base",
+    "InstalledVersion": "12.3.0-1ubuntu1~22.04",
+    "FixedVersion": "12.3.0-1ubuntu1~22.04.2",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2023-4039",
+    "Package": "libgcc-s1",
+    "InstalledVersion": "12.3.0-1ubuntu1~22.04",
+    "FixedVersion": "12.3.0-1ubuntu1~22.04.2",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2023-4039",
+    "Package": "libstdc++6",
+    "InstalledVersion": "12.3.0-1ubuntu1~22.04",
+    "FixedVersion": "12.3.0-1ubuntu1~22.04.2",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2023-41080",
+    "Package": "org.apache.tomcat.embed:tomcat-embed-core",
+    "InstalledVersion": "9.0.46",
+    "FixedVersion": "8.5.93, 9.0.80, 10.1.13, 11.0.0-M11",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2023-42795",
+    "Package": "org.apache.tomcat.embed:tomcat-embed-core",
+    "InstalledVersion": "9.0.46",
+    "FixedVersion": "10.1.14, 9.0.81, 8.5.94, 11.0.0-M12",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2023-44487",
+    "Package": "org.apache.tomcat.embed:tomcat-embed-core",
+    "InstalledVersion": "9.0.46",
+    "FixedVersion": "11.0.0-M12, 10.1.14, 9.0.81, 8.5.94",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2023-45648",
+    "Package": "org.apache.tomcat.embed:tomcat-embed-core",
+    "InstalledVersion": "9.0.46",
+    "FixedVersion": "11.0.0-M12, 10.1.14, 9.0.81, 8.5.94",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2023-4641",
+    "Package": "login",
+    "InstalledVersion": "1:4.8.1-2ubuntu2.1",
+    "FixedVersion": "1:4.8.1-2ubuntu2.2",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2023-4641",
+    "Package": "passwd",
+    "InstalledVersion": "1:4.8.1-2ubuntu2.1",
+    "FixedVersion": "1:4.8.1-2ubuntu2.2",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2023-46589",
+    "Package": "org.apache.tomcat.embed:tomcat-embed-core",
+    "InstalledVersion": "9.0.46",
+    "FixedVersion": "11.0.0-M11, 10.1.16, 9.0.83, 8.5.96",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2023-48795",
+    "Package": "libssh-4",
+    "InstalledVersion": "0.9.6-2ubuntu0.22.04.1",
+    "FixedVersion": "0.9.6-2ubuntu0.22.04.2",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2023-50495",
+    "Package": "libncurses6",
+    "InstalledVersion": "6.3-2ubuntu0.1",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2023-50495",
+    "Package": "libncursesw6",
+    "InstalledVersion": "6.3-2ubuntu0.1",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2023-50495",
+    "Package": "libtinfo6",
+    "InstalledVersion": "6.3-2ubuntu0.1",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2023-50495",
+    "Package": "ncurses-base",
+    "InstalledVersion": "6.3-2ubuntu0.1",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2023-50495",
+    "Package": "ncurses-bin",
+    "InstalledVersion": "6.3-2ubuntu0.1",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2023-52425",
+    "Package": "libexpat1",
+    "InstalledVersion": "2.4.7-1ubuntu0.2",
+    "FixedVersion": "2.4.7-1ubuntu0.3",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2023-5678",
+    "Package": "libssl3",
+    "InstalledVersion": "3.0.2-0ubuntu1.12",
+    "FixedVersion": "3.0.2-0ubuntu1.14",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2023-5678",
+    "Package": "openssl",
+    "InstalledVersion": "3.0.2-0ubuntu1.12",
+    "FixedVersion": "3.0.2-0ubuntu1.14",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2023-6004",
+    "Package": "libssh-4",
+    "InstalledVersion": "0.9.6-2ubuntu0.22.04.1",
+    "FixedVersion": "0.9.6-2ubuntu0.22.04.3",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2023-6129",
+    "Package": "libssl3",
+    "InstalledVersion": "3.0.2-0ubuntu1.12",
+    "FixedVersion": "3.0.2-0ubuntu1.14",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2023-6129",
+    "Package": "openssl",
+    "InstalledVersion": "3.0.2-0ubuntu1.12",
+    "FixedVersion": "3.0.2-0ubuntu1.14",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2023-6237",
+    "Package": "libssl3",
+    "InstalledVersion": "3.0.2-0ubuntu1.12",
+    "FixedVersion": "3.0.2-0ubuntu1.14",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2023-6237",
+    "Package": "openssl",
+    "InstalledVersion": "3.0.2-0ubuntu1.12",
+    "FixedVersion": "3.0.2-0ubuntu1.14",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2023-6378",
+    "Package": "ch.qos.logback:logback-classic",
+    "InstalledVersion": "1.2.3",
+    "FixedVersion": "1.3.12, 1.4.12, 1.2.13",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2023-6378",
+    "Package": "ch.qos.logback:logback-core",
+    "InstalledVersion": "1.2.3",
+    "FixedVersion": "1.3.12, 1.4.12, 1.2.13",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2023-6918",
+    "Package": "libssh-4",
+    "InstalledVersion": "0.9.6-2ubuntu0.22.04.1",
+    "FixedVersion": "0.9.6-2ubuntu0.22.04.3",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2023-7008",
+    "Package": "libsystemd0",
+    "InstalledVersion": "249.11-0ubuntu3.11",
+    "FixedVersion": "249.11-0ubuntu3.21",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2023-7008",
+    "Package": "libudev1",
+    "InstalledVersion": "249.11-0ubuntu3.11",
+    "FixedVersion": "249.11-0ubuntu3.21",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2024-0553",
+    "Package": "libgnutls30",
+    "InstalledVersion": "3.7.3-4ubuntu1.3",
+    "FixedVersion": "3.7.3-4ubuntu1.4",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2024-0567",
+    "Package": "libgnutls30",
+    "InstalledVersion": "3.7.3-4ubuntu1.3",
+    "FixedVersion": "3.7.3-4ubuntu1.4",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2024-0727",
+    "Package": "libssl3",
+    "InstalledVersion": "3.0.2-0ubuntu1.12",
+    "FixedVersion": "3.0.2-0ubuntu1.14",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2024-0727",
+    "Package": "openssl",
+    "InstalledVersion": "3.0.2-0ubuntu1.12",
+    "FixedVersion": "3.0.2-0ubuntu1.14",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2024-11053",
+    "Package": "curl",
+    "InstalledVersion": "7.81.0-1ubuntu1.15",
+    "FixedVersion": "7.81.0-1ubuntu1.20",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2024-11053",
+    "Package": "libcurl3-gnutls",
+    "InstalledVersion": "7.81.0-1ubuntu1.15",
+    "FixedVersion": "7.81.0-1ubuntu1.20",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2024-11053",
+    "Package": "libcurl4",
+    "InstalledVersion": "7.81.0-1ubuntu1.15",
+    "FixedVersion": "7.81.0-1ubuntu1.20",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2024-12133",
+    "Package": "libtasn1-6",
+    "InstalledVersion": "4.18.0-4build1",
+    "FixedVersion": "4.18.0-4ubuntu0.1",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2024-12243",
+    "Package": "libgnutls30",
+    "InstalledVersion": "3.7.3-4ubuntu1.3",
+    "FixedVersion": "3.7.3-4ubuntu1.6",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2024-12798",
+    "Package": "ch.qos.logback:logback-core",
+    "InstalledVersion": "1.2.3",
+    "FixedVersion": "1.5.13, 1.3.15",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2024-12801",
+    "Package": "ch.qos.logback:logback-core",
+    "InstalledVersion": "1.2.3",
+    "FixedVersion": "1.5.13, 1.3.15",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2024-13176",
+    "Package": "libssl3",
+    "InstalledVersion": "3.0.2-0ubuntu1.12",
+    "FixedVersion": "3.0.2-0ubuntu1.19",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2024-13176",
+    "Package": "openssl",
+    "InstalledVersion": "3.0.2-0ubuntu1.12",
+    "FixedVersion": "3.0.2-0ubuntu1.19",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2024-22243",
+    "Package": "org.springframework:spring-web",
+    "InstalledVersion": "5.3.7",
+    "FixedVersion": "6.1.4, 6.0.17, 5.3.32",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2024-22259",
+    "Package": "org.springframework:spring-web",
+    "InstalledVersion": "5.3.7",
+    "FixedVersion": "6.1.5, 6.0.18, 5.3.33",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2024-22262",
+    "Package": "org.springframework:spring-web",
+    "InstalledVersion": "5.3.7",
+    "FixedVersion": "5.3.34, 6.0.19, 6.1.6",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2024-2236",
+    "Package": "libgcrypt20",
+    "InstalledVersion": "1.9.4-3ubuntu3",
+    "FixedVersion": "1.9.4-3ubuntu3.3",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2024-22365",
+    "Package": "libpam-modules",
+    "InstalledVersion": "1.4.0-11ubuntu2.3",
+    "FixedVersion": "1.4.0-11ubuntu2.4",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2024-22365",
+    "Package": "libpam-modules-bin",
+    "InstalledVersion": "1.4.0-11ubuntu2.3",
+    "FixedVersion": "1.4.0-11ubuntu2.4",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2024-22365",
+    "Package": "libpam-runtime",
+    "InstalledVersion": "1.4.0-11ubuntu2.3",
+    "FixedVersion": "1.4.0-11ubuntu2.4",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2024-22365",
+    "Package": "libpam0g",
+    "InstalledVersion": "1.4.0-11ubuntu2.3",
+    "FixedVersion": "1.4.0-11ubuntu2.4",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2024-23672",
+    "Package": "org.apache.tomcat.embed:tomcat-embed-websocket",
+    "InstalledVersion": "9.0.46",
+    "FixedVersion": "11.0.0-M17, 10.1.19, 9.0.86, 8.5.99",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2024-2398",
+    "Package": "curl",
+    "InstalledVersion": "7.81.0-1ubuntu1.15",
+    "FixedVersion": "7.81.0-1ubuntu1.16",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2024-2398",
+    "Package": "libcurl3-gnutls",
+    "InstalledVersion": "7.81.0-1ubuntu1.15",
+    "FixedVersion": "7.81.0-1ubuntu1.16",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2024-2398",
+    "Package": "libcurl4",
+    "InstalledVersion": "7.81.0-1ubuntu1.15",
+    "FixedVersion": "7.81.0-1ubuntu1.16",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2024-24549",
+    "Package": "org.apache.tomcat.embed:tomcat-embed-core",
+    "InstalledVersion": "9.0.46",
+    "FixedVersion": "8.5.99, 9.0.86, 10.1.19, 11.0.0-M17",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2024-2511",
+    "Package": "libssl3",
+    "InstalledVersion": "3.0.2-0ubuntu1.12",
+    "FixedVersion": "3.0.2-0ubuntu1.17",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2024-2511",
+    "Package": "openssl",
+    "InstalledVersion": "3.0.2-0ubuntu1.12",
+    "FixedVersion": "3.0.2-0ubuntu1.17",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2024-26458",
+    "Package": "libgssapi-krb5-2",
+    "InstalledVersion": "1.19.2-2ubuntu0.3",
+    "FixedVersion": "1.19.2-2ubuntu0.6",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2024-26458",
+    "Package": "libk5crypto3",
+    "InstalledVersion": "1.19.2-2ubuntu0.3",
+    "FixedVersion": "1.19.2-2ubuntu0.6",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2024-26458",
+    "Package": "libkrb5-3",
+    "InstalledVersion": "1.19.2-2ubuntu0.3",
+    "FixedVersion": "1.19.2-2ubuntu0.6",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2024-26458",
+    "Package": "libkrb5support0",
+    "InstalledVersion": "1.19.2-2ubuntu0.3",
+    "FixedVersion": "1.19.2-2ubuntu0.6",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2024-26461",
+    "Package": "libgssapi-krb5-2",
+    "InstalledVersion": "1.19.2-2ubuntu0.3",
+    "FixedVersion": "1.19.2-2ubuntu0.6",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2024-26461",
+    "Package": "libk5crypto3",
+    "InstalledVersion": "1.19.2-2ubuntu0.3",
+    "FixedVersion": "1.19.2-2ubuntu0.6",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2024-26461",
+    "Package": "libkrb5-3",
+    "InstalledVersion": "1.19.2-2ubuntu0.3",
+    "FixedVersion": "1.19.2-2ubuntu0.6",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2024-26461",
+    "Package": "libkrb5support0",
+    "InstalledVersion": "1.19.2-2ubuntu0.3",
+    "FixedVersion": "1.19.2-2ubuntu0.6",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2024-28085",
+    "Package": "bsdutils",
+    "InstalledVersion": "1:2.37.2-4ubuntu3",
+    "FixedVersion": "2.37.2-4ubuntu3.4",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2024-28085",
+    "Package": "libblkid1",
+    "InstalledVersion": "2.37.2-4ubuntu3",
+    "FixedVersion": "2.37.2-4ubuntu3.4",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2024-28085",
+    "Package": "libmount1",
+    "InstalledVersion": "2.37.2-4ubuntu3",
+    "FixedVersion": "2.37.2-4ubuntu3.4",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2024-28085",
+    "Package": "libsmartcols1",
+    "InstalledVersion": "2.37.2-4ubuntu3",
+    "FixedVersion": "2.37.2-4ubuntu3.4",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2024-28085",
+    "Package": "libuuid1",
+    "InstalledVersion": "2.37.2-4ubuntu3",
+    "FixedVersion": "2.37.2-4ubuntu3.4",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2024-28085",
+    "Package": "mount",
+    "InstalledVersion": "2.37.2-4ubuntu3",
+    "FixedVersion": "2.37.2-4ubuntu3.4",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2024-28085",
+    "Package": "util-linux",
+    "InstalledVersion": "2.37.2-4ubuntu3",
+    "FixedVersion": "2.37.2-4ubuntu3.4",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2024-28182",
+    "Package": "libnghttp2-14",
+    "InstalledVersion": "1.43.0-1ubuntu0.1",
+    "FixedVersion": "1.43.0-1ubuntu0.2",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2024-28757",
+    "Package": "libexpat1",
+    "InstalledVersion": "2.4.7-1ubuntu0.2",
+    "FixedVersion": "2.4.7-1ubuntu0.3",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2024-28834",
+    "Package": "libgnutls30",
+    "InstalledVersion": "3.7.3-4ubuntu1.3",
+    "FixedVersion": "3.7.3-4ubuntu1.5",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2024-28835",
+    "Package": "libgnutls30",
+    "InstalledVersion": "3.7.3-4ubuntu1.3",
+    "FixedVersion": "3.7.3-4ubuntu1.5",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2024-2961",
+    "Package": "libc-bin",
+    "InstalledVersion": "2.35-0ubuntu3.5",
+    "FixedVersion": "2.35-0ubuntu3.7",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2024-2961",
+    "Package": "libc6",
+    "InstalledVersion": "2.35-0ubuntu3.5",
+    "FixedVersion": "2.35-0ubuntu3.7",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2024-2961",
+    "Package": "locales",
+    "InstalledVersion": "2.35-0ubuntu3.5",
+    "FixedVersion": "2.35-0ubuntu3.7",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2024-32002",
+    "Package": "git",
+    "InstalledVersion": "1:2.34.1-1ubuntu1.10",
+    "FixedVersion": "1:2.34.1-1ubuntu1.11",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2024-32002",
+    "Package": "git-man",
+    "InstalledVersion": "1:2.34.1-1ubuntu1.10",
+    "FixedVersion": "1:2.34.1-1ubuntu1.11",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2024-32004",
+    "Package": "git",
+    "InstalledVersion": "1:2.34.1-1ubuntu1.10",
+    "FixedVersion": "1:2.34.1-1ubuntu1.11",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2024-32004",
+    "Package": "git-man",
+    "InstalledVersion": "1:2.34.1-1ubuntu1.10",
+    "FixedVersion": "1:2.34.1-1ubuntu1.11",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2024-32020",
+    "Package": "git",
+    "InstalledVersion": "1:2.34.1-1ubuntu1.10",
+    "FixedVersion": "1:2.34.1-1ubuntu1.11",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2024-32020",
+    "Package": "git-man",
+    "InstalledVersion": "1:2.34.1-1ubuntu1.10",
+    "FixedVersion": "1:2.34.1-1ubuntu1.11",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2024-32021",
+    "Package": "git",
+    "InstalledVersion": "1:2.34.1-1ubuntu1.10",
+    "FixedVersion": "1:2.34.1-1ubuntu1.11",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2024-32021",
+    "Package": "git-man",
+    "InstalledVersion": "1:2.34.1-1ubuntu1.10",
+    "FixedVersion": "1:2.34.1-1ubuntu1.11",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2024-32465",
+    "Package": "git",
+    "InstalledVersion": "1:2.34.1-1ubuntu1.10",
+    "FixedVersion": "1:2.34.1-1ubuntu1.11",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2024-32465",
+    "Package": "git-man",
+    "InstalledVersion": "1:2.34.1-1ubuntu1.10",
+    "FixedVersion": "1:2.34.1-1ubuntu1.11",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2024-33599",
+    "Package": "libc-bin",
+    "InstalledVersion": "2.35-0ubuntu3.5",
+    "FixedVersion": "2.35-0ubuntu3.8",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2024-33599",
+    "Package": "libc6",
+    "InstalledVersion": "2.35-0ubuntu3.5",
+    "FixedVersion": "2.35-0ubuntu3.8",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2024-33599",
+    "Package": "locales",
+    "InstalledVersion": "2.35-0ubuntu3.5",
+    "FixedVersion": "2.35-0ubuntu3.8",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2024-33600",
+    "Package": "libc-bin",
+    "InstalledVersion": "2.35-0ubuntu3.5",
+    "FixedVersion": "2.35-0ubuntu3.8",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2024-33600",
+    "Package": "libc6",
+    "InstalledVersion": "2.35-0ubuntu3.5",
+    "FixedVersion": "2.35-0ubuntu3.8",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2024-33600",
+    "Package": "locales",
+    "InstalledVersion": "2.35-0ubuntu3.5",
+    "FixedVersion": "2.35-0ubuntu3.8",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2024-33601",
+    "Package": "libc-bin",
+    "InstalledVersion": "2.35-0ubuntu3.5",
+    "FixedVersion": "2.35-0ubuntu3.8",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2024-33601",
+    "Package": "libc6",
+    "InstalledVersion": "2.35-0ubuntu3.5",
+    "FixedVersion": "2.35-0ubuntu3.8",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2024-33601",
+    "Package": "locales",
+    "InstalledVersion": "2.35-0ubuntu3.5",
+    "FixedVersion": "2.35-0ubuntu3.8",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2024-33602",
+    "Package": "libc-bin",
+    "InstalledVersion": "2.35-0ubuntu3.5",
+    "FixedVersion": "2.35-0ubuntu3.8",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2024-33602",
+    "Package": "libc6",
+    "InstalledVersion": "2.35-0ubuntu3.5",
+    "FixedVersion": "2.35-0ubuntu3.8",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2024-33602",
+    "Package": "locales",
+    "InstalledVersion": "2.35-0ubuntu3.5",
+    "FixedVersion": "2.35-0ubuntu3.8",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2024-34750",
+    "Package": "org.apache.tomcat.embed:tomcat-embed-core",
+    "InstalledVersion": "9.0.46",
+    "FixedVersion": "11.0.0-M21, 10.1.25, 9.0.90",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2024-3596",
+    "Package": "libgssapi-krb5-2",
+    "InstalledVersion": "1.19.2-2ubuntu0.3",
+    "FixedVersion": "1.19.2-2ubuntu0.5",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2024-3596",
+    "Package": "libk5crypto3",
+    "InstalledVersion": "1.19.2-2ubuntu0.3",
+    "FixedVersion": "1.19.2-2ubuntu0.5",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2024-3596",
+    "Package": "libkrb5-3",
+    "InstalledVersion": "1.19.2-2ubuntu0.3",
+    "FixedVersion": "1.19.2-2ubuntu0.5",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2024-3596",
+    "Package": "libkrb5support0",
+    "InstalledVersion": "1.19.2-2ubuntu0.3",
+    "FixedVersion": "1.19.2-2ubuntu0.5",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2024-37370",
+    "Package": "libgssapi-krb5-2",
+    "InstalledVersion": "1.19.2-2ubuntu0.3",
+    "FixedVersion": "1.19.2-2ubuntu0.4",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2024-37370",
+    "Package": "libk5crypto3",
+    "InstalledVersion": "1.19.2-2ubuntu0.3",
+    "FixedVersion": "1.19.2-2ubuntu0.4",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2024-37370",
+    "Package": "libkrb5-3",
+    "InstalledVersion": "1.19.2-2ubuntu0.3",
+    "FixedVersion": "1.19.2-2ubuntu0.4",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2024-37370",
+    "Package": "libkrb5support0",
+    "InstalledVersion": "1.19.2-2ubuntu0.3",
+    "FixedVersion": "1.19.2-2ubuntu0.4",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2024-37371",
+    "Package": "libgssapi-krb5-2",
+    "InstalledVersion": "1.19.2-2ubuntu0.3",
+    "FixedVersion": "1.19.2-2ubuntu0.4",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2024-37371",
+    "Package": "libk5crypto3",
+    "InstalledVersion": "1.19.2-2ubuntu0.3",
+    "FixedVersion": "1.19.2-2ubuntu0.4",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2024-37371",
+    "Package": "libkrb5-3",
+    "InstalledVersion": "1.19.2-2ubuntu0.3",
+    "FixedVersion": "1.19.2-2ubuntu0.4",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2024-37371",
+    "Package": "libkrb5support0",
+    "InstalledVersion": "1.19.2-2ubuntu0.3",
+    "FixedVersion": "1.19.2-2ubuntu0.4",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2024-38286",
+    "Package": "org.apache.tomcat.embed:tomcat-embed-core",
+    "InstalledVersion": "9.0.46",
+    "FixedVersion": "11.0.0-M21, 10.1.25, 9.0.90",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2024-38428",
+    "Package": "wget",
+    "InstalledVersion": "1.21.2-2ubuntu1",
+    "FixedVersion": "1.21.2-2ubuntu1.1",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2024-38808",
+    "Package": "org.springframework:spring-expression",
+    "InstalledVersion": "5.3.7",
+    "FixedVersion": "5.3.39",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2024-38809",
+    "Package": "org.springframework:spring-web",
+    "InstalledVersion": "5.3.7",
+    "FixedVersion": "5.3.38, 6.0.23, 6.1.12",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2024-38816",
+    "Package": "org.springframework:spring-webmvc",
+    "InstalledVersion": "5.3.7",
+    "FixedVersion": "6.1.13",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2024-38819",
+    "Package": "org.springframework:spring-webmvc",
+    "InstalledVersion": "5.3.7",
+    "FixedVersion": "6.1.14",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2024-38820",
+    "Package": "org.springframework:spring-context",
+    "InstalledVersion": "5.3.7",
+    "FixedVersion": "6.1.14",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2024-38820",
+    "Package": "org.springframework:spring-web",
+    "InstalledVersion": "5.3.7",
+    "FixedVersion": "6.1.14",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2024-38828",
+    "Package": "org.springframework:spring-webmvc",
+    "InstalledVersion": "5.3.7",
+    "FixedVersion": "5.3.42",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2024-45490",
+    "Package": "libexpat1",
+    "InstalledVersion": "2.4.7-1ubuntu0.2",
+    "FixedVersion": "2.4.7-1ubuntu0.4",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2024-45491",
+    "Package": "libexpat1",
+    "InstalledVersion": "2.4.7-1ubuntu0.2",
+    "FixedVersion": "2.4.7-1ubuntu0.4",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2024-45492",
+    "Package": "libexpat1",
+    "InstalledVersion": "2.4.7-1ubuntu0.2",
+    "FixedVersion": "2.4.7-1ubuntu0.4",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2024-4603",
+    "Package": "libssl3",
+    "InstalledVersion": "3.0.2-0ubuntu1.12",
+    "FixedVersion": "3.0.2-0ubuntu1.17",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2024-4603",
+    "Package": "openssl",
+    "InstalledVersion": "3.0.2-0ubuntu1.12",
+    "FixedVersion": "3.0.2-0ubuntu1.17",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2024-4741",
+    "Package": "libssl3",
+    "InstalledVersion": "3.0.2-0ubuntu1.12",
+    "FixedVersion": "3.0.2-0ubuntu1.17",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2024-4741",
+    "Package": "openssl",
+    "InstalledVersion": "3.0.2-0ubuntu1.12",
+    "FixedVersion": "3.0.2-0ubuntu1.17",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2024-47554",
+    "Package": "commons-io:commons-io",
+    "InstalledVersion": "2.8.0",
+    "FixedVersion": "2.14.0",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2024-50349",
+    "Package": "git",
+    "InstalledVersion": "1:2.34.1-1ubuntu1.10",
+    "FixedVersion": "1:2.34.1-1ubuntu1.12",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2024-50349",
+    "Package": "git-man",
+    "InstalledVersion": "1:2.34.1-1ubuntu1.10",
+    "FixedVersion": "1:2.34.1-1ubuntu1.12",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2024-50379",
+    "Package": "org.apache.tomcat.embed:tomcat-embed-core",
+    "InstalledVersion": "9.0.46",
+    "FixedVersion": "11.0.2, 10.1.34, 9.0.98",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2024-50602",
+    "Package": "libexpat1",
+    "InstalledVersion": "2.4.7-1ubuntu0.2",
+    "FixedVersion": "2.4.7-1ubuntu0.5",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2024-52005",
+    "Package": "git",
+    "InstalledVersion": "1:2.34.1-1ubuntu1.10",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2024-52005",
+    "Package": "git-man",
+    "InstalledVersion": "1:2.34.1-1ubuntu1.10",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2024-52006",
+    "Package": "git",
+    "InstalledVersion": "1:2.34.1-1ubuntu1.10",
+    "FixedVersion": "1:2.34.1-1ubuntu1.12",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2024-52006",
+    "Package": "git-man",
+    "InstalledVersion": "1:2.34.1-1ubuntu1.10",
+    "FixedVersion": "1:2.34.1-1ubuntu1.12",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2024-5535",
+    "Package": "libssl3",
+    "InstalledVersion": "3.0.2-0ubuntu1.12",
+    "FixedVersion": "3.0.2-0ubuntu1.17",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2024-5535",
+    "Package": "openssl",
+    "InstalledVersion": "3.0.2-0ubuntu1.12",
+    "FixedVersion": "3.0.2-0ubuntu1.17",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2024-56337",
+    "Package": "org.apache.tomcat.embed:tomcat-embed-core",
+    "InstalledVersion": "9.0.46",
+    "FixedVersion": "11.0.2, 10.1.34, 9.0.98",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2024-56406",
+    "Package": "libperl5.34",
+    "InstalledVersion": "5.34.0-3ubuntu1.3",
+    "FixedVersion": "5.34.0-3ubuntu1.4",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2024-56406",
+    "Package": "perl",
+    "InstalledVersion": "5.34.0-3ubuntu1.3",
+    "FixedVersion": "5.34.0-3ubuntu1.4",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2024-56406",
+    "Package": "perl-base",
+    "InstalledVersion": "5.34.0-3ubuntu1.3",
+    "FixedVersion": "5.34.0-3ubuntu1.4",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2024-56406",
+    "Package": "perl-modules-5.34",
+    "InstalledVersion": "5.34.0-3ubuntu1.3",
+    "FixedVersion": "5.34.0-3ubuntu1.4",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2024-56433",
+    "Package": "login",
+    "InstalledVersion": "1:4.8.1-2ubuntu2.1",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2024-56433",
+    "Package": "passwd",
+    "InstalledVersion": "1:4.8.1-2ubuntu2.1",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2024-6119",
+    "Package": "libssl3",
+    "InstalledVersion": "3.0.2-0ubuntu1.12",
+    "FixedVersion": "3.0.2-0ubuntu1.18",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2024-6119",
+    "Package": "openssl",
+    "InstalledVersion": "3.0.2-0ubuntu1.12",
+    "FixedVersion": "3.0.2-0ubuntu1.18",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2024-7264",
+    "Package": "curl",
+    "InstalledVersion": "7.81.0-1ubuntu1.15",
+    "FixedVersion": "7.81.0-1ubuntu1.17",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2024-7264",
+    "Package": "libcurl3-gnutls",
+    "InstalledVersion": "7.81.0-1ubuntu1.15",
+    "FixedVersion": "7.81.0-1ubuntu1.17",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2024-7264",
+    "Package": "libcurl4",
+    "InstalledVersion": "7.81.0-1ubuntu1.15",
+    "FixedVersion": "7.81.0-1ubuntu1.17",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2024-8096",
+    "Package": "curl",
+    "InstalledVersion": "7.81.0-1ubuntu1.15",
+    "FixedVersion": "7.81.0-1ubuntu1.18",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2024-8096",
+    "Package": "libcurl3-gnutls",
+    "InstalledVersion": "7.81.0-1ubuntu1.15",
+    "FixedVersion": "7.81.0-1ubuntu1.18",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2024-8096",
+    "Package": "libcurl4",
+    "InstalledVersion": "7.81.0-1ubuntu1.15",
+    "FixedVersion": "7.81.0-1ubuntu1.18",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2024-8176",
+    "Package": "libexpat1",
+    "InstalledVersion": "2.4.7-1ubuntu0.2",
+    "FixedVersion": "2.4.7-1ubuntu0.6",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2024-9143",
+    "Package": "libssl3",
+    "InstalledVersion": "3.0.2-0ubuntu1.12",
+    "FixedVersion": "3.0.2-0ubuntu1.19",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2024-9143",
+    "Package": "openssl",
+    "InstalledVersion": "3.0.2-0ubuntu1.12",
+    "FixedVersion": "3.0.2-0ubuntu1.19",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2024-9681",
+    "Package": "curl",
+    "InstalledVersion": "7.81.0-1ubuntu1.15",
+    "FixedVersion": "7.81.0-1ubuntu1.19",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2024-9681",
+    "Package": "libcurl3-gnutls",
+    "InstalledVersion": "7.81.0-1ubuntu1.15",
+    "FixedVersion": "7.81.0-1ubuntu1.19",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2024-9681",
+    "Package": "libcurl4",
+    "InstalledVersion": "7.81.0-1ubuntu1.15",
+    "FixedVersion": "7.81.0-1ubuntu1.19",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2025-0167",
+    "Package": "curl",
+    "InstalledVersion": "7.81.0-1ubuntu1.15",
+    "FixedVersion": "7.81.0-1ubuntu1.23",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2025-0167",
+    "Package": "libcurl3-gnutls",
+    "InstalledVersion": "7.81.0-1ubuntu1.15",
+    "FixedVersion": "7.81.0-1ubuntu1.23",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2025-0167",
+    "Package": "libcurl4",
+    "InstalledVersion": "7.81.0-1ubuntu1.15",
+    "FixedVersion": "7.81.0-1ubuntu1.23",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2025-0395",
+    "Package": "libc-bin",
+    "InstalledVersion": "2.35-0ubuntu3.5",
+    "FixedVersion": "2.35-0ubuntu3.9",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2025-0395",
+    "Package": "libc6",
+    "InstalledVersion": "2.35-0ubuntu3.5",
+    "FixedVersion": "2.35-0ubuntu3.9",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2025-0395",
+    "Package": "locales",
+    "InstalledVersion": "2.35-0ubuntu3.5",
+    "FixedVersion": "2.35-0ubuntu3.9",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2025-11226",
+    "Package": "ch.qos.logback:logback-core",
+    "InstalledVersion": "1.2.3",
+    "FixedVersion": "1.5.19, 1.3.16",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2025-13151",
+    "Package": "libtasn1-6",
+    "InstalledVersion": "4.18.0-4build1",
+    "FixedVersion": "4.18.0-4ubuntu0.2",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2025-1390",
+    "Package": "libcap2",
+    "InstalledVersion": "1:2.44-1ubuntu0.22.04.1",
+    "FixedVersion": "1:2.44-1ubuntu0.22.04.2",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2025-14017",
+    "Package": "curl",
+    "InstalledVersion": "7.81.0-1ubuntu1.15",
+    "FixedVersion": "7.81.0-1ubuntu1.22",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2025-14017",
+    "Package": "libcurl3-gnutls",
+    "InstalledVersion": "7.81.0-1ubuntu1.15",
+    "FixedVersion": "7.81.0-1ubuntu1.22",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2025-14017",
+    "Package": "libcurl4",
+    "InstalledVersion": "7.81.0-1ubuntu1.15",
+    "FixedVersion": "7.81.0-1ubuntu1.22",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2025-14524",
+    "Package": "curl",
+    "InstalledVersion": "7.81.0-1ubuntu1.15",
+    "FixedVersion": "7.81.0-1ubuntu1.22",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2025-14524",
+    "Package": "libcurl3-gnutls",
+    "InstalledVersion": "7.81.0-1ubuntu1.15",
+    "FixedVersion": "7.81.0-1ubuntu1.22",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2025-14524",
+    "Package": "libcurl4",
+    "InstalledVersion": "7.81.0-1ubuntu1.15",
+    "FixedVersion": "7.81.0-1ubuntu1.22",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2025-14831",
+    "Package": "libgnutls30",
+    "InstalledVersion": "3.7.3-4ubuntu1.3",
+    "FixedVersion": "3.7.3-4ubuntu1.8",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2025-15079",
+    "Package": "curl",
+    "InstalledVersion": "7.81.0-1ubuntu1.15",
+    "FixedVersion": "7.81.0-1ubuntu1.22",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2025-15079",
+    "Package": "libcurl3-gnutls",
+    "InstalledVersion": "7.81.0-1ubuntu1.15",
+    "FixedVersion": "7.81.0-1ubuntu1.22",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2025-15079",
+    "Package": "libcurl4",
+    "InstalledVersion": "7.81.0-1ubuntu1.15",
+    "FixedVersion": "7.81.0-1ubuntu1.22",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2025-15224",
+    "Package": "curl",
+    "InstalledVersion": "7.81.0-1ubuntu1.15",
+    "FixedVersion": "7.81.0-1ubuntu1.22",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2025-15224",
+    "Package": "libcurl3-gnutls",
+    "InstalledVersion": "7.81.0-1ubuntu1.15",
+    "FixedVersion": "7.81.0-1ubuntu1.22",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2025-15224",
+    "Package": "libcurl4",
+    "InstalledVersion": "7.81.0-1ubuntu1.15",
+    "FixedVersion": "7.81.0-1ubuntu1.22",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2025-15281",
+    "Package": "libc-bin",
+    "InstalledVersion": "2.35-0ubuntu3.5",
+    "FixedVersion": "2.35-0ubuntu3.13",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2025-15281",
+    "Package": "libc6",
+    "InstalledVersion": "2.35-0ubuntu3.5",
+    "FixedVersion": "2.35-0ubuntu3.13",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2025-15281",
+    "Package": "locales",
+    "InstalledVersion": "2.35-0ubuntu3.5",
+    "FixedVersion": "2.35-0ubuntu3.13",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2025-15467",
+    "Package": "libssl3",
+    "InstalledVersion": "3.0.2-0ubuntu1.12",
+    "FixedVersion": "3.0.2-0ubuntu1.21",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2025-15467",
+    "Package": "openssl",
+    "InstalledVersion": "3.0.2-0ubuntu1.12",
+    "FixedVersion": "3.0.2-0ubuntu1.21",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2025-22233",
+    "Package": "org.springframework:spring-context",
+    "InstalledVersion": "5.3.7",
+    "FixedVersion": "6.2.7, 6.1.20",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2025-22235",
+    "Package": "org.springframework.boot:spring-boot",
+    "InstalledVersion": "2.5.0",
+    "FixedVersion": "3.3.11, 3.4.5",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2025-24528",
+    "Package": "libgssapi-krb5-2",
+    "InstalledVersion": "1.19.2-2ubuntu0.3",
+    "FixedVersion": "1.19.2-2ubuntu0.6",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2025-24528",
+    "Package": "libk5crypto3",
+    "InstalledVersion": "1.19.2-2ubuntu0.3",
+    "FixedVersion": "1.19.2-2ubuntu0.6",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2025-24528",
+    "Package": "libkrb5-3",
+    "InstalledVersion": "1.19.2-2ubuntu0.3",
+    "FixedVersion": "1.19.2-2ubuntu0.6",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2025-24528",
+    "Package": "libkrb5support0",
+    "InstalledVersion": "1.19.2-2ubuntu0.3",
+    "FixedVersion": "1.19.2-2ubuntu0.6",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2025-24813",
+    "Package": "org.apache.tomcat.embed:tomcat-embed-core",
+    "InstalledVersion": "9.0.46",
+    "FixedVersion": "11.0.3, 10.1.35, 9.0.99",
+    "Severity": 4
+   },
+   {
+    "ID": "CVE-2025-27363",
+    "Package": "libfreetype6",
+    "InstalledVersion": "2.11.1+dfsg-1ubuntu0.2",
+    "FixedVersion": "2.11.1+dfsg-1ubuntu0.3",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2025-27613",
+    "Package": "git",
+    "InstalledVersion": "1:2.34.1-1ubuntu1.10",
+    "FixedVersion": "1:2.34.1-1ubuntu1.15",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2025-27613",
+    "Package": "git-man",
+    "InstalledVersion": "1:2.34.1-1ubuntu1.10",
+    "FixedVersion": "1:2.34.1-1ubuntu1.15",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2025-30258",
+    "Package": "gpgv",
+    "InstalledVersion": "2.2.27-3ubuntu2.1",
+    "FixedVersion": "2.2.27-3ubuntu2.3",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2025-32988",
+    "Package": "libgnutls30",
+    "InstalledVersion": "3.7.3-4ubuntu1.3",
+    "FixedVersion": "3.7.3-4ubuntu1.7",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2025-32989",
+    "Package": "libgnutls30",
+    "InstalledVersion": "3.7.3-4ubuntu1.3",
+    "FixedVersion": "3.7.3-4ubuntu1.7",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2025-32990",
+    "Package": "libgnutls30",
+    "InstalledVersion": "3.7.3-4ubuntu1.3",
+    "FixedVersion": "3.7.3-4ubuntu1.7",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2025-3576",
+    "Package": "libgssapi-krb5-2",
+    "InstalledVersion": "1.19.2-2ubuntu0.3",
+    "FixedVersion": "1.19.2-2ubuntu0.7",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2025-3576",
+    "Package": "libk5crypto3",
+    "InstalledVersion": "1.19.2-2ubuntu0.3",
+    "FixedVersion": "1.19.2-2ubuntu0.7",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2025-3576",
+    "Package": "libkrb5-3",
+    "InstalledVersion": "1.19.2-2ubuntu0.3",
+    "FixedVersion": "1.19.2-2ubuntu0.7",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2025-3576",
+    "Package": "libkrb5support0",
+    "InstalledVersion": "1.19.2-2ubuntu0.3",
+    "FixedVersion": "1.19.2-2ubuntu0.7",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2025-40909",
+    "Package": "libperl5.34",
+    "InstalledVersion": "5.34.0-3ubuntu1.3",
+    "FixedVersion": "5.34.0-3ubuntu1.5",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2025-40909",
+    "Package": "perl",
+    "InstalledVersion": "5.34.0-3ubuntu1.3",
+    "FixedVersion": "5.34.0-3ubuntu1.5",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2025-40909",
+    "Package": "perl-base",
+    "InstalledVersion": "5.34.0-3ubuntu1.3",
+    "FixedVersion": "5.34.0-3ubuntu1.5",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2025-40909",
+    "Package": "perl-modules-5.34",
+    "InstalledVersion": "5.34.0-3ubuntu1.3",
+    "FixedVersion": "5.34.0-3ubuntu1.5",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2025-41242",
+    "Package": "org.springframework:spring-webmvc",
+    "InstalledVersion": "5.3.7",
+    "FixedVersion": "6.2.10",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2025-41249",
+    "Package": "org.springframework:spring-core",
+    "InstalledVersion": "5.3.7",
+    "FixedVersion": "6.2.11",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2025-45582",
+    "Package": "tar",
+    "InstalledVersion": "1.34+dfsg-1ubuntu0.1.22.04.2",
+    "FixedVersion": "1.34+dfsg-1ubuntu0.1.22.04.4",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2025-4598",
+    "Package": "libsystemd0",
+    "InstalledVersion": "249.11-0ubuntu3.11",
+    "FixedVersion": "249.11-0ubuntu3.16",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2025-4598",
+    "Package": "libudev1",
+    "InstalledVersion": "249.11-0ubuntu3.11",
+    "FixedVersion": "249.11-0ubuntu3.16",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2025-46701",
+    "Package": "org.apache.tomcat.embed:tomcat-embed-core",
+    "InstalledVersion": "9.0.46",
+    "FixedVersion": "9.0.105, 10.1.41, 11.0.7",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2025-46835",
+    "Package": "git",
+    "InstalledVersion": "1:2.34.1-1ubuntu1.10",
+    "FixedVersion": "1:2.34.1-1ubuntu1.15",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2025-46835",
+    "Package": "git-man",
+    "InstalledVersion": "1:2.34.1-1ubuntu1.10",
+    "FixedVersion": "1:2.34.1-1ubuntu1.15",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2025-4802",
+    "Package": "libc-bin",
+    "InstalledVersion": "2.35-0ubuntu3.5",
+    "FixedVersion": "2.35-0ubuntu3.10",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2025-4802",
+    "Package": "libc6",
+    "InstalledVersion": "2.35-0ubuntu3.5",
+    "FixedVersion": "2.35-0ubuntu3.10",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2025-4802",
+    "Package": "locales",
+    "InstalledVersion": "2.35-0ubuntu3.5",
+    "FixedVersion": "2.35-0ubuntu3.10",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2025-48384",
+    "Package": "git",
+    "InstalledVersion": "1:2.34.1-1ubuntu1.10",
+    "FixedVersion": "1:2.34.1-1ubuntu1.13",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2025-48384",
+    "Package": "git-man",
+    "InstalledVersion": "1:2.34.1-1ubuntu1.10",
+    "FixedVersion": "1:2.34.1-1ubuntu1.13",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2025-48386",
+    "Package": "git",
+    "InstalledVersion": "1:2.34.1-1ubuntu1.10",
+    "FixedVersion": "1:2.34.1-1ubuntu1.13",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2025-48386",
+    "Package": "git-man",
+    "InstalledVersion": "1:2.34.1-1ubuntu1.10",
+    "FixedVersion": "1:2.34.1-1ubuntu1.13",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2025-4877",
+    "Package": "libssh-4",
+    "InstalledVersion": "0.9.6-2ubuntu0.22.04.1",
+    "FixedVersion": "0.9.6-2ubuntu0.22.04.4",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2025-4878",
+    "Package": "libssh-4",
+    "InstalledVersion": "0.9.6-2ubuntu0.22.04.1",
+    "FixedVersion": "0.9.6-2ubuntu0.22.04.4",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2025-48924",
+    "Package": "org.apache.commons:commons-lang3",
+    "InstalledVersion": "3.12.0",
+    "FixedVersion": "3.18.0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2025-48988",
+    "Package": "org.apache.tomcat.embed:tomcat-embed-core",
+    "InstalledVersion": "9.0.46",
+    "FixedVersion": "11.0.8, 10.1.42, 9.0.106",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2025-48989",
+    "Package": "org.apache.tomcat.embed:tomcat-embed-core",
+    "InstalledVersion": "9.0.46",
+    "FixedVersion": "11.0.10, 10.1.44, 9.0.108",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2025-49124",
+    "Package": "org.apache.tomcat.embed:tomcat-embed-core",
+    "InstalledVersion": "9.0.46",
+    "FixedVersion": "11.0.8, 10.1.42, 9.0.106",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2025-49125",
+    "Package": "org.apache.tomcat.embed:tomcat-embed-core",
+    "InstalledVersion": "9.0.46",
+    "FixedVersion": "11.0.8, 10.1.42, 9.0.106",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2025-49128",
+    "Package": "com.fasterxml.jackson.core:jackson-core",
+    "InstalledVersion": "2.12.3",
+    "FixedVersion": "2.13.0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2025-52434",
+    "Package": "org.apache.tomcat.embed:tomcat-embed-core",
+    "InstalledVersion": "9.0.46",
+    "FixedVersion": "9.0.107",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2025-52520",
+    "Package": "org.apache.tomcat.embed:tomcat-embed-core",
+    "InstalledVersion": "9.0.46",
+    "FixedVersion": "11.0.9, 10.1.43, 9.0.107",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2025-5278",
+    "Package": "coreutils",
+    "InstalledVersion": "8.32-4.1ubuntu1",
+    "FixedVersion": "8.32-4.1ubuntu1.4",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2025-52999",
+    "Package": "com.fasterxml.jackson.core:jackson-core",
+    "InstalledVersion": "2.12.3",
+    "FixedVersion": "2.15.0",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2025-5318",
+    "Package": "libssh-4",
+    "InstalledVersion": "0.9.6-2ubuntu0.22.04.1",
+    "FixedVersion": "0.9.6-2ubuntu0.22.04.4",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2025-53506",
+    "Package": "org.apache.tomcat.embed:tomcat-embed-core",
+    "InstalledVersion": "9.0.46",
+    "FixedVersion": "9.0.107, 10.1.43, 11.0.9",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2025-5372",
+    "Package": "libssh-4",
+    "InstalledVersion": "0.9.6-2ubuntu0.22.04.1",
+    "FixedVersion": "0.9.6-2ubuntu0.22.04.4",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2025-55668",
+    "Package": "org.apache.tomcat.embed:tomcat-embed-core",
+    "InstalledVersion": "9.0.46",
+    "FixedVersion": "11.0.8, 10.1.42, 9.0.106",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2025-55752",
+    "Package": "org.apache.tomcat.embed:tomcat-embed-core",
+    "InstalledVersion": "9.0.46",
+    "FixedVersion": "11.0.11, 10.1.45, 9.0.109",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2025-55754",
+    "Package": "org.apache.tomcat.embed:tomcat-embed-core",
+    "InstalledVersion": "9.0.46",
+    "FixedVersion": "11.0.11, 10.1.45, 9.0.109",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2025-6020",
+    "Package": "libpam-modules",
+    "InstalledVersion": "1.4.0-11ubuntu2.3",
+    "FixedVersion": "1.4.0-11ubuntu2.6",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2025-6020",
+    "Package": "libpam-modules-bin",
+    "InstalledVersion": "1.4.0-11ubuntu2.3",
+    "FixedVersion": "1.4.0-11ubuntu2.6",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2025-6020",
+    "Package": "libpam-runtime",
+    "InstalledVersion": "1.4.0-11ubuntu2.3",
+    "FixedVersion": "1.4.0-11ubuntu2.6",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2025-6020",
+    "Package": "libpam0g",
+    "InstalledVersion": "1.4.0-11ubuntu2.3",
+    "FixedVersion": "1.4.0-11ubuntu2.6",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2025-6141",
+    "Package": "libncurses6",
+    "InstalledVersion": "6.3-2ubuntu0.1",
+    "FixedVersion": "6.3-2ubuntu0.3",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2025-6141",
+    "Package": "libncursesw6",
+    "InstalledVersion": "6.3-2ubuntu0.1",
+    "FixedVersion": "6.3-2ubuntu0.3",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2025-6141",
+    "Package": "libtinfo6",
+    "InstalledVersion": "6.3-2ubuntu0.1",
+    "FixedVersion": "6.3-2ubuntu0.3",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2025-6141",
+    "Package": "ncurses-base",
+    "InstalledVersion": "6.3-2ubuntu0.1",
+    "FixedVersion": "6.3-2ubuntu0.3",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2025-6141",
+    "Package": "ncurses-bin",
+    "InstalledVersion": "6.3-2ubuntu0.1",
+    "FixedVersion": "6.3-2ubuntu0.3",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2025-61795",
+    "Package": "org.apache.tomcat.embed:tomcat-embed-core",
+    "InstalledVersion": "9.0.46",
+    "FixedVersion": "11.0.12, 10.1.47, 9.0.110",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2025-6297",
+    "Package": "dpkg",
+    "InstalledVersion": "1.21.1ubuntu2.2",
+    "FixedVersion": "1.21.1ubuntu2.6",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2025-6395",
+    "Package": "libgnutls30",
+    "InstalledVersion": "3.7.3-4ubuntu1.3",
+    "FixedVersion": "3.7.3-4ubuntu1.7",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2025-64505",
+    "Package": "libpng16-16",
+    "InstalledVersion": "1.6.37-3build5",
+    "FixedVersion": "1.6.37-3ubuntu0.1",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2025-64506",
+    "Package": "libpng16-16",
+    "InstalledVersion": "1.6.37-3build5",
+    "FixedVersion": "1.6.37-3ubuntu0.1",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2025-64720",
+    "Package": "libpng16-16",
+    "InstalledVersion": "1.6.37-3build5",
+    "FixedVersion": "1.6.37-3ubuntu0.1",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2025-65018",
+    "Package": "libpng16-16",
+    "InstalledVersion": "1.6.37-3build5",
+    "FixedVersion": "1.6.37-3ubuntu0.1",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2025-66293",
+    "Package": "libpng16-16",
+    "InstalledVersion": "1.6.37-3build5",
+    "FixedVersion": "1.6.37-3ubuntu0.3",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2025-66382",
+    "Package": "libexpat1",
+    "InstalledVersion": "2.4.7-1ubuntu0.2",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2025-66614",
+    "Package": "org.apache.tomcat.embed:tomcat-embed-core",
+    "InstalledVersion": "9.0.46",
+    "FixedVersion": "11.0.15, 10.1.50, 9.0.113",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2025-67030",
+    "Package": "org.codehaus.plexus:plexus-utils",
+    "InstalledVersion": "3.3.1",
+    "FixedVersion": "4.0.3, 3.6.1",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2025-68160",
+    "Package": "libssl3",
+    "InstalledVersion": "3.0.2-0ubuntu1.12",
+    "FixedVersion": "3.0.2-0ubuntu1.21",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2025-68160",
+    "Package": "openssl",
+    "InstalledVersion": "3.0.2-0ubuntu1.12",
+    "FixedVersion": "3.0.2-0ubuntu1.21",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2025-68973",
+    "Package": "gpgv",
+    "InstalledVersion": "2.2.27-3ubuntu2.1",
+    "FixedVersion": "2.2.27-3ubuntu2.5",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2025-69418",
+    "Package": "libssl3",
+    "InstalledVersion": "3.0.2-0ubuntu1.12",
+    "FixedVersion": "3.0.2-0ubuntu1.21",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2025-69418",
+    "Package": "openssl",
+    "InstalledVersion": "3.0.2-0ubuntu1.12",
+    "FixedVersion": "3.0.2-0ubuntu1.21",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2025-69419",
+    "Package": "libssl3",
+    "InstalledVersion": "3.0.2-0ubuntu1.12",
+    "FixedVersion": "3.0.2-0ubuntu1.21",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2025-69419",
+    "Package": "openssl",
+    "InstalledVersion": "3.0.2-0ubuntu1.12",
+    "FixedVersion": "3.0.2-0ubuntu1.21",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2025-69420",
+    "Package": "libssl3",
+    "InstalledVersion": "3.0.2-0ubuntu1.12",
+    "FixedVersion": "3.0.2-0ubuntu1.21",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2025-69420",
+    "Package": "openssl",
+    "InstalledVersion": "3.0.2-0ubuntu1.12",
+    "FixedVersion": "3.0.2-0ubuntu1.21",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2025-69421",
+    "Package": "libssl3",
+    "InstalledVersion": "3.0.2-0ubuntu1.12",
+    "FixedVersion": "3.0.2-0ubuntu1.21",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2025-69421",
+    "Package": "openssl",
+    "InstalledVersion": "3.0.2-0ubuntu1.12",
+    "FixedVersion": "3.0.2-0ubuntu1.21",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2025-69720",
+    "Package": "libncurses6",
+    "InstalledVersion": "6.3-2ubuntu0.1",
+    "FixedVersion": "6.3-2ubuntu0.2",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2025-69720",
+    "Package": "libncursesw6",
+    "InstalledVersion": "6.3-2ubuntu0.1",
+    "FixedVersion": "6.3-2ubuntu0.2",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2025-69720",
+    "Package": "libtinfo6",
+    "InstalledVersion": "6.3-2ubuntu0.1",
+    "FixedVersion": "6.3-2ubuntu0.2",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2025-69720",
+    "Package": "ncurses-base",
+    "InstalledVersion": "6.3-2ubuntu0.1",
+    "FixedVersion": "6.3-2ubuntu0.2",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2025-69720",
+    "Package": "ncurses-bin",
+    "InstalledVersion": "6.3-2ubuntu0.1",
+    "FixedVersion": "6.3-2ubuntu0.2",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2025-8058",
+    "Package": "libc-bin",
+    "InstalledVersion": "2.35-0ubuntu3.5",
+    "FixedVersion": "2.35-0ubuntu3.11",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2025-8058",
+    "Package": "libc6",
+    "InstalledVersion": "2.35-0ubuntu3.5",
+    "FixedVersion": "2.35-0ubuntu3.11",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2025-8058",
+    "Package": "locales",
+    "InstalledVersion": "2.35-0ubuntu3.5",
+    "FixedVersion": "2.35-0ubuntu3.11",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2025-8114",
+    "Package": "libssh-4",
+    "InstalledVersion": "0.9.6-2ubuntu0.22.04.1",
+    "FixedVersion": "0.9.6-2ubuntu0.22.04.5",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2025-8277",
+    "Package": "libssh-4",
+    "InstalledVersion": "0.9.6-2ubuntu0.22.04.1",
+    "FixedVersion": "0.9.6-2ubuntu0.22.04.6",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2025-9230",
+    "Package": "libssl3",
+    "InstalledVersion": "3.0.2-0ubuntu1.12",
+    "FixedVersion": "3.0.2-0ubuntu1.20",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2025-9230",
+    "Package": "openssl",
+    "InstalledVersion": "3.0.2-0ubuntu1.12",
+    "FixedVersion": "3.0.2-0ubuntu1.20",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2025-9820",
+    "Package": "libgnutls30",
+    "InstalledVersion": "3.7.3-4ubuntu1.3",
+    "FixedVersion": "3.7.3-4ubuntu1.8",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2026-0861",
+    "Package": "libc-bin",
+    "InstalledVersion": "2.35-0ubuntu3.5",
+    "FixedVersion": "2.35-0ubuntu3.13",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-0861",
+    "Package": "libc6",
+    "InstalledVersion": "2.35-0ubuntu3.5",
+    "FixedVersion": "2.35-0ubuntu3.13",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-0861",
+    "Package": "locales",
+    "InstalledVersion": "2.35-0ubuntu3.5",
+    "FixedVersion": "2.35-0ubuntu3.13",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-0915",
+    "Package": "libc-bin",
+    "InstalledVersion": "2.35-0ubuntu3.5",
+    "FixedVersion": "2.35-0ubuntu3.13",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-0915",
+    "Package": "libc6",
+    "InstalledVersion": "2.35-0ubuntu3.5",
+    "FixedVersion": "2.35-0ubuntu3.13",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-0915",
+    "Package": "locales",
+    "InstalledVersion": "2.35-0ubuntu3.5",
+    "FixedVersion": "2.35-0ubuntu3.13",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-0964",
+    "Package": "libssh-4",
+    "InstalledVersion": "0.9.6-2ubuntu0.22.04.1",
+    "FixedVersion": "0.9.6-2ubuntu0.22.04.6",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-0965",
+    "Package": "libssh-4",
+    "InstalledVersion": "0.9.6-2ubuntu0.22.04.1",
+    "FixedVersion": "0.9.6-2ubuntu0.22.04.6",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2026-0966",
+    "Package": "libssh-4",
+    "InstalledVersion": "0.9.6-2ubuntu0.22.04.1",
+    "FixedVersion": "0.9.6-2ubuntu0.22.04.6",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2026-0967",
+    "Package": "libssh-4",
+    "InstalledVersion": "0.9.6-2ubuntu0.22.04.1",
+    "FixedVersion": "0.9.6-2ubuntu0.22.04.6",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-0968",
+    "Package": "libssh-4",
+    "InstalledVersion": "0.9.6-2ubuntu0.22.04.1",
+    "FixedVersion": "0.9.6-2ubuntu0.22.04.6",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-102473",
+    "Package": "dash",
+    "InstalledVersion": "0.5.11+git20210903+057cd650a4ed-3build1",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-102474",
+    "Package": "dash",
+    "InstalledVersion": "0.5.11+git20210903+057cd650a4ed-3build1",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-102554",
+    "Package": "com.google.guava:guava",
+    "InstalledVersion": "25.1-android",
+    "FixedVersion": "33.7.2",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-103111",
+    "Package": "libpcre2-8-0",
+    "InstalledVersion": "10.39-3ubuntu0.1",
+    "FixedVersion": "10.39-3ubuntu0.2",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-10532",
+    "Package": "ch.qos.logback:logback-core",
+    "InstalledVersion": "1.2.3",
+    "FixedVersion": "1.5.34",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2026-105712",
+    "Package": "gpgv",
+    "InstalledVersion": "2.2.27-3ubuntu2.1",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2026-107161",
+    "Package": "libsasl2-2",
+    "InstalledVersion": "2.1.27+dfsg2-3ubuntu1.2",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-107161",
+    "Package": "libsasl2-modules-db",
+    "InstalledVersion": "2.1.27+dfsg2-3ubuntu1.2",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-107364",
+    "Package": "libgssapi-krb5-2",
+    "InstalledVersion": "1.19.2-2ubuntu0.3",
+    "FixedVersion": "1.19.2-2ubuntu0.12",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-107364",
+    "Package": "libk5crypto3",
+    "InstalledVersion": "1.19.2-2ubuntu0.3",
+    "FixedVersion": "1.19.2-2ubuntu0.12",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-107364",
+    "Package": "libkrb5-3",
+    "InstalledVersion": "1.19.2-2ubuntu0.3",
+    "FixedVersion": "1.19.2-2ubuntu0.12",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-107364",
+    "Package": "libkrb5support0",
+    "InstalledVersion": "1.19.2-2ubuntu0.3",
+    "FixedVersion": "1.19.2-2ubuntu0.12",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-107493",
+    "Package": "libssl3",
+    "InstalledVersion": "3.0.2-0ubuntu1.12",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-107493",
+    "Package": "openssl",
+    "InstalledVersion": "3.0.2-0ubuntu1.12",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-107778",
+    "Package": "libgssapi-krb5-2",
+    "InstalledVersion": "1.19.2-2ubuntu0.3",
+    "FixedVersion": "1.19.2-2ubuntu0.12",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-107778",
+    "Package": "libk5crypto3",
+    "InstalledVersion": "1.19.2-2ubuntu0.3",
+    "FixedVersion": "1.19.2-2ubuntu0.12",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-107778",
+    "Package": "libkrb5-3",
+    "InstalledVersion": "1.19.2-2ubuntu0.3",
+    "FixedVersion": "1.19.2-2ubuntu0.12",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-107778",
+    "Package": "libkrb5support0",
+    "InstalledVersion": "1.19.2-2ubuntu0.3",
+    "FixedVersion": "1.19.2-2ubuntu0.12",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-107884",
+    "Package": "libgssapi-krb5-2",
+    "InstalledVersion": "1.19.2-2ubuntu0.3",
+    "FixedVersion": "1.19.2-2ubuntu0.12",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-107884",
+    "Package": "libk5crypto3",
+    "InstalledVersion": "1.19.2-2ubuntu0.3",
+    "FixedVersion": "1.19.2-2ubuntu0.12",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-107884",
+    "Package": "libkrb5-3",
+    "InstalledVersion": "1.19.2-2ubuntu0.3",
+    "FixedVersion": "1.19.2-2ubuntu0.12",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-107884",
+    "Package": "libkrb5support0",
+    "InstalledVersion": "1.19.2-2ubuntu0.3",
+    "FixedVersion": "1.19.2-2ubuntu0.12",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-109518",
+    "Package": "apt",
+    "InstalledVersion": "2.4.11",
+    "FixedVersion": "2.4.15ubuntu0.1",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-109518",
+    "Package": "libapt-pkg6.0",
+    "InstalledVersion": "2.4.11",
+    "FixedVersion": "2.4.15ubuntu0.1",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-111497",
+    "Package": "libbrotli1",
+    "InstalledVersion": "1.0.9-2build6",
+    "FixedVersion": "1.0.9-2ubuntu0.1",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-112314",
+    "Package": "libgssapi-krb5-2",
+    "InstalledVersion": "1.19.2-2ubuntu0.3",
+    "FixedVersion": "1.19.2-2ubuntu0.12",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-112314",
+    "Package": "libk5crypto3",
+    "InstalledVersion": "1.19.2-2ubuntu0.3",
+    "FixedVersion": "1.19.2-2ubuntu0.12",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-112314",
+    "Package": "libkrb5-3",
+    "InstalledVersion": "1.19.2-2ubuntu0.3",
+    "FixedVersion": "1.19.2-2ubuntu0.12",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-112314",
+    "Package": "libkrb5support0",
+    "InstalledVersion": "1.19.2-2ubuntu0.3",
+    "FixedVersion": "1.19.2-2ubuntu0.12",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-112315",
+    "Package": "libgssapi-krb5-2",
+    "InstalledVersion": "1.19.2-2ubuntu0.3",
+    "FixedVersion": "1.19.2-2ubuntu0.12",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-112315",
+    "Package": "libk5crypto3",
+    "InstalledVersion": "1.19.2-2ubuntu0.3",
+    "FixedVersion": "1.19.2-2ubuntu0.12",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-112315",
+    "Package": "libkrb5-3",
+    "InstalledVersion": "1.19.2-2ubuntu0.3",
+    "FixedVersion": "1.19.2-2ubuntu0.12",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-112315",
+    "Package": "libkrb5support0",
+    "InstalledVersion": "1.19.2-2ubuntu0.3",
+    "FixedVersion": "1.19.2-2ubuntu0.12",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-112316",
+    "Package": "libgssapi-krb5-2",
+    "InstalledVersion": "1.19.2-2ubuntu0.3",
+    "FixedVersion": "1.19.2-2ubuntu0.12",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-112316",
+    "Package": "libk5crypto3",
+    "InstalledVersion": "1.19.2-2ubuntu0.3",
+    "FixedVersion": "1.19.2-2ubuntu0.12",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-112316",
+    "Package": "libkrb5-3",
+    "InstalledVersion": "1.19.2-2ubuntu0.3",
+    "FixedVersion": "1.19.2-2ubuntu0.12",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-112316",
+    "Package": "libkrb5support0",
+    "InstalledVersion": "1.19.2-2ubuntu0.3",
+    "FixedVersion": "1.19.2-2ubuntu0.12",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-112317",
+    "Package": "libgssapi-krb5-2",
+    "InstalledVersion": "1.19.2-2ubuntu0.3",
+    "FixedVersion": "1.19.2-2ubuntu0.12",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-112317",
+    "Package": "libk5crypto3",
+    "InstalledVersion": "1.19.2-2ubuntu0.3",
+    "FixedVersion": "1.19.2-2ubuntu0.12",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-112317",
+    "Package": "libkrb5-3",
+    "InstalledVersion": "1.19.2-2ubuntu0.3",
+    "FixedVersion": "1.19.2-2ubuntu0.12",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-112317",
+    "Package": "libkrb5support0",
+    "InstalledVersion": "1.19.2-2ubuntu0.3",
+    "FixedVersion": "1.19.2-2ubuntu0.12",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-112318",
+    "Package": "libgssapi-krb5-2",
+    "InstalledVersion": "1.19.2-2ubuntu0.3",
+    "FixedVersion": "1.19.2-2ubuntu0.12",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-112318",
+    "Package": "libk5crypto3",
+    "InstalledVersion": "1.19.2-2ubuntu0.3",
+    "FixedVersion": "1.19.2-2ubuntu0.12",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-112318",
+    "Package": "libkrb5-3",
+    "InstalledVersion": "1.19.2-2ubuntu0.3",
+    "FixedVersion": "1.19.2-2ubuntu0.12",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-112318",
+    "Package": "libkrb5support0",
+    "InstalledVersion": "1.19.2-2ubuntu0.3",
+    "FixedVersion": "1.19.2-2ubuntu0.12",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-112319",
+    "Package": "libgssapi-krb5-2",
+    "InstalledVersion": "1.19.2-2ubuntu0.3",
+    "FixedVersion": "1.19.2-2ubuntu0.12",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-112319",
+    "Package": "libk5crypto3",
+    "InstalledVersion": "1.19.2-2ubuntu0.3",
+    "FixedVersion": "1.19.2-2ubuntu0.12",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-112319",
+    "Package": "libkrb5-3",
+    "InstalledVersion": "1.19.2-2ubuntu0.3",
+    "FixedVersion": "1.19.2-2ubuntu0.12",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-112319",
+    "Package": "libkrb5support0",
+    "InstalledVersion": "1.19.2-2ubuntu0.3",
+    "FixedVersion": "1.19.2-2ubuntu0.12",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-112320",
+    "Package": "libgssapi-krb5-2",
+    "InstalledVersion": "1.19.2-2ubuntu0.3",
+    "FixedVersion": "1.19.2-2ubuntu0.12",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-112320",
+    "Package": "libk5crypto3",
+    "InstalledVersion": "1.19.2-2ubuntu0.3",
+    "FixedVersion": "1.19.2-2ubuntu0.12",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-112320",
+    "Package": "libkrb5-3",
+    "InstalledVersion": "1.19.2-2ubuntu0.3",
+    "FixedVersion": "1.19.2-2ubuntu0.12",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-112320",
+    "Package": "libkrb5support0",
+    "InstalledVersion": "1.19.2-2ubuntu0.3",
+    "FixedVersion": "1.19.2-2ubuntu0.12",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-112321",
+    "Package": "libgssapi-krb5-2",
+    "InstalledVersion": "1.19.2-2ubuntu0.3",
+    "FixedVersion": "1.19.2-2ubuntu0.12",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-112321",
+    "Package": "libk5crypto3",
+    "InstalledVersion": "1.19.2-2ubuntu0.3",
+    "FixedVersion": "1.19.2-2ubuntu0.12",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-112321",
+    "Package": "libkrb5-3",
+    "InstalledVersion": "1.19.2-2ubuntu0.3",
+    "FixedVersion": "1.19.2-2ubuntu0.12",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-112321",
+    "Package": "libkrb5support0",
+    "InstalledVersion": "1.19.2-2ubuntu0.3",
+    "FixedVersion": "1.19.2-2ubuntu0.12",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-112322",
+    "Package": "libgssapi-krb5-2",
+    "InstalledVersion": "1.19.2-2ubuntu0.3",
+    "FixedVersion": "1.19.2-2ubuntu0.12",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-112322",
+    "Package": "libk5crypto3",
+    "InstalledVersion": "1.19.2-2ubuntu0.3",
+    "FixedVersion": "1.19.2-2ubuntu0.12",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-112322",
+    "Package": "libkrb5-3",
+    "InstalledVersion": "1.19.2-2ubuntu0.3",
+    "FixedVersion": "1.19.2-2ubuntu0.12",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-112322",
+    "Package": "libkrb5support0",
+    "InstalledVersion": "1.19.2-2ubuntu0.3",
+    "FixedVersion": "1.19.2-2ubuntu0.12",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-112323",
+    "Package": "libgssapi-krb5-2",
+    "InstalledVersion": "1.19.2-2ubuntu0.3",
+    "FixedVersion": "1.19.2-2ubuntu0.12",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-112323",
+    "Package": "libk5crypto3",
+    "InstalledVersion": "1.19.2-2ubuntu0.3",
+    "FixedVersion": "1.19.2-2ubuntu0.12",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-112323",
+    "Package": "libkrb5-3",
+    "InstalledVersion": "1.19.2-2ubuntu0.3",
+    "FixedVersion": "1.19.2-2ubuntu0.12",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-112323",
+    "Package": "libkrb5support0",
+    "InstalledVersion": "1.19.2-2ubuntu0.3",
+    "FixedVersion": "1.19.2-2ubuntu0.12",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-113730",
+    "Package": "ognl:ognl",
+    "InstalledVersion": "3.1.26",
+    "FixedVersion": "3.4.13",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-115506",
+    "Package": "libexpat1",
+    "InstalledVersion": "2.4.7-1ubuntu0.2",
+    "FixedVersion": "2.4.7-1ubuntu0.10",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-117610",
+    "Package": "libexpat1",
+    "InstalledVersion": "2.4.7-1ubuntu0.2",
+    "FixedVersion": "2.4.7-1ubuntu0.10",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-118370",
+    "Package": "libexpat1",
+    "InstalledVersion": "2.4.7-1ubuntu0.2",
+    "FixedVersion": "2.4.7-1ubuntu0.10",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-118380",
+    "Package": "libgssapi-krb5-2",
+    "InstalledVersion": "1.19.2-2ubuntu0.3",
+    "FixedVersion": "1.19.2-2ubuntu0.12",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-118380",
+    "Package": "libk5crypto3",
+    "InstalledVersion": "1.19.2-2ubuntu0.3",
+    "FixedVersion": "1.19.2-2ubuntu0.12",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-118380",
+    "Package": "libkrb5-3",
+    "InstalledVersion": "1.19.2-2ubuntu0.3",
+    "FixedVersion": "1.19.2-2ubuntu0.12",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-118380",
+    "Package": "libkrb5support0",
+    "InstalledVersion": "1.19.2-2ubuntu0.3",
+    "FixedVersion": "1.19.2-2ubuntu0.12",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-11850",
+    "Package": "libgssapi-krb5-2",
+    "InstalledVersion": "1.19.2-2ubuntu0.3",
+    "FixedVersion": "1.19.2-2ubuntu0.8",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-11850",
+    "Package": "libk5crypto3",
+    "InstalledVersion": "1.19.2-2ubuntu0.3",
+    "FixedVersion": "1.19.2-2ubuntu0.8",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-11850",
+    "Package": "libkrb5-3",
+    "InstalledVersion": "1.19.2-2ubuntu0.3",
+    "FixedVersion": "1.19.2-2ubuntu0.8",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-11850",
+    "Package": "libkrb5support0",
+    "InstalledVersion": "1.19.2-2ubuntu0.3",
+    "FixedVersion": "1.19.2-2ubuntu0.8",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-11856",
+    "Package": "curl",
+    "InstalledVersion": "7.81.0-1ubuntu1.15",
+    "FixedVersion": "7.81.0-1ubuntu1.26",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-11856",
+    "Package": "libcurl3-gnutls",
+    "InstalledVersion": "7.81.0-1ubuntu1.15",
+    "FixedVersion": "7.81.0-1ubuntu1.26",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-11856",
+    "Package": "libcurl4",
+    "InstalledVersion": "7.81.0-1ubuntu1.15",
+    "FixedVersion": "7.81.0-1ubuntu1.26",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-119079",
+    "Package": "libgssapi-krb5-2",
+    "InstalledVersion": "1.19.2-2ubuntu0.3",
+    "FixedVersion": "1.19.2-2ubuntu0.12",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-119079",
+    "Package": "libk5crypto3",
+    "InstalledVersion": "1.19.2-2ubuntu0.3",
+    "FixedVersion": "1.19.2-2ubuntu0.12",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-119079",
+    "Package": "libkrb5-3",
+    "InstalledVersion": "1.19.2-2ubuntu0.3",
+    "FixedVersion": "1.19.2-2ubuntu0.12",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-119079",
+    "Package": "libkrb5support0",
+    "InstalledVersion": "1.19.2-2ubuntu0.3",
+    "FixedVersion": "1.19.2-2ubuntu0.12",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-12087",
+    "Package": "libperl5.34",
+    "InstalledVersion": "5.34.0-3ubuntu1.3",
+    "FixedVersion": "5.34.0-3ubuntu1.8",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-12087",
+    "Package": "perl",
+    "InstalledVersion": "5.34.0-3ubuntu1.3",
+    "FixedVersion": "5.34.0-3ubuntu1.8",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-12087",
+    "Package": "perl-base",
+    "InstalledVersion": "5.34.0-3ubuntu1.3",
+    "FixedVersion": "5.34.0-3ubuntu1.8",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-12087",
+    "Package": "perl-modules-5.34",
+    "InstalledVersion": "5.34.0-3ubuntu1.3",
+    "FixedVersion": "5.34.0-3ubuntu1.8",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-121876",
+    "Package": "libsystemd0",
+    "InstalledVersion": "249.11-0ubuntu3.11",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-121876",
+    "Package": "libudev1",
+    "InstalledVersion": "249.11-0ubuntu3.11",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-1225",
+    "Package": "ch.qos.logback:logback-core",
+    "InstalledVersion": "1.2.3",
+    "FixedVersion": "1.5.25",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2026-124317",
+    "Package": "libexpat1",
+    "InstalledVersion": "2.4.7-1ubuntu0.2",
+    "FixedVersion": "2.4.7-1ubuntu0.10",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-128241",
+    "Package": "libexpat1",
+    "InstalledVersion": "2.4.7-1ubuntu0.2",
+    "FixedVersion": "2.4.7-1ubuntu0.10",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-13221",
+    "Package": "libperl5.34",
+    "InstalledVersion": "5.34.0-3ubuntu1.3",
+    "FixedVersion": "5.34.0-3ubuntu1.8",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-13221",
+    "Package": "perl",
+    "InstalledVersion": "5.34.0-3ubuntu1.3",
+    "FixedVersion": "5.34.0-3ubuntu1.8",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-13221",
+    "Package": "perl-base",
+    "InstalledVersion": "5.34.0-3ubuntu1.3",
+    "FixedVersion": "5.34.0-3ubuntu1.8",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-13221",
+    "Package": "perl-modules-5.34",
+    "InstalledVersion": "5.34.0-3ubuntu1.3",
+    "FixedVersion": "5.34.0-3ubuntu1.8",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-134703",
+    "Package": "libexpat1",
+    "InstalledVersion": "2.4.7-1ubuntu0.2",
+    "FixedVersion": "2.4.7-1ubuntu0.10",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-13595",
+    "Package": "bsdutils",
+    "InstalledVersion": "1:2.37.2-4ubuntu3",
+    "FixedVersion": "2.37.2-4ubuntu3.6",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-13595",
+    "Package": "libblkid1",
+    "InstalledVersion": "2.37.2-4ubuntu3",
+    "FixedVersion": "2.37.2-4ubuntu3.6",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-13595",
+    "Package": "libmount1",
+    "InstalledVersion": "2.37.2-4ubuntu3",
+    "FixedVersion": "2.37.2-4ubuntu3.6",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-13595",
+    "Package": "libsmartcols1",
+    "InstalledVersion": "2.37.2-4ubuntu3",
+    "FixedVersion": "2.37.2-4ubuntu3.6",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-13595",
+    "Package": "libuuid1",
+    "InstalledVersion": "2.37.2-4ubuntu3",
+    "FixedVersion": "2.37.2-4ubuntu3.6",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-13595",
+    "Package": "mount",
+    "InstalledVersion": "2.37.2-4ubuntu3",
+    "FixedVersion": "2.37.2-4ubuntu3.6",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-13595",
+    "Package": "util-linux",
+    "InstalledVersion": "2.37.2-4ubuntu3",
+    "FixedVersion": "2.37.2-4ubuntu3.6",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-13757",
+    "Package": "libp11-kit0",
+    "InstalledVersion": "0.24.0-6build1",
+    "FixedVersion": "0.24.0-6ubuntu0.1",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-13757",
+    "Package": "p11-kit",
+    "InstalledVersion": "0.24.0-6build1",
+    "FixedVersion": "0.24.0-6ubuntu0.1",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-13757",
+    "Package": "p11-kit-modules",
+    "InstalledVersion": "0.24.0-6build1",
+    "FixedVersion": "0.24.0-6ubuntu0.1",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-15059",
+    "Package": "libsystemd0",
+    "InstalledVersion": "249.11-0ubuntu3.11",
+    "FixedVersion": "249.11-0ubuntu3.22",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-15059",
+    "Package": "libudev1",
+    "InstalledVersion": "249.11-0ubuntu3.11",
+    "FixedVersion": "249.11-0ubuntu3.22",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-15146",
+    "Package": "wget",
+    "InstalledVersion": "1.21.2-2ubuntu1",
+    "FixedVersion": "1.21.2-2ubuntu1.4",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-15534",
+    "Package": "libperl5.34",
+    "InstalledVersion": "5.34.0-3ubuntu1.3",
+    "FixedVersion": "5.34.0-3ubuntu1.9",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-15534",
+    "Package": "perl",
+    "InstalledVersion": "5.34.0-3ubuntu1.3",
+    "FixedVersion": "5.34.0-3ubuntu1.9",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-15534",
+    "Package": "perl-base",
+    "InstalledVersion": "5.34.0-3ubuntu1.3",
+    "FixedVersion": "5.34.0-3ubuntu1.9",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-15534",
+    "Package": "perl-modules-5.34",
+    "InstalledVersion": "5.34.0-3ubuntu1.3",
+    "FixedVersion": "5.34.0-3ubuntu1.9",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-16742",
+    "Package": "libsystemd0",
+    "InstalledVersion": "249.11-0ubuntu3.11",
+    "FixedVersion": "249.11-0ubuntu3.22",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-16742",
+    "Package": "libudev1",
+    "InstalledVersion": "249.11-0ubuntu3.11",
+    "FixedVersion": "249.11-0ubuntu3.22",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-18374",
+    "Package": "libc-bin",
+    "InstalledVersion": "2.35-0ubuntu3.5",
+    "FixedVersion": "2.35-0ubuntu3.18",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-18374",
+    "Package": "libc6",
+    "InstalledVersion": "2.35-0ubuntu3.5",
+    "FixedVersion": "2.35-0ubuntu3.18",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-18374",
+    "Package": "locales",
+    "InstalledVersion": "2.35-0ubuntu3.5",
+    "FixedVersion": "2.35-0ubuntu3.18",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-18477",
+    "Package": "tar",
+    "InstalledVersion": "1.34+dfsg-1ubuntu0.1.22.04.2",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-18508",
+    "Package": "tar",
+    "InstalledVersion": "1.34+dfsg-1ubuntu0.1.22.04.2",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-18924",
+    "Package": "curl",
+    "InstalledVersion": "7.81.0-1ubuntu1.15",
+    "FixedVersion": "7.81.0-1ubuntu1.29",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-18924",
+    "Package": "libcurl3-gnutls",
+    "InstalledVersion": "7.81.0-1ubuntu1.15",
+    "FixedVersion": "7.81.0-1ubuntu1.29",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-18924",
+    "Package": "libcurl4",
+    "InstalledVersion": "7.81.0-1ubuntu1.15",
+    "FixedVersion": "7.81.0-1ubuntu1.29",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-18938",
+    "Package": "libp11-kit0",
+    "InstalledVersion": "0.24.0-6build1",
+    "FixedVersion": "0.24.0-6ubuntu0.1",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-18938",
+    "Package": "p11-kit",
+    "InstalledVersion": "0.24.0-6build1",
+    "FixedVersion": "0.24.0-6ubuntu0.1",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-18938",
+    "Package": "p11-kit-modules",
+    "InstalledVersion": "0.24.0-6build1",
+    "FixedVersion": "0.24.0-6ubuntu0.1",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-19032",
+    "Package": "com.fasterxml.jackson.core:jackson-databind",
+    "InstalledVersion": "2.12.3",
+    "FixedVersion": "2.18.10, 2.21.6, 2.22.2",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-19487",
+    "Package": "libperl5.34",
+    "InstalledVersion": "5.34.0-3ubuntu1.3",
+    "FixedVersion": "5.34.0-3ubuntu1.9",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-19487",
+    "Package": "perl",
+    "InstalledVersion": "5.34.0-3ubuntu1.3",
+    "FixedVersion": "5.34.0-3ubuntu1.9",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-19487",
+    "Package": "perl-base",
+    "InstalledVersion": "5.34.0-3ubuntu1.3",
+    "FixedVersion": "5.34.0-3ubuntu1.9",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-19487",
+    "Package": "perl-modules-5.34",
+    "InstalledVersion": "5.34.0-3ubuntu1.3",
+    "FixedVersion": "5.34.0-3ubuntu1.9",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-19542",
+    "Package": "libc-bin",
+    "InstalledVersion": "2.35-0ubuntu3.5",
+    "FixedVersion": "2.35-0ubuntu3.15",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-19542",
+    "Package": "libc6",
+    "InstalledVersion": "2.35-0ubuntu3.5",
+    "FixedVersion": "2.35-0ubuntu3.15",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-19542",
+    "Package": "locales",
+    "InstalledVersion": "2.35-0ubuntu3.5",
+    "FixedVersion": "2.35-0ubuntu3.15",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-1965",
+    "Package": "curl",
+    "InstalledVersion": "7.81.0-1ubuntu1.15",
+    "FixedVersion": "7.81.0-1ubuntu1.23",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-1965",
+    "Package": "libcurl3-gnutls",
+    "InstalledVersion": "7.81.0-1ubuntu1.15",
+    "FixedVersion": "7.81.0-1ubuntu1.23",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-1965",
+    "Package": "libcurl4",
+    "InstalledVersion": "7.81.0-1ubuntu1.15",
+    "FixedVersion": "7.81.0-1ubuntu1.23",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-22695",
+    "Package": "libpng16-16",
+    "InstalledVersion": "1.6.37-3build5",
+    "FixedVersion": "1.6.37-3ubuntu0.3",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-22735",
+    "Package": "org.springframework:spring-webmvc",
+    "InstalledVersion": "5.3.7",
+    "FixedVersion": "7.0.6, 6.2.17",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2026-22737",
+    "Package": "org.springframework:spring-webmvc",
+    "InstalledVersion": "5.3.7",
+    "FixedVersion": "7.0.6, 6.2.17",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-22741",
+    "Package": "org.springframework:spring-webmvc",
+    "InstalledVersion": "5.3.7",
+    "FixedVersion": "7.0.7, 6.2.18",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2026-22745",
+    "Package": "org.springframework:spring-webmvc",
+    "InstalledVersion": "5.3.7",
+    "FixedVersion": "7.0.7, 6.2.18",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-22795",
+    "Package": "libssl3",
+    "InstalledVersion": "3.0.2-0ubuntu1.12",
+    "FixedVersion": "3.0.2-0ubuntu1.21",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2026-22795",
+    "Package": "openssl",
+    "InstalledVersion": "3.0.2-0ubuntu1.12",
+    "FixedVersion": "3.0.2-0ubuntu1.21",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2026-22796",
+    "Package": "libssl3",
+    "InstalledVersion": "3.0.2-0ubuntu1.12",
+    "FixedVersion": "3.0.2-0ubuntu1.21",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2026-22796",
+    "Package": "openssl",
+    "InstalledVersion": "3.0.2-0ubuntu1.12",
+    "FixedVersion": "3.0.2-0ubuntu1.21",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2026-22801",
+    "Package": "libpng16-16",
+    "InstalledVersion": "1.6.37-3build5",
+    "FixedVersion": "1.6.37-3ubuntu0.3",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-24515",
+    "Package": "libexpat1",
+    "InstalledVersion": "2.4.7-1ubuntu0.2",
+    "FixedVersion": "2.4.7-1ubuntu0.7",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-24880",
+    "Package": "org.apache.tomcat.embed:tomcat-embed-core",
+    "InstalledVersion": "9.0.46",
+    "FixedVersion": "9.0.116, 10.1.52, 11.0.20",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-25210",
+    "Package": "libexpat1",
+    "InstalledVersion": "2.4.7-1ubuntu0.2",
+    "FixedVersion": "2.4.7-1ubuntu0.7",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-25646",
+    "Package": "libpng16-16",
+    "InstalledVersion": "1.6.37-3build5",
+    "FixedVersion": "1.6.37-3ubuntu0.4",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-25854",
+    "Package": "org.apache.tomcat.embed:tomcat-embed-core",
+    "InstalledVersion": "9.0.46",
+    "FixedVersion": "9.0.116, 10.1.53, 11.0.20",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-27135",
+    "Package": "libnghttp2-14",
+    "InstalledVersion": "1.43.0-1ubuntu0.1",
+    "FixedVersion": "1.43.0-1ubuntu0.3",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-27456",
+    "Package": "bsdutils",
+    "InstalledVersion": "1:2.37.2-4ubuntu3",
+    "FixedVersion": "2.37.2-4ubuntu3.6",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-27456",
+    "Package": "libblkid1",
+    "InstalledVersion": "2.37.2-4ubuntu3",
+    "FixedVersion": "2.37.2-4ubuntu3.6",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-27456",
+    "Package": "libmount1",
+    "InstalledVersion": "2.37.2-4ubuntu3",
+    "FixedVersion": "2.37.2-4ubuntu3.6",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-27456",
+    "Package": "libsmartcols1",
+    "InstalledVersion": "2.37.2-4ubuntu3",
+    "FixedVersion": "2.37.2-4ubuntu3.6",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-27456",
+    "Package": "libuuid1",
+    "InstalledVersion": "2.37.2-4ubuntu3",
+    "FixedVersion": "2.37.2-4ubuntu3.6",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-27456",
+    "Package": "mount",
+    "InstalledVersion": "2.37.2-4ubuntu3",
+    "FixedVersion": "2.37.2-4ubuntu3.6",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-27456",
+    "Package": "util-linux",
+    "InstalledVersion": "2.37.2-4ubuntu3",
+    "FixedVersion": "2.37.2-4ubuntu3.6",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-28387",
+    "Package": "libssl3",
+    "InstalledVersion": "3.0.2-0ubuntu1.12",
+    "FixedVersion": "3.0.2-0ubuntu1.23",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2026-28387",
+    "Package": "openssl",
+    "InstalledVersion": "3.0.2-0ubuntu1.12",
+    "FixedVersion": "3.0.2-0ubuntu1.23",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2026-28388",
+    "Package": "libssl3",
+    "InstalledVersion": "3.0.2-0ubuntu1.12",
+    "FixedVersion": "3.0.2-0ubuntu1.23",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2026-28388",
+    "Package": "openssl",
+    "InstalledVersion": "3.0.2-0ubuntu1.12",
+    "FixedVersion": "3.0.2-0ubuntu1.23",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2026-28389",
+    "Package": "libssl3",
+    "InstalledVersion": "3.0.2-0ubuntu1.12",
+    "FixedVersion": "3.0.2-0ubuntu1.23",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2026-28389",
+    "Package": "openssl",
+    "InstalledVersion": "3.0.2-0ubuntu1.12",
+    "FixedVersion": "3.0.2-0ubuntu1.23",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2026-28390",
+    "Package": "libssl3",
+    "InstalledVersion": "3.0.2-0ubuntu1.12",
+    "FixedVersion": "3.0.2-0ubuntu1.23",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2026-28390",
+    "Package": "openssl",
+    "InstalledVersion": "3.0.2-0ubuntu1.12",
+    "FixedVersion": "3.0.2-0ubuntu1.23",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2026-29111",
+    "Package": "libsystemd0",
+    "InstalledVersion": "249.11-0ubuntu3.11",
+    "FixedVersion": "249.11-0ubuntu3.19",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-29111",
+    "Package": "libudev1",
+    "InstalledVersion": "249.11-0ubuntu3.11",
+    "FixedVersion": "249.11-0ubuntu3.19",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-31789",
+    "Package": "libssl3",
+    "InstalledVersion": "3.0.2-0ubuntu1.12",
+    "FixedVersion": "3.0.2-0ubuntu1.23",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2026-31789",
+    "Package": "openssl",
+    "InstalledVersion": "3.0.2-0ubuntu1.12",
+    "FixedVersion": "3.0.2-0ubuntu1.23",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2026-31790",
+    "Package": "libssl3",
+    "InstalledVersion": "3.0.2-0ubuntu1.12",
+    "FixedVersion": "3.0.2-0ubuntu1.23",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-31790",
+    "Package": "openssl",
+    "InstalledVersion": "3.0.2-0ubuntu1.12",
+    "FixedVersion": "3.0.2-0ubuntu1.23",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-32776",
+    "Package": "libexpat1",
+    "InstalledVersion": "2.4.7-1ubuntu0.2",
+    "FixedVersion": "2.4.7-1ubuntu0.8",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-32777",
+    "Package": "libexpat1",
+    "InstalledVersion": "2.4.7-1ubuntu0.2",
+    "FixedVersion": "2.4.7-1ubuntu0.8",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-32778",
+    "Package": "libexpat1",
+    "InstalledVersion": "2.4.7-1ubuntu0.2",
+    "FixedVersion": "2.4.7-1ubuntu0.8",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-33416",
+    "Package": "libpng16-16",
+    "InstalledVersion": "1.6.37-3build5",
+    "FixedVersion": "1.6.37-3ubuntu0.5",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-33636",
+    "Package": "libpng16-16",
+    "InstalledVersion": "1.6.37-3build5",
+    "FixedVersion": "1.6.37-3ubuntu0.5",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-33845",
+    "Package": "libgnutls30",
+    "InstalledVersion": "3.7.3-4ubuntu1.3",
+    "FixedVersion": "3.7.3-4ubuntu1.9",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-33846",
+    "Package": "libgnutls30",
+    "InstalledVersion": "3.7.3-4ubuntu1.3",
+    "FixedVersion": "3.7.3-4ubuntu1.9",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-34180",
+    "Package": "libssl3",
+    "InstalledVersion": "3.0.2-0ubuntu1.12",
+    "FixedVersion": "3.0.2-0ubuntu1.25",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2026-34180",
+    "Package": "openssl",
+    "InstalledVersion": "3.0.2-0ubuntu1.12",
+    "FixedVersion": "3.0.2-0ubuntu1.25",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2026-34182",
+    "Package": "libssl3",
+    "InstalledVersion": "3.0.2-0ubuntu1.12",
+    "FixedVersion": "3.0.2-0ubuntu1.25",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-34182",
+    "Package": "openssl",
+    "InstalledVersion": "3.0.2-0ubuntu1.12",
+    "FixedVersion": "3.0.2-0ubuntu1.25",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-34483",
+    "Package": "org.apache.tomcat.embed:tomcat-embed-core",
+    "InstalledVersion": "9.0.46",
+    "FixedVersion": "9.0.116, 10.1.54, 11.0.21",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-34487",
+    "Package": "org.apache.tomcat.embed:tomcat-embed-core",
+    "InstalledVersion": "9.0.46",
+    "FixedVersion": "9.0.117, 10.1.54, 11.0.21",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-34743",
+    "Package": "liblzma5",
+    "InstalledVersion": "5.2.5-2ubuntu1",
+    "FixedVersion": "5.2.5-2ubuntu1.1",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2026-34757",
+    "Package": "libpng16-16",
+    "InstalledVersion": "1.6.37-3build5",
+    "FixedVersion": "1.6.37-3ubuntu0.5",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-35189",
+    "Package": "libssl3",
+    "InstalledVersion": "3.0.2-0ubuntu1.12",
+    "FixedVersion": "3.0.2-0ubuntu1.30",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2026-35189",
+    "Package": "openssl",
+    "InstalledVersion": "3.0.2-0ubuntu1.12",
+    "FixedVersion": "3.0.2-0ubuntu1.30",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2026-3731",
+    "Package": "libssh-4",
+    "InstalledVersion": "0.9.6-2ubuntu0.22.04.1",
+    "FixedVersion": "0.9.6-2ubuntu0.22.04.7",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-3783",
+    "Package": "curl",
+    "InstalledVersion": "7.81.0-1ubuntu1.15",
+    "FixedVersion": "7.81.0-1ubuntu1.23",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-3783",
+    "Package": "libcurl3-gnutls",
+    "InstalledVersion": "7.81.0-1ubuntu1.15",
+    "FixedVersion": "7.81.0-1ubuntu1.23",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-3783",
+    "Package": "libcurl4",
+    "InstalledVersion": "7.81.0-1ubuntu1.15",
+    "FixedVersion": "7.81.0-1ubuntu1.23",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-3784",
+    "Package": "curl",
+    "InstalledVersion": "7.81.0-1ubuntu1.15",
+    "FixedVersion": "7.81.0-1ubuntu1.23",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2026-3784",
+    "Package": "libcurl3-gnutls",
+    "InstalledVersion": "7.81.0-1ubuntu1.15",
+    "FixedVersion": "7.81.0-1ubuntu1.23",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2026-3784",
+    "Package": "libcurl4",
+    "InstalledVersion": "7.81.0-1ubuntu1.15",
+    "FixedVersion": "7.81.0-1ubuntu1.23",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2026-3832",
+    "Package": "libgnutls30",
+    "InstalledVersion": "3.7.3-4ubuntu1.3",
+    "FixedVersion": "3.7.3-4ubuntu1.9",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-3833",
+    "Package": "libgnutls30",
+    "InstalledVersion": "3.7.3-4ubuntu1.3",
+    "FixedVersion": "3.7.3-4ubuntu1.9",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-40225",
+    "Package": "libsystemd0",
+    "InstalledVersion": "249.11-0ubuntu3.11",
+    "FixedVersion": "249.11-0ubuntu3.19",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-40225",
+    "Package": "libudev1",
+    "InstalledVersion": "249.11-0ubuntu3.11",
+    "FixedVersion": "249.11-0ubuntu3.19",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-40226",
+    "Package": "libsystemd0",
+    "InstalledVersion": "249.11-0ubuntu3.11",
+    "FixedVersion": "249.11-0ubuntu3.21",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-40226",
+    "Package": "libudev1",
+    "InstalledVersion": "249.11-0ubuntu3.11",
+    "FixedVersion": "249.11-0ubuntu3.21",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-40228",
+    "Package": "libsystemd0",
+    "InstalledVersion": "249.11-0ubuntu3.11",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2026-40228",
+    "Package": "libudev1",
+    "InstalledVersion": "249.11-0ubuntu3.11",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2026-40355",
+    "Package": "libgssapi-krb5-2",
+    "InstalledVersion": "1.19.2-2ubuntu0.3",
+    "FixedVersion": "1.19.2-2ubuntu0.8",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-40355",
+    "Package": "libk5crypto3",
+    "InstalledVersion": "1.19.2-2ubuntu0.3",
+    "FixedVersion": "1.19.2-2ubuntu0.8",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-40355",
+    "Package": "libkrb5-3",
+    "InstalledVersion": "1.19.2-2ubuntu0.3",
+    "FixedVersion": "1.19.2-2ubuntu0.8",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-40355",
+    "Package": "libkrb5support0",
+    "InstalledVersion": "1.19.2-2ubuntu0.3",
+    "FixedVersion": "1.19.2-2ubuntu0.8",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-40356",
+    "Package": "libgssapi-krb5-2",
+    "InstalledVersion": "1.19.2-2ubuntu0.3",
+    "FixedVersion": "1.19.2-2ubuntu0.8",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-40356",
+    "Package": "libk5crypto3",
+    "InstalledVersion": "1.19.2-2ubuntu0.3",
+    "FixedVersion": "1.19.2-2ubuntu0.8",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-40356",
+    "Package": "libkrb5-3",
+    "InstalledVersion": "1.19.2-2ubuntu0.3",
+    "FixedVersion": "1.19.2-2ubuntu0.8",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-40356",
+    "Package": "libkrb5support0",
+    "InstalledVersion": "1.19.2-2ubuntu0.3",
+    "FixedVersion": "1.19.2-2ubuntu0.8",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-4046",
+    "Package": "libc-bin",
+    "InstalledVersion": "2.35-0ubuntu3.5",
+    "FixedVersion": "2.35-0ubuntu3.14",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-4046",
+    "Package": "libc6",
+    "InstalledVersion": "2.35-0ubuntu3.5",
+    "FixedVersion": "2.35-0ubuntu3.14",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-4046",
+    "Package": "locales",
+    "InstalledVersion": "2.35-0ubuntu3.5",
+    "FixedVersion": "2.35-0ubuntu3.14",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-40477",
+    "Package": "org.thymeleaf:thymeleaf",
+    "InstalledVersion": "3.0.12.RELEASE",
+    "FixedVersion": "3.1.4.RELEASE",
+    "Severity": 4
+   },
+   {
+    "ID": "CVE-2026-40477",
+    "Package": "org.thymeleaf:thymeleaf-spring5",
+    "InstalledVersion": "3.0.12.RELEASE",
+    "FixedVersion": "3.1.4.RELEASE",
+    "Severity": 4
+   },
+   {
+    "ID": "CVE-2026-40478",
+    "Package": "org.thymeleaf:thymeleaf",
+    "InstalledVersion": "3.0.12.RELEASE",
+    "FixedVersion": "3.1.4.RELEASE",
+    "Severity": 4
+   },
+   {
+    "ID": "CVE-2026-40478",
+    "Package": "org.thymeleaf:thymeleaf-spring5",
+    "InstalledVersion": "3.0.12.RELEASE",
+    "FixedVersion": "3.1.4.RELEASE",
+    "Severity": 4
+   },
+   {
+    "ID": "CVE-2026-40930",
+    "Package": "libpng16-16",
+    "InstalledVersion": "1.6.37-3build5",
+    "FixedVersion": "1.6.37-3ubuntu0.6",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-40973",
+    "Package": "org.springframework.boot:spring-boot",
+    "InstalledVersion": "2.5.0",
+    "FixedVersion": "4.0.6, 3.5.14",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-41284",
+    "Package": "org.apache.tomcat.embed:tomcat-embed-core",
+    "InstalledVersion": "9.0.46",
+    "FixedVersion": "9.0.118, 10.1.55, 11.0.22",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-41293",
+    "Package": "org.apache.tomcat.embed:tomcat-embed-core",
+    "InstalledVersion": "9.0.46",
+    "FixedVersion": "9.0.118, 10.1.55, 11.0.22",
+    "Severity": 4
+   },
+   {
+    "ID": "CVE-2026-41841",
+    "Package": "org.springframework:spring-webmvc",
+    "InstalledVersion": "5.3.7",
+    "FixedVersion": "7.0.8, 6.2.19",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-41842",
+    "Package": "org.springframework:spring-webmvc",
+    "InstalledVersion": "5.3.7",
+    "FixedVersion": "7.0.8, 6.2.19",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-41843",
+    "Package": "org.springframework:spring-webmvc",
+    "InstalledVersion": "5.3.7",
+    "FixedVersion": "7.0.8, 6.2.19",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-41844",
+    "Package": "org.springframework:spring-webmvc",
+    "InstalledVersion": "5.3.7",
+    "FixedVersion": "7.0.8, 6.2.19",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-41845",
+    "Package": "org.springframework:spring-webmvc",
+    "InstalledVersion": "5.3.7",
+    "FixedVersion": "7.0.8, 6.2.19",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-41846",
+    "Package": "org.springframework:spring-webmvc",
+    "InstalledVersion": "5.3.7",
+    "FixedVersion": "7.0.8, 6.2.19",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-41848",
+    "Package": "org.springframework:spring-core",
+    "InstalledVersion": "5.3.7",
+    "FixedVersion": "7.0.8, 6.2.19",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2026-41849",
+    "Package": "org.springframework:spring-expression",
+    "InstalledVersion": "5.3.7",
+    "FixedVersion": "",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-41850",
+    "Package": "org.springframework:spring-expression",
+    "InstalledVersion": "5.3.7",
+    "FixedVersion": "7.0.8, 6.2.19",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-41851",
+    "Package": "org.springframework:spring-expression",
+    "InstalledVersion": "5.3.7",
+    "FixedVersion": "7.0.8, 6.2.19",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-41852",
+    "Package": "org.springframework:spring-expression",
+    "InstalledVersion": "5.3.7",
+    "FixedVersion": "7.0.8, 6.2.19",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2026-41853",
+    "Package": "org.springframework:spring-webmvc",
+    "InstalledVersion": "5.3.7",
+    "FixedVersion": "7.0.8, 6.2.19",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-41901",
+    "Package": "org.thymeleaf:thymeleaf",
+    "InstalledVersion": "3.0.12.RELEASE",
+    "FixedVersion": "3.1.5.RELEASE",
+    "Severity": 4
+   },
+   {
+    "ID": "CVE-2026-41901",
+    "Package": "org.thymeleaf:thymeleaf-spring5",
+    "InstalledVersion": "3.0.12.RELEASE",
+    "FixedVersion": "3.1.5.RELEASE",
+    "Severity": 4
+   },
+   {
+    "ID": "CVE-2026-41989",
+    "Package": "libgcrypt20",
+    "InstalledVersion": "1.9.4-3ubuntu3",
+    "FixedVersion": "1.9.4-3ubuntu3.2",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-41991",
+    "Package": "gzip",
+    "InstalledVersion": "1.10-4ubuntu4.1",
+    "FixedVersion": "1.10-4ubuntu4.2",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-41992",
+    "Package": "gzip",
+    "InstalledVersion": "1.10-4ubuntu4.1",
+    "FixedVersion": "1.10-4ubuntu4.2",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-42009",
+    "Package": "libgnutls30",
+    "InstalledVersion": "3.7.3-4ubuntu1.3",
+    "FixedVersion": "3.7.3-4ubuntu1.9",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-42010",
+    "Package": "libgnutls30",
+    "InstalledVersion": "3.7.3-4ubuntu1.3",
+    "FixedVersion": "3.7.3-4ubuntu1.9",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-42011",
+    "Package": "libgnutls30",
+    "InstalledVersion": "3.7.3-4ubuntu1.3",
+    "FixedVersion": "3.7.3-4ubuntu1.9",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-42012",
+    "Package": "libgnutls30",
+    "InstalledVersion": "3.7.3-4ubuntu1.3",
+    "FixedVersion": "3.7.3-4ubuntu1.9",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-42013",
+    "Package": "libgnutls30",
+    "InstalledVersion": "3.7.3-4ubuntu1.3",
+    "FixedVersion": "3.7.3-4ubuntu1.9",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-42014",
+    "Package": "libgnutls30",
+    "InstalledVersion": "3.7.3-4ubuntu1.3",
+    "FixedVersion": "3.7.3-4ubuntu1.9",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-42015",
+    "Package": "libgnutls30",
+    "InstalledVersion": "3.7.3-4ubuntu1.3",
+    "FixedVersion": "3.7.3-4ubuntu1.9",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-42250",
+    "Package": "libbz2-1.0",
+    "InstalledVersion": "1.0.8-5build1",
+    "FixedVersion": "1.0.8-5ubuntu0.1",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2026-42496",
+    "Package": "libperl5.34",
+    "InstalledVersion": "5.34.0-3ubuntu1.3",
+    "FixedVersion": "5.34.0-3ubuntu1.7",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-42496",
+    "Package": "perl",
+    "InstalledVersion": "5.34.0-3ubuntu1.3",
+    "FixedVersion": "5.34.0-3ubuntu1.7",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-42496",
+    "Package": "perl-base",
+    "InstalledVersion": "5.34.0-3ubuntu1.3",
+    "FixedVersion": "5.34.0-3ubuntu1.7",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-42496",
+    "Package": "perl-modules-5.34",
+    "InstalledVersion": "5.34.0-3ubuntu1.3",
+    "FixedVersion": "5.34.0-3ubuntu1.7",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-42498",
+    "Package": "org.apache.tomcat.embed:tomcat-embed-core",
+    "InstalledVersion": "9.0.46",
+    "FixedVersion": "9.0.118, 10.1.55, 11.0.22",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-42766",
+    "Package": "libssl3",
+    "InstalledVersion": "3.0.2-0ubuntu1.12",
+    "FixedVersion": "3.0.2-0ubuntu1.25",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2026-42766",
+    "Package": "openssl",
+    "InstalledVersion": "3.0.2-0ubuntu1.12",
+    "FixedVersion": "3.0.2-0ubuntu1.25",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2026-42767",
+    "Package": "libssl3",
+    "InstalledVersion": "3.0.2-0ubuntu1.12",
+    "FixedVersion": "3.0.2-0ubuntu1.25",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2026-42767",
+    "Package": "openssl",
+    "InstalledVersion": "3.0.2-0ubuntu1.12",
+    "FixedVersion": "3.0.2-0ubuntu1.25",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2026-42770",
+    "Package": "libssl3",
+    "InstalledVersion": "3.0.2-0ubuntu1.12",
+    "FixedVersion": "3.0.2-0ubuntu1.25",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2026-42770",
+    "Package": "openssl",
+    "InstalledVersion": "3.0.2-0ubuntu1.12",
+    "FixedVersion": "3.0.2-0ubuntu1.25",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2026-43512",
+    "Package": "org.apache.tomcat.embed:tomcat-embed-core",
+    "InstalledVersion": "9.0.46",
+    "FixedVersion": "9.0.118, 10.1.55, 11.0.22",
+    "Severity": 4
+   },
+   {
+    "ID": "CVE-2026-43513",
+    "Package": "org.apache.tomcat.embed:tomcat-embed-core",
+    "InstalledVersion": "9.0.46",
+    "FixedVersion": "9.0.118, 10.1.55, 11.0.22",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-43514",
+    "Package": "org.apache.tomcat.embed:tomcat-embed-core",
+    "InstalledVersion": "9.0.46",
+    "FixedVersion": "9.0.118, 10.1.55, 11.0.22",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2026-43515",
+    "Package": "org.apache.tomcat.embed:tomcat-embed-core",
+    "InstalledVersion": "9.0.46",
+    "FixedVersion": "9.0.118, 10.1.55, 11.0.22",
+    "Severity": 4
+   },
+   {
+    "ID": "CVE-2026-45445",
+    "Package": "libssl3",
+    "InstalledVersion": "3.0.2-0ubuntu1.12",
+    "FixedVersion": "3.0.2-0ubuntu1.25",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-45445",
+    "Package": "openssl",
+    "InstalledVersion": "3.0.2-0ubuntu1.12",
+    "FixedVersion": "3.0.2-0ubuntu1.25",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-45446",
+    "Package": "libssl3",
+    "InstalledVersion": "3.0.2-0ubuntu1.12",
+    "FixedVersion": "3.0.2-0ubuntu1.25",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2026-45446",
+    "Package": "openssl",
+    "InstalledVersion": "3.0.2-0ubuntu1.12",
+    "FixedVersion": "3.0.2-0ubuntu1.25",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2026-45447",
+    "Package": "libssl3",
+    "InstalledVersion": "3.0.2-0ubuntu1.12",
+    "FixedVersion": "3.0.2-0ubuntu1.25",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-45447",
+    "Package": "openssl",
+    "InstalledVersion": "3.0.2-0ubuntu1.12",
+    "FixedVersion": "3.0.2-0ubuntu1.25",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-46675",
+    "Package": "libpng16-16",
+    "InstalledVersion": "1.6.37-3build5",
+    "FixedVersion": "1.6.37-3ubuntu0.7",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-47884",
+    "Package": "org.springframework:spring-webmvc",
+    "InstalledVersion": "5.3.7",
+    "FixedVersion": "7.0.9",
+    "Severity": 4
+   },
+   {
+    "ID": "CVE-2026-4873",
+    "Package": "curl",
+    "InstalledVersion": "7.81.0-1ubuntu1.15",
+    "FixedVersion": "7.81.0-1ubuntu1.24",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2026-4873",
+    "Package": "libcurl3-gnutls",
+    "InstalledVersion": "7.81.0-1ubuntu1.15",
+    "FixedVersion": "7.81.0-1ubuntu1.24",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2026-4873",
+    "Package": "libcurl4",
+    "InstalledVersion": "7.81.0-1ubuntu1.15",
+    "FixedVersion": "7.81.0-1ubuntu1.24",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2026-4878",
+    "Package": "libcap2",
+    "InstalledVersion": "1:2.44-1ubuntu0.22.04.1",
+    "FixedVersion": "1:2.44-1ubuntu0.22.04.3",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-48962",
+    "Package": "libperl5.34",
+    "InstalledVersion": "5.34.0-3ubuntu1.3",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-48962",
+    "Package": "perl",
+    "InstalledVersion": "5.34.0-3ubuntu1.3",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-48962",
+    "Package": "perl-base",
+    "InstalledVersion": "5.34.0-3ubuntu1.3",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-48962",
+    "Package": "perl-modules-5.34",
+    "InstalledVersion": "5.34.0-3ubuntu1.3",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-49844",
+    "Package": "org.apache.logging.log4j:log4j-api",
+    "InstalledVersion": "2.14.1",
+    "FixedVersion": "2.25.5, 2.26.1",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-50193",
+    "Package": "com.fasterxml.jackson.core:jackson-databind",
+    "InstalledVersion": "2.12.3",
+    "FixedVersion": "2.14.0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-50219",
+    "Package": "libexpat1",
+    "InstalledVersion": "2.4.7-1ubuntu0.2",
+    "FixedVersion": "2.4.7-1ubuntu0.8",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-5260",
+    "Package": "libgnutls30",
+    "InstalledVersion": "3.7.3-4ubuntu1.3",
+    "FixedVersion": "3.7.3-4ubuntu1.9",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-53404",
+    "Package": "org.apache.tomcat.embed:tomcat-embed-core",
+    "InstalledVersion": "9.0.46",
+    "FixedVersion": "11.0.23, 10.1.56, 9.0.119",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-53613",
+    "Package": "bsdutils",
+    "InstalledVersion": "1:2.37.2-4ubuntu3",
+    "FixedVersion": "2.37.2-4ubuntu3.6",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-53613",
+    "Package": "libblkid1",
+    "InstalledVersion": "2.37.2-4ubuntu3",
+    "FixedVersion": "2.37.2-4ubuntu3.6",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-53613",
+    "Package": "libmount1",
+    "InstalledVersion": "2.37.2-4ubuntu3",
+    "FixedVersion": "2.37.2-4ubuntu3.6",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-53613",
+    "Package": "libsmartcols1",
+    "InstalledVersion": "2.37.2-4ubuntu3",
+    "FixedVersion": "2.37.2-4ubuntu3.6",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-53613",
+    "Package": "libuuid1",
+    "InstalledVersion": "2.37.2-4ubuntu3",
+    "FixedVersion": "2.37.2-4ubuntu3.6",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-53613",
+    "Package": "mount",
+    "InstalledVersion": "2.37.2-4ubuntu3",
+    "FixedVersion": "2.37.2-4ubuntu3.6",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-53613",
+    "Package": "util-linux",
+    "InstalledVersion": "2.37.2-4ubuntu3",
+    "FixedVersion": "2.37.2-4ubuntu3.6",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-53615",
+    "Package": "bsdutils",
+    "InstalledVersion": "1:2.37.2-4ubuntu3",
+    "FixedVersion": "2.37.2-4ubuntu3.6",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-53615",
+    "Package": "libblkid1",
+    "InstalledVersion": "2.37.2-4ubuntu3",
+    "FixedVersion": "2.37.2-4ubuntu3.6",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-53615",
+    "Package": "libmount1",
+    "InstalledVersion": "2.37.2-4ubuntu3",
+    "FixedVersion": "2.37.2-4ubuntu3.6",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-53615",
+    "Package": "libsmartcols1",
+    "InstalledVersion": "2.37.2-4ubuntu3",
+    "FixedVersion": "2.37.2-4ubuntu3.6",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-53615",
+    "Package": "libuuid1",
+    "InstalledVersion": "2.37.2-4ubuntu3",
+    "FixedVersion": "2.37.2-4ubuntu3.6",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-53615",
+    "Package": "mount",
+    "InstalledVersion": "2.37.2-4ubuntu3",
+    "FixedVersion": "2.37.2-4ubuntu3.6",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-53615",
+    "Package": "util-linux",
+    "InstalledVersion": "2.37.2-4ubuntu3",
+    "FixedVersion": "2.37.2-4ubuntu3.6",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-53910",
+    "Package": "diffutils",
+    "InstalledVersion": "1:3.8-0ubuntu2",
+    "FixedVersion": "1:3.8-0ubuntu2.1",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-5435",
+    "Package": "libc-bin",
+    "InstalledVersion": "2.35-0ubuntu3.5",
+    "FixedVersion": "2.35-0ubuntu3.14",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-5435",
+    "Package": "libc6",
+    "InstalledVersion": "2.35-0ubuntu3.5",
+    "FixedVersion": "2.35-0ubuntu3.14",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-5435",
+    "Package": "locales",
+    "InstalledVersion": "2.35-0ubuntu3.5",
+    "FixedVersion": "2.35-0ubuntu3.14",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-54371",
+    "Package": "libattr1",
+    "InstalledVersion": "1:2.5.1-1build1",
+    "FixedVersion": "1:2.5.1-1ubuntu0.1",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-54411",
+    "Package": "libpam-modules",
+    "InstalledVersion": "1.4.0-11ubuntu2.3",
+    "FixedVersion": "1.4.0-11ubuntu2.7",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-54411",
+    "Package": "libpam-modules-bin",
+    "InstalledVersion": "1.4.0-11ubuntu2.3",
+    "FixedVersion": "1.4.0-11ubuntu2.7",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-54411",
+    "Package": "libpam-runtime",
+    "InstalledVersion": "1.4.0-11ubuntu2.3",
+    "FixedVersion": "1.4.0-11ubuntu2.7",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-54411",
+    "Package": "libpam0g",
+    "InstalledVersion": "1.4.0-11ubuntu2.3",
+    "FixedVersion": "1.4.0-11ubuntu2.7",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-5450",
+    "Package": "libc-bin",
+    "InstalledVersion": "2.35-0ubuntu3.5",
+    "FixedVersion": "2.35-0ubuntu3.14",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-5450",
+    "Package": "libc6",
+    "InstalledVersion": "2.35-0ubuntu3.5",
+    "FixedVersion": "2.35-0ubuntu3.14",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-5450",
+    "Package": "locales",
+    "InstalledVersion": "2.35-0ubuntu3.5",
+    "FixedVersion": "2.35-0ubuntu3.14",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-54512",
+    "Package": "com.fasterxml.jackson.core:jackson-databind",
+    "InstalledVersion": "2.12.3",
+    "FixedVersion": "2.18.8, 3.1.4, 2.21.4",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-54513",
+    "Package": "com.fasterxml.jackson.core:jackson-databind",
+    "InstalledVersion": "2.12.3",
+    "FixedVersion": "2.18.8, 2.21.4, 3.1.4",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-54514",
+    "Package": "com.fasterxml.jackson.core:jackson-databind",
+    "InstalledVersion": "2.12.3",
+    "FixedVersion": "2.18.8, 2.21.4",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-54515",
+    "Package": "com.fasterxml.jackson.core:jackson-databind",
+    "InstalledVersion": "2.12.3",
+    "FixedVersion": "3.1.4, 2.18.9, 2.21.5, 2.22.1",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-54872",
+    "Package": "libssl3",
+    "InstalledVersion": "3.0.2-0ubuntu1.12",
+    "FixedVersion": "3.0.2-0ubuntu1.30",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2026-54872",
+    "Package": "openssl",
+    "InstalledVersion": "3.0.2-0ubuntu1.12",
+    "FixedVersion": "3.0.2-0ubuntu1.30",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2026-54874",
+    "Package": "libssl3",
+    "InstalledVersion": "3.0.2-0ubuntu1.12",
+    "FixedVersion": "3.0.2-0ubuntu1.29",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2026-54874",
+    "Package": "openssl",
+    "InstalledVersion": "3.0.2-0ubuntu1.12",
+    "FixedVersion": "3.0.2-0ubuntu1.29",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2026-55276",
+    "Package": "org.apache.tomcat.embed:tomcat-embed-core",
+    "InstalledVersion": "9.0.46",
+    "FixedVersion": "11.0.23, 10.1.56, 9.0.119",
+    "Severity": 4
+   },
+   {
+    "ID": "CVE-2026-5545",
+    "Package": "curl",
+    "InstalledVersion": "7.81.0-1ubuntu1.15",
+    "FixedVersion": "7.81.0-1ubuntu1.24",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-5545",
+    "Package": "libcurl3-gnutls",
+    "InstalledVersion": "7.81.0-1ubuntu1.15",
+    "FixedVersion": "7.81.0-1ubuntu1.24",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-5545",
+    "Package": "libcurl4",
+    "InstalledVersion": "7.81.0-1ubuntu1.15",
+    "FixedVersion": "7.81.0-1ubuntu1.24",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-55956",
+    "Package": "org.apache.tomcat.embed:tomcat-embed-core",
+    "InstalledVersion": "9.0.46",
+    "FixedVersion": "11.0.23, 10.1.56, 9.0.119",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-55957",
+    "Package": "org.apache.tomcat.embed:tomcat-embed-core",
+    "InstalledVersion": "9.0.46",
+    "FixedVersion": "11.0.5, 10.1.37, 9.0.101",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-56131",
+    "Package": "libexpat1",
+    "InstalledVersion": "2.4.7-1ubuntu0.2",
+    "FixedVersion": "2.4.7-1ubuntu0.9",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-56132",
+    "Package": "libexpat1",
+    "InstalledVersion": "2.4.7-1ubuntu0.2",
+    "FixedVersion": "2.4.7-1ubuntu0.9",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-56403",
+    "Package": "libexpat1",
+    "InstalledVersion": "2.4.7-1ubuntu0.2",
+    "FixedVersion": "2.4.7-1ubuntu0.8",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-56404",
+    "Package": "libexpat1",
+    "InstalledVersion": "2.4.7-1ubuntu0.2",
+    "FixedVersion": "2.4.7-1ubuntu0.8",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-56405",
+    "Package": "libexpat1",
+    "InstalledVersion": "2.4.7-1ubuntu0.2",
+    "FixedVersion": "2.4.7-1ubuntu0.8",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-56406",
+    "Package": "libexpat1",
+    "InstalledVersion": "2.4.7-1ubuntu0.2",
+    "FixedVersion": "2.4.7-1ubuntu0.9",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-56407",
+    "Package": "libexpat1",
+    "InstalledVersion": "2.4.7-1ubuntu0.2",
+    "FixedVersion": "2.4.7-1ubuntu0.9",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-56408",
+    "Package": "libexpat1",
+    "InstalledVersion": "2.4.7-1ubuntu0.2",
+    "FixedVersion": "2.4.7-1ubuntu0.8",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-56409",
+    "Package": "libexpat1",
+    "InstalledVersion": "2.4.7-1ubuntu0.2",
+    "FixedVersion": "2.4.7-1ubuntu0.9",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-56410",
+    "Package": "libexpat1",
+    "InstalledVersion": "2.4.7-1ubuntu0.2",
+    "FixedVersion": "2.4.7-1ubuntu0.9",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-56411",
+    "Package": "libexpat1",
+    "InstalledVersion": "2.4.7-1ubuntu0.2",
+    "FixedVersion": "2.4.7-1ubuntu0.9",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-56412",
+    "Package": "libexpat1",
+    "InstalledVersion": "2.4.7-1ubuntu0.2",
+    "FixedVersion": "2.4.7-1ubuntu0.8",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-5704",
+    "Package": "tar",
+    "InstalledVersion": "1.34+dfsg-1ubuntu0.1.22.04.2",
+    "FixedVersion": "1.34+dfsg-1ubuntu0.1.22.04.6",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-57432",
+    "Package": "libperl5.34",
+    "InstalledVersion": "5.34.0-3ubuntu1.3",
+    "FixedVersion": "5.34.0-3ubuntu1.8",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-57432",
+    "Package": "perl",
+    "InstalledVersion": "5.34.0-3ubuntu1.3",
+    "FixedVersion": "5.34.0-3ubuntu1.8",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-57432",
+    "Package": "perl-base",
+    "InstalledVersion": "5.34.0-3ubuntu1.3",
+    "FixedVersion": "5.34.0-3ubuntu1.8",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-57432",
+    "Package": "perl-modules-5.34",
+    "InstalledVersion": "5.34.0-3ubuntu1.3",
+    "FixedVersion": "5.34.0-3ubuntu1.8",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-57433",
+    "Package": "libperl5.34",
+    "InstalledVersion": "5.34.0-3ubuntu1.3",
+    "FixedVersion": "5.34.0-3ubuntu1.8",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-57433",
+    "Package": "perl",
+    "InstalledVersion": "5.34.0-3ubuntu1.3",
+    "FixedVersion": "5.34.0-3ubuntu1.8",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-57433",
+    "Package": "perl-base",
+    "InstalledVersion": "5.34.0-3ubuntu1.3",
+    "FixedVersion": "5.34.0-3ubuntu1.8",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-57433",
+    "Package": "perl-modules-5.34",
+    "InstalledVersion": "5.34.0-3ubuntu1.3",
+    "FixedVersion": "5.34.0-3ubuntu1.8",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-5773",
+    "Package": "curl",
+    "InstalledVersion": "7.81.0-1ubuntu1.15",
+    "FixedVersion": "7.81.0-1ubuntu1.24",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2026-5773",
+    "Package": "libcurl3-gnutls",
+    "InstalledVersion": "7.81.0-1ubuntu1.15",
+    "FixedVersion": "7.81.0-1ubuntu1.24",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2026-5773",
+    "Package": "libcurl4",
+    "InstalledVersion": "7.81.0-1ubuntu1.15",
+    "FixedVersion": "7.81.0-1ubuntu1.24",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2026-58055",
+    "Package": "libnghttp2-14",
+    "InstalledVersion": "1.43.0-1ubuntu0.1",
+    "FixedVersion": "1.43.0-1ubuntu0.4",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-58469",
+    "Package": "wget",
+    "InstalledVersion": "1.21.2-2ubuntu1",
+    "FixedVersion": "1.21.2-2ubuntu1.3",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-58470",
+    "Package": "wget",
+    "InstalledVersion": "1.21.2-2ubuntu1",
+    "FixedVersion": "1.21.2-2ubuntu1.3",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-58471",
+    "Package": "wget",
+    "InstalledVersion": "1.21.2-2ubuntu1",
+    "FixedVersion": "1.21.2-2ubuntu1.3",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-58472",
+    "Package": "wget",
+    "InstalledVersion": "1.21.2-2ubuntu1",
+    "FixedVersion": "1.21.2-2ubuntu1.3",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-5928",
+    "Package": "libc-bin",
+    "InstalledVersion": "2.35-0ubuntu3.5",
+    "FixedVersion": "2.35-0ubuntu3.14",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-5928",
+    "Package": "libc6",
+    "InstalledVersion": "2.35-0ubuntu3.5",
+    "FixedVersion": "2.35-0ubuntu3.14",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-5928",
+    "Package": "locales",
+    "InstalledVersion": "2.35-0ubuntu3.5",
+    "FixedVersion": "2.35-0ubuntu3.14",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-5958",
+    "Package": "sed",
+    "InstalledVersion": "4.8-1ubuntu2",
+    "FixedVersion": "4.8-1ubuntu2.1",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-59843",
+    "Package": "libssh-4",
+    "InstalledVersion": "0.9.6-2ubuntu0.22.04.1",
+    "FixedVersion": "0.9.6-2ubuntu0.22.04.8",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-59845",
+    "Package": "libssh-4",
+    "InstalledVersion": "0.9.6-2ubuntu0.22.04.1",
+    "FixedVersion": "0.9.6-2ubuntu0.22.04.8",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-59846",
+    "Package": "libssh-4",
+    "InstalledVersion": "0.9.6-2ubuntu0.22.04.1",
+    "FixedVersion": "0.9.6-2ubuntu0.22.04.8",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-59847",
+    "Package": "libssh-4",
+    "InstalledVersion": "0.9.6-2ubuntu0.22.04.1",
+    "FixedVersion": "0.9.6-2ubuntu0.22.04.8",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-59848",
+    "Package": "libssh-4",
+    "InstalledVersion": "0.9.6-2ubuntu0.22.04.1",
+    "FixedVersion": "0.9.6-2ubuntu0.22.04.8",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-59850",
+    "Package": "libssh-4",
+    "InstalledVersion": "0.9.6-2ubuntu0.22.04.1",
+    "FixedVersion": "0.9.6-2ubuntu0.22.04.8",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-59889",
+    "Package": "com.fasterxml.jackson.core:jackson-databind",
+    "InstalledVersion": "2.12.3",
+    "FixedVersion": "2.21.5, 2.18.9, 2.22.1",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-6238",
+    "Package": "libc-bin",
+    "InstalledVersion": "2.35-0ubuntu3.5",
+    "FixedVersion": "2.35-0ubuntu3.14",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-6238",
+    "Package": "libc6",
+    "InstalledVersion": "2.35-0ubuntu3.5",
+    "FixedVersion": "2.35-0ubuntu3.14",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-6238",
+    "Package": "locales",
+    "InstalledVersion": "2.35-0ubuntu3.5",
+    "FixedVersion": "2.35-0ubuntu3.14",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-6253",
+    "Package": "curl",
+    "InstalledVersion": "7.81.0-1ubuntu1.15",
+    "FixedVersion": "7.81.0-1ubuntu1.24",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-6253",
+    "Package": "libcurl3-gnutls",
+    "InstalledVersion": "7.81.0-1ubuntu1.15",
+    "FixedVersion": "7.81.0-1ubuntu1.24",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-6253",
+    "Package": "libcurl4",
+    "InstalledVersion": "7.81.0-1ubuntu1.15",
+    "FixedVersion": "7.81.0-1ubuntu1.24",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-6276",
+    "Package": "curl",
+    "InstalledVersion": "7.81.0-1ubuntu1.15",
+    "FixedVersion": "7.81.0-1ubuntu1.24",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2026-6276",
+    "Package": "libcurl3-gnutls",
+    "InstalledVersion": "7.81.0-1ubuntu1.15",
+    "FixedVersion": "7.81.0-1ubuntu1.24",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2026-6276",
+    "Package": "libcurl4",
+    "InstalledVersion": "7.81.0-1ubuntu1.15",
+    "FixedVersion": "7.81.0-1ubuntu1.24",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2026-63072",
+    "Package": "libssl3",
+    "InstalledVersion": "3.0.2-0ubuntu1.12",
+    "FixedVersion": "3.0.2-0ubuntu1.29",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-63072",
+    "Package": "openssl",
+    "InstalledVersion": "3.0.2-0ubuntu1.12",
+    "FixedVersion": "3.0.2-0ubuntu1.29",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-63074",
+    "Package": "libssl3",
+    "InstalledVersion": "3.0.2-0ubuntu1.12",
+    "FixedVersion": "3.0.2-0ubuntu1.29",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2026-63074",
+    "Package": "openssl",
+    "InstalledVersion": "3.0.2-0ubuntu1.12",
+    "FixedVersion": "3.0.2-0ubuntu1.29",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2026-63076",
+    "Package": "libssl3",
+    "InstalledVersion": "3.0.2-0ubuntu1.12",
+    "FixedVersion": "3.0.2-0ubuntu1.29",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-63076",
+    "Package": "openssl",
+    "InstalledVersion": "3.0.2-0ubuntu1.12",
+    "FixedVersion": "3.0.2-0ubuntu1.29",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-6368",
+    "Package": "libc-bin",
+    "InstalledVersion": "2.35-0ubuntu3.5",
+    "FixedVersion": "2.35-0ubuntu3.15",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-6368",
+    "Package": "libc6",
+    "InstalledVersion": "2.35-0ubuntu3.5",
+    "FixedVersion": "2.35-0ubuntu3.15",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-6368",
+    "Package": "locales",
+    "InstalledVersion": "2.35-0ubuntu3.5",
+    "FixedVersion": "2.35-0ubuntu3.15",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-6429",
+    "Package": "curl",
+    "InstalledVersion": "7.81.0-1ubuntu1.15",
+    "FixedVersion": "7.81.0-1ubuntu1.24",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-6429",
+    "Package": "libcurl3-gnutls",
+    "InstalledVersion": "7.81.0-1ubuntu1.15",
+    "FixedVersion": "7.81.0-1ubuntu1.24",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-6429",
+    "Package": "libcurl4",
+    "InstalledVersion": "7.81.0-1ubuntu1.15",
+    "FixedVersion": "7.81.0-1ubuntu1.24",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-65182",
+    "Package": "org.apache.tomcat.embed:tomcat-embed-core",
+    "InstalledVersion": "9.0.46",
+    "FixedVersion": "11.0.25, 10.1.58, 9.0.121",
+    "Severity": 4
+   },
+   {
+    "ID": "CVE-2026-65905",
+    "Package": "org.apache.tomcat.embed:tomcat-embed-core",
+    "InstalledVersion": "9.0.46",
+    "FixedVersion": "11.0.25, 10.1.58, 9.0.121",
+    "Severity": 4
+   },
+   {
+    "ID": "CVE-2026-66046",
+    "Package": "libexpat1",
+    "InstalledVersion": "2.4.7-1ubuntu0.2",
+    "FixedVersion": "2.4.7-1ubuntu0.9",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-67693",
+    "Package": "libgnutls30",
+    "InstalledVersion": "3.7.3-4ubuntu1.3",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-6791",
+    "Package": "libc-bin",
+    "InstalledVersion": "2.35-0ubuntu3.5",
+    "FixedVersion": "2.35-0ubuntu3.15",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-6791",
+    "Package": "libc6",
+    "InstalledVersion": "2.35-0ubuntu3.5",
+    "FixedVersion": "2.35-0ubuntu3.15",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-6791",
+    "Package": "locales",
+    "InstalledVersion": "2.35-0ubuntu3.5",
+    "FixedVersion": "2.35-0ubuntu3.15",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-68494",
+    "Package": "com.fasterxml.jackson.core:jackson-core",
+    "InstalledVersion": "2.12.3",
+    "FixedVersion": "2.18.8, 2.21.4",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-68525",
+    "Package": "org.apache.tomcat.embed:tomcat-embed-core",
+    "InstalledVersion": "9.0.46",
+    "FixedVersion": "11.0.25, 10.1.58, 9.0.121",
+    "Severity": 4
+   },
+   {
+    "ID": "CVE-2026-71199",
+    "Package": "libgssapi-krb5-2",
+    "InstalledVersion": "1.19.2-2ubuntu0.3",
+    "FixedVersion": "1.19.2-2ubuntu0.12",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-71199",
+    "Package": "libk5crypto3",
+    "InstalledVersion": "1.19.2-2ubuntu0.3",
+    "FixedVersion": "1.19.2-2ubuntu0.12",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-71199",
+    "Package": "libkrb5-3",
+    "InstalledVersion": "1.19.2-2ubuntu0.3",
+    "FixedVersion": "1.19.2-2ubuntu0.12",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-71199",
+    "Package": "libkrb5support0",
+    "InstalledVersion": "1.19.2-2ubuntu0.3",
+    "FixedVersion": "1.19.2-2ubuntu0.12",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-71200",
+    "Package": "libgssapi-krb5-2",
+    "InstalledVersion": "1.19.2-2ubuntu0.3",
+    "FixedVersion": "1.19.2-2ubuntu0.12",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-71200",
+    "Package": "libk5crypto3",
+    "InstalledVersion": "1.19.2-2ubuntu0.3",
+    "FixedVersion": "1.19.2-2ubuntu0.12",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-71200",
+    "Package": "libkrb5-3",
+    "InstalledVersion": "1.19.2-2ubuntu0.3",
+    "FixedVersion": "1.19.2-2ubuntu0.12",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-71200",
+    "Package": "libkrb5support0",
+    "InstalledVersion": "1.19.2-2ubuntu0.3",
+    "FixedVersion": "1.19.2-2ubuntu0.12",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-7168",
+    "Package": "curl",
+    "InstalledVersion": "7.81.0-1ubuntu1.15",
+    "FixedVersion": "7.81.0-1ubuntu1.24",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-7168",
+    "Package": "libcurl3-gnutls",
+    "InstalledVersion": "7.81.0-1ubuntu1.15",
+    "FixedVersion": "7.81.0-1ubuntu1.24",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-7168",
+    "Package": "libcurl4",
+    "InstalledVersion": "7.81.0-1ubuntu1.15",
+    "FixedVersion": "7.81.0-1ubuntu1.24",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-72522",
+    "Package": "libexpat1",
+    "InstalledVersion": "2.4.7-1ubuntu0.2",
+    "FixedVersion": "2.4.7-1ubuntu0.9",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-7383",
+    "Package": "libssl3",
+    "InstalledVersion": "3.0.2-0ubuntu1.12",
+    "FixedVersion": "3.0.2-0ubuntu1.25",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2026-7383",
+    "Package": "openssl",
+    "InstalledVersion": "3.0.2-0ubuntu1.12",
+    "FixedVersion": "3.0.2-0ubuntu1.25",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2026-75803",
+    "Package": "libssl3",
+    "InstalledVersion": "3.0.2-0ubuntu1.12",
+    "FixedVersion": "3.0.2-0ubuntu1.29",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2026-75803",
+    "Package": "openssl",
+    "InstalledVersion": "3.0.2-0ubuntu1.12",
+    "FixedVersion": "3.0.2-0ubuntu1.29",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2026-75805",
+    "Package": "libssl3",
+    "InstalledVersion": "3.0.2-0ubuntu1.12",
+    "FixedVersion": "3.0.2-0ubuntu1.30",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2026-75805",
+    "Package": "openssl",
+    "InstalledVersion": "3.0.2-0ubuntu1.12",
+    "FixedVersion": "3.0.2-0ubuntu1.30",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2026-75806",
+    "Package": "libssl3",
+    "InstalledVersion": "3.0.2-0ubuntu1.12",
+    "FixedVersion": "3.0.2-0ubuntu1.30",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2026-75806",
+    "Package": "openssl",
+    "InstalledVersion": "3.0.2-0ubuntu1.12",
+    "FixedVersion": "3.0.2-0ubuntu1.30",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2026-76641",
+    "Package": "libexpat1",
+    "InstalledVersion": "2.4.7-1ubuntu0.2",
+    "FixedVersion": "2.4.7-1ubuntu0.9",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-76957",
+    "Package": "libexpat1",
+    "InstalledVersion": "2.4.7-1ubuntu0.2",
+    "FixedVersion": "2.4.7-1ubuntu0.9",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-77117",
+    "Package": "libc-bin",
+    "InstalledVersion": "2.35-0ubuntu3.5",
+    "FixedVersion": "2.35-0ubuntu3.15",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-77117",
+    "Package": "libc6",
+    "InstalledVersion": "2.35-0ubuntu3.5",
+    "FixedVersion": "2.35-0ubuntu3.15",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-77117",
+    "Package": "locales",
+    "InstalledVersion": "2.35-0ubuntu3.5",
+    "FixedVersion": "2.35-0ubuntu3.15",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-77214",
+    "Package": "libexpat1",
+    "InstalledVersion": "2.4.7-1ubuntu0.2",
+    "FixedVersion": "2.4.7-1ubuntu0.10",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-77310",
+    "Package": "com.fasterxml.jackson.core:jackson-databind",
+    "InstalledVersion": "2.12.3",
+    "FixedVersion": "2.18.9, 2.21.5, 2.22.1",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-77696",
+    "Package": "libssl3",
+    "InstalledVersion": "3.0.2-0ubuntu1.12",
+    "FixedVersion": "3.0.2-0ubuntu1.30",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2026-77696",
+    "Package": "openssl",
+    "InstalledVersion": "3.0.2-0ubuntu1.12",
+    "FixedVersion": "3.0.2-0ubuntu1.30",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2026-80230",
+    "Package": "curl",
+    "InstalledVersion": "7.81.0-1ubuntu1.15",
+    "FixedVersion": "7.81.0-1ubuntu1.29",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-80230",
+    "Package": "libcurl3-gnutls",
+    "InstalledVersion": "7.81.0-1ubuntu1.15",
+    "FixedVersion": "7.81.0-1ubuntu1.29",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-80230",
+    "Package": "libcurl4",
+    "InstalledVersion": "7.81.0-1ubuntu1.15",
+    "FixedVersion": "7.81.0-1ubuntu1.29",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-80489",
+    "Package": "libc-bin",
+    "InstalledVersion": "2.35-0ubuntu3.5",
+    "FixedVersion": "2.35-0ubuntu3.15",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-80489",
+    "Package": "libc6",
+    "InstalledVersion": "2.35-0ubuntu3.5",
+    "FixedVersion": "2.35-0ubuntu3.15",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-80489",
+    "Package": "locales",
+    "InstalledVersion": "2.35-0ubuntu3.5",
+    "FixedVersion": "2.35-0ubuntu3.15",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-82209",
+    "Package": "curl",
+    "InstalledVersion": "7.81.0-1ubuntu1.15",
+    "FixedVersion": "7.81.0-1ubuntu1.29",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-82209",
+    "Package": "libcurl3-gnutls",
+    "InstalledVersion": "7.81.0-1ubuntu1.15",
+    "FixedVersion": "7.81.0-1ubuntu1.29",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-82209",
+    "Package": "libcurl4",
+    "InstalledVersion": "7.81.0-1ubuntu1.15",
+    "FixedVersion": "7.81.0-1ubuntu1.29",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-82560",
+    "Package": "libperl5.34",
+    "InstalledVersion": "5.34.0-3ubuntu1.3",
+    "FixedVersion": "5.34.0-3ubuntu1.10",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-82560",
+    "Package": "perl",
+    "InstalledVersion": "5.34.0-3ubuntu1.3",
+    "FixedVersion": "5.34.0-3ubuntu1.10",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-82560",
+    "Package": "perl-base",
+    "InstalledVersion": "5.34.0-3ubuntu1.3",
+    "FixedVersion": "5.34.0-3ubuntu1.10",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-82560",
+    "Package": "perl-modules-5.34",
+    "InstalledVersion": "5.34.0-3ubuntu1.3",
+    "FixedVersion": "5.34.0-3ubuntu1.10",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-8286",
+    "Package": "curl",
+    "InstalledVersion": "7.81.0-1ubuntu1.15",
+    "FixedVersion": "7.81.0-1ubuntu1.25",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2026-8286",
+    "Package": "libcurl3-gnutls",
+    "InstalledVersion": "7.81.0-1ubuntu1.15",
+    "FixedVersion": "7.81.0-1ubuntu1.25",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2026-8286",
+    "Package": "libcurl4",
+    "InstalledVersion": "7.81.0-1ubuntu1.15",
+    "FixedVersion": "7.81.0-1ubuntu1.25",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2026-83557",
+    "Package": "com.fasterxml.jackson.core:jackson-databind",
+    "InstalledVersion": "2.12.3",
+    "FixedVersion": "2.18.10, 2.21.6, 2.22.2",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-8376",
+    "Package": "libperl5.34",
+    "InstalledVersion": "5.34.0-3ubuntu1.3",
+    "FixedVersion": "5.34.0-3ubuntu1.7",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-8376",
+    "Package": "perl",
+    "InstalledVersion": "5.34.0-3ubuntu1.3",
+    "FixedVersion": "5.34.0-3ubuntu1.7",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-8376",
+    "Package": "perl-base",
+    "InstalledVersion": "5.34.0-3ubuntu1.3",
+    "FixedVersion": "5.34.0-3ubuntu1.7",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-8376",
+    "Package": "perl-modules-5.34",
+    "InstalledVersion": "5.34.0-3ubuntu1.3",
+    "FixedVersion": "5.34.0-3ubuntu1.7",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-84243",
+    "Package": "libc-bin",
+    "InstalledVersion": "2.35-0ubuntu3.5",
+    "FixedVersion": "2.35-0ubuntu3.18",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-84243",
+    "Package": "libc6",
+    "InstalledVersion": "2.35-0ubuntu3.5",
+    "FixedVersion": "2.35-0ubuntu3.18",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-84243",
+    "Package": "locales",
+    "InstalledVersion": "2.35-0ubuntu3.5",
+    "FixedVersion": "2.35-0ubuntu3.18",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-8458",
+    "Package": "curl",
+    "InstalledVersion": "7.81.0-1ubuntu1.15",
+    "FixedVersion": "7.81.0-1ubuntu1.25",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2026-8458",
+    "Package": "libcurl3-gnutls",
+    "InstalledVersion": "7.81.0-1ubuntu1.15",
+    "FixedVersion": "7.81.0-1ubuntu1.25",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2026-8458",
+    "Package": "libcurl4",
+    "InstalledVersion": "7.81.0-1ubuntu1.15",
+    "FixedVersion": "7.81.0-1ubuntu1.25",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2026-84782",
+    "Package": "libssl3",
+    "InstalledVersion": "3.0.2-0ubuntu1.12",
+    "FixedVersion": "3.0.2-0ubuntu1.30",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-84782",
+    "Package": "openssl",
+    "InstalledVersion": "3.0.2-0ubuntu1.12",
+    "FixedVersion": "3.0.2-0ubuntu1.30",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-86145",
+    "Package": "libpcre2-8-0",
+    "InstalledVersion": "10.39-3ubuntu0.1",
+    "FixedVersion": "10.39-3ubuntu0.2",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-86409",
+    "Package": "curl",
+    "InstalledVersion": "7.81.0-1ubuntu1.15",
+    "FixedVersion": "7.81.0-1ubuntu1.30",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2026-86409",
+    "Package": "libcurl3-gnutls",
+    "InstalledVersion": "7.81.0-1ubuntu1.15",
+    "FixedVersion": "7.81.0-1ubuntu1.30",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2026-86409",
+    "Package": "libcurl4",
+    "InstalledVersion": "7.81.0-1ubuntu1.15",
+    "FixedVersion": "7.81.0-1ubuntu1.30",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2026-86414",
+    "Package": "curl",
+    "InstalledVersion": "7.81.0-1ubuntu1.15",
+    "FixedVersion": "7.81.0-1ubuntu1.30",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2026-86414",
+    "Package": "libcurl3-gnutls",
+    "InstalledVersion": "7.81.0-1ubuntu1.15",
+    "FixedVersion": "7.81.0-1ubuntu1.30",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2026-86414",
+    "Package": "libcurl4",
+    "InstalledVersion": "7.81.0-1ubuntu1.15",
+    "FixedVersion": "7.81.0-1ubuntu1.30",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2026-8674",
+    "Package": "libc-bin",
+    "InstalledVersion": "2.35-0ubuntu3.5",
+    "FixedVersion": "2.35-0ubuntu3.18",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-8674",
+    "Package": "libc6",
+    "InstalledVersion": "2.35-0ubuntu3.5",
+    "FixedVersion": "2.35-0ubuntu3.18",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-8674",
+    "Package": "locales",
+    "InstalledVersion": "2.35-0ubuntu3.5",
+    "FixedVersion": "2.35-0ubuntu3.18",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-86805",
+    "Package": "libc-bin",
+    "InstalledVersion": "2.35-0ubuntu3.5",
+    "FixedVersion": "2.35-0ubuntu3.18",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-86805",
+    "Package": "libc6",
+    "InstalledVersion": "2.35-0ubuntu3.5",
+    "FixedVersion": "2.35-0ubuntu3.18",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-86805",
+    "Package": "locales",
+    "InstalledVersion": "2.35-0ubuntu3.5",
+    "FixedVersion": "2.35-0ubuntu3.18",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-87862",
+    "Package": "curl",
+    "InstalledVersion": "7.81.0-1ubuntu1.15",
+    "FixedVersion": "7.81.0-1ubuntu1.30",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2026-87862",
+    "Package": "libcurl3-gnutls",
+    "InstalledVersion": "7.81.0-1ubuntu1.15",
+    "FixedVersion": "7.81.0-1ubuntu1.30",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2026-87862",
+    "Package": "libcurl4",
+    "InstalledVersion": "7.81.0-1ubuntu1.15",
+    "FixedVersion": "7.81.0-1ubuntu1.30",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2026-87864",
+    "Package": "curl",
+    "InstalledVersion": "7.81.0-1ubuntu1.15",
+    "FixedVersion": "7.81.0-1ubuntu1.30",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2026-87864",
+    "Package": "libcurl3-gnutls",
+    "InstalledVersion": "7.81.0-1ubuntu1.15",
+    "FixedVersion": "7.81.0-1ubuntu1.30",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2026-87864",
+    "Package": "libcurl4",
+    "InstalledVersion": "7.81.0-1ubuntu1.15",
+    "FixedVersion": "7.81.0-1ubuntu1.30",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2026-88647",
+    "Package": "libgnutls30",
+    "InstalledVersion": "3.7.3-4ubuntu1.3",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-88648",
+    "Package": "libgnutls30",
+    "InstalledVersion": "3.7.3-4ubuntu1.3",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-89156",
+    "Package": "libpcre2-8-0",
+    "InstalledVersion": "10.39-3ubuntu0.1",
+    "FixedVersion": "10.39-3ubuntu0.2",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-89157",
+    "Package": "libpcre2-8-0",
+    "InstalledVersion": "10.39-3ubuntu0.1",
+    "FixedVersion": "10.39-3ubuntu0.2",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-89158",
+    "Package": "libpcre2-8-0",
+    "InstalledVersion": "10.39-3ubuntu0.1",
+    "FixedVersion": "10.39-3ubuntu0.2",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-89160",
+    "Package": "libpcre2-8-0",
+    "InstalledVersion": "10.39-3ubuntu0.1",
+    "FixedVersion": "10.39-3ubuntu0.2",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-89161",
+    "Package": "libpcre2-8-0",
+    "InstalledVersion": "10.39-3ubuntu0.1",
+    "FixedVersion": "10.39-3ubuntu0.2",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-8924",
+    "Package": "curl",
+    "InstalledVersion": "7.81.0-1ubuntu1.15",
+    "FixedVersion": "7.81.0-1ubuntu1.25",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2026-8924",
+    "Package": "libcurl3-gnutls",
+    "InstalledVersion": "7.81.0-1ubuntu1.15",
+    "FixedVersion": "7.81.0-1ubuntu1.25",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2026-8924",
+    "Package": "libcurl4",
+    "InstalledVersion": "7.81.0-1ubuntu1.15",
+    "FixedVersion": "7.81.0-1ubuntu1.25",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2026-8925",
+    "Package": "curl",
+    "InstalledVersion": "7.81.0-1ubuntu1.15",
+    "FixedVersion": "7.81.0-1ubuntu1.25",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-8925",
+    "Package": "libcurl3-gnutls",
+    "InstalledVersion": "7.81.0-1ubuntu1.15",
+    "FixedVersion": "7.81.0-1ubuntu1.25",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-8925",
+    "Package": "libcurl4",
+    "InstalledVersion": "7.81.0-1ubuntu1.15",
+    "FixedVersion": "7.81.0-1ubuntu1.25",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-8927",
+    "Package": "curl",
+    "InstalledVersion": "7.81.0-1ubuntu1.15",
+    "FixedVersion": "7.81.0-1ubuntu1.25",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-8927",
+    "Package": "libcurl3-gnutls",
+    "InstalledVersion": "7.81.0-1ubuntu1.15",
+    "FixedVersion": "7.81.0-1ubuntu1.25",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-8927",
+    "Package": "libcurl4",
+    "InstalledVersion": "7.81.0-1ubuntu1.15",
+    "FixedVersion": "7.81.0-1ubuntu1.25",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-8932",
+    "Package": "curl",
+    "InstalledVersion": "7.81.0-1ubuntu1.15",
+    "FixedVersion": "7.81.0-1ubuntu1.27",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2026-8932",
+    "Package": "libcurl3-gnutls",
+    "InstalledVersion": "7.81.0-1ubuntu1.15",
+    "FixedVersion": "7.81.0-1ubuntu1.27",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2026-8932",
+    "Package": "libcurl4",
+    "InstalledVersion": "7.81.0-1ubuntu1.15",
+    "FixedVersion": "7.81.0-1ubuntu1.27",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2026-89425",
+    "Package": "com.fasterxml.jackson.core:jackson-core",
+    "InstalledVersion": "2.12.3",
+    "FixedVersion": "2.21.7, 2.22.3, 2.18.11",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-9076",
+    "Package": "libssl3",
+    "InstalledVersion": "3.0.2-0ubuntu1.12",
+    "FixedVersion": "3.0.2-0ubuntu1.25",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2026-9076",
+    "Package": "openssl",
+    "InstalledVersion": "3.0.2-0ubuntu1.12",
+    "FixedVersion": "3.0.2-0ubuntu1.25",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2026-91776",
+    "Package": "com.fasterxml.jackson.core:jackson-databind",
+    "InstalledVersion": "2.12.3",
+    "FixedVersion": "2.18.11, 2.21.7, 2.22.3",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-91777",
+    "Package": "com.fasterxml.jackson.core:jackson-databind",
+    "InstalledVersion": "2.12.3",
+    "FixedVersion": "2.21.7, 2.18.11, 2.22.3",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-92388",
+    "Package": "curl",
+    "InstalledVersion": "7.81.0-1ubuntu1.15",
+    "FixedVersion": "7.81.0-1ubuntu1.30",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2026-92388",
+    "Package": "libcurl3-gnutls",
+    "InstalledVersion": "7.81.0-1ubuntu1.15",
+    "FixedVersion": "7.81.0-1ubuntu1.30",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2026-92388",
+    "Package": "libcurl4",
+    "InstalledVersion": "7.81.0-1ubuntu1.15",
+    "FixedVersion": "7.81.0-1ubuntu1.30",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2026-92389",
+    "Package": "curl",
+    "InstalledVersion": "7.81.0-1ubuntu1.15",
+    "FixedVersion": "7.81.0-1ubuntu1.30",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2026-92389",
+    "Package": "libcurl3-gnutls",
+    "InstalledVersion": "7.81.0-1ubuntu1.15",
+    "FixedVersion": "7.81.0-1ubuntu1.30",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2026-92389",
+    "Package": "libcurl4",
+    "InstalledVersion": "7.81.0-1ubuntu1.15",
+    "FixedVersion": "7.81.0-1ubuntu1.30",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2026-92391",
+    "Package": "curl",
+    "InstalledVersion": "7.81.0-1ubuntu1.15",
+    "FixedVersion": "7.81.0-1ubuntu1.30",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2026-92391",
+    "Package": "libcurl3-gnutls",
+    "InstalledVersion": "7.81.0-1ubuntu1.15",
+    "FixedVersion": "7.81.0-1ubuntu1.30",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2026-92391",
+    "Package": "libcurl4",
+    "InstalledVersion": "7.81.0-1ubuntu1.15",
+    "FixedVersion": "7.81.0-1ubuntu1.30",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2026-93990",
+    "Package": "libexpat1",
+    "InstalledVersion": "2.4.7-1ubuntu0.2",
+    "FixedVersion": "2.4.7-1ubuntu0.10",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-94266",
+    "Package": "curl",
+    "InstalledVersion": "7.81.0-1ubuntu1.15",
+    "FixedVersion": "7.81.0-1ubuntu1.30",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2026-94266",
+    "Package": "libcurl3-gnutls",
+    "InstalledVersion": "7.81.0-1ubuntu1.15",
+    "FixedVersion": "7.81.0-1ubuntu1.30",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2026-94266",
+    "Package": "libcurl4",
+    "InstalledVersion": "7.81.0-1ubuntu1.15",
+    "FixedVersion": "7.81.0-1ubuntu1.30",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2026-95184",
+    "Package": "libgnutls30",
+    "InstalledVersion": "3.7.3-4ubuntu1.3",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-95210",
+    "Package": "libgnutls30",
+    "InstalledVersion": "3.7.3-4ubuntu1.3",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-9538",
+    "Package": "libperl5.34",
+    "InstalledVersion": "5.34.0-3ubuntu1.3",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-9538",
+    "Package": "perl",
+    "InstalledVersion": "5.34.0-3ubuntu1.3",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-9538",
+    "Package": "perl-base",
+    "InstalledVersion": "5.34.0-3ubuntu1.3",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-9538",
+    "Package": "perl-modules-5.34",
+    "InstalledVersion": "5.34.0-3ubuntu1.3",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-9547",
+    "Package": "curl",
+    "InstalledVersion": "7.81.0-1ubuntu1.15",
+    "FixedVersion": "7.81.0-1ubuntu1.25",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2026-9547",
+    "Package": "libcurl3-gnutls",
+    "InstalledVersion": "7.81.0-1ubuntu1.15",
+    "FixedVersion": "7.81.0-1ubuntu1.25",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2026-9547",
+    "Package": "libcurl4",
+    "InstalledVersion": "7.81.0-1ubuntu1.15",
+    "FixedVersion": "7.81.0-1ubuntu1.25",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2026-95512",
+    "Package": "libfreetype6",
+    "InstalledVersion": "2.11.1+dfsg-1ubuntu0.2",
+    "FixedVersion": "2.11.1+dfsg-1ubuntu0.4",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-95619",
+    "Package": "gcc-12-base",
+    "InstalledVersion": "12.3.0-1ubuntu1~22.04",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-95619",
+    "Package": "libgcc-s1",
+    "InstalledVersion": "12.3.0-1ubuntu1~22.04",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-95619",
+    "Package": "libstdc++6",
+    "InstalledVersion": "12.3.0-1ubuntu1~22.04",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-95818",
+    "Package": "libc-bin",
+    "InstalledVersion": "2.35-0ubuntu3.5",
+    "FixedVersion": "2.35-0ubuntu3.18",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-95818",
+    "Package": "libc6",
+    "InstalledVersion": "2.35-0ubuntu3.5",
+    "FixedVersion": "2.35-0ubuntu3.18",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-95818",
+    "Package": "locales",
+    "InstalledVersion": "2.35-0ubuntu3.5",
+    "FixedVersion": "2.35-0ubuntu3.18",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-97399",
+    "Package": "libc-bin",
+    "InstalledVersion": "2.35-0ubuntu3.5",
+    "FixedVersion": "2.35-0ubuntu3.18",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-97399",
+    "Package": "libc6",
+    "InstalledVersion": "2.35-0ubuntu3.5",
+    "FixedVersion": "2.35-0ubuntu3.18",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-97399",
+    "Package": "locales",
+    "InstalledVersion": "2.35-0ubuntu3.5",
+    "FixedVersion": "2.35-0ubuntu3.18",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-9828",
+    "Package": "ch.qos.logback:logback-core",
+    "InstalledVersion": "1.2.3",
+    "FixedVersion": "1.5.33",
+    "Severity": 1
+   }
+  ]
+ },
+ "OS": "ubuntu 22.04",
+ "EOSL": false,
+ "Packages": [
+  {
+   "name": "adduser",
+   "version": "3.118ubuntu5",
+   "source": "adduser"
+  },
+  {
+   "name": "apt",
+   "version": "2.4.11",
+   "source": "apt"
+  },
+  {
+   "name": "base-files",
+   "version": "12ubuntu4.4",
+   "source": "base-files"
+  },
+  {
+   "name": "base-passwd",
+   "version": "3.5.52build1",
+   "source": "base-passwd"
+  },
+  {
+   "name": "bash",
+   "version": "5.1-6ubuntu1",
+   "source": "bash"
+  },
+  {
+   "name": "bsdutils",
+   "version": "1:2.37.2-4ubuntu3",
+   "source": "util-linux"
+  },
+  {
+   "name": "ca-certificates",
+   "version": "20230311ubuntu0.22.04.1",
+   "source": "ca-certificates"
+  },
+  {
+   "name": "coreutils",
+   "version": "8.32-4.1ubuntu1",
+   "source": "coreutils"
+  },
+  {
+   "name": "curl",
+   "version": "7.81.0-1ubuntu1.15",
+   "source": "curl"
+  },
+  {
+   "name": "dash",
+   "version": "0.5.11+git20210903+057cd650a4ed-3build1",
+   "source": "dash"
+  },
+  {
+   "name": "debconf",
+   "version": "1.5.79ubuntu1",
+   "source": "debconf"
+  },
+  {
+   "name": "debianutils",
+   "version": "5.5-1ubuntu2",
+   "source": "debianutils"
+  },
+  {
+   "name": "diffutils",
+   "version": "1:3.8-0ubuntu2",
+   "source": "diffutils"
+  },
+  {
+   "name": "dpkg",
+   "version": "1.21.1ubuntu2.2",
+   "source": "dpkg"
+  },
+  {
+   "name": "e2fsprogs",
+   "version": "1.46.5-2ubuntu1.1",
+   "source": "e2fsprogs"
+  },
+  {
+   "name": "findutils",
+   "version": "4.8.0-1ubuntu3",
+   "source": "findutils"
+  },
+  {
+   "name": "fontconfig",
+   "version": "2.13.1-4.2ubuntu5",
+   "source": "fontconfig"
+  },
+  {
+   "name": "fontconfig-config",
+   "version": "2.13.1-4.2ubuntu5",
+   "source": "fontconfig"
+  },
+  {
+   "name": "fonts-dejavu-core",
+   "version": "2.37-2build1",
+   "source": "fonts-dejavu"
+  },
+  {
+   "name": "gcc-12-base",
+   "version": "12.3.0-1ubuntu1~22.04",
+   "source": "gcc-12"
+  },
+  {
+   "name": "git",
+   "version": "1:2.34.1-1ubuntu1.10",
+   "source": "git"
+  },
+  {
+   "name": "git-man",
+   "version": "1:2.34.1-1ubuntu1.10",
+   "source": "git"
+  },
+  {
+   "name": "gpgv",
+   "version": "2.2.27-3ubuntu2.1",
+   "source": "gnupg2"
+  },
+  {
+   "name": "grep",
+   "version": "3.7-1build1",
+   "source": "grep"
+  },
+  {
+   "name": "gzip",
+   "version": "1.10-4ubuntu4.1",
+   "source": "gzip"
+  },
+  {
+   "name": "hostname",
+   "version": "3.23ubuntu2",
+   "source": "hostname"
+  },
+  {
+   "name": "init-system-helpers",
+   "version": "1.62",
+   "source": "init-system-helpers"
+  },
+  {
+   "name": "libacl1",
+   "version": "2.3.1-1",
+   "source": "acl"
+  },
+  {
+   "name": "libapt-pkg6.0",
+   "version": "2.4.11",
+   "source": "apt"
+  },
+  {
+   "name": "libattr1",
+   "version": "1:2.5.1-1build1",
+   "source": "attr"
+  },
+  {
+   "name": "libaudit-common",
+   "version": "1:3.0.7-1build1",
+   "source": "audit"
+  },
+  {
+   "name": "libaudit1",
+   "version": "1:3.0.7-1build1",
+   "source": "audit"
+  },
+  {
+   "name": "libblkid1",
+   "version": "2.37.2-4ubuntu3",
+   "source": "util-linux"
+  },
+  {
+   "name": "libbrotli1",
+   "version": "1.0.9-2build6",
+   "source": "brotli"
+  },
+  {
+   "name": "libbz2-1.0",
+   "version": "1.0.8-5build1",
+   "source": "bzip2"
+  },
+  {
+   "name": "libc-bin",
+   "version": "2.35-0ubuntu3.5",
+   "source": "glibc"
+  },
+  {
+   "name": "libc6",
+   "version": "2.35-0ubuntu3.5",
+   "source": "glibc"
+  },
+  {
+   "name": "libcap-ng0",
+   "version": "0.7.9-2.2build3",
+   "source": "libcap-ng"
+  },
+  {
+   "name": "libcap2",
+   "version": "1:2.44-1ubuntu0.22.04.1",
+   "source": "libcap2"
+  },
+  {
+   "name": "libcom-err2",
+   "version": "1.46.5-2ubuntu1.1",
+   "source": "e2fsprogs"
+  },
+  {
+   "name": "libcrypt1",
+   "version": "1:4.4.27-1",
+   "source": "libxcrypt"
+  },
+  {
+   "name": "libcurl3-gnutls",
+   "version": "7.81.0-1ubuntu1.15",
+   "source": "curl"
+  },
+  {
+   "name": "libcurl4",
+   "version": "7.81.0-1ubuntu1.15",
+   "source": "curl"
+  },
+  {
+   "name": "libdb5.3",
+   "version": "5.3.28+dfsg1-0.8ubuntu3",
+   "source": "db5.3"
+  },
+  {
+   "name": "libdebconfclient0",
+   "version": "0.261ubuntu1",
+   "source": "cdebconf"
+  },
+  {
+   "name": "liberror-perl",
+   "version": "0.17029-1",
+   "source": "liberror-perl"
+  },
+  {
+   "name": "libexpat1",
+   "version": "2.4.7-1ubuntu0.2",
+   "source": "expat"
+  },
+  {
+   "name": "libext2fs2",
+   "version": "1.46.5-2ubuntu1.1",
+   "source": "e2fsprogs"
+  },
+  {
+   "name": "libffi8",
+   "version": "3.4.2-4",
+   "source": "libffi"
+  },
+  {
+   "name": "libfontconfig1",
+   "version": "2.13.1-4.2ubuntu5",
+   "source": "fontconfig"
+  },
+  {
+   "name": "libfreetype6",
+   "version": "2.11.1+dfsg-1ubuntu0.2",
+   "source": "freetype"
+  },
+  {
+   "name": "libgcc-s1",
+   "version": "12.3.0-1ubuntu1~22.04",
+   "source": "gcc-12"
+  },
+  {
+   "name": "libgcrypt20",
+   "version": "1.9.4-3ubuntu3",
+   "source": "libgcrypt20"
+  },
+  {
+   "name": "libgdbm-compat4",
+   "version": "1.23-1",
+   "source": "gdbm"
+  },
+  {
+   "name": "libgdbm6",
+   "version": "1.23-1",
+   "source": "gdbm"
+  },
+  {
+   "name": "libgmp10",
+   "version": "2:6.2.1+dfsg-3ubuntu1",
+   "source": "gmp"
+  },
+  {
+   "name": "libgnutls30",
+   "version": "3.7.3-4ubuntu1.3",
+   "source": "gnutls28"
+  },
+  {
+   "name": "libgpg-error0",
+   "version": "1.43-3",
+   "source": "libgpg-error"
+  },
+  {
+   "name": "libgssapi-krb5-2",
+   "version": "1.19.2-2ubuntu0.3",
+   "source": "krb5"
+  },
+  {
+   "name": "libhogweed6",
+   "version": "3.7.3-1build2",
+   "source": "nettle"
+  },
+  {
+   "name": "libidn2-0",
+   "version": "2.3.2-2build1",
+   "source": "libidn2"
+  },
+  {
+   "name": "libk5crypto3",
+   "version": "1.19.2-2ubuntu0.3",
+   "source": "krb5"
+  },
+  {
+   "name": "libkeyutils1",
+   "version": "1.6.1-2ubuntu3",
+   "source": "keyutils"
+  },
+  {
+   "name": "libkrb5-3",
+   "version": "1.19.2-2ubuntu0.3",
+   "source": "krb5"
+  },
+  {
+   "name": "libkrb5support0",
+   "version": "1.19.2-2ubuntu0.3",
+   "source": "krb5"
+  },
+  {
+   "name": "libldap-2.5-0",
+   "version": "2.5.16+dfsg-0ubuntu0.22.04.1",
+   "source": "openldap"
+  },
+  {
+   "name": "liblz4-1",
+   "version": "1.9.3-2build2",
+   "source": "lz4"
+  },
+  {
+   "name": "liblzma5",
+   "version": "5.2.5-2ubuntu1",
+   "source": "xz-utils"
+  },
+  {
+   "name": "libmount1",
+   "version": "2.37.2-4ubuntu3",
+   "source": "util-linux"
+  },
+  {
+   "name": "libncurses6",
+   "version": "6.3-2ubuntu0.1",
+   "source": "ncurses"
+  },
+  {
+   "name": "libncursesw6",
+   "version": "6.3-2ubuntu0.1",
+   "source": "ncurses"
+  },
+  {
+   "name": "libnettle8",
+   "version": "3.7.3-1build2",
+   "source": "nettle"
+  },
+  {
+   "name": "libnghttp2-14",
+   "version": "1.43.0-1ubuntu0.1",
+   "source": "nghttp2"
+  },
+  {
+   "name": "libnsl2",
+   "version": "1.3.0-2build2",
+   "source": "libnsl"
+  },
+  {
+   "name": "libp11-kit0",
+   "version": "0.24.0-6build1",
+   "source": "p11-kit"
+  },
+  {
+   "name": "libpam-modules",
+   "version": "1.4.0-11ubuntu2.3",
+   "source": "pam"
+  },
+  {
+   "name": "libpam-modules-bin",
+   "version": "1.4.0-11ubuntu2.3",
+   "source": "pam"
+  },
+  {
+   "name": "libpam-runtime",
+   "version": "1.4.0-11ubuntu2.3",
+   "source": "pam"
+  },
+  {
+   "name": "libpam0g",
+   "version": "1.4.0-11ubuntu2.3",
+   "source": "pam"
+  },
+  {
+   "name": "libpcre2-8-0",
+   "version": "10.39-3ubuntu0.1",
+   "source": "pcre2"
+  },
+  {
+   "name": "libpcre3",
+   "version": "2:8.39-13ubuntu0.22.04.1",
+   "source": "pcre3"
+  },
+  {
+   "name": "libperl5.34",
+   "version": "5.34.0-3ubuntu1.3",
+   "source": "perl"
+  },
+  {
+   "name": "libpng16-16",
+   "version": "1.6.37-3build5",
+   "source": "libpng1.6"
+  },
+  {
+   "name": "libprocps8",
+   "version": "2:3.3.17-6ubuntu2.1",
+   "source": "procps"
+  },
+  {
+   "name": "libpsl5",
+   "version": "0.21.0-1.2build2",
+   "source": "libpsl"
+  },
+  {
+   "name": "librtmp1",
+   "version": "2.4+20151223.gitfa8646d.1-2build4",
+   "source": "rtmpdump"
+  },
+  {
+   "name": "libsasl2-2",
+   "version": "2.1.27+dfsg2-3ubuntu1.2",
+   "source": "cyrus-sasl2"
+  },
+  {
+   "name": "libsasl2-modules-db",
+   "version": "2.1.27+dfsg2-3ubuntu1.2",
+   "source": "cyrus-sasl2"
+  },
+  {
+   "name": "libseccomp2",
+   "version": "2.5.3-2ubuntu2",
+   "source": "libseccomp"
+  },
+  {
+   "name": "libselinux1",
+   "version": "3.3-1build2",
+   "source": "libselinux"
+  },
+  {
+   "name": "libsemanage-common",
+   "version": "3.3-1build2",
+   "source": "libsemanage"
+  },
+  {
+   "name": "libsemanage2",
+   "version": "3.3-1build2",
+   "source": "libsemanage"
+  },
+  {
+   "name": "libsepol2",
+   "version": "3.3-1build1",
+   "source": "libsepol"
+  },
+  {
+   "name": "libsmartcols1",
+   "version": "2.37.2-4ubuntu3",
+   "source": "util-linux"
+  },
+  {
+   "name": "libss2",
+   "version": "1.46.5-2ubuntu1.1",
+   "source": "e2fsprogs"
+  },
+  {
+   "name": "libssh-4",
+   "version": "0.9.6-2ubuntu0.22.04.1",
+   "source": "libssh"
+  },
+  {
+   "name": "libssl3",
+   "version": "3.0.2-0ubuntu1.12",
+   "source": "openssl"
+  },
+  {
+   "name": "libstdc++6",
+   "version": "12.3.0-1ubuntu1~22.04",
+   "source": "gcc-12"
+  },
+  {
+   "name": "libsystemd0",
+   "version": "249.11-0ubuntu3.11",
+   "source": "systemd"
+  },
+  {
+   "name": "libtasn1-6",
+   "version": "4.18.0-4build1",
+   "source": "libtasn1-6"
+  },
+  {
+   "name": "libtinfo6",
+   "version": "6.3-2ubuntu0.1",
+   "source": "ncurses"
+  },
+  {
+   "name": "libtirpc-common",
+   "version": "1.3.2-2ubuntu0.1",
+   "source": "libtirpc"
+  },
+  {
+   "name": "libtirpc3",
+   "version": "1.3.2-2ubuntu0.1",
+   "source": "libtirpc"
+  },
+  {
+   "name": "libudev1",
+   "version": "249.11-0ubuntu3.11",
+   "source": "systemd"
+  },
+  {
+   "name": "libunistring2",
+   "version": "1.0-1",
+   "source": "libunistring"
+  },
+  {
+   "name": "libuuid1",
+   "version": "2.37.2-4ubuntu3",
+   "source": "util-linux"
+  },
+  {
+   "name": "libxxhash0",
+   "version": "0.8.1-1",
+   "source": "xxhash"
+  },
+  {
+   "name": "libzstd1",
+   "version": "1.4.8+dfsg-3build1",
+   "source": "libzstd"
+  },
+  {
+   "name": "locales",
+   "version": "2.35-0ubuntu3.5",
+   "source": "glibc"
+  },
+  {
+   "name": "login",
+   "version": "1:4.8.1-2ubuntu2.1",
+   "source": "shadow"
+  },
+  {
+   "name": "logsave",
+   "version": "1.46.5-2ubuntu1.1",
+   "source": "e2fsprogs"
+  },
+  {
+   "name": "lsb-base",
+   "version": "11.1.0ubuntu4",
+   "source": "lsb"
+  },
+  {
+   "name": "mawk",
+   "version": "1.3.4.20200120-3",
+   "source": "mawk"
+  },
+  {
+   "name": "mount",
+   "version": "2.37.2-4ubuntu3",
+   "source": "util-linux"
+  },
+  {
+   "name": "ncurses-base",
+   "version": "6.3-2ubuntu0.1",
+   "source": "ncurses"
+  },
+  {
+   "name": "ncurses-bin",
+   "version": "6.3-2ubuntu0.1",
+   "source": "ncurses"
+  },
+  {
+   "name": "openssl",
+   "version": "3.0.2-0ubuntu1.12",
+   "source": "openssl"
+  },
+  {
+   "name": "p11-kit",
+   "version": "0.24.0-6build1",
+   "source": "p11-kit"
+  },
+  {
+   "name": "p11-kit-modules",
+   "version": "0.24.0-6build1",
+   "source": "p11-kit"
+  },
+  {
+   "name": "passwd",
+   "version": "1:4.8.1-2ubuntu2.1",
+   "source": "shadow"
+  },
+  {
+   "name": "perl",
+   "version": "5.34.0-3ubuntu1.3",
+   "source": "perl"
+  },
+  {
+   "name": "perl-base",
+   "version": "5.34.0-3ubuntu1.3",
+   "source": "perl"
+  },
+  {
+   "name": "perl-modules-5.34",
+   "version": "5.34.0-3ubuntu1.3",
+   "source": "perl"
+  },
+  {
+   "name": "procps",
+   "version": "2:3.3.17-6ubuntu2.1",
+   "source": "procps"
+  },
+  {
+   "name": "sed",
+   "version": "4.8-1ubuntu2",
+   "source": "sed"
+  },
+  {
+   "name": "sensible-utils",
+   "version": "0.0.17",
+   "source": "sensible-utils"
+  },
+  {
+   "name": "sysvinit-utils",
+   "version": "3.01-1ubuntu1",
+   "source": "sysvinit"
+  },
+  {
+   "name": "tar",
+   "version": "1.34+dfsg-1ubuntu0.1.22.04.2",
+   "source": "tar"
+  },
+  {
+   "name": "tzdata",
+   "version": "2023c-0ubuntu0.22.04.2",
+   "source": "tzdata"
+  },
+  {
+   "name": "ubuntu-keyring",
+   "version": "2021.03.26",
+   "source": "ubuntu-keyring"
+  },
+  {
+   "name": "ucf",
+   "version": "3.0043",
+   "source": "ucf"
+  },
+  {
+   "name": "usrmerge",
+   "version": "25ubuntu2",
+   "source": "usrmerge"
+  },
+  {
+   "name": "util-linux",
+   "version": "2.37.2-4ubuntu3",
+   "source": "util-linux"
+  },
+  {
+   "name": "wget",
+   "version": "1.21.2-2ubuntu1",
+   "source": "wget"
+  },
+  {
+   "name": "zlib1g",
+   "version": "1:1.2.11.dfsg-2ubuntu9.2",
+   "source": "zlib"
+  },
+  {
+   "name": "ch.qos.logback:logback-classic",
+   "version": "1.2.3"
+  },
+  {
+   "name": "ch.qos.logback:logback-core",
+   "version": "1.2.3"
+  },
+  {
+   "name": "com.fasterxml.jackson.core:jackson-annotations",
+   "version": "2.12.3"
+  },
+  {
+   "name": "com.fasterxml.jackson.core:jackson-core",
+   "version": "2.12.3"
+  },
+  {
+   "name": "com.fasterxml.jackson.core:jackson-databind",
+   "version": "2.12.3"
+  },
+  {
+   "name": "com.fasterxml.jackson.datatype:jackson-datatype-jdk8",
+   "version": "2.12.3"
+  },
+  {
+   "name": "com.fasterxml.jackson.datatype:jackson-datatype-jsr310",
+   "version": "2.12.3"
+  },
+  {
+   "name": "com.fasterxml.jackson.module:jackson-module-parameter-names",
+   "version": "2.12.3"
+  },
+  {
+   "name": "com.google.code.findbugs:jsr305",
+   "version": "1.3.9"
+  },
+  {
+   "name": "com.google.guava:guava",
+   "version": "25.1-android"
+  },
+  {
+   "name": "com.google.inject:guice",
+   "version": "4.2.2"
+  },
+  {
+   "name": "com.sun.mail:javax.mail",
+   "version": "1.6.2"
+  },
+  {
+   "name": "commons-cli:commons-cli",
+   "version": "1.4"
+  },
+  {
+   "name": "commons-codec:commons-codec",
+   "version": "1.15"
+  },
+  {
+   "name": "commons-codec:commons-codec",
+   "version": "1.15"
+  },
+  {
+   "name": "commons-io:commons-io",
+   "version": "2.8.0"
+  },
+  {
+   "name": "jakarta.annotation:jakarta.annotation-api",
+   "version": "1.3.5"
+  },
+  {
+   "name": "javax.annotation:javax.annotation-api",
+   "version": "1.2"
+  },
+  {
+   "name": "javax.inject:javax.inject",
+   "version": "1"
+  },
+  {
+   "name": "javax.mail:javax.mail-api",
+   "version": "1.6.2"
+  },
+  {
+   "name": "javax.mail:mail",
+   "version": "1.4.4"
+  },
+  {
+   "name": "nz.net.ultraq.extensions:groovy-extensions",
+   "version": "0.3.0"
+  },
+  {
+   "name": "nz.net.ultraq.thymeleaf:thymeleaf-expression-processor",
+   "version": "1.2.0"
+  },
+  {
+   "name": "nz.net.ultraq.thymeleaf:thymeleaf-layout-dialect",
+   "version": "2.5.3"
+  },
+  {
+   "name": "ognl:ognl",
+   "version": "3.1.26"
+  },
+  {
+   "name": "one.gfw:activation",
+   "version": "1.1.1"
+  },
+  {
+   "name": "org.apache.commons:commons-email",
+   "version": "1.5"
+  },
+  {
+   "name": "org.apache.commons:commons-lang3",
+   "version": "3.12.0"
+  },
+  {
+   "name": "org.apache.commons:commons-lang3",
+   "version": "3.8.1"
+  },
+  {
+   "name": "org.apache.httpcomponents:httpclient",
+   "version": "4.5.14"
+  },
+  {
+   "name": "org.apache.httpcomponents:httpcore",
+   "version": "4.4.16"
+  },
+  {
+   "name": "org.apache.logging.log4j:log4j-api",
+   "version": "2.14.1"
+  },
+  {
+   "name": "org.apache.logging.log4j:log4j-to-slf4j",
+   "version": "2.14.1"
+  },
+  {
+   "name": "org.apache.maven.resolver:maven-resolver-api",
+   "version": "1.6.3"
+  },
+  {
+   "name": "org.apache.maven.resolver:maven-resolver-connector-basic",
+   "version": "1.6.3"
+  },
+  {
+   "name": "org.apache.maven.resolver:maven-resolver-impl",
+   "version": "1.6.3"
+  },
+  {
+   "name": "org.apache.maven.resolver:maven-resolver-spi",
+   "version": "1.6.3"
+  },
+  {
+   "name": "org.apache.maven.resolver:maven-resolver-transport-wagon",
+   "version": "1.6.3"
+  },
+  {
+   "name": "org.apache.maven.resolver:maven-resolver-util",
+   "version": "1.6.3"
+  },
+  {
+   "name": "org.apache.maven.shared:maven-shared-utils",
+   "version": "3.3.4"
+  },
+  {
+   "name": "org.apache.maven.wagon:wagon-file",
+   "version": "3.5.3"
+  },
+  {
+   "name": "org.apache.maven.wagon:wagon-http",
+   "version": "3.5.3"
+  },
+  {
+   "name": "org.apache.maven.wagon:wagon-http-shared",
+   "version": "3.5.3"
+  },
+  {
+   "name": "org.apache.maven.wagon:wagon-provider-api",
+   "version": "3.5.3"
+  },
+  {
+   "name": "org.apache.maven:maven-artifact",
+   "version": "3.8.8"
+  },
+  {
+   "name": "org.apache.maven:maven-builder-support",
+   "version": "3.8.8"
+  },
+  {
+   "name": "org.apache.maven:maven-compat",
+   "version": "3.8.8"
+  },
+  {
+   "name": "org.apache.maven:maven-core",
+   "version": "3.8.8"
+  },
+  {
+   "name": "org.apache.maven:maven-embedder",
+   "version": "3.8.8"
+  },
+  {
+   "name": "org.apache.maven:maven-model",
+   "version": "3.8.8"
+  },
+  {
+   "name": "org.apache.maven:maven-model-builder",
+   "version": "3.8.8"
+  },
+  {
+   "name": "org.apache.maven:maven-plugin-api",
+   "version": "3.8.8"
+  },
+  {
+   "name": "org.apache.maven:maven-repository-metadata",
+   "version": "3.8.8"
+  },
+  {
+   "name": "org.apache.maven:maven-resolver-provider",
+   "version": "3.8.8"
+  },
+  {
+   "name": "org.apache.maven:maven-settings",
+   "version": "3.8.8"
+  },
+  {
+   "name": "org.apache.maven:maven-settings-builder",
+   "version": "3.8.8"
+  },
+  {
+   "name": "org.apache.maven:maven-slf4j-provider",
+   "version": "3.8.8"
+  },
+  {
+   "name": "org.apache.tomcat.embed:tomcat-embed-core",
+   "version": "9.0.46"
+  },
+  {
+   "name": "org.apache.tomcat.embed:tomcat-embed-el",
+   "version": "9.0.46"
+  },
+  {
+   "name": "org.apache.tomcat.embed:tomcat-embed-websocket",
+   "version": "9.0.46"
+  },
+  {
+   "name": "org.attoparser:attoparser",
+   "version": "2.0.5.RELEASE"
+  },
+  {
+   "name": "org.codehaus.groovy:groovy",
+   "version": "3.0.8"
+  },
+  {
+   "name": "org.codehaus.plexus:plexus-cipher",
+   "version": "2.0"
+  },
+  {
+   "name": "org.codehaus.plexus:plexus-classworlds",
+   "version": "2.6.0"
+  },
+  {
+   "name": "org.codehaus.plexus:plexus-component-annotations",
+   "version": "2.1.0"
+  },
+  {
+   "name": "org.codehaus.plexus:plexus-interpolation",
+   "version": "1.26"
+  },
+  {
+   "name": "org.codehaus.plexus:plexus-sec-dispatcher",
+   "version": "2.0"
+  },
+  {
+   "name": "org.codehaus.plexus:plexus-utils",
+   "version": "3.3.1"
+  },
+  {
+   "name": "org.eclipse.sisu:org.eclipse.sisu.inject",
+   "version": "0.3.5"
+  },
+  {
+   "name": "org.eclipse.sisu:org.eclipse.sisu.plexus",
+   "version": "0.3.5"
+  },
+  {
+   "name": "org.fusesource.jansi:jansi",
+   "version": "2.4.0"
+  },
+  {
+   "name": "org.javassist:javassist",
+   "version": "3.20.0-GA"
+  },
+  {
+   "name": "org.mvnsearch:mail-catcher",
+   "version": "1.0.0-SNAPSHOT"
+  },
+  {
+   "name": "org.slf4j:jcl-over-slf4j",
+   "version": "1.7.36"
+  },
+  {
+   "name": "org.slf4j:jul-to-slf4j",
+   "version": "1.7.30"
+  },
+  {
+   "name": "org.slf4j:slf4j-api",
+   "version": "1.7.30"
+  },
+  {
+   "name": "org.slf4j:slf4j-api",
+   "version": "1.7.36"
+  },
+  {
+   "name": "org.springframework.boot:spring-boot",
+   "version": "2.5.0"
+  },
+  {
+   "name": "org.springframework.boot:spring-boot-autoconfigure",
+   "version": "2.5.0"
+  },
+  {
+   "name": "org.springframework.boot:spring-boot-jarmode-layertools",
+   "version": "2.5.0"
+  },
+  {
+   "name": "org.springframework:spring-aop",
+   "version": "5.3.7"
+  },
+  {
+   "name": "org.springframework:spring-beans",
+   "version": "5.3.7"
+  },
+  {
+   "name": "org.springframework:spring-context",
+   "version": "5.3.7"
+  },
+  {
+   "name": "org.springframework:spring-core",
+   "version": "5.3.7"
+  },
+  {
+   "name": "org.springframework:spring-expression",
+   "version": "5.3.7"
+  },
+  {
+   "name": "org.springframework:spring-jcl",
+   "version": "5.3.7"
+  },
+  {
+   "name": "org.springframework:spring-web",
+   "version": "5.3.7"
+  },
+  {
+   "name": "org.springframework:spring-webmvc",
+   "version": "5.3.7"
+  },
+  {
+   "name": "org.subethamail:subethasmtp",
+   "version": "3.1.7"
+  },
+  {
+   "name": "org.thymeleaf.extras:thymeleaf-extras-java8time",
+   "version": "3.0.4.RELEASE"
+  },
+  {
+   "name": "org.thymeleaf:thymeleaf",
+   "version": "3.0.12.RELEASE"
+  },
+  {
+   "name": "org.thymeleaf:thymeleaf-spring5",
+   "version": "3.0.12.RELEASE"
+  },
+  {
+   "name": "org.unbescape:unbescape",
+   "version": "1.1.6.RELEASE"
+  },
+  {
+   "name": "org.webjars:bootstrap",
+   "version": "3.3.7-1"
+  },
+  {
+   "name": "org.webjars:jquery",
+   "version": "1.11.1"
+  },
+  {
+   "name": "org.yaml:snakeyaml",
+   "version": "1.28"
+  }
+ ],
+ "PackagesListed": true
+}

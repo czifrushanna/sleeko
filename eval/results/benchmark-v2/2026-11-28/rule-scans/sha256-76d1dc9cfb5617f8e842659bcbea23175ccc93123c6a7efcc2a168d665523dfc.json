@@ -1,0 +1,6184 @@
+{
+ "Result": {
+  "Vulnerabilities": [
+   {
+    "ID": "CVE-2018-10237",
+    "Package": "com.google.guava:guava",
+    "InstalledVersion": "14.0.1",
+    "FixedVersion": "24.1.1-android",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2020-8908",
+    "Package": "com.google.guava:guava",
+    "InstalledVersion": "14.0.1",
+    "FixedVersion": "32.0.0-android",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2022-42003",
+    "Package": "com.fasterxml.jackson.core:jackson-databind",
+    "InstalledVersion": "2.13.2.2",
+    "FixedVersion": "2.12.7.1, 2.13.4.2",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2022-42004",
+    "Package": "com.fasterxml.jackson.core:jackson-databind",
+    "InstalledVersion": "2.13.2.2",
+    "FixedVersion": "2.12.7.1, 2.13.4",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2022-46751",
+    "Package": "org.apache.ivy:ivy",
+    "InstalledVersion": "2.5.1",
+    "FixedVersion": "2.5.2",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2023-24815",
+    "Package": "io.vertx:vertx-web",
+    "InstalledVersion": "4.3.5",
+    "FixedVersion": "4.3.8",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2023-2976",
+    "Package": "com.google.guava:guava",
+    "InstalledVersion": "14.0.1",
+    "FixedVersion": "32.0.0-android",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2023-39410",
+    "Package": "org.apache.avro:avro",
+    "InstalledVersion": "1.11.2",
+    "FixedVersion": "1.11.3",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2023-42503",
+    "Package": "org.apache.commons:commons-compress",
+    "InstalledVersion": "1.23.0",
+    "FixedVersion": "1.24.0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2023-44981",
+    "Package": "org.apache.zookeeper:zookeeper",
+    "InstalledVersion": "3.6.3",
+    "FixedVersion": "3.7.2, 3.8.3, 3.9.1",
+    "Severity": 4
+   },
+   {
+    "ID": "CVE-2023-52428",
+    "Package": "com.nimbusds:nimbus-jose-jwt",
+    "InstalledVersion": "9.31",
+    "FixedVersion": "9.37.2",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2024-1300",
+    "Package": "io.vertx:vertx-core",
+    "InstalledVersion": "4.3.5",
+    "FixedVersion": "4.4.8, 4.5.3",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2024-13009",
+    "Package": "org.eclipse.jetty:jetty-server",
+    "InstalledVersion": "9.4.54.v20240208",
+    "FixedVersion": "9.4.57.v20241219",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2024-23944",
+    "Package": "org.apache.zookeeper:zookeeper",
+    "InstalledVersion": "3.6.3",
+    "FixedVersion": "3.8.4, 3.9.2",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2024-25638",
+    "Package": "dnsjava:dnsjava",
+    "InstalledVersion": "3.4.0",
+    "FixedVersion": "3.6.0",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2024-25710",
+    "Package": "org.apache.commons:commons-compress",
+    "InstalledVersion": "1.23.0",
+    "FixedVersion": "1.26.0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2024-26308",
+    "Package": "org.apache.commons:commons-compress",
+    "InstalledVersion": "1.23.0",
+    "FixedVersion": "1.26.0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2024-29025",
+    "Package": "io.netty:netty-codec-http",
+    "InstalledVersion": "4.1.100.Final",
+    "FixedVersion": "4.1.108.Final",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2024-29131",
+    "Package": "org.apache.commons:commons-configuration2",
+    "InstalledVersion": "2.8.0",
+    "FixedVersion": "2.10.1",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2024-29133",
+    "Package": "org.apache.commons:commons-configuration2",
+    "InstalledVersion": "2.8.0",
+    "FixedVersion": "2.10.1",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2024-38809",
+    "Package": "org.springframework:spring-web",
+    "InstalledVersion": "6.1.8",
+    "FixedVersion": "5.3.38, 6.0.23, 6.1.12",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2024-38816",
+    "Package": "org.springframework:spring-webmvc",
+    "InstalledVersion": "6.1.8",
+    "FixedVersion": "6.1.13",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2024-38819",
+    "Package": "org.springframework:spring-webmvc",
+    "InstalledVersion": "6.1.8",
+    "FixedVersion": "6.1.14",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2024-38820",
+    "Package": "org.springframework:spring-context",
+    "InstalledVersion": "6.1.8",
+    "FixedVersion": "6.1.14",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2024-38820",
+    "Package": "org.springframework:spring-web",
+    "InstalledVersion": "6.1.8",
+    "FixedVersion": "6.1.14",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2024-47535",
+    "Package": "io.netty:netty-common",
+    "InstalledVersion": "4.1.100.Final",
+    "FixedVersion": "4.1.115.Final",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2024-47561",
+    "Package": "org.apache.avro:avro",
+    "InstalledVersion": "1.11.2",
+    "FixedVersion": "1.11.4",
+    "Severity": 4
+   },
+   {
+    "ID": "CVE-2024-57699",
+    "Package": "net.minidev:json-smart",
+    "InstalledVersion": "2.5.0",
+    "FixedVersion": "2.5.2",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2024-6763",
+    "Package": "org.eclipse.jetty:jetty-http",
+    "InstalledVersion": "12.0.9",
+    "FixedVersion": "12.0.12",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2024-7254",
+    "Package": "com.google.protobuf:protobuf-java",
+    "InstalledVersion": "3.19.6",
+    "FixedVersion": "3.25.5, 4.27.5, 4.28.2",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2024-8184",
+    "Package": "org.eclipse.jetty:jetty-server",
+    "InstalledVersion": "9.4.54.v20240208",
+    "FixedVersion": "12.0.9, 10.0.24, 11.0.24, 9.4.56",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2025-11143",
+    "Package": "org.eclipse.jetty:jetty-http",
+    "InstalledVersion": "12.0.9",
+    "FixedVersion": "12.0.31, 12.1.5",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2025-11965",
+    "Package": "io.vertx:vertx-web",
+    "InstalledVersion": "4.3.5",
+    "FixedVersion": "4.5.22, 5.0.5",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2025-11966",
+    "Package": "io.vertx:vertx-web",
+    "InstalledVersion": "4.3.5",
+    "FixedVersion": "4.5.22, 5.0.5",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2025-12183",
+    "Package": "org.lz4:lz4-java",
+    "InstalledVersion": "1.8.0",
+    "FixedVersion": "1.8.1",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2025-22227",
+    "Package": "io.projectreactor.netty:reactor-netty-http",
+    "InstalledVersion": "1.0.45",
+    "FixedVersion": "1.3.0-M5, 1.2.8",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2025-22233",
+    "Package": "org.springframework:spring-context",
+    "InstalledVersion": "6.1.8",
+    "FixedVersion": "6.2.7, 6.1.20",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2025-22235",
+    "Package": "org.springframework.boot:spring-boot",
+    "InstalledVersion": "3.3.0",
+    "FixedVersion": "3.3.11, 3.4.5",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2025-24970",
+    "Package": "io.netty:netty-handler",
+    "InstalledVersion": "4.1.100.Final",
+    "FixedVersion": "4.1.118.Final",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2025-25193",
+    "Package": "io.netty:netty-common",
+    "InstalledVersion": "4.1.100.Final",
+    "FixedVersion": "4.1.118.Final",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2025-27820",
+    "Package": "org.apache.httpcomponents.client5:httpclient5",
+    "InstalledVersion": "5.4.1",
+    "FixedVersion": "5.4.3",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2025-41234",
+    "Package": "org.springframework:spring-web",
+    "InstalledVersion": "6.1.8",
+    "FixedVersion": "6.2.8, 6.1.21",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2025-41242",
+    "Package": "org.springframework:spring-webmvc",
+    "InstalledVersion": "6.1.8",
+    "FixedVersion": "6.2.10",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2025-41249",
+    "Package": "org.springframework:spring-core",
+    "InstalledVersion": "6.1.11",
+    "FixedVersion": "6.2.11",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2025-48734",
+    "Package": "commons-beanutils:commons-beanutils",
+    "InstalledVersion": "1.9.4",
+    "FixedVersion": "1.11.0",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2025-48924",
+    "Package": "org.apache.commons:commons-lang3",
+    "InstalledVersion": "3.12.0",
+    "FixedVersion": "3.18.0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2025-49128",
+    "Package": "com.fasterxml.jackson.core:jackson-core",
+    "InstalledVersion": "2.12.7",
+    "FixedVersion": "2.13.0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2025-52999",
+    "Package": "com.fasterxml.jackson.core:jackson-core",
+    "InstalledVersion": "2.12.7",
+    "FixedVersion": "2.15.0",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2025-53864",
+    "Package": "com.nimbusds:nimbus-jose-jwt",
+    "InstalledVersion": "9.31",
+    "FixedVersion": "10.0.2, 9.37.4",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2025-54920",
+    "Package": "org.apache.spark:spark-core_2.12",
+    "InstalledVersion": "3.5.3",
+    "FixedVersion": "3.5.7",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2025-55163",
+    "Package": "io.grpc:grpc-netty-shaded",
+    "InstalledVersion": "1.59.1",
+    "FixedVersion": "1.75.0",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2025-55163",
+    "Package": "io.netty:netty-codec-http2",
+    "InstalledVersion": "4.1.100.Final",
+    "FixedVersion": "4.2.4.Final, 4.1.124.Final",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2025-58056",
+    "Package": "io.netty:netty-codec-http",
+    "InstalledVersion": "4.1.100.Final",
+    "FixedVersion": "4.1.125.Final, 4.2.5.Final",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2025-58057",
+    "Package": "io.netty:netty-codec",
+    "InstalledVersion": "4.1.100.Final",
+    "FixedVersion": "4.1.125.Final",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2025-59419",
+    "Package": "io.netty:netty-codec-smtp",
+    "InstalledVersion": "4.1.111.Final",
+    "FixedVersion": "4.2.7.Final, 4.1.128.Final",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2025-66566",
+    "Package": "org.lz4:lz4-java",
+    "InstalledVersion": "1.8.0",
+    "FixedVersion": "",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2025-67721",
+    "Package": "io.airlift:aircompressor",
+    "InstalledVersion": "0.27",
+    "FixedVersion": "2.0.3",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2025-67735",
+    "Package": "io.netty:netty-codec-http",
+    "InstalledVersion": "4.1.100.Final",
+    "FixedVersion": "4.2.8.Final, 4.1.129.Final",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2025-68161",
+    "Package": "org.apache.logging.log4j:log4j-core",
+    "InstalledVersion": "2.24.3",
+    "FixedVersion": "2.25.3",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-1002",
+    "Package": "io.vertx:vertx-core",
+    "InstalledVersion": "4.3.5",
+    "FixedVersion": "4.5.24, 5.0.7",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-10050",
+    "Package": "org.eclipse.jetty:jetty-security",
+    "InstalledVersion": "12.0.9",
+    "FixedVersion": "9.4.63, 10.0.31, 11.0.31, 12.0.36, 12.1.10",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-10051",
+    "Package": "org.eclipse.jetty:jetty-server",
+    "InstalledVersion": "12.0.9",
+    "FixedVersion": "12.0.36, 12.1.10",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-102554",
+    "Package": "com.google.guava:guava",
+    "InstalledVersion": "14.0.1",
+    "FixedVersion": "33.7.2",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-106449",
+    "Package": "org.lz4:lz4-java",
+    "InstalledVersion": "1.8.0",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2026-106450",
+    "Package": "org.lz4:lz4-java",
+    "InstalledVersion": "1.8.0",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-106451",
+    "Package": "org.lz4:lz4-java",
+    "InstalledVersion": "1.8.0",
+    "FixedVersion": "",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-106452",
+    "Package": "org.lz4:lz4-java",
+    "InstalledVersion": "1.8.0",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-106453",
+    "Package": "org.lz4:lz4-java",
+    "InstalledVersion": "1.8.0",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-108106",
+    "Package": "org.xerial.snappy:snappy-java",
+    "InstalledVersion": "1.1.10.4",
+    "FixedVersion": "1.1.10.9",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-116590",
+    "Package": "org.xerial.snappy:snappy-java",
+    "InstalledVersion": "1.1.10.4",
+    "FixedVersion": "1.1.10.9",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-1605",
+    "Package": "org.eclipse.jetty:jetty-server",
+    "InstalledVersion": "12.0.9",
+    "FixedVersion": "12.1.6, 12.0.32",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-18401",
+    "Package": "com.fasterxml.jackson.core:jackson-core",
+    "InstalledVersion": "2.15.0",
+    "FixedVersion": "2.21.1, 2.18.6",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-19032",
+    "Package": "com.fasterxml.jackson.core:jackson-databind",
+    "InstalledVersion": "2.12.7.1",
+    "FixedVersion": "2.18.10, 2.21.6, 2.22.2",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-22733",
+    "Package": "org.springframework.boot:spring-boot-starter-actuator",
+    "InstalledVersion": "3.3.0",
+    "FixedVersion": "4.0.4, 3.5.12",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-22735",
+    "Package": "org.springframework:spring-webmvc",
+    "InstalledVersion": "6.1.8",
+    "FixedVersion": "7.0.6, 6.2.17",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2026-22737",
+    "Package": "org.springframework:spring-webmvc",
+    "InstalledVersion": "6.1.8",
+    "FixedVersion": "7.0.6, 6.2.17",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-22741",
+    "Package": "org.springframework:spring-webmvc",
+    "InstalledVersion": "6.1.8",
+    "FixedVersion": "7.0.7, 6.2.18",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2026-22745",
+    "Package": "org.springframework:spring-webmvc",
+    "InstalledVersion": "6.1.8",
+    "FixedVersion": "7.0.7, 6.2.18",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-2332",
+    "Package": "org.eclipse.jetty:jetty-http",
+    "InstalledVersion": "12.0.9",
+    "FixedVersion": "12.1.7, 12.0.33, 11.0.29, 10.0.28, 9.4.60",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-24400",
+    "Package": "org.assertj:assertj-core",
+    "InstalledVersion": "3.26.3",
+    "FixedVersion": "3.27.7",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-27478",
+    "Package": "io.unitycatalog:unitycatalog-server",
+    "InstalledVersion": "0.3.0-SNAPSHOT",
+    "FixedVersion": "0.4.1",
+    "Severity": 4
+   },
+   {
+    "ID": "CVE-2026-32773",
+    "Package": "org.apache.spark:spark-core_2.12",
+    "InstalledVersion": "3.5.3",
+    "FixedVersion": "3.5.8",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-33870",
+    "Package": "io.netty:netty-codec-http",
+    "InstalledVersion": "4.1.100.Final",
+    "FixedVersion": "4.1.132.Final, 4.2.10.Final",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-33871",
+    "Package": "io.netty:netty-codec-http2",
+    "InstalledVersion": "4.1.100.Final",
+    "FixedVersion": "4.1.132.Final, 4.2.11.Final",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-34477",
+    "Package": "org.apache.logging.log4j:log4j-core",
+    "InstalledVersion": "2.24.3",
+    "FixedVersion": "2.25.4",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-34478",
+    "Package": "org.apache.logging.log4j:log4j-core",
+    "InstalledVersion": "2.24.3",
+    "FixedVersion": "2.25.4",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-34479",
+    "Package": "org.apache.logging.log4j:log4j-core",
+    "InstalledVersion": "2.24.3",
+    "FixedVersion": "2.25.4",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-34480",
+    "Package": "org.apache.logging.log4j:log4j-core",
+    "InstalledVersion": "2.24.3",
+    "FixedVersion": "2.25.4",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-40973",
+    "Package": "org.springframework.boot:spring-boot",
+    "InstalledVersion": "3.3.0",
+    "FixedVersion": "4.0.6, 3.5.14",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-40984",
+    "Package": "io.micrometer:micrometer-core",
+    "InstalledVersion": "1.13.0",
+    "FixedVersion": "1.16.6, 1.15.12",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-41001",
+    "Package": "org.springframework.boot:spring-boot-autoconfigure",
+    "InstalledVersion": "3.3.0",
+    "FixedVersion": "4.0.7, 3.5.15",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-41417",
+    "Package": "io.netty:netty-codec-http",
+    "InstalledVersion": "4.1.100.Final",
+    "FixedVersion": "4.1.133.Final, 4.2.13.Final",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-41841",
+    "Package": "org.springframework:spring-webmvc",
+    "InstalledVersion": "6.1.8",
+    "FixedVersion": "7.0.8, 6.2.19",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-41842",
+    "Package": "org.springframework:spring-webmvc",
+    "InstalledVersion": "6.1.8",
+    "FixedVersion": "7.0.8, 6.2.19",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-41843",
+    "Package": "org.springframework:spring-webmvc",
+    "InstalledVersion": "6.1.8",
+    "FixedVersion": "7.0.8, 6.2.19",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-41844",
+    "Package": "org.springframework:spring-webmvc",
+    "InstalledVersion": "6.1.8",
+    "FixedVersion": "7.0.8, 6.2.19",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-41845",
+    "Package": "org.springframework:spring-webmvc",
+    "InstalledVersion": "6.1.8",
+    "FixedVersion": "7.0.8, 6.2.19",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-41846",
+    "Package": "org.springframework:spring-webmvc",
+    "InstalledVersion": "6.1.8",
+    "FixedVersion": "7.0.8, 6.2.19",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-41848",
+    "Package": "org.springframework:spring-core",
+    "InstalledVersion": "6.1.11",
+    "FixedVersion": "7.0.8, 6.2.19",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2026-41850",
+    "Package": "org.springframework:spring-expression",
+    "InstalledVersion": "6.1.11",
+    "FixedVersion": "7.0.8, 6.2.19",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-41851",
+    "Package": "org.springframework:spring-expression",
+    "InstalledVersion": "6.1.11",
+    "FixedVersion": "7.0.8, 6.2.19",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-41852",
+    "Package": "org.springframework:spring-expression",
+    "InstalledVersion": "6.1.11",
+    "FixedVersion": "7.0.8, 6.2.19",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2026-41853",
+    "Package": "org.springframework:spring-webmvc",
+    "InstalledVersion": "6.1.8",
+    "FixedVersion": "7.0.8, 6.2.19",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-42198",
+    "Package": "org.postgresql:postgresql",
+    "InstalledVersion": "42.7.2",
+    "FixedVersion": "42.7.11",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-42578",
+    "Package": "io.netty:netty-handler-proxy",
+    "InstalledVersion": "4.1.111.Final",
+    "FixedVersion": "4.1.133.Final, 4.2.13.Final",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2026-42579",
+    "Package": "io.netty:netty-codec-dns",
+    "InstalledVersion": "4.1.111.Final",
+    "FixedVersion": "4.2.13.Final, 4.1.133.Final",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-42580",
+    "Package": "io.netty:netty-codec-http",
+    "InstalledVersion": "4.1.100.Final",
+    "FixedVersion": "4.2.13.Final, 4.1.133.Final",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-42581",
+    "Package": "io.netty:netty-codec-http",
+    "InstalledVersion": "4.1.100.Final",
+    "FixedVersion": "4.2.13.Final, 4.1.133.Final",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-42583",
+    "Package": "io.netty:netty-codec",
+    "InstalledVersion": "4.1.100.Final",
+    "FixedVersion": "4.1.133.Final",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-42584",
+    "Package": "io.netty:netty-codec-http",
+    "InstalledVersion": "4.1.100.Final",
+    "FixedVersion": "4.2.13.Final, 4.1.133.Final",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-42585",
+    "Package": "io.netty:netty-codec-http",
+    "InstalledVersion": "4.1.100.Final",
+    "FixedVersion": "4.2.13.Final, 4.1.133.Final",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-42586",
+    "Package": "io.netty:netty-codec-redis",
+    "InstalledVersion": "4.1.111.Final",
+    "FixedVersion": "4.2.13.Final, 4.1.133.Final",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-42587",
+    "Package": "io.netty:netty-codec-http",
+    "InstalledVersion": "4.1.100.Final",
+    "FixedVersion": "4.2.13.Final, 4.1.133.Final",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-42587",
+    "Package": "io.netty:netty-codec-http2",
+    "InstalledVersion": "4.1.100.Final",
+    "FixedVersion": "4.2.13.Final, 4.1.133.Final",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-44248",
+    "Package": "io.netty:netty-codec-mqtt",
+    "InstalledVersion": "4.1.111.Final",
+    "FixedVersion": "4.2.13.Final, 4.1.133.Final",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-44249",
+    "Package": "io.netty:netty-handler",
+    "InstalledVersion": "4.1.100.Final",
+    "FixedVersion": "4.2.15.Final, 4.1.135.Final",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-44250",
+    "Package": "io.netty:netty-codec-redis",
+    "InstalledVersion": "4.1.111.Final",
+    "FixedVersion": "4.2.15.Final, 4.1.135.Final",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-44890",
+    "Package": "io.netty:netty-codec-redis",
+    "InstalledVersion": "4.1.111.Final",
+    "FixedVersion": "4.2.15.Final, 4.1.135.Final",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-44891",
+    "Package": "io.netty:netty-codec-stomp",
+    "InstalledVersion": "4.1.111.Final",
+    "FixedVersion": "4.2.16.Final, 4.1.136.Final",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-44893",
+    "Package": "io.netty:netty-codec-haproxy",
+    "InstalledVersion": "4.1.111.Final",
+    "FixedVersion": "4.2.15.Final, 4.1.135.Final",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-45205",
+    "Package": "org.apache.commons:commons-configuration2",
+    "InstalledVersion": "2.8.0",
+    "FixedVersion": "2.15.0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-45416",
+    "Package": "io.netty:netty-handler",
+    "InstalledVersion": "4.1.100.Final",
+    "FixedVersion": "4.2.15.Final, 4.1.135.Final",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-45536",
+    "Package": "io.netty:netty-transport-native-epoll",
+    "InstalledVersion": "4.1.111.Final",
+    "FixedVersion": "4.2.15.Final, 4.1.135.Final",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-45536",
+    "Package": "io.netty:netty-transport-native-kqueue",
+    "InstalledVersion": "4.1.111.Final",
+    "FixedVersion": "4.2.15.Final, 4.1.135.Final",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-45673",
+    "Package": "io.netty:netty-resolver-dns",
+    "InstalledVersion": "4.1.111.Final",
+    "FixedVersion": "4.2.15.Final, 4.1.135.Final",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-45674",
+    "Package": "io.netty:netty-resolver-dns",
+    "InstalledVersion": "4.1.111.Final",
+    "FixedVersion": "4.2.15.Final, 4.1.135.Final",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-46340",
+    "Package": "io.netty:netty-transport-sctp",
+    "InstalledVersion": "4.1.111.Final",
+    "FixedVersion": "4.2.15.Final, 4.1.135.Final",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-47244",
+    "Package": "io.netty:netty-codec-http2",
+    "InstalledVersion": "4.1.100.Final",
+    "FixedVersion": "4.2.15.Final, 4.1.135.Final",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-4738",
+    "Package": "zlib",
+    "InstalledVersion": "1.3.2-r1",
+    "FixedVersion": "1.4-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-47691",
+    "Package": "io.netty:netty-resolver-dns",
+    "InstalledVersion": "4.1.111.Final",
+    "FixedVersion": "4.2.15.Final, 4.1.135.Final",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-47884",
+    "Package": "org.springframework:spring-webmvc",
+    "InstalledVersion": "6.1.8",
+    "FixedVersion": "7.0.9",
+    "Severity": 4
+   },
+   {
+    "ID": "CVE-2026-48006",
+    "Package": "io.netty:netty-codec-redis",
+    "InstalledVersion": "4.1.111.Final",
+    "FixedVersion": "4.2.15.Final, 4.1.135.Final",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-48043",
+    "Package": "io.netty:netty-codec-http2",
+    "InstalledVersion": "4.1.100.Final",
+    "FixedVersion": "4.1.135.Final, 4.2.15.Final",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-48059",
+    "Package": "io.netty:netty-codec-haproxy",
+    "InstalledVersion": "4.1.111.Final",
+    "FixedVersion": "4.2.15.Final, 4.1.135.Final",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-49844",
+    "Package": "org.apache.logging.log4j:log4j-api",
+    "InstalledVersion": "2.24.3",
+    "FixedVersion": "2.25.5, 2.26.1",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-50010",
+    "Package": "io.netty:netty-handler",
+    "InstalledVersion": "4.1.100.Final",
+    "FixedVersion": "4.2.15.Final, 4.1.135.Final",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-50011",
+    "Package": "io.netty:netty-codec-redis",
+    "InstalledVersion": "4.1.111.Final",
+    "FixedVersion": "4.2.15.Final, 4.1.135.Final",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-50020",
+    "Package": "io.netty:netty-codec-http",
+    "InstalledVersion": "4.1.100.Final",
+    "FixedVersion": "4.2.15.Final, 4.1.135.Final",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-50193",
+    "Package": "com.fasterxml.jackson.core:jackson-databind",
+    "InstalledVersion": "2.12.7.1",
+    "FixedVersion": "2.14.0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-50560",
+    "Package": "io.netty:netty-codec-http2",
+    "InstalledVersion": "4.1.100.Final",
+    "FixedVersion": "4.2.15.Final, 4.1.135.Final",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-54399",
+    "Package": "org.apache.httpcomponents.core5:httpcore5",
+    "InstalledVersion": "5.3.1",
+    "FixedVersion": "5.4.3, 5.5-beta2",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-54428",
+    "Package": "org.apache.httpcomponents.core5:httpcore5-h2",
+    "InstalledVersion": "5.3.1",
+    "FixedVersion": "5.4.3, 5.5-beta2",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-54512",
+    "Package": "com.fasterxml.jackson.core:jackson-databind",
+    "InstalledVersion": "2.12.7.1",
+    "FixedVersion": "2.18.8, 3.1.4, 2.21.4",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-54513",
+    "Package": "com.fasterxml.jackson.core:jackson-databind",
+    "InstalledVersion": "2.12.7.1",
+    "FixedVersion": "2.18.8, 2.21.4, 3.1.4",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-54514",
+    "Package": "com.fasterxml.jackson.core:jackson-databind",
+    "InstalledVersion": "2.12.7.1",
+    "FixedVersion": "2.18.8, 2.21.4",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-54515",
+    "Package": "com.fasterxml.jackson.core:jackson-databind",
+    "InstalledVersion": "2.12.7.1",
+    "FixedVersion": "3.1.4, 2.18.9, 2.21.5, 2.22.1",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-55831",
+    "Package": "io.netty:netty-codec-http",
+    "InstalledVersion": "4.1.100.Final",
+    "FixedVersion": "4.2.16.Final, 4.1.136.Final",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-55833",
+    "Package": "io.netty:netty-codec-http",
+    "InstalledVersion": "4.1.100.Final",
+    "FixedVersion": "4.2.16.Final, 4.1.136.Final",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-55851",
+    "Package": "io.netty:netty-codec-haproxy",
+    "InstalledVersion": "4.1.111.Final",
+    "FixedVersion": "4.2.16.Final, 4.1.136.Final",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-56740",
+    "Package": "org.jline:jline-remote-telnet",
+    "InstalledVersion": "3.9.0",
+    "FixedVersion": "4.2.1, 4.0.16, 3.30.14",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-56741",
+    "Package": "org.jline:jline-remote-telnet",
+    "InstalledVersion": "3.9.0",
+    "FixedVersion": "4.2.1, 4.0.16, 3.30.14",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-56745",
+    "Package": "io.netty:netty-codec-http",
+    "InstalledVersion": "4.1.100.Final",
+    "FixedVersion": "4.2.16.Final, 4.1.136.Final",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-56746",
+    "Package": "io.netty:netty-codec-http",
+    "InstalledVersion": "4.1.100.Final",
+    "FixedVersion": "4.2.16.Final, 4.1.136.Final",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-56817",
+    "Package": "io.netty:netty-codec-xml",
+    "InstalledVersion": "4.1.111.Final",
+    "FixedVersion": "4.2.16.Final, 4.1.136.Final",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-56818",
+    "Package": "io.netty:netty-codec-redis",
+    "InstalledVersion": "4.1.111.Final",
+    "FixedVersion": "4.1.136.Final, 4.2.16.Final",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-56819",
+    "Package": "io.netty:netty-codec-http2",
+    "InstalledVersion": "4.1.100.Final",
+    "FixedVersion": "4.2.16.Final, 4.1.136.Final",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-56820",
+    "Package": "io.netty:netty-handler-ssl-ocsp",
+    "InstalledVersion": "4.1.111.Final",
+    "FixedVersion": "4.2.16.Final, 4.1.136.Final",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-56821",
+    "Package": "io.netty:netty-handler-ssl-ocsp",
+    "InstalledVersion": "4.1.111.Final",
+    "FixedVersion": "4.2.16.Final, 4.1.136.Final",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-56822",
+    "Package": "io.netty:netty-handler-ssl-ocsp",
+    "InstalledVersion": "4.1.111.Final",
+    "FixedVersion": "4.2.16.Final, 4.1.136.Final",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-57914",
+    "Package": "org.apache.kerby:kerby-asn1",
+    "InstalledVersion": "2.0.3",
+    "FixedVersion": "2.1.2",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-57915",
+    "Package": "org.apache.kerby:kerb-server",
+    "InstalledVersion": "2.0.3",
+    "FixedVersion": "2.1.2",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-59171",
+    "Package": "org.json:json",
+    "InstalledVersion": "20240303",
+    "FixedVersion": "20260719",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-59888",
+    "Package": "com.fasterxml.jackson.core:jackson-databind",
+    "InstalledVersion": "2.15.0",
+    "FixedVersion": "2.18.8, 2.21.4",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-59889",
+    "Package": "com.fasterxml.jackson.core:jackson-databind",
+    "InstalledVersion": "2.12.7.1",
+    "FixedVersion": "2.21.5, 2.18.9, 2.22.1",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-59898",
+    "Package": "io.netty:netty-codec-http",
+    "InstalledVersion": "4.1.100.Final",
+    "FixedVersion": "4.2.16.Final, 4.1.136.Final",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-59899",
+    "Package": "io.netty:netty-codec-http",
+    "InstalledVersion": "4.1.100.Final",
+    "FixedVersion": "4.2.16.Final, 4.1.136.Final",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-59900",
+    "Package": "io.netty:netty-codec-http2",
+    "InstalledVersion": "4.1.100.Final",
+    "FixedVersion": "4.2.16.Final, 4.1.136.Final",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-59901",
+    "Package": "io.netty:netty-codec",
+    "InstalledVersion": "4.1.100.Final",
+    "FixedVersion": "4.1.136.Final",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-59902",
+    "Package": "io.netty:netty-transport-sctp",
+    "InstalledVersion": "4.1.111.Final",
+    "FixedVersion": "4.2.17.Final, 4.1.137.Final",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-59903",
+    "Package": "io.netty:netty-codec-http",
+    "InstalledVersion": "4.1.100.Final",
+    "FixedVersion": "4.2.17.Final, 4.1.137.Final",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-59919",
+    "Package": "io.netty:netty-codec-haproxy",
+    "InstalledVersion": "4.1.111.Final",
+    "FixedVersion": "4.2.16.Final, 4.1.136.Final",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-59920",
+    "Package": "io.netty:netty-codec-stomp",
+    "InstalledVersion": "4.1.111.Final",
+    "FixedVersion": "4.2.16.Final, 4.1.136.Final",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-59921",
+    "Package": "io.netty:netty-codec-http",
+    "InstalledVersion": "4.1.100.Final",
+    "FixedVersion": "4.2.16.Final, 4.1.136.Final",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-59949",
+    "Package": "org.lz4:lz4-java",
+    "InstalledVersion": "1.8.0",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-64607",
+    "Package": "org.apache.httpcomponents.client5:httpclient5",
+    "InstalledVersion": "5.4.1",
+    "FixedVersion": "5.6.3",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-6790",
+    "Package": "org.eclipse.jetty:jetty-server",
+    "InstalledVersion": "12.0.9",
+    "FixedVersion": "12.0.35, 12.1.9",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-68494",
+    "Package": "com.fasterxml.jackson.core:jackson-core",
+    "InstalledVersion": "2.12.7",
+    "FixedVersion": "2.18.8, 2.21.4",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-68497",
+    "Package": "com.fasterxml.jackson.core:jackson-databind",
+    "InstalledVersion": "2.15.0",
+    "FixedVersion": "2.18.10, 2.21.6, 2.22.2",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-6860",
+    "Package": "io.vertx:vertx-core",
+    "InstalledVersion": "4.3.5",
+    "FixedVersion": "4.5.27, 5.0.12",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-73507",
+    "Package": "io.netty:netty-codec-xml",
+    "InstalledVersion": "4.1.111.Final",
+    "FixedVersion": "4.2.16.Final, 4.1.136.Final",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-73508",
+    "Package": "io.netty:netty-codec-dns",
+    "InstalledVersion": "4.1.111.Final",
+    "FixedVersion": "4.2.16.Final, 4.1.136.Final",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-75595",
+    "Package": "io.netty:netty-handler",
+    "InstalledVersion": "4.1.100.Final",
+    "FixedVersion": "4.2.17.Final, 4.1.137.Final",
+    "Severity": 4
+   },
+   {
+    "ID": "CVE-2026-75596",
+    "Package": "io.netty:netty-handler",
+    "InstalledVersion": "4.1.100.Final",
+    "FixedVersion": "4.2.17.Final, 4.1.137.Final",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-77310",
+    "Package": "com.fasterxml.jackson.core:jackson-databind",
+    "InstalledVersion": "2.12.7.1",
+    "FixedVersion": "2.18.9, 2.21.5, 2.22.1",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-77420",
+    "Package": "org.jline:jline-reader",
+    "InstalledVersion": "3.9.0",
+    "FixedVersion": "4.3.1, 3.30.15",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-77421",
+    "Package": "org.jline:jline-builtins",
+    "InstalledVersion": "3.9.0",
+    "FixedVersion": "4.3.1, 3.30.15",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-77422",
+    "Package": "org.jline:jline-builtins",
+    "InstalledVersion": "3.9.0",
+    "FixedVersion": "4.3.1, 3.30.15",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-77423",
+    "Package": "org.jline:jline-builtins",
+    "InstalledVersion": "3.9.0",
+    "FixedVersion": "3.30.15, 4.3.1",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-83557",
+    "Package": "com.fasterxml.jackson.core:jackson-databind",
+    "InstalledVersion": "2.12.7.1",
+    "FixedVersion": "2.18.10, 2.21.6, 2.22.2",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-8384",
+    "Package": "org.eclipse.jetty:jetty-util",
+    "InstalledVersion": "12.0.9",
+    "FixedVersion": "12.0.35, 12.1.9",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-89407",
+    "Package": "com.fasterxml.jackson.core:jackson-core",
+    "InstalledVersion": "2.17.0",
+    "FixedVersion": "2.18.11, 2.21.7, 2.22.3",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-89425",
+    "Package": "com.fasterxml.jackson.core:jackson-core",
+    "InstalledVersion": "2.12.7",
+    "FixedVersion": "2.21.7, 2.22.3, 2.18.11",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-91776",
+    "Package": "com.fasterxml.jackson.core:jackson-databind",
+    "InstalledVersion": "2.12.7.1",
+    "FixedVersion": "2.18.11, 2.21.7, 2.22.3",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-91777",
+    "Package": "com.fasterxml.jackson.core:jackson-databind",
+    "InstalledVersion": "2.12.7.1",
+    "FixedVersion": "2.21.7, 2.18.11, 2.22.3",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-93451",
+    "Package": "org.xerial.snappy:snappy-java",
+    "InstalledVersion": "1.1.10.4",
+    "FixedVersion": "1.1.10.9",
+    "Severity": 3
+   },
+   {
+    "ID": "GHSA-443w-3rq3-5m5h",
+    "Package": "software.amazon.awssdk:cloudfront",
+    "InstalledVersion": "2.23.19",
+    "FixedVersion": "2.41.30",
+    "Severity": 3
+   },
+   {
+    "ID": "GHSA-mhm7-754m-9p8w",
+    "Package": "com.fasterxml.jackson.core:jackson-databind",
+    "InstalledVersion": "2.18.2",
+    "FixedVersion": "2.18.9, 2.21.5",
+    "Severity": 2
+   },
+   {
+    "ID": "GHSA-xpw8-rcwv-8f8p",
+    "Package": "io.netty:netty-codec-http2",
+    "InstalledVersion": "4.1.96.Final",
+    "FixedVersion": "4.1.100.Final",
+    "Severity": 3
+   }
+  ]
+ },
+ "OS": "alpine 3.21.10",
+ "EOSL": true,
+ "Packages": [
+  {
+   "name": "alpine-baselayout",
+   "version": "3.6.8-r1",
+   "source": "alpine-baselayout"
+  },
+  {
+   "name": "alpine-baselayout-data",
+   "version": "3.6.8-r1",
+   "source": "alpine-baselayout"
+  },
+  {
+   "name": "alpine-keys",
+   "version": "2.5-r0",
+   "source": "alpine-keys"
+  },
+  {
+   "name": "alpine-release",
+   "version": "3.21.10-r0",
+   "source": "alpine-base"
+  },
+  {
+   "name": "apk-tools",
+   "version": "2.14.13-r0",
+   "source": "apk-tools"
+  },
+  {
+   "name": "bash",
+   "version": "5.2.37-r0",
+   "source": "bash"
+  },
+  {
+   "name": "busybox",
+   "version": "1.37.0-r14",
+   "source": "busybox"
+  },
+  {
+   "name": "busybox-binsh",
+   "version": "1.37.0-r14",
+   "source": "busybox"
+  },
+  {
+   "name": "ca-certificates-bundle",
+   "version": "20261020-r0",
+   "source": "ca-certificates"
+  },
+  {
+   "name": "libcrypto3",
+   "version": "3.3.7-r2",
+   "source": "openssl"
+  },
+  {
+   "name": "libncursesw",
+   "version": "6.5_p20241006-r3",
+   "source": "ncurses"
+  },
+  {
+   "name": "libssl3",
+   "version": "3.3.7-r2",
+   "source": "openssl"
+  },
+  {
+   "name": "musl",
+   "version": "1.2.5-r12",
+   "source": "musl"
+  },
+  {
+   "name": "musl-utils",
+   "version": "1.2.5-r12",
+   "source": "musl"
+  },
+  {
+   "name": "ncurses-terminfo-base",
+   "version": "6.5_p20241006-r3",
+   "source": "ncurses"
+  },
+  {
+   "name": "readline",
+   "version": "8.2.13-r0",
+   "source": "readline"
+  },
+  {
+   "name": "scanelf",
+   "version": "1.3.8-r1",
+   "source": "pax-utils"
+  },
+  {
+   "name": "ssl_client",
+   "version": "1.37.0-r14",
+   "source": "busybox"
+  },
+  {
+   "name": "zlib",
+   "version": "1.3.2-r1",
+   "source": "zlib"
+  },
+  {
+   "name": "com.aayushatharva.brotli4j:brotli4j",
+   "version": "1.16.0"
+  },
+  {
+   "name": "com.aayushatharva.brotli4j:service",
+   "version": "1.16.0"
+  },
+  {
+   "name": "com.adobe.testing:s3mock",
+   "version": "3.9.1"
+  },
+  {
+   "name": "com.adobe.testing:s3mock-junit5",
+   "version": "3.9.1"
+  },
+  {
+   "name": "com.adobe.testing:s3mock-testsupport-common",
+   "version": "3.9.1"
+  },
+  {
+   "name": "com.amazonaws:aws-java-sdk-core",
+   "version": "1.12.729"
+  },
+  {
+   "name": "com.amazonaws:aws-java-sdk-kms",
+   "version": "1.12.729"
+  },
+  {
+   "name": "com.amazonaws:aws-java-sdk-s3",
+   "version": "1.12.729"
+  },
+  {
+   "name": "com.amazonaws:jmespath-java",
+   "version": "1.12.729"
+  },
+  {
+   "name": "com.auth0:java-jwt",
+   "version": "4.4.0"
+  },
+  {
+   "name": "com.auth0:jwks-rsa",
+   "version": "0.22.1"
+  },
+  {
+   "name": "com.azure:azure-core",
+   "version": "1.51.0"
+  },
+  {
+   "name": "com.azure:azure-core-http-netty",
+   "version": "1.15.3"
+  },
+  {
+   "name": "com.azure:azure-identity",
+   "version": "1.13.2"
+  },
+  {
+   "name": "com.azure:azure-json",
+   "version": "1.2.0"
+  },
+  {
+   "name": "com.azure:azure-storage-blob",
+   "version": "12.27.0"
+  },
+  {
+   "name": "com.azure:azure-storage-common",
+   "version": "12.26.0"
+  },
+  {
+   "name": "com.azure:azure-storage-file-datalake",
+   "version": "12.20.0"
+  },
+  {
+   "name": "com.azure:azure-storage-internal-avro",
+   "version": "12.12.0"
+  },
+  {
+   "name": "com.azure:azure-xml",
+   "version": "1.1.0"
+  },
+  {
+   "name": "com.clearspring.analytics:stream",
+   "version": "2.9.6"
+  },
+  {
+   "name": "com.esotericsoftware:kryo-shaded",
+   "version": "4.0.2"
+  },
+  {
+   "name": "com.esotericsoftware:minlog",
+   "version": "1.3.0"
+  },
+  {
+   "name": "com.esotericsoftware:reflectasm",
+   "version": "1.11.3"
+  },
+  {
+   "name": "com.fasterxml.jackson.core:jackson-annotations",
+   "version": "2.12.7"
+  },
+  {
+   "name": "com.fasterxml.jackson.core:jackson-annotations",
+   "version": "2.13.2"
+  },
+  {
+   "name": "com.fasterxml.jackson.core:jackson-annotations",
+   "version": "2.13.4"
+  },
+  {
+   "name": "com.fasterxml.jackson.core:jackson-annotations",
+   "version": "2.15.0"
+  },
+  {
+   "name": "com.fasterxml.jackson.core:jackson-annotations",
+   "version": "2.17.0"
+  },
+  {
+   "name": "com.fasterxml.jackson.core:jackson-annotations",
+   "version": "2.18.2"
+  },
+  {
+   "name": "com.fasterxml.jackson.core:jackson-core",
+   "version": "2.12.7"
+  },
+  {
+   "name": "com.fasterxml.jackson.core:jackson-core",
+   "version": "2.13.2"
+  },
+  {
+   "name": "com.fasterxml.jackson.core:jackson-core",
+   "version": "2.13.4"
+  },
+  {
+   "name": "com.fasterxml.jackson.core:jackson-core",
+   "version": "2.15.0"
+  },
+  {
+   "name": "com.fasterxml.jackson.core:jackson-core",
+   "version": "2.17.0"
+  },
+  {
+   "name": "com.fasterxml.jackson.core:jackson-core",
+   "version": "2.18.2"
+  },
+  {
+   "name": "com.fasterxml.jackson.core:jackson-databind",
+   "version": "2.12.7.1"
+  },
+  {
+   "name": "com.fasterxml.jackson.core:jackson-databind",
+   "version": "2.13.2.2"
+  },
+  {
+   "name": "com.fasterxml.jackson.core:jackson-databind",
+   "version": "2.13.4.2"
+  },
+  {
+   "name": "com.fasterxml.jackson.core:jackson-databind",
+   "version": "2.15.0"
+  },
+  {
+   "name": "com.fasterxml.jackson.core:jackson-databind",
+   "version": "2.17.0"
+  },
+  {
+   "name": "com.fasterxml.jackson.core:jackson-databind",
+   "version": "2.18.2"
+  },
+  {
+   "name": "com.fasterxml.jackson.dataformat:jackson-dataformat-cbor",
+   "version": "2.12.6"
+  },
+  {
+   "name": "com.fasterxml.jackson.dataformat:jackson-dataformat-xml",
+   "version": "2.15.0"
+  },
+  {
+   "name": "com.fasterxml.jackson.dataformat:jackson-dataformat-xml",
+   "version": "2.17.1"
+  },
+  {
+   "name": "com.fasterxml.jackson.dataformat:jackson-dataformat-yaml",
+   "version": "2.17.0"
+  },
+  {
+   "name": "com.fasterxml.jackson.datatype:jackson-datatype-jdk8",
+   "version": "2.17.1"
+  },
+  {
+   "name": "com.fasterxml.jackson.datatype:jackson-datatype-jsr310",
+   "version": "2.17.0"
+  },
+  {
+   "name": "com.fasterxml.jackson.datatype:jackson-datatype-jsr310",
+   "version": "2.17.2"
+  },
+  {
+   "name": "com.fasterxml.jackson.jaxrs:jackson-jaxrs-base",
+   "version": "2.12.7"
+  },
+  {
+   "name": "com.fasterxml.jackson.jaxrs:jackson-jaxrs-json-provider",
+   "version": "2.12.7"
+  },
+  {
+   "name": "com.fasterxml.jackson.module:jackson-module-jaxb-annotations",
+   "version": "2.12.7"
+  },
+  {
+   "name": "com.fasterxml.jackson.module:jackson-module-parameter-names",
+   "version": "2.17.1"
+  },
+  {
+   "name": "com.fasterxml.jackson.module:jackson-module-scala",
+   "version": "2.15.0"
+  },
+  {
+   "name": "com.fasterxml.woodstox:woodstox-core",
+   "version": "5.4.0"
+  },
+  {
+   "name": "com.fasterxml.woodstox:woodstox-core",
+   "version": "6.5.1"
+  },
+  {
+   "name": "com.fasterxml.woodstox:woodstox-core",
+   "version": "6.6.2"
+  },
+  {
+   "name": "com.fasterxml:classmate",
+   "version": "1.5.1"
+  },
+  {
+   "name": "com.github.ben-manes.caffeine:caffeine",
+   "version": "2.9.3"
+  },
+  {
+   "name": "com.github.luben:zstd-jni",
+   "version": "1.5.0-1"
+  },
+  {
+   "name": "com.github.luben:zstd-jni",
+   "version": "1.5.5-4"
+  },
+  {
+   "name": "com.github.seancfoley:ipaddress",
+   "version": "5.4.2"
+  },
+  {
+   "name": "com.github.stephenc.jcip:jcip-annotations",
+   "version": "1.0-1"
+  },
+  {
+   "name": "com.github.stephenc.jcip:jcip-annotations",
+   "version": "1.0-1"
+  },
+  {
+   "name": "com.google.android:annotations",
+   "version": "4.1.1.4"
+  },
+  {
+   "name": "com.google.api-client:google-api-client",
+   "version": "2.2.0"
+  },
+  {
+   "name": "com.google.api-client:google-api-client-gson",
+   "version": "2.1.1"
+  },
+  {
+   "name": "com.google.api.grpc:gapic-google-cloud-storage-v2",
+   "version": "2.30.1-alpha"
+  },
+  {
+   "name": "com.google.api.grpc:grpc-google-cloud-storage-v2",
+   "version": "2.30.1-alpha"
+  },
+  {
+   "name": "com.google.api.grpc:proto-google-cloud-storage-v2",
+   "version": "2.30.1-alpha"
+  },
+  {
+   "name": "com.google.api.grpc:proto-google-common-protos",
+   "version": "2.29.0"
+  },
+  {
+   "name": "com.google.api.grpc:proto-google-iam-v1",
+   "version": "1.24.0"
+  },
+  {
+   "name": "com.google.api:api-common",
+   "version": "2.21.0"
+  },
+  {
+   "name": "com.google.api:gax",
+   "version": "2.38.0"
+  },
+  {
+   "name": "com.google.api:gax-grpc",
+   "version": "2.38.0"
+  },
+  {
+   "name": "com.google.api:gax-httpjson",
+   "version": "2.38.0"
+  },
+  {
+   "name": "com.google.apis:google-api-services-iamcredentials",
+   "version": "v1-rev20211203-2.0.0"
+  },
+  {
+   "name": "com.google.apis:google-api-services-storage",
+   "version": "v1-rev20231117-2.0.0"
+  },
+  {
+   "name": "com.google.apis:google-api-services-storage",
+   "version": "v1-rev20240105-2.0.0"
+  },
+  {
+   "name": "com.google.auth:google-auth-library-credentials",
+   "version": "1.20.0"
+  },
+  {
+   "name": "com.google.auth:google-auth-library-credentials",
+   "version": "1.22.0"
+  },
+  {
+   "name": "com.google.auth:google-auth-library-oauth2-http",
+   "version": "1.20.0"
+  },
+  {
+   "name": "com.google.auth:google-auth-library-oauth2-http",
+   "version": "1.22.0"
+  },
+  {
+   "name": "com.google.auto.value:auto-value-annotations",
+   "version": "1.10.4"
+  },
+  {
+   "name": "com.google.cloud.bigdataoss:util",
+   "version": "3.0.2"
+  },
+  {
+   "name": "com.google.cloud.bigdataoss:util-hadoop",
+   "version": "3.0.2"
+  },
+  {
+   "name": "com.google.cloud:google-cloud-core",
+   "version": "2.28.0"
+  },
+  {
+   "name": "com.google.cloud:google-cloud-core-grpc",
+   "version": "2.28.0"
+  },
+  {
+   "name": "com.google.cloud:google-cloud-core-http",
+   "version": "2.28.0"
+  },
+  {
+   "name": "com.google.cloud:google-cloud-storage",
+   "version": "2.30.1"
+  },
+  {
+   "name": "com.google.code.findbugs:jsr305",
+   "version": "3.0.2"
+  },
+  {
+   "name": "com.google.code.findbugs:jsr305",
+   "version": "3.0.2"
+  },
+  {
+   "name": "com.google.code.gson:gson",
+   "version": "2.10.1"
+  },
+  {
+   "name": "com.google.code.gson:gson",
+   "version": "2.10.1"
+  },
+  {
+   "name": "com.google.code.gson:gson",
+   "version": "2.9.0"
+  },
+  {
+   "name": "com.google.crypto.tink:tink",
+   "version": "1.9.0"
+  },
+  {
+   "name": "com.google.errorprone:error_prone_annotations",
+   "version": "2.10.0"
+  },
+  {
+   "name": "com.google.errorprone:error_prone_annotations",
+   "version": "2.18.0"
+  },
+  {
+   "name": "com.google.errorprone:error_prone_annotations",
+   "version": "2.18.0"
+  },
+  {
+   "name": "com.google.errorprone:error_prone_annotations",
+   "version": "2.18.0"
+  },
+  {
+   "name": "com.google.errorprone:error_prone_annotations",
+   "version": "2.23.0"
+  },
+  {
+   "name": "com.google.errorprone:error_prone_annotations",
+   "version": "2.26.1"
+  },
+  {
+   "name": "com.google.flatbuffers:flatbuffers-java",
+   "version": "1.12.0"
+  },
+  {
+   "name": "com.google.flogger:flogger",
+   "version": "0.7.4"
+  },
+  {
+   "name": "com.google.flogger:flogger-system-backend",
+   "version": "0.7"
+  },
+  {
+   "name": "com.google.flogger:google-extensions",
+   "version": "0.6"
+  },
+  {
+   "name": "com.google.guava:failureaccess",
+   "version": "1.0.1"
+  },
+  {
+   "name": "com.google.guava:failureaccess",
+   "version": "1.0.1"
+  },
+  {
+   "name": "com.google.guava:failureaccess",
+   "version": "1.0.1"
+  },
+  {
+   "name": "com.google.guava:failureaccess",
+   "version": "1.0.1"
+  },
+  {
+   "name": "com.google.guava:failureaccess",
+   "version": "1.0.2"
+  },
+  {
+   "name": "com.google.guava:failureaccess",
+   "version": "1.0.2"
+  },
+  {
+   "name": "com.google.guava:guava",
+   "version": "14.0.1"
+  },
+  {
+   "name": "com.google.guava:guava",
+   "version": "32.0.1-jre"
+  },
+  {
+   "name": "com.google.guava:guava",
+   "version": "32.0.1-jre"
+  },
+  {
+   "name": "com.google.guava:guava",
+   "version": "32.1.1-jre"
+  },
+  {
+   "name": "com.google.guava:guava",
+   "version": "32.1.3-jre"
+  },
+  {
+   "name": "com.google.guava:guava",
+   "version": "33.1.0-jre"
+  },
+  {
+   "name": "com.google.guava:guava",
+   "version": "33.4.0-jre"
+  },
+  {
+   "name": "com.google.guava:listenablefuture",
+   "version": "9999.0-empty-to-avoid-conflict-with-guava"
+  },
+  {
+   "name": "com.google.guava:listenablefuture",
+   "version": "9999.0-empty-to-avoid-conflict-with-guava"
+  },
+  {
+   "name": "com.google.guava:listenablefuture",
+   "version": "9999.0-empty-to-avoid-conflict-with-guava"
+  },
+  {
+   "name": "com.google.guava:listenablefuture",
+   "version": "9999.0-empty-to-avoid-conflict-with-guava"
+  },
+  {
+   "name": "com.google.guava:listenablefuture",
+   "version": "9999.0-empty-to-avoid-conflict-with-guava"
+  },
+  {
+   "name": "com.google.http-client:google-http-client",
+   "version": "1.43.3"
+  },
+  {
+   "name": "com.google.http-client:google-http-client-apache-v2",
+   "version": "1.42.3"
+  },
+  {
+   "name": "com.google.http-client:google-http-client-apache-v2",
+   "version": "1.43.3"
+  },
+  {
+   "name": "com.google.http-client:google-http-client-appengine",
+   "version": "1.43.3"
+  },
+  {
+   "name": "com.google.http-client:google-http-client-gson",
+   "version": "1.43.3"
+  },
+  {
+   "name": "com.google.http-client:google-http-client-jackson2",
+   "version": "1.43.3"
+  },
+  {
+   "name": "com.google.j2objc:j2objc-annotations",
+   "version": "2.8"
+  },
+  {
+   "name": "com.google.j2objc:j2objc-annotations",
+   "version": "2.8"
+  },
+  {
+   "name": "com.google.j2objc:j2objc-annotations",
+   "version": "2.8"
+  },
+  {
+   "name": "com.google.j2objc:j2objc-annotations",
+   "version": "2.8"
+  },
+  {
+   "name": "com.google.j2objc:j2objc-annotations",
+   "version": "3.0.0"
+  },
+  {
+   "name": "com.google.jimfs:jimfs",
+   "version": "1.3.0"
+  },
+  {
+   "name": "com.google.oauth-client:google-oauth-client",
+   "version": "1.34.1"
+  },
+  {
+   "name": "com.google.protobuf:protobuf-java",
+   "version": "3.19.6"
+  },
+  {
+   "name": "com.google.protobuf:protobuf-java",
+   "version": "3.21.12"
+  },
+  {
+   "name": "com.google.protobuf:protobuf-java",
+   "version": "3.25.1"
+  },
+  {
+   "name": "com.google.protobuf:protobuf-java-util",
+   "version": "3.25.1"
+  },
+  {
+   "name": "com.google.re2j:re2j",
+   "version": "1.1"
+  },
+  {
+   "name": "com.google.re2j:re2j",
+   "version": "1.7"
+  },
+  {
+   "name": "com.googlecode.aviator:aviator",
+   "version": "5.3.0"
+  },
+  {
+   "name": "com.h2database:h2",
+   "version": "2.2.224"
+  },
+  {
+   "name": "com.ibm.icu:icu4j",
+   "version": "69.1"
+  },
+  {
+   "name": "com.linecorp.armeria:armeria",
+   "version": "1.28.4"
+  },
+  {
+   "name": "com.microsoft.azure:azure-keyvault-core",
+   "version": "1.0.0"
+  },
+  {
+   "name": "com.microsoft.azure:azure-storage",
+   "version": "7.0.1"
+  },
+  {
+   "name": "com.microsoft.azure:msal4j",
+   "version": "1.16.2"
+  },
+  {
+   "name": "com.microsoft.azure:msal4j-persistence-extension",
+   "version": "1.3.0"
+  },
+  {
+   "name": "com.nimbusds:content-type",
+   "version": "2.3"
+  },
+  {
+   "name": "com.nimbusds:lang-tag",
+   "version": "1.7"
+  },
+  {
+   "name": "com.nimbusds:nimbus-jose-jwt",
+   "version": "9.31"
+  },
+  {
+   "name": "com.nimbusds:nimbus-jose-jwt",
+   "version": "9.37.3"
+  },
+  {
+   "name": "com.nimbusds:oauth2-oidc-sdk",
+   "version": "11.9.1"
+  },
+  {
+   "name": "com.ning:compress-lzf",
+   "version": "1.1.2"
+  },
+  {
+   "name": "com.sun.istack:istack-commons-runtime",
+   "version": "4.1.2"
+  },
+  {
+   "name": "com.sun.jersey:jersey-client",
+   "version": "1.19.4"
+  },
+  {
+   "name": "com.sun.jersey:jersey-core",
+   "version": "1.19.4"
+  },
+  {
+   "name": "com.sun.jersey:jersey-servlet",
+   "version": "1.19.4"
+  },
+  {
+   "name": "com.sun.xml.bind.jaxb:isorelax",
+   "version": "20090621"
+  },
+  {
+   "name": "com.sun.xml.bind.jaxb:isorelax",
+   "version": "20090621"
+  },
+  {
+   "name": "com.thoughtworks.paranamer:paranamer",
+   "version": "2.8"
+  },
+  {
+   "name": "com.twitter:chill-java",
+   "version": "0.10.0"
+  },
+  {
+   "name": "com.twitter:chill_2.12",
+   "version": "0.10.0"
+  },
+  {
+   "name": "com.unboundid.product.scim2:scim2-sdk-common",
+   "version": "3.1.0"
+  },
+  {
+   "name": "com.univocity:univocity-parsers",
+   "version": "2.9.1"
+  },
+  {
+   "name": "commons-beanutils:commons-beanutils",
+   "version": "1.9.4"
+  },
+  {
+   "name": "commons-cli:commons-cli",
+   "version": "1.5.0"
+  },
+  {
+   "name": "commons-cli:commons-cli",
+   "version": "1.7.0"
+  },
+  {
+   "name": "commons-cli:commons-cli",
+   "version": "1.7.0"
+  },
+  {
+   "name": "commons-codec:commons-codec",
+   "version": "1.11"
+  },
+  {
+   "name": "commons-codec:commons-codec",
+   "version": "1.15"
+  },
+  {
+   "name": "commons-codec:commons-codec",
+   "version": "1.15"
+  },
+  {
+   "name": "commons-codec:commons-codec",
+   "version": "1.16.1"
+  },
+  {
+   "name": "commons-codec:commons-codec",
+   "version": "1.16.1"
+  },
+  {
+   "name": "commons-codec:commons-codec",
+   "version": "1.17.1"
+  },
+  {
+   "name": "commons-codec:commons-codec",
+   "version": "1.17.1"
+  },
+  {
+   "name": "commons-collections:commons-collections",
+   "version": "3.2.2"
+  },
+  {
+   "name": "commons-collections:commons-collections",
+   "version": "3.2.2"
+  },
+  {
+   "name": "commons-io:commons-io",
+   "version": "2.14.0"
+  },
+  {
+   "name": "commons-io:commons-io",
+   "version": "2.16.1"
+  },
+  {
+   "name": "commons-io:commons-io",
+   "version": "2.16.1"
+  },
+  {
+   "name": "commons-io:commons-io",
+   "version": "2.16.1"
+  },
+  {
+   "name": "commons-io:commons-io",
+   "version": "2.16.1"
+  },
+  {
+   "name": "commons-logging:commons-logging",
+   "version": "1.2"
+  },
+  {
+   "name": "commons-logging:commons-logging",
+   "version": "1.2"
+  },
+  {
+   "name": "commons-net:commons-net",
+   "version": "3.9.0"
+  },
+  {
+   "name": "commons-pool:commons-pool",
+   "version": "1.6"
+  },
+  {
+   "name": "de.vandermeer:ascii-utf-themes",
+   "version": "0.0.1"
+  },
+  {
+   "name": "de.vandermeer:asciitable",
+   "version": "0.3.2"
+  },
+  {
+   "name": "de.vandermeer:char-translation",
+   "version": "0.0.2"
+  },
+  {
+   "name": "de.vandermeer:skb-interfaces",
+   "version": "0.0.1"
+  },
+  {
+   "name": "dev.failsafe:failsafe",
+   "version": "3.3.2"
+  },
+  {
+   "name": "dnsjava:dnsjava",
+   "version": "3.4.0"
+  },
+  {
+   "name": "io.airlift:aircompressor",
+   "version": "0.27"
+  },
+  {
+   "name": "io.delta:delta-kernel-api",
+   "version": "3.2.1"
+  },
+  {
+   "name": "io.delta:delta-kernel-defaults",
+   "version": "3.2.1"
+  },
+  {
+   "name": "io.delta:delta-spark_2.12",
+   "version": "3.2.1"
+  },
+  {
+   "name": "io.delta:delta-storage",
+   "version": "3.2.1"
+  },
+  {
+   "name": "io.dropwizard.metrics:metrics-core",
+   "version": "4.2.19"
+  },
+  {
+   "name": "io.dropwizard.metrics:metrics-graphite",
+   "version": "4.2.19"
+  },
+  {
+   "name": "io.dropwizard.metrics:metrics-jmx",
+   "version": "4.2.19"
+  },
+  {
+   "name": "io.dropwizard.metrics:metrics-json",
+   "version": "4.2.19"
+  },
+  {
+   "name": "io.dropwizard.metrics:metrics-jvm",
+   "version": "4.2.19"
+  },
+  {
+   "name": "io.grpc:grpc-alts",
+   "version": "1.59.1"
+  },
+  {
+   "name": "io.grpc:grpc-api",
+   "version": "1.59.1"
+  },
+  {
+   "name": "io.grpc:grpc-api",
+   "version": "1.62.2"
+  },
+  {
+   "name": "io.grpc:grpc-auth",
+   "version": "1.59.1"
+  },
+  {
+   "name": "io.grpc:grpc-context",
+   "version": "1.27.2"
+  },
+  {
+   "name": "io.grpc:grpc-context",
+   "version": "1.59.1"
+  },
+  {
+   "name": "io.grpc:grpc-core",
+   "version": "1.59.1"
+  },
+  {
+   "name": "io.grpc:grpc-googleapis",
+   "version": "1.59.1"
+  },
+  {
+   "name": "io.grpc:grpc-grpclb",
+   "version": "1.59.1"
+  },
+  {
+   "name": "io.grpc:grpc-inprocess",
+   "version": "1.59.1"
+  },
+  {
+   "name": "io.grpc:grpc-netty-shaded",
+   "version": "1.59.1"
+  },
+  {
+   "name": "io.grpc:grpc-protobuf",
+   "version": "1.59.1"
+  },
+  {
+   "name": "io.grpc:grpc-protobuf-lite",
+   "version": "1.59.1"
+  },
+  {
+   "name": "io.grpc:grpc-rls",
+   "version": "1.59.1"
+  },
+  {
+   "name": "io.grpc:grpc-services",
+   "version": "1.59.1"
+  },
+  {
+   "name": "io.grpc:grpc-stub",
+   "version": "1.59.1"
+  },
+  {
+   "name": "io.grpc:grpc-util",
+   "version": "1.59.1"
+  },
+  {
+   "name": "io.grpc:grpc-xds",
+   "version": "1.59.1"
+  },
+  {
+   "name": "io.micrometer:micrometer-commons",
+   "version": "1.13.0"
+  },
+  {
+   "name": "io.micrometer:micrometer-core",
+   "version": "1.13.0"
+  },
+  {
+   "name": "io.micrometer:micrometer-jakarta9",
+   "version": "1.13.0"
+  },
+  {
+   "name": "io.micrometer:micrometer-observation",
+   "version": "1.13.0"
+  },
+  {
+   "name": "io.netty:netty-all",
+   "version": "4.1.111.Final"
+  },
+  {
+   "name": "io.netty:netty-all",
+   "version": "4.1.96.Final"
+  },
+  {
+   "name": "io.netty:netty-buffer",
+   "version": "4.1.100.Final"
+  },
+  {
+   "name": "io.netty:netty-buffer",
+   "version": "4.1.112.Final"
+  },
+  {
+   "name": "io.netty:netty-buffer",
+   "version": "4.1.96.Final"
+  },
+  {
+   "name": "io.netty:netty-codec",
+   "version": "4.1.100.Final"
+  },
+  {
+   "name": "io.netty:netty-codec",
+   "version": "4.1.112.Final"
+  },
+  {
+   "name": "io.netty:netty-codec",
+   "version": "4.1.96.Final"
+  },
+  {
+   "name": "io.netty:netty-codec-dns",
+   "version": "4.1.111.Final"
+  },
+  {
+   "name": "io.netty:netty-codec-haproxy",
+   "version": "4.1.111.Final"
+  },
+  {
+   "name": "io.netty:netty-codec-http",
+   "version": "4.1.100.Final"
+  },
+  {
+   "name": "io.netty:netty-codec-http",
+   "version": "4.1.112.Final"
+  },
+  {
+   "name": "io.netty:netty-codec-http",
+   "version": "4.1.96.Final"
+  },
+  {
+   "name": "io.netty:netty-codec-http2",
+   "version": "4.1.100.Final"
+  },
+  {
+   "name": "io.netty:netty-codec-http2",
+   "version": "4.1.112.Final"
+  },
+  {
+   "name": "io.netty:netty-codec-http2",
+   "version": "4.1.96.Final"
+  },
+  {
+   "name": "io.netty:netty-codec-memcache",
+   "version": "4.1.111.Final"
+  },
+  {
+   "name": "io.netty:netty-codec-mqtt",
+   "version": "4.1.111.Final"
+  },
+  {
+   "name": "io.netty:netty-codec-redis",
+   "version": "4.1.111.Final"
+  },
+  {
+   "name": "io.netty:netty-codec-smtp",
+   "version": "4.1.111.Final"
+  },
+  {
+   "name": "io.netty:netty-codec-socks",
+   "version": "4.1.111.Final"
+  },
+  {
+   "name": "io.netty:netty-codec-socks",
+   "version": "4.1.96.Final"
+  },
+  {
+   "name": "io.netty:netty-codec-stomp",
+   "version": "4.1.111.Final"
+  },
+  {
+   "name": "io.netty:netty-codec-xml",
+   "version": "4.1.111.Final"
+  },
+  {
+   "name": "io.netty:netty-common",
+   "version": "4.1.100.Final"
+  },
+  {
+   "name": "io.netty:netty-common",
+   "version": "4.1.112.Final"
+  },
+  {
+   "name": "io.netty:netty-common",
+   "version": "4.1.96.Final"
+  },
+  {
+   "name": "io.netty:netty-handler",
+   "version": "4.1.100.Final"
+  },
+  {
+   "name": "io.netty:netty-handler",
+   "version": "4.1.112.Final"
+  },
+  {
+   "name": "io.netty:netty-handler",
+   "version": "4.1.96.Final"
+  },
+  {
+   "name": "io.netty:netty-handler-proxy",
+   "version": "4.1.111.Final"
+  },
+  {
+   "name": "io.netty:netty-handler-proxy",
+   "version": "4.1.96.Final"
+  },
+  {
+   "name": "io.netty:netty-handler-ssl-ocsp",
+   "version": "4.1.111.Final"
+  },
+  {
+   "name": "io.netty:netty-resolver",
+   "version": "4.1.100.Final"
+  },
+  {
+   "name": "io.netty:netty-resolver",
+   "version": "4.1.112.Final"
+  },
+  {
+   "name": "io.netty:netty-resolver",
+   "version": "4.1.96.Final"
+  },
+  {
+   "name": "io.netty:netty-resolver-dns",
+   "version": "4.1.111.Final"
+  },
+  {
+   "name": "io.netty:netty-resolver-dns-classes-macos",
+   "version": "4.1.111.Final"
+  },
+  {
+   "name": "io.netty:netty-resolver-dns-native-macos",
+   "version": "4.1.111.Final"
+  },
+  {
+   "name": "io.netty:netty-resolver-dns-native-macos",
+   "version": "4.1.111.Final"
+  },
+  {
+   "name": "io.netty:netty-tcnative-boringssl-static",
+   "version": "2.0.65.Final"
+  },
+  {
+   "name": "io.netty:netty-tcnative-boringssl-static",
+   "version": "2.0.65.Final"
+  },
+  {
+   "name": "io.netty:netty-tcnative-boringssl-static",
+   "version": "2.0.65.Final"
+  },
+  {
+   "name": "io.netty:netty-tcnative-boringssl-static",
+   "version": "2.0.65.Final"
+  },
+  {
+   "name": "io.netty:netty-tcnative-boringssl-static",
+   "version": "2.0.65.Final"
+  },
+  {
+   "name": "io.netty:netty-tcnative-boringssl-static",
+   "version": "2.0.65.Final"
+  },
+  {
+   "name": "io.netty:netty-tcnative-classes",
+   "version": "2.0.65.Final"
+  },
+  {
+   "name": "io.netty:netty-transport",
+   "version": "4.1.100.Final"
+  },
+  {
+   "name": "io.netty:netty-transport",
+   "version": "4.1.112.Final"
+  },
+  {
+   "name": "io.netty:netty-transport",
+   "version": "4.1.96.Final"
+  },
+  {
+   "name": "io.netty:netty-transport-classes-epoll",
+   "version": "4.1.100.Final"
+  },
+  {
+   "name": "io.netty:netty-transport-classes-epoll",
+   "version": "4.1.112.Final"
+  },
+  {
+   "name": "io.netty:netty-transport-classes-epoll",
+   "version": "4.1.96.Final"
+  },
+  {
+   "name": "io.netty:netty-transport-classes-kqueue",
+   "version": "4.1.111.Final"
+  },
+  {
+   "name": "io.netty:netty-transport-classes-kqueue",
+   "version": "4.1.96.Final"
+  },
+  {
+   "name": "io.netty:netty-transport-native-epoll",
+   "version": "4.1.111.Final"
+  },
+  {
+   "name": "io.netty:netty-transport-native-epoll",
+   "version": "4.1.111.Final"
+  },
+  {
+   "name": "io.netty:netty-transport-native-epoll",
+   "version": "4.1.111.Final"
+  },
+  {
+   "name": "io.netty:netty-transport-native-epoll",
+   "version": "4.1.96.Final"
+  },
+  {
+   "name": "io.netty:netty-transport-native-epoll",
+   "version": "4.1.96.Final"
+  },
+  {
+   "name": "io.netty:netty-transport-native-epoll",
+   "version": "4.1.96.Final"
+  },
+  {
+   "name": "io.netty:netty-transport-native-kqueue",
+   "version": "4.1.111.Final"
+  },
+  {
+   "name": "io.netty:netty-transport-native-kqueue",
+   "version": "4.1.111.Final"
+  },
+  {
+   "name": "io.netty:netty-transport-native-kqueue",
+   "version": "4.1.96.Final"
+  },
+  {
+   "name": "io.netty:netty-transport-native-kqueue",
+   "version": "4.1.96.Final"
+  },
+  {
+   "name": "io.netty:netty-transport-native-unix-common",
+   "version": "4.1.100.Final"
+  },
+  {
+   "name": "io.netty:netty-transport-native-unix-common",
+   "version": "4.1.112.Final"
+  },
+  {
+   "name": "io.netty:netty-transport-native-unix-common",
+   "version": "4.1.112.Final"
+  },
+  {
+   "name": "io.netty:netty-transport-native-unix-common",
+   "version": "4.1.112.Final"
+  },
+  {
+   "name": "io.netty:netty-transport-native-unix-common",
+   "version": "4.1.112.Final"
+  },
+  {
+   "name": "io.netty:netty-transport-native-unix-common",
+   "version": "4.1.112.Final"
+  },
+  {
+   "name": "io.netty:netty-transport-native-unix-common",
+   "version": "4.1.96.Final"
+  },
+  {
+   "name": "io.netty:netty-transport-rxtx",
+   "version": "4.1.111.Final"
+  },
+  {
+   "name": "io.netty:netty-transport-sctp",
+   "version": "4.1.111.Final"
+  },
+  {
+   "name": "io.netty:netty-transport-udt",
+   "version": "4.1.111.Final"
+  },
+  {
+   "name": "io.opencensus:opencensus-api",
+   "version": "0.31.1"
+  },
+  {
+   "name": "io.opencensus:opencensus-contrib-http-util",
+   "version": "0.31.1"
+  },
+  {
+   "name": "io.opencensus:opencensus-proto",
+   "version": "0.2.0"
+  },
+  {
+   "name": "io.perfmark:perfmark-api",
+   "version": "0.26.0"
+  },
+  {
+   "name": "io.projectreactor.netty:reactor-netty-core",
+   "version": "1.0.45"
+  },
+  {
+   "name": "io.projectreactor.netty:reactor-netty-http",
+   "version": "1.0.45"
+  },
+  {
+   "name": "io.projectreactor:reactor-core",
+   "version": "3.4.38"
+  },
+  {
+   "name": "io.smallrye:jandex",
+   "version": "3.1.2"
+  },
+  {
+   "name": "io.unitycatalog:unitycatalog-client",
+   "version": "0.3.0-SNAPSHOT"
+  },
+  {
+   "name": "io.unitycatalog:unitycatalog-server",
+   "version": "0.3.0-SNAPSHOT"
+  },
+  {
+   "name": "io.vertx:vertx-auth-common",
+   "version": "4.3.5"
+  },
+  {
+   "name": "io.vertx:vertx-bridge-common",
+   "version": "4.3.5"
+  },
+  {
+   "name": "io.vertx:vertx-core",
+   "version": "4.3.5"
+  },
+  {
+   "name": "io.vertx:vertx-uri-template",
+   "version": "4.3.5"
+  },
+  {
+   "name": "io.vertx:vertx-web",
+   "version": "4.3.5"
+  },
+  {
+   "name": "io.vertx:vertx-web-client",
+   "version": "4.3.5"
+  },
+  {
+   "name": "io.vertx:vertx-web-common",
+   "version": "4.3.5"
+  },
+  {
+   "name": "jakarta.activation:jakarta.activation-api",
+   "version": "1.2.1"
+  },
+  {
+   "name": "jakarta.activation:jakarta.activation-api",
+   "version": "2.1.3"
+  },
+  {
+   "name": "jakarta.annotation:jakarta.annotation-api",
+   "version": "1.3.5"
+  },
+  {
+   "name": "jakarta.annotation:jakarta.annotation-api",
+   "version": "2.1.1"
+  },
+  {
+   "name": "jakarta.annotation:jakarta.annotation-api",
+   "version": "3.0.0"
+  },
+  {
+   "name": "jakarta.enterprise:jakarta.enterprise.cdi-api",
+   "version": "4.0.1"
+  },
+  {
+   "name": "jakarta.enterprise:jakarta.enterprise.lang-model",
+   "version": "4.0.1"
+  },
+  {
+   "name": "jakarta.inject:jakarta.inject-api",
+   "version": "2.0.1"
+  },
+  {
+   "name": "jakarta.interceptor:jakarta.interceptor-api",
+   "version": "2.1.0"
+  },
+  {
+   "name": "jakarta.persistence:jakarta.persistence-api",
+   "version": "3.1.0"
+  },
+  {
+   "name": "jakarta.servlet:jakarta.servlet-api",
+   "version": "4.0.3"
+  },
+  {
+   "name": "jakarta.servlet:jakarta.servlet-api",
+   "version": "6.0.0"
+  },
+  {
+   "name": "jakarta.transaction:jakarta.transaction-api",
+   "version": "2.0.1"
+  },
+  {
+   "name": "jakarta.validation:jakarta.validation-api",
+   "version": "2.0.2"
+  },
+  {
+   "name": "jakarta.websocket:jakarta.websocket-api",
+   "version": "2.1.1"
+  },
+  {
+   "name": "jakarta.websocket:jakarta.websocket-client-api",
+   "version": "2.1.1"
+  },
+  {
+   "name": "jakarta.ws.rs:jakarta.ws.rs-api",
+   "version": "2.1.6"
+  },
+  {
+   "name": "jakarta.xml.bind:jakarta.xml.bind-api",
+   "version": "2.3.2"
+  },
+  {
+   "name": "jakarta.xml.bind:jakarta.xml.bind-api",
+   "version": "4.0.2"
+  },
+  {
+   "name": "javax.activation:javax.activation-api",
+   "version": "1.2.0"
+  },
+  {
+   "name": "javax.annotation:javax.annotation-api",
+   "version": "1.3.2"
+  },
+  {
+   "name": "javax.servlet:javax.servlet-api",
+   "version": "3.1.0"
+  },
+  {
+   "name": "javax.ws.rs:jsr311-api",
+   "version": "1.1.1"
+  },
+  {
+   "name": "javax.xml.bind:jaxb-api",
+   "version": "2.3.1"
+  },
+  {
+   "name": "jline:jline",
+   "version": "2.14.6"
+  },
+  {
+   "name": "jline:jline",
+   "version": "2.14.6"
+  },
+  {
+   "name": "jline:jline",
+   "version": "2.14.6"
+  },
+  {
+   "name": "joda-time:joda-time",
+   "version": "2.12.5"
+  },
+  {
+   "name": "joda-time:joda-time",
+   "version": "2.12.7"
+  },
+  {
+   "name": "net.aichler:jupiter-interface",
+   "version": "0.11.1"
+  },
+  {
+   "name": "net.bytebuddy:byte-buddy",
+   "version": "1.14.13"
+  },
+  {
+   "name": "net.bytebuddy:byte-buddy",
+   "version": "1.14.18"
+  },
+  {
+   "name": "net.bytebuddy:byte-buddy",
+   "version": "1.14.9"
+  },
+  {
+   "name": "net.bytebuddy:byte-buddy-agent",
+   "version": "1.14.13"
+  },
+  {
+   "name": "net.bytebuddy:byte-buddy-agent",
+   "version": "1.14.15"
+  },
+  {
+   "name": "net.java.dev.jna:jna-platform",
+   "version": "5.13.0"
+  },
+  {
+   "name": "net.java.dev.msv:xsdlib",
+   "version": "2013.6.1"
+  },
+  {
+   "name": "net.java.dev.msv:xsdlib",
+   "version": "2022.7"
+  },
+  {
+   "name": "net.minidev:accessors-smart",
+   "version": "2.5.0"
+  },
+  {
+   "name": "net.minidev:json-smart",
+   "version": "2.5.0"
+  },
+  {
+   "name": "net.openhft:zero-allocation-hashing",
+   "version": "0.9"
+  },
+  {
+   "name": "net.openhft:zero-allocation-hashing",
+   "version": "0.9"
+  },
+  {
+   "name": "net.razorvine:pickle",
+   "version": "1.3"
+  },
+  {
+   "name": "net.sf.jopt-simple:jopt-simple",
+   "version": "5.0.4"
+  },
+  {
+   "name": "net.sf.py4j:py4j",
+   "version": "0.10.9.7"
+  },
+  {
+   "name": "one.gfw:activation",
+   "version": "1.1.1"
+  },
+  {
+   "name": "one.gfw:jna",
+   "version": "5.13.0"
+  },
+  {
+   "name": "org.abego.treelayout:org.abego.treelayout.core",
+   "version": "1.0.1"
+  },
+  {
+   "name": "org.abego.treelayout:org.abego.treelayout.core",
+   "version": "1.0.3"
+  },
+  {
+   "name": "org.antlr:ST4",
+   "version": "4.0.8"
+  },
+  {
+   "name": "org.antlr:ST4",
+   "version": "4.0.8"
+  },
+  {
+   "name": "org.antlr:ST4",
+   "version": "4.3.1"
+  },
+  {
+   "name": "org.antlr:antlr-runtime",
+   "version": "3.5.2"
+  },
+  {
+   "name": "org.antlr:antlr-runtime",
+   "version": "3.5.2"
+  },
+  {
+   "name": "org.antlr:antlr4",
+   "version": "4.5.1"
+  },
+  {
+   "name": "org.antlr:antlr4",
+   "version": "4.9.3"
+  },
+  {
+   "name": "org.antlr:antlr4-runtime",
+   "version": "4.13.0"
+  },
+  {
+   "name": "org.antlr:antlr4-runtime",
+   "version": "4.5.1"
+  },
+  {
+   "name": "org.antlr:antlr4-runtime",
+   "version": "4.9.3"
+  },
+  {
+   "name": "org.apache.arrow:arrow-format",
+   "version": "12.0.1"
+  },
+  {
+   "name": "org.apache.arrow:arrow-memory-core",
+   "version": "12.0.1"
+  },
+  {
+   "name": "org.apache.arrow:arrow-memory-netty",
+   "version": "12.0.1"
+  },
+  {
+   "name": "org.apache.arrow:arrow-vector",
+   "version": "12.0.1"
+  },
+  {
+   "name": "org.apache.avro:avro",
+   "version": "1.11.2"
+  },
+  {
+   "name": "org.apache.avro:avro",
+   "version": "1.12.0"
+  },
+  {
+   "name": "org.apache.avro:avro",
+   "version": "1.9.2"
+  },
+  {
+   "name": "org.apache.avro:avro-ipc",
+   "version": "1.11.2"
+  },
+  {
+   "name": "org.apache.avro:avro-mapred",
+   "version": "1.11.2"
+  },
+  {
+   "name": "org.apache.commons:commons-collections4",
+   "version": "4.4"
+  },
+  {
+   "name": "org.apache.commons:commons-compress",
+   "version": "1.23.0"
+  },
+  {
+   "name": "org.apache.commons:commons-compress",
+   "version": "1.24.0"
+  },
+  {
+   "name": "org.apache.commons:commons-compress",
+   "version": "1.26.2"
+  },
+  {
+   "name": "org.apache.commons:commons-configuration2",
+   "version": "2.8.0"
+  },
+  {
+   "name": "org.apache.commons:commons-crypto",
+   "version": "1.1.0"
+  },
+  {
+   "name": "org.apache.commons:commons-csv",
+   "version": "1.9.0"
+  },
+  {
+   "name": "org.apache.commons:commons-lang3",
+   "version": "3.12.0"
+  },
+  {
+   "name": "org.apache.commons:commons-lang3",
+   "version": "3.12.0"
+  },
+  {
+   "name": "org.apache.commons:commons-lang3",
+   "version": "3.14.0"
+  },
+  {
+   "name": "org.apache.commons:commons-lang3",
+   "version": "3.14.0"
+  },
+  {
+   "name": "org.apache.commons:commons-lang3",
+   "version": "3.14.0"
+  },
+  {
+   "name": "org.apache.commons:commons-math3",
+   "version": "3.6.1"
+  },
+  {
+   "name": "org.apache.commons:commons-math3",
+   "version": "3.6.1"
+  },
+  {
+   "name": "org.apache.commons:commons-math3",
+   "version": "3.6.1"
+  },
+  {
+   "name": "org.apache.commons:commons-text",
+   "version": "1.10.0"
+  },
+  {
+   "name": "org.apache.commons:commons-text",
+   "version": "1.10.0"
+  },
+  {
+   "name": "org.apache.curator:curator-client",
+   "version": "2.13.0"
+  },
+  {
+   "name": "org.apache.curator:curator-client",
+   "version": "5.2.0"
+  },
+  {
+   "name": "org.apache.curator:curator-framework",
+   "version": "2.13.0"
+  },
+  {
+   "name": "org.apache.curator:curator-framework",
+   "version": "5.2.0"
+  },
+  {
+   "name": "org.apache.curator:curator-recipes",
+   "version": "2.13.0"
+  },
+  {
+   "name": "org.apache.curator:curator-recipes",
+   "version": "5.2.0"
+  },
+  {
+   "name": "org.apache.datasketches:datasketches-java",
+   "version": "3.3.0"
+  },
+  {
+   "name": "org.apache.datasketches:datasketches-memory",
+   "version": "2.1.0"
+  },
+  {
+   "name": "org.apache.hadoop.thirdparty:hadoop-shaded-guava",
+   "version": "1.2.0"
+  },
+  {
+   "name": "org.apache.hadoop.thirdparty:hadoop-shaded-guava",
+   "version": "1.2.0"
+  },
+  {
+   "name": "org.apache.hadoop.thirdparty:hadoop-shaded-protobuf_3_21",
+   "version": "1.2.0"
+  },
+  {
+   "name": "org.apache.hadoop:hadoop-annotations",
+   "version": "3.4.0"
+  },
+  {
+   "name": "org.apache.hadoop:hadoop-auth",
+   "version": "3.4.0"
+  },
+  {
+   "name": "org.apache.hadoop:hadoop-aws",
+   "version": "3.4.0"
+  },
+  {
+   "name": "org.apache.hadoop:hadoop-azure",
+   "version": "3.4.0"
+  },
+  {
+   "name": "org.apache.hadoop:hadoop-client",
+   "version": "3.4.0"
+  },
+  {
+   "name": "org.apache.hadoop:hadoop-client-api",
+   "version": "3.4.0"
+  },
+  {
+   "name": "org.apache.hadoop:hadoop-client-runtime",
+   "version": "3.4.0"
+  },
+  {
+   "name": "org.apache.hadoop:hadoop-common",
+   "version": "3.4.0"
+  },
+  {
+   "name": "org.apache.hadoop:hadoop-hdfs-client",
+   "version": "3.4.0"
+  },
+  {
+   "name": "org.apache.hadoop:hadoop-mapreduce-client-common",
+   "version": "3.4.0"
+  },
+  {
+   "name": "org.apache.hadoop:hadoop-mapreduce-client-core",
+   "version": "3.4.0"
+  },
+  {
+   "name": "org.apache.hadoop:hadoop-mapreduce-client-jobclient",
+   "version": "3.4.0"
+  },
+  {
+   "name": "org.apache.hadoop:hadoop-yarn-api",
+   "version": "3.4.0"
+  },
+  {
+   "name": "org.apache.hadoop:hadoop-yarn-client",
+   "version": "3.4.0"
+  },
+  {
+   "name": "org.apache.hadoop:hadoop-yarn-common",
+   "version": "3.4.0"
+  },
+  {
+   "name": "org.apache.hive:hive-storage-api",
+   "version": "2.8.1"
+  },
+  {
+   "name": "org.apache.httpcomponents.client5:httpclient5",
+   "version": "5.4.1"
+  },
+  {
+   "name": "org.apache.httpcomponents.core5:httpcore5",
+   "version": "5.3.1"
+  },
+  {
+   "name": "org.apache.httpcomponents.core5:httpcore5-h2",
+   "version": "5.3.1"
+  },
+  {
+   "name": "org.apache.httpcomponents:httpclient",
+   "version": "4.5.13"
+  },
+  {
+   "name": "org.apache.httpcomponents:httpclient",
+   "version": "4.5.13"
+  },
+  {
+   "name": "org.apache.httpcomponents:httpclient",
+   "version": "4.5.14"
+  },
+  {
+   "name": "org.apache.httpcomponents:httpcore",
+   "version": "4.4.13"
+  },
+  {
+   "name": "org.apache.httpcomponents:httpcore",
+   "version": "4.4.13"
+  },
+  {
+   "name": "org.apache.httpcomponents:httpcore",
+   "version": "4.4.16"
+  },
+  {
+   "name": "org.apache.httpcomponents:httpmime",
+   "version": "4.5.14"
+  },
+  {
+   "name": "org.apache.iceberg:iceberg-api",
+   "version": "1.8.1"
+  },
+  {
+   "name": "org.apache.iceberg:iceberg-aws",
+   "version": "1.8.1"
+  },
+  {
+   "name": "org.apache.iceberg:iceberg-azure",
+   "version": "1.8.1"
+  },
+  {
+   "name": "org.apache.iceberg:iceberg-bundled-guava",
+   "version": "1.8.1"
+  },
+  {
+   "name": "org.apache.iceberg:iceberg-common",
+   "version": "1.8.1"
+  },
+  {
+   "name": "org.apache.iceberg:iceberg-core",
+   "version": "1.8.1"
+  },
+  {
+   "name": "org.apache.iceberg:iceberg-gcp",
+   "version": "1.8.1"
+  },
+  {
+   "name": "org.apache.ivy:ivy",
+   "version": "2.5.1"
+  },
+  {
+   "name": "org.apache.kerby:kerb-admin",
+   "version": "2.0.3"
+  },
+  {
+   "name": "org.apache.kerby:kerb-client",
+   "version": "2.0.3"
+  },
+  {
+   "name": "org.apache.kerby:kerb-common",
+   "version": "2.0.3"
+  },
+  {
+   "name": "org.apache.kerby:kerb-core",
+   "version": "2.0.3"
+  },
+  {
+   "name": "org.apache.kerby:kerb-crypto",
+   "version": "2.0.3"
+  },
+  {
+   "name": "org.apache.kerby:kerb-identity",
+   "version": "2.0.3"
+  },
+  {
+   "name": "org.apache.kerby:kerb-server",
+   "version": "2.0.3"
+  },
+  {
+   "name": "org.apache.kerby:kerb-simplekdc",
+   "version": "2.0.3"
+  },
+  {
+   "name": "org.apache.kerby:kerb-util",
+   "version": "2.0.3"
+  },
+  {
+   "name": "org.apache.kerby:kerby-asn1",
+   "version": "2.0.3"
+  },
+  {
+   "name": "org.apache.kerby:kerby-config",
+   "version": "2.0.3"
+  },
+  {
+   "name": "org.apache.kerby:kerby-pkix",
+   "version": "2.0.3"
+  },
+  {
+   "name": "org.apache.kerby:kerby-util",
+   "version": "2.0.3"
+  },
+  {
+   "name": "org.apache.kerby:kerby-xdr",
+   "version": "2.0.3"
+  },
+  {
+   "name": "org.apache.kerby:token-provider",
+   "version": "2.0.3"
+  },
+  {
+   "name": "org.apache.logging.log4j:log4j-1.2-api",
+   "version": "2.20.0"
+  },
+  {
+   "name": "org.apache.logging.log4j:log4j-api",
+   "version": "2.24.3"
+  },
+  {
+   "name": "org.apache.logging.log4j:log4j-core",
+   "version": "2.24.3"
+  },
+  {
+   "name": "org.apache.logging.log4j:log4j-slf4j2-impl",
+   "version": "2.24.3"
+  },
+  {
+   "name": "org.apache.orc:orc-core",
+   "version": "1.9.4"
+  },
+  {
+   "name": "org.apache.orc:orc-mapreduce",
+   "version": "1.9.4"
+  },
+  {
+   "name": "org.apache.orc:orc-shims",
+   "version": "1.9.4"
+  },
+  {
+   "name": "org.apache.parquet:parquet-column",
+   "version": "1.12.3"
+  },
+  {
+   "name": "org.apache.parquet:parquet-column",
+   "version": "1.13.1"
+  },
+  {
+   "name": "org.apache.parquet:parquet-common",
+   "version": "1.12.3"
+  },
+  {
+   "name": "org.apache.parquet:parquet-common",
+   "version": "1.13.1"
+  },
+  {
+   "name": "org.apache.parquet:parquet-encoding",
+   "version": "1.12.3"
+  },
+  {
+   "name": "org.apache.parquet:parquet-encoding",
+   "version": "1.13.1"
+  },
+  {
+   "name": "org.apache.parquet:parquet-format-structures",
+   "version": "1.12.3"
+  },
+  {
+   "name": "org.apache.parquet:parquet-format-structures",
+   "version": "1.13.1"
+  },
+  {
+   "name": "org.apache.parquet:parquet-hadoop",
+   "version": "1.12.3"
+  },
+  {
+   "name": "org.apache.parquet:parquet-hadoop",
+   "version": "1.13.1"
+  },
+  {
+   "name": "org.apache.parquet:parquet-jackson",
+   "version": "1.12.3"
+  },
+  {
+   "name": "org.apache.parquet:parquet-jackson",
+   "version": "1.13.1"
+  },
+  {
+   "name": "org.apache.spark:spark-catalyst_2.12",
+   "version": "3.5.3"
+  },
+  {
+   "name": "org.apache.spark:spark-common-utils_2.12",
+   "version": "3.5.3"
+  },
+  {
+   "name": "org.apache.spark:spark-core_2.12",
+   "version": "3.5.3"
+  },
+  {
+   "name": "org.apache.spark:spark-kvstore_2.12",
+   "version": "3.5.3"
+  },
+  {
+   "name": "org.apache.spark:spark-launcher_2.12",
+   "version": "3.5.3"
+  },
+  {
+   "name": "org.apache.spark:spark-network-common_2.12",
+   "version": "3.5.3"
+  },
+  {
+   "name": "org.apache.spark:spark-network-shuffle_2.12",
+   "version": "3.5.3"
+  },
+  {
+   "name": "org.apache.spark:spark-sketch_2.12",
+   "version": "3.5.3"
+  },
+  {
+   "name": "org.apache.spark:spark-sql-api_2.12",
+   "version": "3.5.3"
+  },
+  {
+   "name": "org.apache.spark:spark-sql_2.12",
+   "version": "3.5.3"
+  },
+  {
+   "name": "org.apache.spark:spark-tags_2.12",
+   "version": "3.5.3"
+  },
+  {
+   "name": "org.apache.spark:spark-unsafe_2.12",
+   "version": "3.5.3"
+  },
+  {
+   "name": "org.apache.tomcat.embed:tomcat-embed-el",
+   "version": "10.1.24"
+  },
+  {
+   "name": "org.apache.xbean:xbean-asm9-shaded",
+   "version": "4.23"
+  },
+  {
+   "name": "org.apache.yetus:audience-annotations",
+   "version": "0.13.0"
+  },
+  {
+   "name": "org.apache.zookeeper:zookeeper",
+   "version": "3.6.3"
+  },
+  {
+   "name": "org.apache.zookeeper:zookeeper-jute",
+   "version": "3.6.3"
+  },
+  {
+   "name": "org.apiguardian:apiguardian-api",
+   "version": "1.1.2"
+  },
+  {
+   "name": "org.apiguardian:apiguardian-api",
+   "version": "1.1.2"
+  },
+  {
+   "name": "org.apiguardian:apiguardian-api",
+   "version": "1.1.2"
+  },
+  {
+   "name": "org.apiguardian:apiguardian-api",
+   "version": "1.1.2"
+  },
+  {
+   "name": "org.assertj:assertj-core",
+   "version": "3.26.3"
+  },
+  {
+   "name": "org.casbin:jcasbin",
+   "version": "1.55.0"
+  },
+  {
+   "name": "org.casbin:jdbc-adapter",
+   "version": "2.7.0"
+  },
+  {
+   "name": "org.checkerframework:checker-compat-qual",
+   "version": "2.5.3"
+  },
+  {
+   "name": "org.checkerframework:checker-qual",
+   "version": "3.33.0"
+  },
+  {
+   "name": "org.checkerframework:checker-qual",
+   "version": "3.42.0"
+  },
+  {
+   "name": "org.codehaus.janino:commons-compiler",
+   "version": "3.1.9"
+  },
+  {
+   "name": "org.codehaus.janino:janino",
+   "version": "3.1.9"
+  },
+  {
+   "name": "org.codehaus.mojo:animal-sniffer-annotations",
+   "version": "1.17"
+  },
+  {
+   "name": "org.codehaus.mojo:animal-sniffer-annotations",
+   "version": "1.23"
+  },
+  {
+   "name": "org.codehaus.woodstox:stax2-api",
+   "version": "4.2.1"
+  },
+  {
+   "name": "org.codehaus.woodstox:stax2-api",
+   "version": "4.2.1"
+  },
+  {
+   "name": "org.codehaus.woodstox:stax2-api",
+   "version": "4.2.2"
+  },
+  {
+   "name": "org.conscrypt:conscrypt-openjdk-uber",
+   "version": "2.5.2"
+  },
+  {
+   "name": "org.eclipse.angus:angus-activation",
+   "version": "2.0.2"
+  },
+  {
+   "name": "org.eclipse.jetty.ee10.websocket:jetty-ee10-websocket-jakarta-client",
+   "version": "12.0.9"
+  },
+  {
+   "name": "org.eclipse.jetty.ee10.websocket:jetty-ee10-websocket-jakarta-common",
+   "version": "12.0.9"
+  },
+  {
+   "name": "org.eclipse.jetty.ee10.websocket:jetty-ee10-websocket-jakarta-server",
+   "version": "12.0.9"
+  },
+  {
+   "name": "org.eclipse.jetty.ee10.websocket:jetty-ee10-websocket-jetty-server",
+   "version": "12.0.9"
+  },
+  {
+   "name": "org.eclipse.jetty.ee10.websocket:jetty-ee10-websocket-servlet",
+   "version": "12.0.9"
+  },
+  {
+   "name": "org.eclipse.jetty.ee10:jetty-ee10-annotations",
+   "version": "12.0.9"
+  },
+  {
+   "name": "org.eclipse.jetty.ee10:jetty-ee10-plus",
+   "version": "12.0.9"
+  },
+  {
+   "name": "org.eclipse.jetty.ee10:jetty-ee10-servlet",
+   "version": "12.0.9"
+  },
+  {
+   "name": "org.eclipse.jetty.ee10:jetty-ee10-servlets",
+   "version": "12.0.9"
+  },
+  {
+   "name": "org.eclipse.jetty.ee10:jetty-ee10-webapp",
+   "version": "12.0.9"
+  },
+  {
+   "name": "org.eclipse.jetty.websocket:jetty-websocket-core-client",
+   "version": "12.0.9"
+  },
+  {
+   "name": "org.eclipse.jetty.websocket:jetty-websocket-core-common",
+   "version": "12.0.9"
+  },
+  {
+   "name": "org.eclipse.jetty.websocket:jetty-websocket-core-server",
+   "version": "12.0.9"
+  },
+  {
+   "name": "org.eclipse.jetty.websocket:jetty-websocket-jetty-api",
+   "version": "12.0.9"
+  },
+  {
+   "name": "org.eclipse.jetty.websocket:jetty-websocket-jetty-common",
+   "version": "12.0.9"
+  },
+  {
+   "name": "org.eclipse.jetty.websocket:websocket-api",
+   "version": "9.4.53.v20231009"
+  },
+  {
+   "name": "org.eclipse.jetty.websocket:websocket-client",
+   "version": "9.4.53.v20231009"
+  },
+  {
+   "name": "org.eclipse.jetty.websocket:websocket-common",
+   "version": "9.4.53.v20231009"
+  },
+  {
+   "name": "org.eclipse.jetty:jetty-alpn-client",
+   "version": "12.0.9"
+  },
+  {
+   "name": "org.eclipse.jetty:jetty-client",
+   "version": "12.0.9"
+  },
+  {
+   "name": "org.eclipse.jetty:jetty-client",
+   "version": "9.4.53.v20231009"
+  },
+  {
+   "name": "org.eclipse.jetty:jetty-client",
+   "version": "9.4.54.v20240208"
+  },
+  {
+   "name": "org.eclipse.jetty:jetty-continuation",
+   "version": "9.4.54.v20240208"
+  },
+  {
+   "name": "org.eclipse.jetty:jetty-ee",
+   "version": "12.0.9"
+  },
+  {
+   "name": "org.eclipse.jetty:jetty-http",
+   "version": "12.0.9"
+  },
+  {
+   "name": "org.eclipse.jetty:jetty-http",
+   "version": "9.4.53.v20231009"
+  },
+  {
+   "name": "org.eclipse.jetty:jetty-http",
+   "version": "9.4.54.v20240208"
+  },
+  {
+   "name": "org.eclipse.jetty:jetty-io",
+   "version": "12.0.9"
+  },
+  {
+   "name": "org.eclipse.jetty:jetty-io",
+   "version": "9.4.53.v20231009"
+  },
+  {
+   "name": "org.eclipse.jetty:jetty-io",
+   "version": "9.4.54.v20240208"
+  },
+  {
+   "name": "org.eclipse.jetty:jetty-plus",
+   "version": "12.0.9"
+  },
+  {
+   "name": "org.eclipse.jetty:jetty-plus",
+   "version": "9.4.54.v20240208"
+  },
+  {
+   "name": "org.eclipse.jetty:jetty-proxy",
+   "version": "9.4.54.v20240208"
+  },
+  {
+   "name": "org.eclipse.jetty:jetty-security",
+   "version": "12.0.9"
+  },
+  {
+   "name": "org.eclipse.jetty:jetty-security",
+   "version": "9.4.54.v20240208"
+  },
+  {
+   "name": "org.eclipse.jetty:jetty-server",
+   "version": "12.0.9"
+  },
+  {
+   "name": "org.eclipse.jetty:jetty-server",
+   "version": "9.4.54.v20240208"
+  },
+  {
+   "name": "org.eclipse.jetty:jetty-servlet",
+   "version": "9.4.54.v20240208"
+  },
+  {
+   "name": "org.eclipse.jetty:jetty-servlets",
+   "version": "9.4.54.v20240208"
+  },
+  {
+   "name": "org.eclipse.jetty:jetty-session",
+   "version": "12.0.9"
+  },
+  {
+   "name": "org.eclipse.jetty:jetty-util",
+   "version": "12.0.9"
+  },
+  {
+   "name": "org.eclipse.jetty:jetty-util",
+   "version": "9.4.53.v20231009"
+  },
+  {
+   "name": "org.eclipse.jetty:jetty-util",
+   "version": "9.4.53.v20231009"
+  },
+  {
+   "name": "org.eclipse.jetty:jetty-util",
+   "version": "9.4.54.v20240208"
+  },
+  {
+   "name": "org.eclipse.jetty:jetty-util-ajax",
+   "version": "9.4.53.v20231009"
+  },
+  {
+   "name": "org.eclipse.jetty:jetty-util-ajax",
+   "version": "9.4.53.v20231009"
+  },
+  {
+   "name": "org.eclipse.jetty:jetty-webapp",
+   "version": "9.4.53.v20231009"
+  },
+  {
+   "name": "org.eclipse.jetty:jetty-xml",
+   "version": "12.0.9"
+  },
+  {
+   "name": "org.eclipse.jetty:jetty-xml",
+   "version": "9.4.53.v20231009"
+  },
+  {
+   "name": "org.fusesource.jansi:jansi",
+   "version": "2.4.1"
+  },
+  {
+   "name": "org.fusesource.leveldbjni:leveldbjni-all",
+   "version": "1.8"
+  },
+  {
+   "name": "org.glassfish.hk2.external:aopalliance-repackaged",
+   "version": "2.6.1"
+  },
+  {
+   "name": "org.glassfish.hk2.external:jakarta.inject",
+   "version": "2.6.1"
+  },
+  {
+   "name": "org.glassfish.hk2:hk2-api",
+   "version": "2.6.1"
+  },
+  {
+   "name": "org.glassfish.hk2:hk2-locator",
+   "version": "2.6.1"
+  },
+  {
+   "name": "org.glassfish.hk2:hk2-utils",
+   "version": "2.6.1"
+  },
+  {
+   "name": "org.glassfish.hk2:osgi-resource-locator",
+   "version": "1.0.3"
+  },
+  {
+   "name": "org.glassfish.jaxb:jaxb-core",
+   "version": "4.0.5"
+  },
+  {
+   "name": "org.glassfish.jaxb:jaxb-runtime",
+   "version": "4.0.5"
+  },
+  {
+   "name": "org.glassfish.jaxb:txw2",
+   "version": "4.0.5"
+  },
+  {
+   "name": "org.glassfish.jersey.containers:jersey-container-servlet",
+   "version": "2.40"
+  },
+  {
+   "name": "org.glassfish.jersey.containers:jersey-container-servlet-core",
+   "version": "2.40"
+  },
+  {
+   "name": "org.glassfish.jersey.core:jersey-client",
+   "version": "2.40"
+  },
+  {
+   "name": "org.glassfish.jersey.core:jersey-common",
+   "version": "2.40"
+  },
+  {
+   "name": "org.glassfish.jersey.core:jersey-server",
+   "version": "2.40"
+  },
+  {
+   "name": "org.glassfish.jersey.inject:jersey-hk2",
+   "version": "2.40"
+  },
+  {
+   "name": "org.glassfish:javax.json",
+   "version": "1.0.4"
+  },
+  {
+   "name": "org.hamcrest:hamcrest",
+   "version": "2.2"
+  },
+  {
+   "name": "org.hdrhistogram:HdrHistogram",
+   "version": "2.2.1"
+  },
+  {
+   "name": "org.hibernate.common:hibernate-commons-annotations",
+   "version": "6.0.6.Final"
+  },
+  {
+   "name": "org.hibernate:hibernate-core",
+   "version": "6.5.0.Final"
+  },
+  {
+   "name": "org.jacoco:org.jacoco.agent",
+   "version": "0.8.7"
+  },
+  {
+   "name": "org.jacoco:org.jacoco.agent.rt",
+   "version": "0.8.7"
+  },
+  {
+   "name": "org.jacoco:org.jacoco.core",
+   "version": "0.8.7"
+  },
+  {
+   "name": "org.javassist:javassist",
+   "version": "3.29.2-GA"
+  },
+  {
+   "name": "org.jboss.logging:jboss-logging",
+   "version": "3.5.0.Final"
+  },
+  {
+   "name": "org.jctools:jctools-core",
+   "version": "3.1.0"
+  },
+  {
+   "name": "org.jctools:jctools-core",
+   "version": "3.1.0"
+  },
+  {
+   "name": "org.jctools:jctools-core",
+   "version": "4.0.5"
+  },
+  {
+   "name": "org.jetbrains:annotations",
+   "version": "17.0.0"
+  },
+  {
+   "name": "org.jline:jline",
+   "version": "3.9.0"
+  },
+  {
+   "name": "org.jline:jline-builtins",
+   "version": "3.9.0"
+  },
+  {
+   "name": "org.jline:jline-reader",
+   "version": "3.9.0"
+  },
+  {
+   "name": "org.jline:jline-remote-ssh",
+   "version": "3.9.0"
+  },
+  {
+   "name": "org.jline:jline-remote-telnet",
+   "version": "3.9.0"
+  },
+  {
+   "name": "org.jline:jline-style",
+   "version": "3.9.0"
+  },
+  {
+   "name": "org.jline:jline-terminal",
+   "version": "3.9.0"
+  },
+  {
+   "name": "org.jline:jline-terminal-jansi",
+   "version": "3.9.0"
+  },
+  {
+   "name": "org.jline:jline-terminal-jna",
+   "version": "3.9.0"
+  },
+  {
+   "name": "org.json4s:json4s-ast_2.12",
+   "version": "3.7.0-M11"
+  },
+  {
+   "name": "org.json4s:json4s-core_2.12",
+   "version": "3.7.0-M11"
+  },
+  {
+   "name": "org.json4s:json4s-jackson_2.12",
+   "version": "3.7.0-M11"
+  },
+  {
+   "name": "org.json4s:json4s-scalap_2.12",
+   "version": "3.7.0-M11"
+  },
+  {
+   "name": "org.json:json",
+   "version": "20240303"
+  },
+  {
+   "name": "org.junit-pioneer:junit-pioneer",
+   "version": "1.9.1"
+  },
+  {
+   "name": "org.junit.jupiter:junit-jupiter",
+   "version": "5.10.2"
+  },
+  {
+   "name": "org.junit.jupiter:junit-jupiter",
+   "version": "5.10.3"
+  },
+  {
+   "name": "org.junit.jupiter:junit-jupiter-api",
+   "version": "5.10.2"
+  },
+  {
+   "name": "org.junit.jupiter:junit-jupiter-api",
+   "version": "5.10.2"
+  },
+  {
+   "name": "org.junit.jupiter:junit-jupiter-api",
+   "version": "5.10.3"
+  },
+  {
+   "name": "org.junit.jupiter:junit-jupiter-api",
+   "version": "5.11.0-M2"
+  },
+  {
+   "name": "org.junit.jupiter:junit-jupiter-engine",
+   "version": "5.10.2"
+  },
+  {
+   "name": "org.junit.jupiter:junit-jupiter-engine",
+   "version": "5.10.2"
+  },
+  {
+   "name": "org.junit.jupiter:junit-jupiter-engine",
+   "version": "5.10.3"
+  },
+  {
+   "name": "org.junit.jupiter:junit-jupiter-engine",
+   "version": "5.11.0-M2"
+  },
+  {
+   "name": "org.junit.jupiter:junit-jupiter-params",
+   "version": "5.10.2"
+  },
+  {
+   "name": "org.junit.jupiter:junit-jupiter-params",
+   "version": "5.10.2"
+  },
+  {
+   "name": "org.junit.jupiter:junit-jupiter-params",
+   "version": "5.10.3"
+  },
+  {
+   "name": "org.junit.jupiter:junit-jupiter-params",
+   "version": "5.11.0-M2"
+  },
+  {
+   "name": "org.junit.platform:junit-platform-commons",
+   "version": "1.10.2"
+  },
+  {
+   "name": "org.junit.platform:junit-platform-commons",
+   "version": "1.10.2"
+  },
+  {
+   "name": "org.junit.platform:junit-platform-commons",
+   "version": "1.10.3"
+  },
+  {
+   "name": "org.junit.platform:junit-platform-commons",
+   "version": "1.11.0-M2"
+  },
+  {
+   "name": "org.junit.platform:junit-platform-engine",
+   "version": "1.10.2"
+  },
+  {
+   "name": "org.junit.platform:junit-platform-engine",
+   "version": "1.10.2"
+  },
+  {
+   "name": "org.junit.platform:junit-platform-engine",
+   "version": "1.10.3"
+  },
+  {
+   "name": "org.junit.platform:junit-platform-engine",
+   "version": "1.11.0-M2"
+  },
+  {
+   "name": "org.junit.platform:junit-platform-launcher",
+   "version": "1.10.2"
+  },
+  {
+   "name": "org.junit.platform:junit-platform-launcher",
+   "version": "1.9.1"
+  },
+  {
+   "name": "org.latencyutils:LatencyUtils",
+   "version": "2.0.3"
+  },
+  {
+   "name": "org.lz4:lz4-java",
+   "version": "1.8.0"
+  },
+  {
+   "name": "org.mockito:mockito-core",
+   "version": "4.11.0"
+  },
+  {
+   "name": "org.mockito:mockito-core",
+   "version": "5.12.0"
+  },
+  {
+   "name": "org.mockito:mockito-inline",
+   "version": "3.10.0"
+  },
+  {
+   "name": "org.mockito:mockito-inline",
+   "version": "4.11.0"
+  },
+  {
+   "name": "org.mockito:mockito-junit-jupiter",
+   "version": "5.12.0"
+  },
+  {
+   "name": "org.objenesis:objenesis",
+   "version": "3.3"
+  },
+  {
+   "name": "org.objenesis:objenesis",
+   "version": "3.3"
+  },
+  {
+   "name": "org.openapitools:jackson-databind-nullable",
+   "version": "0.2.6"
+  },
+  {
+   "name": "org.openjdk.jmh:jmh-core",
+   "version": "1.37"
+  },
+  {
+   "name": "org.openjdk.jmh:jmh-generator-annprocess",
+   "version": "1.37"
+  },
+  {
+   "name": "org.opentest4j:opentest4j",
+   "version": "1.3.0"
+  },
+  {
+   "name": "org.opentest4j:opentest4j",
+   "version": "1.3.0"
+  },
+  {
+   "name": "org.opentest4j:opentest4j",
+   "version": "1.3.0"
+  },
+  {
+   "name": "org.opentest4j:opentest4j",
+   "version": "1.3.0"
+  },
+  {
+   "name": "org.ow2.asm:asm",
+   "version": "9.7"
+  },
+  {
+   "name": "org.ow2.asm:asm-commons",
+   "version": "9.7"
+  },
+  {
+   "name": "org.ow2.asm:asm-tree",
+   "version": "9.7"
+  },
+  {
+   "name": "org.postgresql:postgresql",
+   "version": "42.7.2"
+  },
+  {
+   "name": "org.projectlombok:lombok",
+   "version": "1.18.32"
+  },
+  {
+   "name": "org.reactivestreams:reactive-streams",
+   "version": "1.0.4"
+  },
+  {
+   "name": "org.roaringbitmap:RoaringBitmap",
+   "version": "0.9.45"
+  },
+  {
+   "name": "org.roaringbitmap:RoaringBitmap",
+   "version": "1.3.0"
+  },
+  {
+   "name": "org.roaringbitmap:shims",
+   "version": "0.9.45"
+  },
+  {
+   "name": "org.rocksdb:rocksdbjni",
+   "version": "8.3.2"
+  },
+  {
+   "name": "org.scala-lang.modules:scala-collection-compat_2.12",
+   "version": "2.7.0"
+  },
+  {
+   "name": "org.scala-lang.modules:scala-parser-combinators_2.12",
+   "version": "2.3.0"
+  },
+  {
+   "name": "org.scala-lang.modules:scala-xml_2.12",
+   "version": "1.0.6"
+  },
+  {
+   "name": "org.scala-lang.modules:scala-xml_2.12",
+   "version": "2.1.0"
+  },
+  {
+   "name": "org.scala-lang:scala-compiler",
+   "version": "2.12.15"
+  },
+  {
+   "name": "org.scala-lang:scala-compiler",
+   "version": "2.12.18"
+  },
+  {
+   "name": "org.scala-lang:scala-library",
+   "version": "2.12.15"
+  },
+  {
+   "name": "org.scala-lang:scala-library",
+   "version": "2.12.18"
+  },
+  {
+   "name": "org.scala-lang:scala-reflect",
+   "version": "2.12.15"
+  },
+  {
+   "name": "org.scala-lang:scala-reflect",
+   "version": "2.12.18"
+  },
+  {
+   "name": "org.scala-sbt:test-interface",
+   "version": "1.0"
+  },
+  {
+   "name": "org.slf4j:jcl-over-slf4j",
+   "version": "2.0.7"
+  },
+  {
+   "name": "org.slf4j:jul-to-slf4j",
+   "version": "2.0.13"
+  },
+  {
+   "name": "org.slf4j:jul-to-slf4j",
+   "version": "2.0.7"
+  },
+  {
+   "name": "org.slf4j:slf4j-api",
+   "version": "1.7.30"
+  },
+  {
+   "name": "org.slf4j:slf4j-api",
+   "version": "2.0.16"
+  },
+  {
+   "name": "org.spark-project.spark:unused",
+   "version": "1.0.0"
+  },
+  {
+   "name": "org.spark-project.spark:unused",
+   "version": "1.0.0"
+  },
+  {
+   "name": "org.spark-project.spark:unused",
+   "version": "1.0.0"
+  },
+  {
+   "name": "org.spark-project.spark:unused",
+   "version": "1.0.0"
+  },
+  {
+   "name": "org.spark-project.spark:unused",
+   "version": "1.0.0"
+  },
+  {
+   "name": "org.spark-project.spark:unused",
+   "version": "1.0.0"
+  },
+  {
+   "name": "org.spark-project.spark:unused",
+   "version": "1.0.0"
+  },
+  {
+   "name": "org.spark-project.spark:unused",
+   "version": "1.0.0"
+  },
+  {
+   "name": "org.spark-project.spark:unused",
+   "version": "1.0.0"
+  },
+  {
+   "name": "org.spark-project.spark:unused",
+   "version": "1.0.0"
+  },
+  {
+   "name": "org.spark-project.spark:unused",
+   "version": "1.0.0"
+  },
+  {
+   "name": "org.spark-project.spark:unused",
+   "version": "1.0.0"
+  },
+  {
+   "name": "org.springframework.boot:spring-boot",
+   "version": "3.3.0"
+  },
+  {
+   "name": "org.springframework.boot:spring-boot-actuator",
+   "version": "3.3.0"
+  },
+  {
+   "name": "org.springframework.boot:spring-boot-actuator-autoconfigure",
+   "version": "3.3.0"
+  },
+  {
+   "name": "org.springframework.boot:spring-boot-autoconfigure",
+   "version": "3.3.0"
+  },
+  {
+   "name": "org.springframework.boot:spring-boot-starter",
+   "version": "3.3.0"
+  },
+  {
+   "name": "org.springframework.boot:spring-boot-starter-actuator",
+   "version": "3.3.0"
+  },
+  {
+   "name": "org.springframework.boot:spring-boot-starter-jetty",
+   "version": "3.3.0"
+  },
+  {
+   "name": "org.springframework.boot:spring-boot-starter-json",
+   "version": "3.3.0"
+  },
+  {
+   "name": "org.springframework.boot:spring-boot-starter-logging",
+   "version": "3.3.0"
+  },
+  {
+   "name": "org.springframework.boot:spring-boot-starter-web",
+   "version": "3.3.0"
+  },
+  {
+   "name": "org.springframework:spring-aop",
+   "version": "6.1.8"
+  },
+  {
+   "name": "org.springframework:spring-beans",
+   "version": "6.1.8"
+  },
+  {
+   "name": "org.springframework:spring-context",
+   "version": "6.1.8"
+  },
+  {
+   "name": "org.springframework:spring-core",
+   "version": "6.1.11"
+  },
+  {
+   "name": "org.springframework:spring-expression",
+   "version": "6.1.11"
+  },
+  {
+   "name": "org.springframework:spring-jcl",
+   "version": "6.1.11"
+  },
+  {
+   "name": "org.springframework:spring-web",
+   "version": "6.1.8"
+  },
+  {
+   "name": "org.springframework:spring-webmvc",
+   "version": "6.1.8"
+  },
+  {
+   "name": "org.threeten:threeten-extra",
+   "version": "1.7.1"
+  },
+  {
+   "name": "org.threeten:threetenbp",
+   "version": "1.6.8"
+  },
+  {
+   "name": "org.tukaani:xz",
+   "version": "1.9"
+  },
+  {
+   "name": "org.wildfly.openssl:wildfly-openssl",
+   "version": "1.1.3.Final"
+  },
+  {
+   "name": "org.wildfly.openssl:wildfly-openssl-java",
+   "version": "1.1.3.Final"
+  },
+  {
+   "name": "org.wildfly.openssl:wildfly-openssl-linux-i386",
+   "version": "1.1.3.Final"
+  },
+  {
+   "name": "org.wildfly.openssl:wildfly-openssl-linux-x86_64",
+   "version": "1.1.3.Final"
+  },
+  {
+   "name": "org.wildfly.openssl:wildfly-openssl-macosx-x86_64",
+   "version": "1.1.3.Final"
+  },
+  {
+   "name": "org.wildfly.openssl:wildfly-openssl-solaris-x86_64",
+   "version": "1.1.3.Final"
+  },
+  {
+   "name": "org.wildfly.openssl:wildfly-openssl-windows-i386",
+   "version": "1.1.3.Final"
+  },
+  {
+   "name": "org.wildfly.openssl:wildfly-openssl-windows-x86_64",
+   "version": "1.1.3.Final"
+  },
+  {
+   "name": "org.xerial.snappy:snappy-java",
+   "version": "1.1.10.4"
+  },
+  {
+   "name": "org.xerial.snappy:snappy-java",
+   "version": "1.1.10.5"
+  },
+  {
+   "name": "org.yaml:snakeyaml",
+   "version": "2.2"
+  },
+  {
+   "name": "oro:oro",
+   "version": "2.0.8"
+  },
+  {
+   "name": "software.amazon.awssdk:accessanalyzer",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:account",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:acm",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:acmpca",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:alexaforbusiness",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:amp",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:amplify",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:amplifybackend",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:amplifyuibuilder",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:annotations",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:annotations",
+   "version": "2.27.12"
+  },
+  {
+   "name": "software.amazon.awssdk:apache-client",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:apache-client",
+   "version": "2.27.12"
+  },
+  {
+   "name": "software.amazon.awssdk:apigateway",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:apigatewaymanagementapi",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:apigatewayv2",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:appconfig",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:appconfigdata",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:appfabric",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:appflow",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:appintegrations",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:applicationautoscaling",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:applicationcostprofiler",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:applicationdiscovery",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:applicationinsights",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:appmesh",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:apprunner",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:appstream",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:appsync",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:arczonalshift",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:arns",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:arns",
+   "version": "2.25.59"
+  },
+  {
+   "name": "software.amazon.awssdk:athena",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:auditmanager",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:auth",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:auth",
+   "version": "2.27.12"
+  },
+  {
+   "name": "software.amazon.awssdk:autoscaling",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:autoscalingplans",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:aws-cbor-protocol",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:aws-core",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:aws-core",
+   "version": "2.27.12"
+  },
+  {
+   "name": "software.amazon.awssdk:aws-json-protocol",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:aws-json-protocol",
+   "version": "2.27.12"
+  },
+  {
+   "name": "software.amazon.awssdk:aws-query-protocol",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:aws-query-protocol",
+   "version": "2.25.59"
+  },
+  {
+   "name": "software.amazon.awssdk:aws-sdk-java",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:aws-xml-protocol",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:aws-xml-protocol",
+   "version": "2.25.59"
+  },
+  {
+   "name": "software.amazon.awssdk:b2bi",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:backup",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:backupgateway",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:backupstorage",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:batch",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:bcmdataexports",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:bedrock",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:bedrockagent",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:bedrockagentruntime",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:bedrockruntime",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:billingconductor",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:braket",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:budgets",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:bundle",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:bundle-logging-bridge",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:bundle-sdk",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:checksums",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:checksums",
+   "version": "2.27.12"
+  },
+  {
+   "name": "software.amazon.awssdk:checksums-spi",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:checksums-spi",
+   "version": "2.27.12"
+  },
+  {
+   "name": "software.amazon.awssdk:chime",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:chimesdkidentity",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:chimesdkmediapipelines",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:chimesdkmeetings",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:chimesdkmessaging",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:chimesdkvoice",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:cleanrooms",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:cleanroomsml",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:cloud9",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:cloudcontrol",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:clouddirectory",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:cloudformation",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:cloudfront",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:cloudfrontkeyvaluestore",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:cloudhsm",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:cloudhsmv2",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:cloudsearch",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:cloudsearchdomain",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:cloudtrail",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:cloudtraildata",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:cloudwatch",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:cloudwatch-metric-publisher",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:cloudwatchevents",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:cloudwatchlogs",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:codeartifact",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:codebuild",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:codecatalyst",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:codecommit",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:codedeploy",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:codeguruprofiler",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:codegurureviewer",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:codegurusecurity",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:codepipeline",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:codestar",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:codestarconnections",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:codestarnotifications",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:cognitoidentity",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:cognitoidentityprovider",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:cognitosync",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:comprehend",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:comprehendmedical",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:computeoptimizer",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:config",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:connect",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:connectcampaigns",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:connectcases",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:connectcontactlens",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:connectparticipant",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:controltower",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:costandusagereport",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:costexplorer",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:costoptimizationhub",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:crt-core",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:crt-core",
+   "version": "2.25.59"
+  },
+  {
+   "name": "software.amazon.awssdk:customerprofiles",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:databasemigration",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:databrew",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:dataexchange",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:datapipeline",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:datasync",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:datazone",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:dax",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:detective",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:devicefarm",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:devopsguru",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:directconnect",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:directory",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:dlm",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:docdb",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:docdbelastic",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:drs",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:dynamodb",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:dynamodb-enhanced",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:ebs",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:ec2",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:ec2instanceconnect",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:ecr",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:ecrpublic",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:ecs",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:efs",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:eks",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:eksauth",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:elasticache",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:elasticbeanstalk",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:elasticinference",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:elasticloadbalancing",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:elasticloadbalancingv2",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:elasticsearch",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:elastictranscoder",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:emr",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:emrcontainers",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:emrserverless",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:endpoints-spi",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:endpoints-spi",
+   "version": "2.27.12"
+  },
+  {
+   "name": "software.amazon.awssdk:entityresolution",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:eventbridge",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:evidently",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:finspace",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:finspacedata",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:firehose",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:fis",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:fms",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:forecast",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:forecastquery",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:frauddetector",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:freetier",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:fsx",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:gamelift",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:glacier",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:globalaccelerator",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:glue",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:grafana",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:greengrass",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:greengrassv2",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:groundstation",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:guardduty",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:health",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:healthlake",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:honeycode",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:http-auth",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:http-auth",
+   "version": "2.27.12"
+  },
+  {
+   "name": "software.amazon.awssdk:http-auth-aws",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:http-auth-aws",
+   "version": "2.27.12"
+  },
+  {
+   "name": "software.amazon.awssdk:http-auth-aws-eventstream",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:http-auth-aws-eventstream",
+   "version": "2.27.12"
+  },
+  {
+   "name": "software.amazon.awssdk:http-auth-spi",
+   "version": "2.23.7"
+  },
+  {
+   "name": "software.amazon.awssdk:http-auth-spi",
+   "version": "2.27.12"
+  },
+  {
+   "name": "software.amazon.awssdk:http-client-spi",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:http-client-spi",
+   "version": "2.27.12"
+  },
+  {
+   "name": "software.amazon.awssdk:iam",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:iam-policy-builder",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:identity-spi",
+   "version": "2.23.7"
+  },
+  {
+   "name": "software.amazon.awssdk:identity-spi",
+   "version": "2.27.12"
+  },
+  {
+   "name": "software.amazon.awssdk:identitystore",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:imagebuilder",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:imds",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:inspector",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:inspector2",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:inspectorscan",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:internetmonitor",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:iot",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:iot1clickdevices",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:iot1clickprojects",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:iotanalytics",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:iotdataplane",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:iotdeviceadvisor",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:iotevents",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:ioteventsdata",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:iotfleethub",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:iotfleetwise",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:iotjobsdataplane",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:iotroborunner",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:iotsecuretunneling",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:iotsitewise",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:iotthingsgraph",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:iottwinmaker",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:iotwireless",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:ivs",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:ivschat",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:ivsrealtime",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:json-utils",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:json-utils",
+   "version": "2.27.12"
+  },
+  {
+   "name": "software.amazon.awssdk:kafka",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:kafkaconnect",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:kendra",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:kendraranking",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:keyspaces",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:kinesis",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:kinesisanalytics",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:kinesisanalyticsv2",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:kinesisvideo",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:kinesisvideoarchivedmedia",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:kinesisvideomedia",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:kinesisvideosignaling",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:kinesisvideowebrtcstorage",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:kms",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:lakeformation",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:lambda",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:launchwizard",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:lexmodelbuilding",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:lexmodelsv2",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:lexruntime",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:lexruntimev2",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:licensemanager",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:licensemanagerlinuxsubscriptions",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:licensemanagerusersubscriptions",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:lightsail",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:location",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:lookoutequipment",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:lookoutmetrics",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:lookoutvision",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:m2",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:machinelearning",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:macie2",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:managedblockchain",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:managedblockchainquery",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:marketplaceagreement",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:marketplacecatalog",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:marketplacecommerceanalytics",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:marketplacedeployment",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:marketplaceentitlement",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:marketplacemetering",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:mediaconnect",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:mediaconvert",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:medialive",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:mediapackage",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:mediapackagev2",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:mediapackagevod",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:mediastore",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:mediastoredata",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:mediatailor",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:medicalimaging",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:memorydb",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:metrics-spi",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:metrics-spi",
+   "version": "2.27.12"
+  },
+  {
+   "name": "software.amazon.awssdk:mgn",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:migrationhub",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:migrationhubconfig",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:migrationhuborchestrator",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:migrationhubrefactorspaces",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:migrationhubstrategy",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:mobile",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:mq",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:mturk",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:mwaa",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:neptune",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:neptunedata",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:neptunegraph",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:netty-nio-client",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:netty-nio-client",
+   "version": "2.27.12"
+  },
+  {
+   "name": "software.amazon.awssdk:networkfirewall",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:networkmanager",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:networkmonitor",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:nimble",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:oam",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:omics",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:opensearch",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:opensearchserverless",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:opsworks",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:opsworkscm",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:organizations",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:osis",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:outposts",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:panorama",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:paymentcryptography",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:paymentcryptographydata",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:pcaconnectorad",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:personalize",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:personalizeevents",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:personalizeruntime",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:pi",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:pinpoint",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:pinpointemail",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:pinpointsmsvoice",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:pinpointsmsvoicev2",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:pipes",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:polly",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:pricing",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:privatenetworks",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:profiles",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:profiles",
+   "version": "2.27.12"
+  },
+  {
+   "name": "software.amazon.awssdk:protocol-core",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:protocol-core",
+   "version": "2.27.12"
+  },
+  {
+   "name": "software.amazon.awssdk:proton",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:qbusiness",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:qconnect",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:qldb",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:qldbsession",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:quicksight",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:ram",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:rbin",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:rds",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:rdsdata",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:redshift",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:redshiftdata",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:redshiftserverless",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:regions",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:regions",
+   "version": "2.27.12"
+  },
+  {
+   "name": "software.amazon.awssdk:rekognition",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:repostspace",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:resiliencehub",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:resourceexplorer2",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:resourcegroups",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:resourcegroupstaggingapi",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:retries",
+   "version": "2.27.12"
+  },
+  {
+   "name": "software.amazon.awssdk:retries-spi",
+   "version": "2.27.12"
+  },
+  {
+   "name": "software.amazon.awssdk:robomaker",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:rolesanywhere",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:route53",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:route53domains",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:route53recoverycluster",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:route53recoverycontrolconfig",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:route53recoveryreadiness",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:route53resolver",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:rum",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:s3",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:s3",
+   "version": "2.25.59"
+  },
+  {
+   "name": "software.amazon.awssdk:s3-transfer-manager",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:s3control",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:s3outposts",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:sagemaker",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:sagemakera2iruntime",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:sagemakeredge",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:sagemakerfeaturestoreruntime",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:sagemakergeospatial",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:sagemakermetrics",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:sagemakerruntime",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:savingsplans",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:scheduler",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:schemas",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:sdk-core",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:sdk-core",
+   "version": "2.27.12"
+  },
+  {
+   "name": "software.amazon.awssdk:secretsmanager",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:securityhub",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:securitylake",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:serverlessapplicationrepository",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:servicecatalog",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:servicecatalogappregistry",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:servicediscovery",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:servicequotas",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:ses",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:sesv2",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:sfn",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:shield",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:signer",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:simspaceweaver",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:sms",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:snowball",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:snowdevicemanagement",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:sns",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:sqs",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:ssm",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:ssmcontacts",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:ssmincidents",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:ssmsap",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:sso",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:sso",
+   "version": "2.27.12"
+  },
+  {
+   "name": "software.amazon.awssdk:ssoadmin",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:ssooidc",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:ssooidc",
+   "version": "2.27.12"
+  },
+  {
+   "name": "software.amazon.awssdk:storagegateway",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:sts",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:sts",
+   "version": "2.24.0"
+  },
+  {
+   "name": "software.amazon.awssdk:supplychain",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:support",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:supportapp",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:swf",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:synthetics",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:textract",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:third-party-jackson-core",
+   "version": "2.27.12"
+  },
+  {
+   "name": "software.amazon.awssdk:timestreamquery",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:timestreamwrite",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:tnb",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:transcribe",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:transcribestreaming",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:transfer",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:translate",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:trustedadvisor",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:url-connection-client",
+   "version": "2.25.59"
+  },
+  {
+   "name": "software.amazon.awssdk:utils",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:utils",
+   "version": "2.27.12"
+  },
+  {
+   "name": "software.amazon.awssdk:verifiedpermissions",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:voiceid",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:vpclattice",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:waf",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:wafv2",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:wellarchitected",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:wisdom",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:workdocs",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:worklink",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:workmail",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:workmailmessageflow",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:workspaces",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:workspacesthinclient",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:workspacesweb",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.awssdk:xray",
+   "version": "2.23.19"
+  },
+  {
+   "name": "software.amazon.eventstream:eventstream",
+   "version": "1.0.1"
+  },
+  {
+   "name": "software.amazon.eventstream:eventstream",
+   "version": "1.0.1"
+  },
+  {
+   "name": "software.amazon.s3.accessgrants:aws-s3-accessgrants-java-plugin",
+   "version": "2.0.1"
+  }
+ ],
+ "PackagesListed": true
+}

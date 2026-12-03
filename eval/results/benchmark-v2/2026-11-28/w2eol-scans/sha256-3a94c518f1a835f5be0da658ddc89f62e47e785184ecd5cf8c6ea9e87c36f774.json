@@ -1,0 +1,2102 @@
+{
+ "Result": {
+  "Vulnerabilities": [
+   {
+    "ID": "CVE-2016-1283",
+    "Package": "php7",
+    "InstalledVersion": "7.0.16-r0",
+    "FixedVersion": "7.0.25-r0",
+    "Severity": 4
+   },
+   {
+    "ID": "CVE-2016-1283",
+    "Package": "php7-common",
+    "InstalledVersion": "7.0.16-r0",
+    "FixedVersion": "7.0.25-r0",
+    "Severity": 4
+   },
+   {
+    "ID": "CVE-2016-1283",
+    "Package": "php7-fpm",
+    "InstalledVersion": "7.0.16-r0",
+    "FixedVersion": "7.0.25-r0",
+    "Severity": 4
+   },
+   {
+    "ID": "CVE-2016-1283",
+    "Package": "php7-gd",
+    "InstalledVersion": "7.0.16-r0",
+    "FixedVersion": "7.0.25-r0",
+    "Severity": 4
+   },
+   {
+    "ID": "CVE-2016-1283",
+    "Package": "php7-iconv",
+    "InstalledVersion": "7.0.16-r0",
+    "FixedVersion": "7.0.25-r0",
+    "Severity": 4
+   },
+   {
+    "ID": "CVE-2016-1283",
+    "Package": "php7-json",
+    "InstalledVersion": "7.0.16-r0",
+    "FixedVersion": "7.0.25-r0",
+    "Severity": 4
+   },
+   {
+    "ID": "CVE-2016-1283",
+    "Package": "php7-mcrypt",
+    "InstalledVersion": "7.0.16-r0",
+    "FixedVersion": "7.0.25-r0",
+    "Severity": 4
+   },
+   {
+    "ID": "CVE-2016-1283",
+    "Package": "php7-mysqli",
+    "InstalledVersion": "7.0.16-r0",
+    "FixedVersion": "7.0.25-r0",
+    "Severity": 4
+   },
+   {
+    "ID": "CVE-2016-1283",
+    "Package": "php7-openssl",
+    "InstalledVersion": "7.0.16-r0",
+    "FixedVersion": "7.0.25-r0",
+    "Severity": 4
+   },
+   {
+    "ID": "CVE-2016-1283",
+    "Package": "php7-pdo",
+    "InstalledVersion": "7.0.16-r0",
+    "FixedVersion": "7.0.25-r0",
+    "Severity": 4
+   },
+   {
+    "ID": "CVE-2016-1283",
+    "Package": "php7-pdo_mysql",
+    "InstalledVersion": "7.0.16-r0",
+    "FixedVersion": "7.0.25-r0",
+    "Severity": 4
+   },
+   {
+    "ID": "CVE-2016-1283",
+    "Package": "php7-phar",
+    "InstalledVersion": "7.0.16-r0",
+    "FixedVersion": "7.0.25-r0",
+    "Severity": 4
+   },
+   {
+    "ID": "CVE-2016-1283",
+    "Package": "php7-xml",
+    "InstalledVersion": "7.0.16-r0",
+    "FixedVersion": "7.0.25-r0",
+    "Severity": 4
+   },
+   {
+    "ID": "CVE-2016-1283",
+    "Package": "php7-zlib",
+    "InstalledVersion": "7.0.16-r0",
+    "FixedVersion": "7.0.25-r0",
+    "Severity": 4
+   },
+   {
+    "ID": "CVE-2016-9840",
+    "Package": "zlib",
+    "InstalledVersion": "1.2.8-r2",
+    "FixedVersion": "1.2.11-r0",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2016-9841",
+    "Package": "zlib",
+    "InstalledVersion": "1.2.8-r2",
+    "FixedVersion": "1.2.11-r0",
+    "Severity": 4
+   },
+   {
+    "ID": "CVE-2016-9842",
+    "Package": "zlib",
+    "InstalledVersion": "1.2.8-r2",
+    "FixedVersion": "1.2.11-r0",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2016-9843",
+    "Package": "zlib",
+    "InstalledVersion": "1.2.8-r2",
+    "FixedVersion": "1.2.11-r0",
+    "Severity": 4
+   },
+   {
+    "ID": "CVE-2017-1000158",
+    "Package": "python2",
+    "InstalledVersion": "2.7.13-r0",
+    "FixedVersion": "2.7.14-r0",
+    "Severity": 4
+   },
+   {
+    "ID": "CVE-2017-10268",
+    "Package": "mariadb-client-libs",
+    "InstalledVersion": "10.1.22-r0",
+    "FixedVersion": "10.1.32-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2017-10268",
+    "Package": "mariadb-common",
+    "InstalledVersion": "10.1.22-r0",
+    "FixedVersion": "10.1.32-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2017-10378",
+    "Package": "mariadb-client-libs",
+    "InstalledVersion": "10.1.22-r0",
+    "FixedVersion": "10.1.32-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2017-10378",
+    "Package": "mariadb-common",
+    "InstalledVersion": "10.1.22-r0",
+    "FixedVersion": "10.1.32-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2017-10684",
+    "Package": "ncurses-libs",
+    "InstalledVersion": "6.0-r7",
+    "FixedVersion": "6.0-r8",
+    "Severity": 4
+   },
+   {
+    "ID": "CVE-2017-10684",
+    "Package": "ncurses-terminfo",
+    "InstalledVersion": "6.0-r7",
+    "FixedVersion": "6.0-r8",
+    "Severity": 4
+   },
+   {
+    "ID": "CVE-2017-10684",
+    "Package": "ncurses-terminfo-base",
+    "InstalledVersion": "6.0-r7",
+    "FixedVersion": "6.0-r8",
+    "Severity": 4
+   },
+   {
+    "ID": "CVE-2017-10685",
+    "Package": "ncurses-libs",
+    "InstalledVersion": "6.0-r7",
+    "FixedVersion": "6.0-r8",
+    "Severity": 4
+   },
+   {
+    "ID": "CVE-2017-10685",
+    "Package": "ncurses-terminfo",
+    "InstalledVersion": "6.0-r7",
+    "FixedVersion": "6.0-r8",
+    "Severity": 4
+   },
+   {
+    "ID": "CVE-2017-10685",
+    "Package": "ncurses-terminfo-base",
+    "InstalledVersion": "6.0-r7",
+    "FixedVersion": "6.0-r8",
+    "Severity": 4
+   },
+   {
+    "ID": "CVE-2017-10989",
+    "Package": "sqlite-libs",
+    "InstalledVersion": "3.15.2-r0",
+    "FixedVersion": "3.15.2-r1",
+    "Severity": 4
+   },
+   {
+    "ID": "CVE-2017-11112",
+    "Package": "ncurses-libs",
+    "InstalledVersion": "6.0-r7",
+    "FixedVersion": "6.0_p20170701-r0",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2017-11112",
+    "Package": "ncurses-terminfo",
+    "InstalledVersion": "6.0-r7",
+    "FixedVersion": "6.0_p20170701-r0",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2017-11112",
+    "Package": "ncurses-terminfo-base",
+    "InstalledVersion": "6.0-r7",
+    "FixedVersion": "6.0_p20170701-r0",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2017-11113",
+    "Package": "ncurses-libs",
+    "InstalledVersion": "6.0-r7",
+    "FixedVersion": "6.0_p20170701-r0",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2017-11113",
+    "Package": "ncurses-terminfo",
+    "InstalledVersion": "6.0-r7",
+    "FixedVersion": "6.0_p20170701-r0",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2017-11113",
+    "Package": "ncurses-terminfo-base",
+    "InstalledVersion": "6.0-r7",
+    "FixedVersion": "6.0_p20170701-r0",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2017-13728",
+    "Package": "ncurses-libs",
+    "InstalledVersion": "6.0-r7",
+    "FixedVersion": "6.0_p20170701-r0",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2017-13728",
+    "Package": "ncurses-terminfo",
+    "InstalledVersion": "6.0-r7",
+    "FixedVersion": "6.0_p20170701-r0",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2017-13728",
+    "Package": "ncurses-terminfo-base",
+    "InstalledVersion": "6.0-r7",
+    "FixedVersion": "6.0_p20170701-r0",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2017-13729",
+    "Package": "ncurses-libs",
+    "InstalledVersion": "6.0-r7",
+    "FixedVersion": "6.0_p20170701-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2017-13729",
+    "Package": "ncurses-terminfo",
+    "InstalledVersion": "6.0-r7",
+    "FixedVersion": "6.0_p20170701-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2017-13729",
+    "Package": "ncurses-terminfo-base",
+    "InstalledVersion": "6.0-r7",
+    "FixedVersion": "6.0_p20170701-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2017-13730",
+    "Package": "ncurses-libs",
+    "InstalledVersion": "6.0-r7",
+    "FixedVersion": "6.0_p20170701-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2017-13730",
+    "Package": "ncurses-terminfo",
+    "InstalledVersion": "6.0-r7",
+    "FixedVersion": "6.0_p20170701-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2017-13730",
+    "Package": "ncurses-terminfo-base",
+    "InstalledVersion": "6.0-r7",
+    "FixedVersion": "6.0_p20170701-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2017-13731",
+    "Package": "ncurses-libs",
+    "InstalledVersion": "6.0-r7",
+    "FixedVersion": "6.0_p20170701-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2017-13731",
+    "Package": "ncurses-terminfo",
+    "InstalledVersion": "6.0-r7",
+    "FixedVersion": "6.0_p20170701-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2017-13731",
+    "Package": "ncurses-terminfo-base",
+    "InstalledVersion": "6.0-r7",
+    "FixedVersion": "6.0_p20170701-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2017-13732",
+    "Package": "ncurses-libs",
+    "InstalledVersion": "6.0-r7",
+    "FixedVersion": "6.0_p20170701-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2017-13732",
+    "Package": "ncurses-terminfo",
+    "InstalledVersion": "6.0-r7",
+    "FixedVersion": "6.0_p20170701-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2017-13732",
+    "Package": "ncurses-terminfo-base",
+    "InstalledVersion": "6.0-r7",
+    "FixedVersion": "6.0_p20170701-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2017-13733",
+    "Package": "ncurses-libs",
+    "InstalledVersion": "6.0-r7",
+    "FixedVersion": "6.0_p20170701-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2017-13733",
+    "Package": "ncurses-terminfo",
+    "InstalledVersion": "6.0-r7",
+    "FixedVersion": "6.0_p20170701-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2017-13733",
+    "Package": "ncurses-terminfo-base",
+    "InstalledVersion": "6.0-r7",
+    "FixedVersion": "6.0_p20170701-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2017-13734",
+    "Package": "ncurses-libs",
+    "InstalledVersion": "6.0-r7",
+    "FixedVersion": "6.0_p20170701-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2017-13734",
+    "Package": "ncurses-terminfo",
+    "InstalledVersion": "6.0-r7",
+    "FixedVersion": "6.0_p20170701-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2017-13734",
+    "Package": "ncurses-terminfo-base",
+    "InstalledVersion": "6.0-r7",
+    "FixedVersion": "6.0_p20170701-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2017-15232",
+    "Package": "libjpeg-turbo",
+    "InstalledVersion": "1.5.1-r0",
+    "FixedVersion": "1.5.3-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2017-15365",
+    "Package": "mariadb-client-libs",
+    "InstalledVersion": "10.1.22-r0",
+    "FixedVersion": "10.1.32-r0",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2017-15365",
+    "Package": "mariadb-common",
+    "InstalledVersion": "10.1.22-r0",
+    "FixedVersion": "10.1.32-r0",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2017-15650",
+    "Package": "musl",
+    "InstalledVersion": "1.1.15-r6",
+    "FixedVersion": "1.1.15-r8",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2017-15650",
+    "Package": "musl-utils",
+    "InstalledVersion": "1.1.15-r6",
+    "FixedVersion": "1.1.15-r8",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2017-15873",
+    "Package": "busybox",
+    "InstalledVersion": "1.25.1-r0",
+    "FixedVersion": "1.25.1-r1",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2017-16544",
+    "Package": "busybox",
+    "InstalledVersion": "1.25.1-r0",
+    "FixedVersion": "1.25.1-r1",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2017-16879",
+    "Package": "ncurses-libs",
+    "InstalledVersion": "6.0-r7",
+    "FixedVersion": "6.0_p20171125-r0",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2017-16879",
+    "Package": "ncurses-terminfo",
+    "InstalledVersion": "6.0-r7",
+    "FixedVersion": "6.0_p20171125-r0",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2017-16879",
+    "Package": "ncurses-terminfo-base",
+    "InstalledVersion": "6.0-r7",
+    "FixedVersion": "6.0_p20171125-r0",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2017-16931",
+    "Package": "libxml2",
+    "InstalledVersion": "2.9.4-r2",
+    "FixedVersion": "2.9.5-r0",
+    "Severity": 4
+   },
+   {
+    "ID": "CVE-2017-3308",
+    "Package": "mariadb-client-libs",
+    "InstalledVersion": "10.1.22-r0",
+    "FixedVersion": "10.1.23-r0",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2017-3308",
+    "Package": "mariadb-common",
+    "InstalledVersion": "10.1.22-r0",
+    "FixedVersion": "10.1.23-r0",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2017-3309",
+    "Package": "mariadb-client-libs",
+    "InstalledVersion": "10.1.22-r0",
+    "FixedVersion": "10.1.23-r0",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2017-3309",
+    "Package": "mariadb-common",
+    "InstalledVersion": "10.1.22-r0",
+    "FixedVersion": "10.1.23-r0",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2017-3453",
+    "Package": "mariadb-client-libs",
+    "InstalledVersion": "10.1.22-r0",
+    "FixedVersion": "10.1.23-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2017-3453",
+    "Package": "mariadb-common",
+    "InstalledVersion": "10.1.22-r0",
+    "FixedVersion": "10.1.23-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2017-3456",
+    "Package": "mariadb-client-libs",
+    "InstalledVersion": "10.1.22-r0",
+    "FixedVersion": "10.1.23-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2017-3456",
+    "Package": "mariadb-common",
+    "InstalledVersion": "10.1.22-r0",
+    "FixedVersion": "10.1.23-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2017-3464",
+    "Package": "mariadb-client-libs",
+    "InstalledVersion": "10.1.22-r0",
+    "FixedVersion": "10.1.23-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2017-3464",
+    "Package": "mariadb-common",
+    "InstalledVersion": "10.1.22-r0",
+    "FixedVersion": "10.1.23-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2017-3636",
+    "Package": "mariadb-client-libs",
+    "InstalledVersion": "10.1.22-r0",
+    "FixedVersion": "10.1.26-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2017-3636",
+    "Package": "mariadb-common",
+    "InstalledVersion": "10.1.22-r0",
+    "FixedVersion": "10.1.26-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2017-3641",
+    "Package": "mariadb-client-libs",
+    "InstalledVersion": "10.1.22-r0",
+    "FixedVersion": "10.1.26-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2017-3641",
+    "Package": "mariadb-common",
+    "InstalledVersion": "10.1.22-r0",
+    "FixedVersion": "10.1.26-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2017-3653",
+    "Package": "mariadb-client-libs",
+    "InstalledVersion": "10.1.22-r0",
+    "FixedVersion": "10.1.26-r0",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2017-3653",
+    "Package": "mariadb-common",
+    "InstalledVersion": "10.1.22-r0",
+    "FixedVersion": "10.1.26-r0",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2017-5969",
+    "Package": "libxml2",
+    "InstalledVersion": "2.9.4-r2",
+    "FixedVersion": "2.9.4-r3",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2017-7529",
+    "Package": "nginx",
+    "InstalledVersion": "1.10.3-r0",
+    "FixedVersion": "1.10.3-r1",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2017-8105",
+    "Package": "freetype",
+    "InstalledVersion": "2.7-r1",
+    "FixedVersion": "2.7.1-r1",
+    "Severity": 4
+   },
+   {
+    "ID": "CVE-2017-8287",
+    "Package": "freetype",
+    "InstalledVersion": "2.7-r1",
+    "FixedVersion": "2.7.1-r1",
+    "Severity": 4
+   },
+   {
+    "ID": "CVE-2017-9224",
+    "Package": "php7",
+    "InstalledVersion": "7.0.16-r0",
+    "FixedVersion": "7.0.21-r0",
+    "Severity": 4
+   },
+   {
+    "ID": "CVE-2017-9224",
+    "Package": "php7-common",
+    "InstalledVersion": "7.0.16-r0",
+    "FixedVersion": "7.0.21-r0",
+    "Severity": 4
+   },
+   {
+    "ID": "CVE-2017-9224",
+    "Package": "php7-fpm",
+    "InstalledVersion": "7.0.16-r0",
+    "FixedVersion": "7.0.21-r0",
+    "Severity": 4
+   },
+   {
+    "ID": "CVE-2017-9224",
+    "Package": "php7-gd",
+    "InstalledVersion": "7.0.16-r0",
+    "FixedVersion": "7.0.21-r0",
+    "Severity": 4
+   },
+   {
+    "ID": "CVE-2017-9224",
+    "Package": "php7-iconv",
+    "InstalledVersion": "7.0.16-r0",
+    "FixedVersion": "7.0.21-r0",
+    "Severity": 4
+   },
+   {
+    "ID": "CVE-2017-9224",
+    "Package": "php7-json",
+    "InstalledVersion": "7.0.16-r0",
+    "FixedVersion": "7.0.21-r0",
+    "Severity": 4
+   },
+   {
+    "ID": "CVE-2017-9224",
+    "Package": "php7-mcrypt",
+    "InstalledVersion": "7.0.16-r0",
+    "FixedVersion": "7.0.21-r0",
+    "Severity": 4
+   },
+   {
+    "ID": "CVE-2017-9224",
+    "Package": "php7-mysqli",
+    "InstalledVersion": "7.0.16-r0",
+    "FixedVersion": "7.0.21-r0",
+    "Severity": 4
+   },
+   {
+    "ID": "CVE-2017-9224",
+    "Package": "php7-openssl",
+    "InstalledVersion": "7.0.16-r0",
+    "FixedVersion": "7.0.21-r0",
+    "Severity": 4
+   },
+   {
+    "ID": "CVE-2017-9224",
+    "Package": "php7-pdo",
+    "InstalledVersion": "7.0.16-r0",
+    "FixedVersion": "7.0.21-r0",
+    "Severity": 4
+   },
+   {
+    "ID": "CVE-2017-9224",
+    "Package": "php7-pdo_mysql",
+    "InstalledVersion": "7.0.16-r0",
+    "FixedVersion": "7.0.21-r0",
+    "Severity": 4
+   },
+   {
+    "ID": "CVE-2017-9224",
+    "Package": "php7-phar",
+    "InstalledVersion": "7.0.16-r0",
+    "FixedVersion": "7.0.21-r0",
+    "Severity": 4
+   },
+   {
+    "ID": "CVE-2017-9224",
+    "Package": "php7-xml",
+    "InstalledVersion": "7.0.16-r0",
+    "FixedVersion": "7.0.21-r0",
+    "Severity": 4
+   },
+   {
+    "ID": "CVE-2017-9224",
+    "Package": "php7-zlib",
+    "InstalledVersion": "7.0.16-r0",
+    "FixedVersion": "7.0.21-r0",
+    "Severity": 4
+   },
+   {
+    "ID": "CVE-2017-9226",
+    "Package": "php7",
+    "InstalledVersion": "7.0.16-r0",
+    "FixedVersion": "7.0.21-r0",
+    "Severity": 4
+   },
+   {
+    "ID": "CVE-2017-9226",
+    "Package": "php7-common",
+    "InstalledVersion": "7.0.16-r0",
+    "FixedVersion": "7.0.21-r0",
+    "Severity": 4
+   },
+   {
+    "ID": "CVE-2017-9226",
+    "Package": "php7-fpm",
+    "InstalledVersion": "7.0.16-r0",
+    "FixedVersion": "7.0.21-r0",
+    "Severity": 4
+   },
+   {
+    "ID": "CVE-2017-9226",
+    "Package": "php7-gd",
+    "InstalledVersion": "7.0.16-r0",
+    "FixedVersion": "7.0.21-r0",
+    "Severity": 4
+   },
+   {
+    "ID": "CVE-2017-9226",
+    "Package": "php7-iconv",
+    "InstalledVersion": "7.0.16-r0",
+    "FixedVersion": "7.0.21-r0",
+    "Severity": 4
+   },
+   {
+    "ID": "CVE-2017-9226",
+    "Package": "php7-json",
+    "InstalledVersion": "7.0.16-r0",
+    "FixedVersion": "7.0.21-r0",
+    "Severity": 4
+   },
+   {
+    "ID": "CVE-2017-9226",
+    "Package": "php7-mcrypt",
+    "InstalledVersion": "7.0.16-r0",
+    "FixedVersion": "7.0.21-r0",
+    "Severity": 4
+   },
+   {
+    "ID": "CVE-2017-9226",
+    "Package": "php7-mysqli",
+    "InstalledVersion": "7.0.16-r0",
+    "FixedVersion": "7.0.21-r0",
+    "Severity": 4
+   },
+   {
+    "ID": "CVE-2017-9226",
+    "Package": "php7-openssl",
+    "InstalledVersion": "7.0.16-r0",
+    "FixedVersion": "7.0.21-r0",
+    "Severity": 4
+   },
+   {
+    "ID": "CVE-2017-9226",
+    "Package": "php7-pdo",
+    "InstalledVersion": "7.0.16-r0",
+    "FixedVersion": "7.0.21-r0",
+    "Severity": 4
+   },
+   {
+    "ID": "CVE-2017-9226",
+    "Package": "php7-pdo_mysql",
+    "InstalledVersion": "7.0.16-r0",
+    "FixedVersion": "7.0.21-r0",
+    "Severity": 4
+   },
+   {
+    "ID": "CVE-2017-9226",
+    "Package": "php7-phar",
+    "InstalledVersion": "7.0.16-r0",
+    "FixedVersion": "7.0.21-r0",
+    "Severity": 4
+   },
+   {
+    "ID": "CVE-2017-9226",
+    "Package": "php7-xml",
+    "InstalledVersion": "7.0.16-r0",
+    "FixedVersion": "7.0.21-r0",
+    "Severity": 4
+   },
+   {
+    "ID": "CVE-2017-9226",
+    "Package": "php7-zlib",
+    "InstalledVersion": "7.0.16-r0",
+    "FixedVersion": "7.0.21-r0",
+    "Severity": 4
+   },
+   {
+    "ID": "CVE-2017-9227",
+    "Package": "php7",
+    "InstalledVersion": "7.0.16-r0",
+    "FixedVersion": "7.0.21-r0",
+    "Severity": 4
+   },
+   {
+    "ID": "CVE-2017-9227",
+    "Package": "php7-common",
+    "InstalledVersion": "7.0.16-r0",
+    "FixedVersion": "7.0.21-r0",
+    "Severity": 4
+   },
+   {
+    "ID": "CVE-2017-9227",
+    "Package": "php7-fpm",
+    "InstalledVersion": "7.0.16-r0",
+    "FixedVersion": "7.0.21-r0",
+    "Severity": 4
+   },
+   {
+    "ID": "CVE-2017-9227",
+    "Package": "php7-gd",
+    "InstalledVersion": "7.0.16-r0",
+    "FixedVersion": "7.0.21-r0",
+    "Severity": 4
+   },
+   {
+    "ID": "CVE-2017-9227",
+    "Package": "php7-iconv",
+    "InstalledVersion": "7.0.16-r0",
+    "FixedVersion": "7.0.21-r0",
+    "Severity": 4
+   },
+   {
+    "ID": "CVE-2017-9227",
+    "Package": "php7-json",
+    "InstalledVersion": "7.0.16-r0",
+    "FixedVersion": "7.0.21-r0",
+    "Severity": 4
+   },
+   {
+    "ID": "CVE-2017-9227",
+    "Package": "php7-mcrypt",
+    "InstalledVersion": "7.0.16-r0",
+    "FixedVersion": "7.0.21-r0",
+    "Severity": 4
+   },
+   {
+    "ID": "CVE-2017-9227",
+    "Package": "php7-mysqli",
+    "InstalledVersion": "7.0.16-r0",
+    "FixedVersion": "7.0.21-r0",
+    "Severity": 4
+   },
+   {
+    "ID": "CVE-2017-9227",
+    "Package": "php7-openssl",
+    "InstalledVersion": "7.0.16-r0",
+    "FixedVersion": "7.0.21-r0",
+    "Severity": 4
+   },
+   {
+    "ID": "CVE-2017-9227",
+    "Package": "php7-pdo",
+    "InstalledVersion": "7.0.16-r0",
+    "FixedVersion": "7.0.21-r0",
+    "Severity": 4
+   },
+   {
+    "ID": "CVE-2017-9227",
+    "Package": "php7-pdo_mysql",
+    "InstalledVersion": "7.0.16-r0",
+    "FixedVersion": "7.0.21-r0",
+    "Severity": 4
+   },
+   {
+    "ID": "CVE-2017-9227",
+    "Package": "php7-phar",
+    "InstalledVersion": "7.0.16-r0",
+    "FixedVersion": "7.0.21-r0",
+    "Severity": 4
+   },
+   {
+    "ID": "CVE-2017-9227",
+    "Package": "php7-xml",
+    "InstalledVersion": "7.0.16-r0",
+    "FixedVersion": "7.0.21-r0",
+    "Severity": 4
+   },
+   {
+    "ID": "CVE-2017-9227",
+    "Package": "php7-zlib",
+    "InstalledVersion": "7.0.16-r0",
+    "FixedVersion": "7.0.21-r0",
+    "Severity": 4
+   },
+   {
+    "ID": "CVE-2017-9228",
+    "Package": "php7",
+    "InstalledVersion": "7.0.16-r0",
+    "FixedVersion": "7.0.21-r0",
+    "Severity": 4
+   },
+   {
+    "ID": "CVE-2017-9228",
+    "Package": "php7-common",
+    "InstalledVersion": "7.0.16-r0",
+    "FixedVersion": "7.0.21-r0",
+    "Severity": 4
+   },
+   {
+    "ID": "CVE-2017-9228",
+    "Package": "php7-fpm",
+    "InstalledVersion": "7.0.16-r0",
+    "FixedVersion": "7.0.21-r0",
+    "Severity": 4
+   },
+   {
+    "ID": "CVE-2017-9228",
+    "Package": "php7-gd",
+    "InstalledVersion": "7.0.16-r0",
+    "FixedVersion": "7.0.21-r0",
+    "Severity": 4
+   },
+   {
+    "ID": "CVE-2017-9228",
+    "Package": "php7-iconv",
+    "InstalledVersion": "7.0.16-r0",
+    "FixedVersion": "7.0.21-r0",
+    "Severity": 4
+   },
+   {
+    "ID": "CVE-2017-9228",
+    "Package": "php7-json",
+    "InstalledVersion": "7.0.16-r0",
+    "FixedVersion": "7.0.21-r0",
+    "Severity": 4
+   },
+   {
+    "ID": "CVE-2017-9228",
+    "Package": "php7-mcrypt",
+    "InstalledVersion": "7.0.16-r0",
+    "FixedVersion": "7.0.21-r0",
+    "Severity": 4
+   },
+   {
+    "ID": "CVE-2017-9228",
+    "Package": "php7-mysqli",
+    "InstalledVersion": "7.0.16-r0",
+    "FixedVersion": "7.0.21-r0",
+    "Severity": 4
+   },
+   {
+    "ID": "CVE-2017-9228",
+    "Package": "php7-openssl",
+    "InstalledVersion": "7.0.16-r0",
+    "FixedVersion": "7.0.21-r0",
+    "Severity": 4
+   },
+   {
+    "ID": "CVE-2017-9228",
+    "Package": "php7-pdo",
+    "InstalledVersion": "7.0.16-r0",
+    "FixedVersion": "7.0.21-r0",
+    "Severity": 4
+   },
+   {
+    "ID": "CVE-2017-9228",
+    "Package": "php7-pdo_mysql",
+    "InstalledVersion": "7.0.16-r0",
+    "FixedVersion": "7.0.21-r0",
+    "Severity": 4
+   },
+   {
+    "ID": "CVE-2017-9228",
+    "Package": "php7-phar",
+    "InstalledVersion": "7.0.16-r0",
+    "FixedVersion": "7.0.21-r0",
+    "Severity": 4
+   },
+   {
+    "ID": "CVE-2017-9228",
+    "Package": "php7-xml",
+    "InstalledVersion": "7.0.16-r0",
+    "FixedVersion": "7.0.21-r0",
+    "Severity": 4
+   },
+   {
+    "ID": "CVE-2017-9228",
+    "Package": "php7-zlib",
+    "InstalledVersion": "7.0.16-r0",
+    "FixedVersion": "7.0.21-r0",
+    "Severity": 4
+   },
+   {
+    "ID": "CVE-2017-9229",
+    "Package": "php7",
+    "InstalledVersion": "7.0.16-r0",
+    "FixedVersion": "7.0.21-r0",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2017-9229",
+    "Package": "php7-common",
+    "InstalledVersion": "7.0.16-r0",
+    "FixedVersion": "7.0.21-r0",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2017-9229",
+    "Package": "php7-fpm",
+    "InstalledVersion": "7.0.16-r0",
+    "FixedVersion": "7.0.21-r0",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2017-9229",
+    "Package": "php7-gd",
+    "InstalledVersion": "7.0.16-r0",
+    "FixedVersion": "7.0.21-r0",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2017-9229",
+    "Package": "php7-iconv",
+    "InstalledVersion": "7.0.16-r0",
+    "FixedVersion": "7.0.21-r0",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2017-9229",
+    "Package": "php7-json",
+    "InstalledVersion": "7.0.16-r0",
+    "FixedVersion": "7.0.21-r0",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2017-9229",
+    "Package": "php7-mcrypt",
+    "InstalledVersion": "7.0.16-r0",
+    "FixedVersion": "7.0.21-r0",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2017-9229",
+    "Package": "php7-mysqli",
+    "InstalledVersion": "7.0.16-r0",
+    "FixedVersion": "7.0.21-r0",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2017-9229",
+    "Package": "php7-openssl",
+    "InstalledVersion": "7.0.16-r0",
+    "FixedVersion": "7.0.21-r0",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2017-9229",
+    "Package": "php7-pdo",
+    "InstalledVersion": "7.0.16-r0",
+    "FixedVersion": "7.0.21-r0",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2017-9229",
+    "Package": "php7-pdo_mysql",
+    "InstalledVersion": "7.0.16-r0",
+    "FixedVersion": "7.0.21-r0",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2017-9229",
+    "Package": "php7-phar",
+    "InstalledVersion": "7.0.16-r0",
+    "FixedVersion": "7.0.21-r0",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2017-9229",
+    "Package": "php7-xml",
+    "InstalledVersion": "7.0.16-r0",
+    "FixedVersion": "7.0.21-r0",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2017-9229",
+    "Package": "php7-zlib",
+    "InstalledVersion": "7.0.16-r0",
+    "FixedVersion": "7.0.21-r0",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2017-9233",
+    "Package": "expat",
+    "InstalledVersion": "2.2.0-r0",
+    "FixedVersion": "2.2.0-r1",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2018-10547",
+    "Package": "php7",
+    "InstalledVersion": "7.0.16-r0",
+    "FixedVersion": "7.0.30-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2018-10547",
+    "Package": "php7-common",
+    "InstalledVersion": "7.0.16-r0",
+    "FixedVersion": "7.0.30-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2018-10547",
+    "Package": "php7-fpm",
+    "InstalledVersion": "7.0.16-r0",
+    "FixedVersion": "7.0.30-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2018-10547",
+    "Package": "php7-gd",
+    "InstalledVersion": "7.0.16-r0",
+    "FixedVersion": "7.0.30-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2018-10547",
+    "Package": "php7-iconv",
+    "InstalledVersion": "7.0.16-r0",
+    "FixedVersion": "7.0.30-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2018-10547",
+    "Package": "php7-json",
+    "InstalledVersion": "7.0.16-r0",
+    "FixedVersion": "7.0.30-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2018-10547",
+    "Package": "php7-mcrypt",
+    "InstalledVersion": "7.0.16-r0",
+    "FixedVersion": "7.0.30-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2018-10547",
+    "Package": "php7-mysqli",
+    "InstalledVersion": "7.0.16-r0",
+    "FixedVersion": "7.0.30-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2018-10547",
+    "Package": "php7-openssl",
+    "InstalledVersion": "7.0.16-r0",
+    "FixedVersion": "7.0.30-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2018-10547",
+    "Package": "php7-pdo",
+    "InstalledVersion": "7.0.16-r0",
+    "FixedVersion": "7.0.30-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2018-10547",
+    "Package": "php7-pdo_mysql",
+    "InstalledVersion": "7.0.16-r0",
+    "FixedVersion": "7.0.30-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2018-10547",
+    "Package": "php7-phar",
+    "InstalledVersion": "7.0.16-r0",
+    "FixedVersion": "7.0.30-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2018-10547",
+    "Package": "php7-xml",
+    "InstalledVersion": "7.0.16-r0",
+    "FixedVersion": "7.0.30-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2018-10547",
+    "Package": "php7-zlib",
+    "InstalledVersion": "7.0.16-r0",
+    "FixedVersion": "7.0.30-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2018-1060",
+    "Package": "python2",
+    "InstalledVersion": "2.7.13-r0",
+    "FixedVersion": "2.7.15-r0",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2018-1061",
+    "Package": "python2",
+    "InstalledVersion": "2.7.13-r0",
+    "FixedVersion": "2.7.15-r0",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2018-1152",
+    "Package": "libjpeg-turbo",
+    "InstalledVersion": "1.5.1-r0",
+    "FixedVersion": "1.5.3-r1",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2018-11813",
+    "Package": "libjpeg-turbo",
+    "InstalledVersion": "1.5.1-r0",
+    "FixedVersion": "1.5.3-r2",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2018-14404",
+    "Package": "libxml2",
+    "InstalledVersion": "2.9.4-r2",
+    "FixedVersion": "2.9.8-r1",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2018-14567",
+    "Package": "libxml2",
+    "InstalledVersion": "2.9.4-r2",
+    "FixedVersion": "2.9.8-r1",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2018-14598",
+    "Package": "libx11",
+    "InstalledVersion": "1.6.4-r0",
+    "FixedVersion": "1.6.6-r0",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2018-14599",
+    "Package": "libx11",
+    "InstalledVersion": "1.6.4-r0",
+    "FixedVersion": "1.6.6-r0",
+    "Severity": 4
+   },
+   {
+    "ID": "CVE-2018-14600",
+    "Package": "libx11",
+    "InstalledVersion": "1.6.4-r0",
+    "FixedVersion": "1.6.6-r0",
+    "Severity": 4
+   },
+   {
+    "ID": "CVE-2018-17082",
+    "Package": "php7",
+    "InstalledVersion": "7.0.16-r0",
+    "FixedVersion": "7.0.32-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2018-17082",
+    "Package": "php7-common",
+    "InstalledVersion": "7.0.16-r0",
+    "FixedVersion": "7.0.32-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2018-17082",
+    "Package": "php7-fpm",
+    "InstalledVersion": "7.0.16-r0",
+    "FixedVersion": "7.0.32-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2018-17082",
+    "Package": "php7-gd",
+    "InstalledVersion": "7.0.16-r0",
+    "FixedVersion": "7.0.32-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2018-17082",
+    "Package": "php7-iconv",
+    "InstalledVersion": "7.0.16-r0",
+    "FixedVersion": "7.0.32-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2018-17082",
+    "Package": "php7-json",
+    "InstalledVersion": "7.0.16-r0",
+    "FixedVersion": "7.0.32-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2018-17082",
+    "Package": "php7-mcrypt",
+    "InstalledVersion": "7.0.16-r0",
+    "FixedVersion": "7.0.32-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2018-17082",
+    "Package": "php7-mysqli",
+    "InstalledVersion": "7.0.16-r0",
+    "FixedVersion": "7.0.32-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2018-17082",
+    "Package": "php7-openssl",
+    "InstalledVersion": "7.0.16-r0",
+    "FixedVersion": "7.0.32-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2018-17082",
+    "Package": "php7-pdo",
+    "InstalledVersion": "7.0.16-r0",
+    "FixedVersion": "7.0.32-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2018-17082",
+    "Package": "php7-pdo_mysql",
+    "InstalledVersion": "7.0.16-r0",
+    "FixedVersion": "7.0.32-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2018-17082",
+    "Package": "php7-phar",
+    "InstalledVersion": "7.0.16-r0",
+    "FixedVersion": "7.0.32-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2018-17082",
+    "Package": "php7-xml",
+    "InstalledVersion": "7.0.16-r0",
+    "FixedVersion": "7.0.32-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2018-17082",
+    "Package": "php7-zlib",
+    "InstalledVersion": "7.0.16-r0",
+    "FixedVersion": "7.0.32-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2018-2562",
+    "Package": "mariadb-client-libs",
+    "InstalledVersion": "10.1.22-r0",
+    "FixedVersion": "10.1.32-r0",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2018-2562",
+    "Package": "mariadb-common",
+    "InstalledVersion": "10.1.22-r0",
+    "FixedVersion": "10.1.32-r0",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2018-2612",
+    "Package": "mariadb-client-libs",
+    "InstalledVersion": "10.1.22-r0",
+    "FixedVersion": "10.1.32-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2018-2612",
+    "Package": "mariadb-common",
+    "InstalledVersion": "10.1.22-r0",
+    "FixedVersion": "10.1.32-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2018-2622",
+    "Package": "mariadb-client-libs",
+    "InstalledVersion": "10.1.22-r0",
+    "FixedVersion": "10.1.32-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2018-2622",
+    "Package": "mariadb-common",
+    "InstalledVersion": "10.1.22-r0",
+    "FixedVersion": "10.1.32-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2018-2640",
+    "Package": "mariadb-client-libs",
+    "InstalledVersion": "10.1.22-r0",
+    "FixedVersion": "10.1.32-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2018-2640",
+    "Package": "mariadb-common",
+    "InstalledVersion": "10.1.22-r0",
+    "FixedVersion": "10.1.32-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2018-2665",
+    "Package": "mariadb-client-libs",
+    "InstalledVersion": "10.1.22-r0",
+    "FixedVersion": "10.1.32-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2018-2665",
+    "Package": "mariadb-common",
+    "InstalledVersion": "10.1.22-r0",
+    "FixedVersion": "10.1.32-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2018-2668",
+    "Package": "mariadb-client-libs",
+    "InstalledVersion": "10.1.22-r0",
+    "FixedVersion": "10.1.32-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2018-2668",
+    "Package": "mariadb-common",
+    "InstalledVersion": "10.1.22-r0",
+    "FixedVersion": "10.1.32-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2018-5711",
+    "Package": "php7",
+    "InstalledVersion": "7.0.16-r0",
+    "FixedVersion": "7.0.27-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2018-5711",
+    "Package": "php7-common",
+    "InstalledVersion": "7.0.16-r0",
+    "FixedVersion": "7.0.27-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2018-5711",
+    "Package": "php7-fpm",
+    "InstalledVersion": "7.0.16-r0",
+    "FixedVersion": "7.0.27-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2018-5711",
+    "Package": "php7-gd",
+    "InstalledVersion": "7.0.16-r0",
+    "FixedVersion": "7.0.27-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2018-5711",
+    "Package": "php7-iconv",
+    "InstalledVersion": "7.0.16-r0",
+    "FixedVersion": "7.0.27-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2018-5711",
+    "Package": "php7-json",
+    "InstalledVersion": "7.0.16-r0",
+    "FixedVersion": "7.0.27-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2018-5711",
+    "Package": "php7-mcrypt",
+    "InstalledVersion": "7.0.16-r0",
+    "FixedVersion": "7.0.27-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2018-5711",
+    "Package": "php7-mysqli",
+    "InstalledVersion": "7.0.16-r0",
+    "FixedVersion": "7.0.27-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2018-5711",
+    "Package": "php7-openssl",
+    "InstalledVersion": "7.0.16-r0",
+    "FixedVersion": "7.0.27-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2018-5711",
+    "Package": "php7-pdo",
+    "InstalledVersion": "7.0.16-r0",
+    "FixedVersion": "7.0.27-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2018-5711",
+    "Package": "php7-pdo_mysql",
+    "InstalledVersion": "7.0.16-r0",
+    "FixedVersion": "7.0.27-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2018-5711",
+    "Package": "php7-phar",
+    "InstalledVersion": "7.0.16-r0",
+    "FixedVersion": "7.0.27-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2018-5711",
+    "Package": "php7-xml",
+    "InstalledVersion": "7.0.16-r0",
+    "FixedVersion": "7.0.27-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2018-5711",
+    "Package": "php7-zlib",
+    "InstalledVersion": "7.0.16-r0",
+    "FixedVersion": "7.0.27-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2018-5712",
+    "Package": "php7",
+    "InstalledVersion": "7.0.16-r0",
+    "FixedVersion": "7.0.30-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2018-5712",
+    "Package": "php7-common",
+    "InstalledVersion": "7.0.16-r0",
+    "FixedVersion": "7.0.30-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2018-5712",
+    "Package": "php7-fpm",
+    "InstalledVersion": "7.0.16-r0",
+    "FixedVersion": "7.0.30-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2018-5712",
+    "Package": "php7-gd",
+    "InstalledVersion": "7.0.16-r0",
+    "FixedVersion": "7.0.30-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2018-5712",
+    "Package": "php7-iconv",
+    "InstalledVersion": "7.0.16-r0",
+    "FixedVersion": "7.0.30-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2018-5712",
+    "Package": "php7-json",
+    "InstalledVersion": "7.0.16-r0",
+    "FixedVersion": "7.0.30-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2018-5712",
+    "Package": "php7-mcrypt",
+    "InstalledVersion": "7.0.16-r0",
+    "FixedVersion": "7.0.30-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2018-5712",
+    "Package": "php7-mysqli",
+    "InstalledVersion": "7.0.16-r0",
+    "FixedVersion": "7.0.30-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2018-5712",
+    "Package": "php7-openssl",
+    "InstalledVersion": "7.0.16-r0",
+    "FixedVersion": "7.0.30-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2018-5712",
+    "Package": "php7-pdo",
+    "InstalledVersion": "7.0.16-r0",
+    "FixedVersion": "7.0.30-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2018-5712",
+    "Package": "php7-pdo_mysql",
+    "InstalledVersion": "7.0.16-r0",
+    "FixedVersion": "7.0.30-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2018-5712",
+    "Package": "php7-phar",
+    "InstalledVersion": "7.0.16-r0",
+    "FixedVersion": "7.0.30-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2018-5712",
+    "Package": "php7-xml",
+    "InstalledVersion": "7.0.16-r0",
+    "FixedVersion": "7.0.30-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2018-5712",
+    "Package": "php7-zlib",
+    "InstalledVersion": "7.0.16-r0",
+    "FixedVersion": "7.0.30-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2018-6942",
+    "Package": "freetype",
+    "InstalledVersion": "2.7-r1",
+    "FixedVersion": "2.7-r2",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2018-7584",
+    "Package": "php7",
+    "InstalledVersion": "7.0.16-r0",
+    "FixedVersion": "7.0.28-r0",
+    "Severity": 4
+   },
+   {
+    "ID": "CVE-2018-7584",
+    "Package": "php7-common",
+    "InstalledVersion": "7.0.16-r0",
+    "FixedVersion": "7.0.28-r0",
+    "Severity": 4
+   },
+   {
+    "ID": "CVE-2018-7584",
+    "Package": "php7-fpm",
+    "InstalledVersion": "7.0.16-r0",
+    "FixedVersion": "7.0.28-r0",
+    "Severity": 4
+   },
+   {
+    "ID": "CVE-2018-7584",
+    "Package": "php7-gd",
+    "InstalledVersion": "7.0.16-r0",
+    "FixedVersion": "7.0.28-r0",
+    "Severity": 4
+   },
+   {
+    "ID": "CVE-2018-7584",
+    "Package": "php7-iconv",
+    "InstalledVersion": "7.0.16-r0",
+    "FixedVersion": "7.0.28-r0",
+    "Severity": 4
+   },
+   {
+    "ID": "CVE-2018-7584",
+    "Package": "php7-json",
+    "InstalledVersion": "7.0.16-r0",
+    "FixedVersion": "7.0.28-r0",
+    "Severity": 4
+   },
+   {
+    "ID": "CVE-2018-7584",
+    "Package": "php7-mcrypt",
+    "InstalledVersion": "7.0.16-r0",
+    "FixedVersion": "7.0.28-r0",
+    "Severity": 4
+   },
+   {
+    "ID": "CVE-2018-7584",
+    "Package": "php7-mysqli",
+    "InstalledVersion": "7.0.16-r0",
+    "FixedVersion": "7.0.28-r0",
+    "Severity": 4
+   },
+   {
+    "ID": "CVE-2018-7584",
+    "Package": "php7-openssl",
+    "InstalledVersion": "7.0.16-r0",
+    "FixedVersion": "7.0.28-r0",
+    "Severity": 4
+   },
+   {
+    "ID": "CVE-2018-7584",
+    "Package": "php7-pdo",
+    "InstalledVersion": "7.0.16-r0",
+    "FixedVersion": "7.0.28-r0",
+    "Severity": 4
+   },
+   {
+    "ID": "CVE-2018-7584",
+    "Package": "php7-pdo_mysql",
+    "InstalledVersion": "7.0.16-r0",
+    "FixedVersion": "7.0.28-r0",
+    "Severity": 4
+   },
+   {
+    "ID": "CVE-2018-7584",
+    "Package": "php7-phar",
+    "InstalledVersion": "7.0.16-r0",
+    "FixedVersion": "7.0.28-r0",
+    "Severity": 4
+   },
+   {
+    "ID": "CVE-2018-7584",
+    "Package": "php7-xml",
+    "InstalledVersion": "7.0.16-r0",
+    "FixedVersion": "7.0.28-r0",
+    "Severity": 4
+   },
+   {
+    "ID": "CVE-2018-7584",
+    "Package": "php7-zlib",
+    "InstalledVersion": "7.0.16-r0",
+    "FixedVersion": "7.0.28-r0",
+    "Severity": 4
+   },
+   {
+    "ID": "CVE-2018-8740",
+    "Package": "sqlite-libs",
+    "InstalledVersion": "3.15.2-r0",
+    "FixedVersion": "3.15.2-r2",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2018-9251",
+    "Package": "libxml2",
+    "InstalledVersion": "2.9.4-r2",
+    "FixedVersion": "2.9.8-r1",
+    "Severity": 2
+   }
+  ]
+ },
+ "OS": "alpine 3.5.2",
+ "EOSL": true,
+ "Packages": [
+  {
+   "name": "alpine-baselayout",
+   "version": "3.0.4-r0",
+   "source": "alpine-baselayout"
+  },
+  {
+   "name": "alpine-keys",
+   "version": "1.3-r0",
+   "source": "alpine-keys"
+  },
+  {
+   "name": "apk-tools",
+   "version": "2.6.8-r2",
+   "source": "apk-tools"
+  },
+  {
+   "name": "busybox",
+   "version": "1.25.1-r0",
+   "source": "busybox"
+  },
+  {
+   "name": "ca-certificates",
+   "version": "20161130-r1",
+   "source": "ca-certificates"
+  },
+  {
+   "name": "expat",
+   "version": "2.2.0-r0",
+   "source": "expat"
+  },
+  {
+   "name": "freetype",
+   "version": "2.7-r1",
+   "source": "freetype"
+  },
+  {
+   "name": "gdbm",
+   "version": "1.12-r0",
+   "source": "gdbm"
+  },
+  {
+   "name": "libbz2",
+   "version": "1.0.6-r5",
+   "source": "bzip2"
+  },
+  {
+   "name": "libc-utils",
+   "version": "0.7-r1",
+   "source": "libc-dev"
+  },
+  {
+   "name": "libcurl",
+   "version": "7.61.1-r1",
+   "source": "curl"
+  },
+  {
+   "name": "libedit",
+   "version": "20150325.3.1-r3",
+   "source": "libedit"
+  },
+  {
+   "name": "libffi",
+   "version": "3.2.1-r2",
+   "source": "libffi"
+  },
+  {
+   "name": "libice",
+   "version": "1.0.9-r1",
+   "source": "libice"
+  },
+  {
+   "name": "libjpeg-turbo",
+   "version": "1.5.1-r0",
+   "source": "libjpeg-turbo"
+  },
+  {
+   "name": "libmcrypt",
+   "version": "2.5.8-r7",
+   "source": "libmcrypt"
+  },
+  {
+   "name": "libpng",
+   "version": "1.6.25-r0",
+   "source": "libpng"
+  },
+  {
+   "name": "libressl2.4-libcrypto",
+   "version": "2.4.4-r0",
+   "source": "libressl"
+  },
+  {
+   "name": "libressl2.4-libssl",
+   "version": "2.4.4-r0",
+   "source": "libressl"
+  },
+  {
+   "name": "libsm",
+   "version": "1.2.2-r0",
+   "source": "libsm"
+  },
+  {
+   "name": "libssh2",
+   "version": "1.7.0-r2",
+   "source": "libssh2"
+  },
+  {
+   "name": "libuuid",
+   "version": "2.28.2-r1",
+   "source": "util-linux"
+  },
+  {
+   "name": "libwebp",
+   "version": "0.5.2-r0",
+   "source": "libwebp"
+  },
+  {
+   "name": "libx11",
+   "version": "1.6.4-r0",
+   "source": "libx11"
+  },
+  {
+   "name": "libxau",
+   "version": "1.0.8-r1",
+   "source": "libxau"
+  },
+  {
+   "name": "libxcb",
+   "version": "1.12-r0",
+   "source": "libxcb"
+  },
+  {
+   "name": "libxdmcp",
+   "version": "1.1.2-r2",
+   "source": "libxdmcp"
+  },
+  {
+   "name": "libxext",
+   "version": "1.3.3-r1",
+   "source": "libxext"
+  },
+  {
+   "name": "libxml2",
+   "version": "2.9.4-r2",
+   "source": "libxml2"
+  },
+  {
+   "name": "libxpm",
+   "version": "3.5.12-r0",
+   "source": "libxpm"
+  },
+  {
+   "name": "libxt",
+   "version": "1.1.5-r0",
+   "source": "libxt"
+  },
+  {
+   "name": "mariadb-client-libs",
+   "version": "10.1.22-r0",
+   "source": "mariadb"
+  },
+  {
+   "name": "mariadb-common",
+   "version": "10.1.22-r0",
+   "source": "mariadb"
+  },
+  {
+   "name": "musl",
+   "version": "1.1.15-r6",
+   "source": "musl"
+  },
+  {
+   "name": "musl-utils",
+   "version": "1.1.15-r6",
+   "source": "musl"
+  },
+  {
+   "name": "ncurses-libs",
+   "version": "6.0-r7",
+   "source": "ncurses"
+  },
+  {
+   "name": "ncurses-terminfo",
+   "version": "6.0-r7",
+   "source": "ncurses"
+  },
+  {
+   "name": "ncurses-terminfo-base",
+   "version": "6.0-r7",
+   "source": "ncurses"
+  },
+  {
+   "name": "nginx",
+   "version": "1.10.3-r0",
+   "source": "nginx"
+  },
+  {
+   "name": "pcre",
+   "version": "8.39-r0",
+   "source": "pcre"
+  },
+  {
+   "name": "php7",
+   "version": "7.0.16-r0",
+   "source": "php7"
+  },
+  {
+   "name": "php7-common",
+   "version": "7.0.16-r0",
+   "source": "php7"
+  },
+  {
+   "name": "php7-ctype",
+   "version": "7.0.33-r0",
+   "source": "php7"
+  },
+  {
+   "name": "php7-curl",
+   "version": "7.0.33-r0",
+   "source": "php7"
+  },
+  {
+   "name": "php7-fpm",
+   "version": "7.0.16-r0",
+   "source": "php7"
+  },
+  {
+   "name": "php7-gd",
+   "version": "7.0.16-r0",
+   "source": "php7"
+  },
+  {
+   "name": "php7-iconv",
+   "version": "7.0.16-r0",
+   "source": "php7"
+  },
+  {
+   "name": "php7-json",
+   "version": "7.0.16-r0",
+   "source": "php7"
+  },
+  {
+   "name": "php7-mcrypt",
+   "version": "7.0.16-r0",
+   "source": "php7"
+  },
+  {
+   "name": "php7-mysqli",
+   "version": "7.0.16-r0",
+   "source": "php7"
+  },
+  {
+   "name": "php7-openssl",
+   "version": "7.0.16-r0",
+   "source": "php7"
+  },
+  {
+   "name": "php7-pdo",
+   "version": "7.0.16-r0",
+   "source": "php7"
+  },
+  {
+   "name": "php7-pdo_mysql",
+   "version": "7.0.16-r0",
+   "source": "php7"
+  },
+  {
+   "name": "php7-phar",
+   "version": "7.0.16-r0",
+   "source": "php7"
+  },
+  {
+   "name": "php7-session",
+   "version": "7.0.33-r0",
+   "source": "php7"
+  },
+  {
+   "name": "php7-xml",
+   "version": "7.0.16-r0",
+   "source": "php7"
+  },
+  {
+   "name": "php7-zlib",
+   "version": "7.0.16-r0",
+   "source": "php7"
+  },
+  {
+   "name": "python2",
+   "version": "2.7.13-r0",
+   "source": "python2"
+  },
+  {
+   "name": "readline",
+   "version": "6.3.008-r4",
+   "source": "readline"
+  },
+  {
+   "name": "scanelf",
+   "version": "1.1.6-r0",
+   "source": "pax-utils"
+  },
+  {
+   "name": "sqlite-libs",
+   "version": "3.15.2-r0",
+   "source": "sqlite"
+  },
+  {
+   "name": "tini",
+   "version": "0.9.0-r1",
+   "source": "tini"
+  },
+  {
+   "name": "tzdata",
+   "version": "2016i-r0",
+   "source": "tzdata"
+  },
+  {
+   "name": "zlib",
+   "version": "1.2.8-r2",
+   "source": "zlib"
+  }
+ ],
+ "PackagesListed": true
+}

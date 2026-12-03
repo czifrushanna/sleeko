@@ -63,10 +63,9 @@ type PipelineReport struct {
 	EOSL EOSLStats `json:"eosl"`
 	// GateFailures counts measured attempts failing each gate.
 	GateFailures map[score.GateID]int `json:"gate_failures"`
-	// Strict is All under the strict G6, the TDK report's success
-	// definition, when the records have the refined G6 that success uses
-	// since; nil for records from before it, whose success is the strict.
-	Strict *Group `json:"strict,omitempty"`
+	// RefinedG6: the records have the refined G6 (G6_new_packages), which
+	// success uses; records from before it have only G6_no_new_severe.
+	RefinedG6 bool `json:"refined_g6"`
 	// OptimizerFailures counts attempts where the pipeline produced nothing.
 	OptimizerFailures int `json:"optimizer_failures"`
 	// Unmeasured counts attempts that could not be measured, through the
@@ -137,16 +136,7 @@ func BuildReport(records []Record) []PipelineReport {
 		}
 
 		pr.All = group(counted)
-		if anyRefinedG6(counted) {
-			strict := make([]Record, len(counted))
-			for i, rec := range counted {
-				strict[i] = rec
-				// The refined G6 never fails where the strict one passes.
-				strict[i].Success = rec.Success && gateStatus(rec, score.G6NoNewSevere) == score.Pass
-			}
-			g := group(strict)
-			pr.Strict = &g
-		}
+		pr.RefinedG6 = anyRefinedG6(counted)
 		pr.Verify = verifyStats(counted)
 		pr.Build = buildStats(counted)
 		pr.Bases = baseStats(counted)
@@ -305,9 +295,6 @@ func WriteMarkdown(w io.Writer, reports []PipelineReport) error {
 		b.WriteString("| Group | Images | Attempts | Solved | 95% CI (Wilson) | Per attempt | Majority | ΔV median (IQR) | Fix rate median (IQR) | Nothing to fix | ΔS median (IQR) |\n")
 		b.WriteString("|---|---:|---:|---:|---|---:|---:|---|---|---:|---|\n")
 		writeGroupRow(&b, "all", pr.All)
-		if pr.Strict != nil {
-			writeGroupRow(&b, "all, strict G6 (TDK report)", *pr.Strict)
-		}
 		distros := make([]string, 0, len(pr.ByDistro))
 		for d := range pr.ByDistro {
 			distros = append(distros, d)
@@ -324,14 +311,16 @@ func WriteMarkdown(w io.Writer, reports []PipelineReport) error {
 
 		b.WriteString("\n| Failure | Attempts | Share of attempts |\n|---|---:|---:|\n")
 		for _, id := range score.AllGates {
-			if id == score.G6NewPackages && pr.Strict == nil {
-				continue // records from before the refined G6
+			// One G6 row: the one success uses. G6_no_new_severe is only
+			// the G6 of records from before the refined one.
+			if (id == score.G6NewPackages && !pr.RefinedG6) || (id == score.G6NoNewSevere && pr.RefinedG6) {
+				continue
 			}
 			writeFailureRow(&b, string(id), pr.GateFailures[id], pr.All.Attempts)
 		}
 		writeFailureRow(&b, "optimizer produced no candidate", pr.OptimizerFailures, pr.All.Attempts)
 		fmt.Fprintf(&b, "\nNot measured (harness errors or invalid items, excluded above): %d attempts.\n", pr.Unmeasured)
-		writeEOSLStats(&b, pr.EOSL, pr.Strict != nil) // the breakage line is new since the refined G6
+		writeEOSLStats(&b, pr.EOSL, pr.RefinedG6) // the breakage line is new since the refined G6
 		if pr.Verify != nil {
 			writeVerifyStats(&b, pr.Verify)
 		}

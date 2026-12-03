@@ -1,0 +1,1948 @@
+{
+ "Result": {
+  "Vulnerabilities": [
+   {
+    "ID": "CVE-2024-0406",
+    "Package": "github.com/mholt/archiver/v3",
+    "InstalledVersion": "v3.5.1",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2025-11065",
+    "Package": "github.com/go-viper/mapstructure/v2",
+    "InstalledVersion": "v2.1.0",
+    "FixedVersion": "2.4.0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2025-11579",
+    "Package": "github.com/nwaples/rardecode",
+    "InstalledVersion": "v1.1.3",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2025-22868",
+    "Package": "golang.org/x/oauth2",
+    "InstalledVersion": "v0.18.0",
+    "FixedVersion": "0.27.0",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2025-22869",
+    "Package": "golang.org/x/crypto",
+    "InstalledVersion": "v0.32.0",
+    "FixedVersion": "0.35.0",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2025-22870",
+    "Package": "golang.org/x/net",
+    "InstalledVersion": "v0.34.0",
+    "FixedVersion": "0.36.0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2025-22872",
+    "Package": "golang.org/x/net",
+    "InstalledVersion": "v0.34.0",
+    "FixedVersion": "0.38.0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2025-3445",
+    "Package": "github.com/mholt/archiver/v3",
+    "InstalledVersion": "v3.5.1",
+    "FixedVersion": "",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2025-47911",
+    "Package": "golang.org/x/net",
+    "InstalledVersion": "v0.34.0",
+    "FixedVersion": "0.45.0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2025-47913",
+    "Package": "golang.org/x/crypto",
+    "InstalledVersion": "v0.32.0",
+    "FixedVersion": "0.43.0",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2025-47914",
+    "Package": "golang.org/x/crypto",
+    "InstalledVersion": "v0.32.0",
+    "FixedVersion": "0.45.0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2025-58058",
+    "Package": "github.com/ulikunitz/xz",
+    "InstalledVersion": "v0.5.12",
+    "FixedVersion": "0.5.15",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2025-58181",
+    "Package": "golang.org/x/crypto",
+    "InstalledVersion": "v0.32.0",
+    "FixedVersion": "0.45.0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2025-58190",
+    "Package": "golang.org/x/net",
+    "InstalledVersion": "v0.34.0",
+    "FixedVersion": "0.45.0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2025-8556",
+    "Package": "github.com/cloudflare/circl",
+    "InstalledVersion": "v1.3.8",
+    "FixedVersion": "1.6.1",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2026-1229",
+    "Package": "github.com/cloudflare/circl",
+    "InstalledVersion": "v1.3.8",
+    "FixedVersion": "1.6.3",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2026-25680",
+    "Package": "golang.org/x/net",
+    "InstalledVersion": "v0.34.0",
+    "FixedVersion": "0.55.0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-25681",
+    "Package": "golang.org/x/net",
+    "InstalledVersion": "v0.34.0",
+    "FixedVersion": "0.55.0",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-26994",
+    "Package": "github.com/refraction-networking/utls",
+    "InstalledVersion": "v1.6.7",
+    "FixedVersion": "1.7.0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-27017",
+    "Package": "github.com/refraction-networking/utls",
+    "InstalledVersion": "v1.6.7",
+    "FixedVersion": "1.8.1",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2026-27136",
+    "Package": "golang.org/x/net",
+    "InstalledVersion": "v0.34.0",
+    "FixedVersion": "0.55.0",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-33814",
+    "Package": "golang.org/x/net",
+    "InstalledVersion": "v0.34.0",
+    "FixedVersion": "0.53.0",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-39821",
+    "Package": "golang.org/x/net",
+    "InstalledVersion": "v0.34.0",
+    "FixedVersion": "0.57.0",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-39824",
+    "Package": "golang.org/x/sys",
+    "InstalledVersion": "v0.29.0",
+    "FixedVersion": "0.44.0",
+    "Severity": 0
+   },
+   {
+    "ID": "CVE-2026-39827",
+    "Package": "golang.org/x/crypto",
+    "InstalledVersion": "v0.32.0",
+    "FixedVersion": "0.52.0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-39828",
+    "Package": "golang.org/x/crypto",
+    "InstalledVersion": "v0.32.0",
+    "FixedVersion": "0.52.0",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-39829",
+    "Package": "golang.org/x/crypto",
+    "InstalledVersion": "v0.32.0",
+    "FixedVersion": "0.52.0",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-39830",
+    "Package": "golang.org/x/crypto",
+    "InstalledVersion": "v0.32.0",
+    "FixedVersion": "0.52.0",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-39831",
+    "Package": "golang.org/x/crypto",
+    "InstalledVersion": "v0.32.0",
+    "FixedVersion": "0.52.0",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-39832",
+    "Package": "golang.org/x/crypto",
+    "InstalledVersion": "v0.32.0",
+    "FixedVersion": "0.52.0",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-39833",
+    "Package": "golang.org/x/crypto",
+    "InstalledVersion": "v0.32.0",
+    "FixedVersion": "0.52.0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-39834",
+    "Package": "golang.org/x/crypto",
+    "InstalledVersion": "v0.32.0",
+    "FixedVersion": "0.52.0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-39835",
+    "Package": "golang.org/x/crypto",
+    "InstalledVersion": "v0.32.0",
+    "FixedVersion": "0.52.0",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-42502",
+    "Package": "golang.org/x/net",
+    "InstalledVersion": "v0.34.0",
+    "FixedVersion": "0.55.0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-42506",
+    "Package": "golang.org/x/net",
+    "InstalledVersion": "v0.34.0",
+    "FixedVersion": "0.55.0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-42508",
+    "Package": "golang.org/x/crypto",
+    "InstalledVersion": "v0.32.0",
+    "FixedVersion": "0.52.0",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-46597",
+    "Package": "golang.org/x/crypto",
+    "InstalledVersion": "v0.32.0",
+    "FixedVersion": "0.52.0",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-46598",
+    "Package": "golang.org/x/crypto",
+    "InstalledVersion": "v0.32.0",
+    "FixedVersion": "0.52.0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-46600",
+    "Package": "golang.org/x/net",
+    "InstalledVersion": "v0.34.0",
+    "FixedVersion": "0.56.0",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-56851",
+    "Package": "golang.org/x/text",
+    "InstalledVersion": "v0.21.0",
+    "FixedVersion": "0.41.0",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-56852",
+    "Package": "golang.org/x/text",
+    "InstalledVersion": "v0.21.0",
+    "FixedVersion": "0.39.0",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-56854",
+    "Package": "golang.org/x/crypto",
+    "InstalledVersion": "v0.32.0",
+    "FixedVersion": "0.55.0",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-56855",
+    "Package": "golang.org/x/crypto",
+    "InstalledVersion": "v0.32.0",
+    "FixedVersion": "0.56.0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-63209",
+    "Package": "github.com/klauspost/compress",
+    "InstalledVersion": "v1.17.8",
+    "FixedVersion": "1.18.7",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-78659",
+    "Package": "golang.org/x/net",
+    "InstalledVersion": "v0.34.0",
+    "FixedVersion": "0.60.0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-78660",
+    "Package": "golang.org/x/net",
+    "InstalledVersion": "v0.34.0",
+    "FixedVersion": "0.60.0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-78661",
+    "Package": "golang.org/x/net",
+    "InstalledVersion": "v0.34.0",
+    "FixedVersion": "0.62.0",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-78662",
+    "Package": "golang.org/x/crypto",
+    "InstalledVersion": "v0.32.0",
+    "FixedVersion": "0.56.0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-78663",
+    "Package": "golang.org/x/net",
+    "InstalledVersion": "v0.34.0",
+    "FixedVersion": "0.60.0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-78669",
+    "Package": "golang.org/x/net",
+    "InstalledVersion": "v0.34.0",
+    "FixedVersion": "0.60.0",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-97032",
+    "Package": "golang.org/x/net",
+    "InstalledVersion": "v0.34.0",
+    "FixedVersion": "0.60.0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-97045",
+    "Package": "golang.org/x/net",
+    "InstalledVersion": "v0.34.0",
+    "FixedVersion": "0.62.0",
+    "Severity": 2
+   },
+   {
+    "ID": "GHSA-fv92-fjc5-jj9h",
+    "Package": "github.com/go-viper/mapstructure/v2",
+    "InstalledVersion": "v2.1.0",
+    "FixedVersion": "2.3.0",
+    "Severity": 2
+   },
+   {
+    "ID": "GO-2026-5932",
+    "Package": "golang.org/x/crypto",
+    "InstalledVersion": "v0.32.0",
+    "FixedVersion": "0.58.1-0.20261009181718-2f1f834330b2",
+    "Severity": 0
+   }
+  ]
+ },
+ "OS": "alpine 3.21.10",
+ "EOSL": true,
+ "Packages": [
+  {
+   "name": "alpine-baselayout",
+   "version": "3.6.8-r1",
+   "source": "alpine-baselayout"
+  },
+  {
+   "name": "alpine-baselayout-data",
+   "version": "3.6.8-r1",
+   "source": "alpine-baselayout"
+  },
+  {
+   "name": "alpine-keys",
+   "version": "2.5-r0",
+   "source": "alpine-keys"
+  },
+  {
+   "name": "alpine-release",
+   "version": "3.21.10-r0",
+   "source": "alpine-base"
+  },
+  {
+   "name": "alsa-lib",
+   "version": "1.2.12-r0",
+   "source": "alsa-lib"
+  },
+  {
+   "name": "aom-libs",
+   "version": "3.11.0-r0",
+   "source": "aom"
+  },
+  {
+   "name": "apk-tools",
+   "version": "2.14.13-r0",
+   "source": "apk-tools"
+  },
+  {
+   "name": "at-spi2-core",
+   "version": "2.54.1-r0",
+   "source": "at-spi2-core"
+  },
+  {
+   "name": "avahi-libs",
+   "version": "0.8-r19",
+   "source": "avahi"
+  },
+  {
+   "name": "bind-libs",
+   "version": "9.18.50-r0",
+   "source": "bind"
+  },
+  {
+   "name": "bind-tools",
+   "version": "9.18.50-r0",
+   "source": "bind"
+  },
+  {
+   "name": "brotli-libs",
+   "version": "1.1.1-r0",
+   "source": "brotli"
+  },
+  {
+   "name": "busybox",
+   "version": "1.37.0-r14",
+   "source": "busybox"
+  },
+  {
+   "name": "busybox-binsh",
+   "version": "1.37.0-r14",
+   "source": "busybox"
+  },
+  {
+   "name": "ca-certificates",
+   "version": "20261020-r0",
+   "source": "ca-certificates"
+  },
+  {
+   "name": "ca-certificates-bundle",
+   "version": "20261020-r0",
+   "source": "ca-certificates"
+  },
+  {
+   "name": "cairo",
+   "version": "1.18.4-r0",
+   "source": "cairo"
+  },
+  {
+   "name": "cairo-gobject",
+   "version": "1.18.4-r0",
+   "source": "cairo"
+  },
+  {
+   "name": "chromium",
+   "version": "136.0.7103.113-r0",
+   "source": "chromium"
+  },
+  {
+   "name": "cjson",
+   "version": "1.7.19-r0",
+   "source": "cjson"
+  },
+  {
+   "name": "crc32c",
+   "version": "1.1.2-r1",
+   "source": "crc32c"
+  },
+  {
+   "name": "cups-libs",
+   "version": "2.4.18-r0",
+   "source": "cups"
+  },
+  {
+   "name": "dbus-libs",
+   "version": "1.14.10-r4",
+   "source": "dbus"
+  },
+  {
+   "name": "double-conversion",
+   "version": "3.3.0-r0",
+   "source": "double-conversion"
+  },
+  {
+   "name": "eudev-libs",
+   "version": "3.2.14-r5",
+   "source": "eudev"
+  },
+  {
+   "name": "ffmpeg-libavcodec",
+   "version": "6.1.2-r1",
+   "source": "ffmpeg"
+  },
+  {
+   "name": "ffmpeg-libavformat",
+   "version": "6.1.2-r1",
+   "source": "ffmpeg"
+  },
+  {
+   "name": "ffmpeg-libavutil",
+   "version": "6.1.2-r1",
+   "source": "ffmpeg"
+  },
+  {
+   "name": "ffmpeg-libswresample",
+   "version": "6.1.2-r1",
+   "source": "ffmpeg"
+  },
+  {
+   "name": "file",
+   "version": "5.46-r2",
+   "source": "file"
+  },
+  {
+   "name": "font-opensans",
+   "version": "0_git20210927-r1",
+   "source": "font-opensans"
+  },
+  {
+   "name": "fontconfig",
+   "version": "2.15.0-r1",
+   "source": "fontconfig"
+  },
+  {
+   "name": "freetype",
+   "version": "2.13.3-r0",
+   "source": "freetype"
+  },
+  {
+   "name": "fribidi",
+   "version": "1.0.16-r0",
+   "source": "fribidi"
+  },
+  {
+   "name": "fstrm",
+   "version": "0.6.1-r4",
+   "source": "fstrm"
+  },
+  {
+   "name": "gdk-pixbuf",
+   "version": "2.42.12-r1",
+   "source": "gdk-pixbuf"
+  },
+  {
+   "name": "giflib",
+   "version": "5.2.2-r2",
+   "source": "giflib"
+  },
+  {
+   "name": "glib",
+   "version": "2.82.5-r0",
+   "source": "glib"
+  },
+  {
+   "name": "gmp",
+   "version": "6.3.0-r2",
+   "source": "gmp"
+  },
+  {
+   "name": "gnutls",
+   "version": "3.8.14-r0",
+   "source": "gnutls"
+  },
+  {
+   "name": "graphite2",
+   "version": "1.3.14-r6",
+   "source": "graphite2"
+  },
+  {
+   "name": "gtk+3.0",
+   "version": "3.24.49-r0",
+   "source": "gtk+3.0"
+  },
+  {
+   "name": "gtk-update-icon-cache",
+   "version": "3.24.49-r0",
+   "source": "gtk+3.0"
+  },
+  {
+   "name": "harfbuzz",
+   "version": "9.0.0-r1",
+   "source": "harfbuzz"
+  },
+  {
+   "name": "harfbuzz-subset",
+   "version": "9.0.0-r1",
+   "source": "harfbuzz"
+  },
+  {
+   "name": "hicolor-icon-theme",
+   "version": "0.18-r0",
+   "source": "hicolor-icon-theme"
+  },
+  {
+   "name": "hwdata-pci",
+   "version": "0.393-r0",
+   "source": "hwdata"
+  },
+  {
+   "name": "icu-data-full",
+   "version": "74.2-r1",
+   "source": "icu"
+  },
+  {
+   "name": "icu-libs",
+   "version": "74.2-r1",
+   "source": "icu"
+  },
+  {
+   "name": "imath",
+   "version": "3.1.12-r0",
+   "source": "imath"
+  },
+  {
+   "name": "json-c",
+   "version": "0.18-r0",
+   "source": "json-c"
+  },
+  {
+   "name": "keyutils-libs",
+   "version": "1.6.3-r4",
+   "source": "keyutils"
+  },
+  {
+   "name": "krb5-conf",
+   "version": "1.0-r2",
+   "source": "krb5-conf"
+  },
+  {
+   "name": "krb5-libs",
+   "version": "1.21.3-r0",
+   "source": "krb5"
+  },
+  {
+   "name": "lame-libs",
+   "version": "3.100-r5",
+   "source": "lame"
+  },
+  {
+   "name": "lcms2",
+   "version": "2.19-r0",
+   "source": "lcms2"
+  },
+  {
+   "name": "libSvtAv1Enc",
+   "version": "2.2.1-r0",
+   "source": "svt-av1"
+  },
+  {
+   "name": "libasyncns",
+   "version": "0.8-r4",
+   "source": "libasyncns"
+  },
+  {
+   "name": "libatk-1.0",
+   "version": "2.54.1-r0",
+   "source": "at-spi2-core"
+  },
+  {
+   "name": "libatk-bridge-2.0",
+   "version": "2.54.1-r0",
+   "source": "at-spi2-core"
+  },
+  {
+   "name": "libblkid",
+   "version": "2.40.4-r1",
+   "source": "util-linux"
+  },
+  {
+   "name": "libbluray",
+   "version": "1.3.4-r1",
+   "source": "libbluray"
+  },
+  {
+   "name": "libbsd",
+   "version": "0.12.2-r0",
+   "source": "libbsd"
+  },
+  {
+   "name": "libbz2",
+   "version": "1.0.8-r6",
+   "source": "bzip2"
+  },
+  {
+   "name": "libcamera",
+   "version": "0.3.2-r0",
+   "source": "libcamera"
+  },
+  {
+   "name": "libcamera-ipa",
+   "version": "0.3.2-r0",
+   "source": "libcamera"
+  },
+  {
+   "name": "libcom_err",
+   "version": "1.47.1-r1",
+   "source": "e2fsprogs"
+  },
+  {
+   "name": "libcrypto3",
+   "version": "3.3.7-r2",
+   "source": "openssl"
+  },
+  {
+   "name": "libdav1d",
+   "version": "1.5.0-r0",
+   "source": "dav1d"
+  },
+  {
+   "name": "libdeflate",
+   "version": "1.22-r0",
+   "source": "libdeflate"
+  },
+  {
+   "name": "libdrm",
+   "version": "2.4.123-r1",
+   "source": "libdrm"
+  },
+  {
+   "name": "libeconf",
+   "version": "0.6.3-r0",
+   "source": "libeconf"
+  },
+  {
+   "name": "libelf",
+   "version": "0.191-r0",
+   "source": "elfutils"
+  },
+  {
+   "name": "libepoxy",
+   "version": "1.5.10-r1",
+   "source": "libepoxy"
+  },
+  {
+   "name": "libexpat",
+   "version": "2.11.0-r0",
+   "source": "expat"
+  },
+  {
+   "name": "libffi",
+   "version": "3.8.2-r0",
+   "source": "libffi"
+  },
+  {
+   "name": "libflac",
+   "version": "1.4.3-r1",
+   "source": "flac"
+  },
+  {
+   "name": "libfontenc",
+   "version": "1.1.10-r0",
+   "source": "libfontenc"
+  },
+  {
+   "name": "libgcc",
+   "version": "14.2.0-r4",
+   "source": "gcc"
+  },
+  {
+   "name": "libgcrypt",
+   "version": "1.10.3-r1",
+   "source": "libgcrypt"
+  },
+  {
+   "name": "libgomp",
+   "version": "14.2.0-r4",
+   "source": "gcc"
+  },
+  {
+   "name": "libgpg-error",
+   "version": "1.51-r0",
+   "source": "libgpg-error"
+  },
+  {
+   "name": "libhwy",
+   "version": "1.0.7-r0",
+   "source": "highway"
+  },
+  {
+   "name": "libice",
+   "version": "1.1.1-r6",
+   "source": "libice"
+  },
+  {
+   "name": "libidn2",
+   "version": "2.3.7-r0",
+   "source": "libidn2"
+  },
+  {
+   "name": "libintl",
+   "version": "0.22.5-r0",
+   "source": "gettext"
+  },
+  {
+   "name": "libjpeg-turbo",
+   "version": "3.0.4-r0",
+   "source": "libjpeg-turbo"
+  },
+  {
+   "name": "libjxl",
+   "version": "0.10.4-r0",
+   "source": "libjxl"
+  },
+  {
+   "name": "libltdl",
+   "version": "2.4.7-r3",
+   "source": "libtool"
+  },
+  {
+   "name": "libmagic",
+   "version": "5.46-r2",
+   "source": "file"
+  },
+  {
+   "name": "libmd",
+   "version": "1.1.0-r0",
+   "source": "libmd"
+  },
+  {
+   "name": "libmount",
+   "version": "2.40.4-r1",
+   "source": "util-linux"
+  },
+  {
+   "name": "libogg",
+   "version": "1.3.5-r5",
+   "source": "libogg"
+  },
+  {
+   "name": "libopenmpt",
+   "version": "0.7.12-r0",
+   "source": "libopenmpt"
+  },
+  {
+   "name": "libpciaccess",
+   "version": "0.18.1-r0",
+   "source": "libpciaccess"
+  },
+  {
+   "name": "libpng",
+   "version": "1.6.59-r0",
+   "source": "libpng"
+  },
+  {
+   "name": "libpulse",
+   "version": "17.0-r4",
+   "source": "pulseaudio"
+  },
+  {
+   "name": "librist",
+   "version": "0.2.10-r1",
+   "source": "librist"
+  },
+  {
+   "name": "libsharpyuv",
+   "version": "1.4.0-r0",
+   "source": "libwebp"
+  },
+  {
+   "name": "libsm",
+   "version": "1.2.4-r4",
+   "source": "libsm"
+  },
+  {
+   "name": "libsndfile",
+   "version": "1.2.2-r2",
+   "source": "libsndfile"
+  },
+  {
+   "name": "libsodium",
+   "version": "1.0.20-r1",
+   "source": "libsodium"
+  },
+  {
+   "name": "libsrt",
+   "version": "1.5.3-r0",
+   "source": "libsrt"
+  },
+  {
+   "name": "libssh",
+   "version": "0.11.1-r0",
+   "source": "libssh"
+  },
+  {
+   "name": "libssl3",
+   "version": "3.3.7-r2",
+   "source": "openssl"
+  },
+  {
+   "name": "libstdc++",
+   "version": "14.2.0-r4",
+   "source": "gcc"
+  },
+  {
+   "name": "libtasn1",
+   "version": "4.21.0-r0",
+   "source": "libtasn1"
+  },
+  {
+   "name": "libtheora",
+   "version": "1.1.1-r18",
+   "source": "libtheora"
+  },
+  {
+   "name": "libunistring",
+   "version": "1.2-r0",
+   "source": "libunistring"
+  },
+  {
+   "name": "libunwind",
+   "version": "1.8.1-r0",
+   "source": "libunwind"
+  },
+  {
+   "name": "libuuid",
+   "version": "2.40.4-r1",
+   "source": "util-linux"
+  },
+  {
+   "name": "libuv",
+   "version": "1.49.2-r0",
+   "source": "libuv"
+  },
+  {
+   "name": "libva",
+   "version": "2.22.0-r1",
+   "source": "libva"
+  },
+  {
+   "name": "libvdpau",
+   "version": "1.5-r4",
+   "source": "libvdpau"
+  },
+  {
+   "name": "libverto",
+   "version": "0.3.2-r2",
+   "source": "libverto"
+  },
+  {
+   "name": "libvorbis",
+   "version": "1.3.7-r2",
+   "source": "libvorbis"
+  },
+  {
+   "name": "libvpx",
+   "version": "1.15.0-r0",
+   "source": "libvpx"
+  },
+  {
+   "name": "libwebp",
+   "version": "1.4.0-r0",
+   "source": "libwebp"
+  },
+  {
+   "name": "libwebpdemux",
+   "version": "1.4.0-r0",
+   "source": "libwebp"
+  },
+  {
+   "name": "libwebpmux",
+   "version": "1.4.0-r0",
+   "source": "libwebp"
+  },
+  {
+   "name": "libx11",
+   "version": "1.8.10-r0",
+   "source": "libx11"
+  },
+  {
+   "name": "libxau",
+   "version": "1.0.11-r4",
+   "source": "libxau"
+  },
+  {
+   "name": "libxcb",
+   "version": "1.16.1-r0",
+   "source": "libxcb"
+  },
+  {
+   "name": "libxcomposite",
+   "version": "0.4.6-r5",
+   "source": "libxcomposite"
+  },
+  {
+   "name": "libxcursor",
+   "version": "1.2.3-r0",
+   "source": "libxcursor"
+  },
+  {
+   "name": "libxdamage",
+   "version": "1.1.6-r5",
+   "source": "libxdamage"
+  },
+  {
+   "name": "libxdmcp",
+   "version": "1.1.5-r1",
+   "source": "libxdmcp"
+  },
+  {
+   "name": "libxext",
+   "version": "1.3.6-r2",
+   "source": "libxext"
+  },
+  {
+   "name": "libxfixes",
+   "version": "6.0.1-r4",
+   "source": "libxfixes"
+  },
+  {
+   "name": "libxft",
+   "version": "2.3.8-r3",
+   "source": "libxft"
+  },
+  {
+   "name": "libxi",
+   "version": "1.8.2-r0",
+   "source": "libxi"
+  },
+  {
+   "name": "libxinerama",
+   "version": "1.1.5-r4",
+   "source": "libxinerama"
+  },
+  {
+   "name": "libxkbcommon",
+   "version": "1.7.0-r1",
+   "source": "libxkbcommon"
+  },
+  {
+   "name": "libxml2",
+   "version": "2.13.9-r1",
+   "source": "libxml2"
+  },
+  {
+   "name": "libxmu",
+   "version": "1.2.1-r0",
+   "source": "libxmu"
+  },
+  {
+   "name": "libxrandr",
+   "version": "1.5.4-r1",
+   "source": "libxrandr"
+  },
+  {
+   "name": "libxrender",
+   "version": "0.9.11-r5",
+   "source": "libxrender"
+  },
+  {
+   "name": "libxshmfence",
+   "version": "1.3.2-r6",
+   "source": "libxshmfence"
+  },
+  {
+   "name": "libxslt",
+   "version": "1.1.42-r3",
+   "source": "libxslt"
+  },
+  {
+   "name": "libxt",
+   "version": "1.3.1-r0",
+   "source": "libxt"
+  },
+  {
+   "name": "libxtst",
+   "version": "1.2.5-r0",
+   "source": "libxtst"
+  },
+  {
+   "name": "libzmq",
+   "version": "4.3.5-r2",
+   "source": "zeromq"
+  },
+  {
+   "name": "llvm19-libs",
+   "version": "19.1.4-r1",
+   "source": "llvm19"
+  },
+  {
+   "name": "mbedtls",
+   "version": "3.6.8-r0",
+   "source": "mbedtls"
+  },
+  {
+   "name": "mesa",
+   "version": "24.2.8-r0",
+   "source": "mesa"
+  },
+  {
+   "name": "mesa-dri-gallium",
+   "version": "24.2.8-r0",
+   "source": "mesa"
+  },
+  {
+   "name": "mesa-gbm",
+   "version": "24.2.8-r0",
+   "source": "mesa"
+  },
+  {
+   "name": "mesa-glapi",
+   "version": "24.2.8-r0",
+   "source": "mesa"
+  },
+  {
+   "name": "minizip",
+   "version": "1.3.1-r0",
+   "source": "minizip"
+  },
+  {
+   "name": "mkfontscale",
+   "version": "1.2.3-r1",
+   "source": "mkfontscale"
+  },
+  {
+   "name": "mpg123-libs",
+   "version": "1.32.9-r0",
+   "source": "mpg123"
+  },
+  {
+   "name": "musl",
+   "version": "1.2.5-r12",
+   "source": "musl"
+  },
+  {
+   "name": "musl-utils",
+   "version": "1.2.5-r12",
+   "source": "musl"
+  },
+  {
+   "name": "nettle",
+   "version": "3.10.2-r0",
+   "source": "nettle"
+  },
+  {
+   "name": "nghttp2-libs",
+   "version": "1.69.0-r0",
+   "source": "nghttp2"
+  },
+  {
+   "name": "nspr",
+   "version": "4.36-r0",
+   "source": "nspr"
+  },
+  {
+   "name": "nss",
+   "version": "3.109-r0",
+   "source": "nss"
+  },
+  {
+   "name": "numactl",
+   "version": "2.0.18-r0",
+   "source": "numactl"
+  },
+  {
+   "name": "onevpl-libs",
+   "version": "2023.3.1-r2",
+   "source": "onevpl"
+  },
+  {
+   "name": "openexr-libiex",
+   "version": "3.3.2-r0",
+   "source": "openexr"
+  },
+  {
+   "name": "openexr-libilmthread",
+   "version": "3.3.2-r0",
+   "source": "openexr"
+  },
+  {
+   "name": "openexr-libopenexr",
+   "version": "3.3.2-r0",
+   "source": "openexr"
+  },
+  {
+   "name": "openexr-libopenexrcore",
+   "version": "3.3.2-r0",
+   "source": "openexr"
+  },
+  {
+   "name": "openh264",
+   "version": "2.6.0-r0",
+   "source": "openh264"
+  },
+  {
+   "name": "opus",
+   "version": "1.5.2-r1",
+   "source": "opus"
+  },
+  {
+   "name": "orc",
+   "version": "0.4.40-r1",
+   "source": "orc"
+  },
+  {
+   "name": "p11-kit",
+   "version": "0.26.2-r0",
+   "source": "p11-kit"
+  },
+  {
+   "name": "pango",
+   "version": "1.54.0-r1",
+   "source": "pango"
+  },
+  {
+   "name": "pcre2",
+   "version": "10.43-r1",
+   "source": "pcre2"
+  },
+  {
+   "name": "pipewire-libs",
+   "version": "1.2.7-r0",
+   "source": "pipewire"
+  },
+  {
+   "name": "pixman",
+   "version": "0.43.4-r1",
+   "source": "pixman"
+  },
+  {
+   "name": "pkgconf",
+   "version": "2.3.0-r0",
+   "source": "pkgconf"
+  },
+  {
+   "name": "protobuf-c",
+   "version": "1.5.0-r2",
+   "source": "protobuf-c"
+  },
+  {
+   "name": "rav1e-libs",
+   "version": "0.7.1-r0",
+   "source": "rav1e"
+  },
+  {
+   "name": "roc-toolkit-libs",
+   "version": "0.4.0-r0",
+   "source": "roc-toolkit"
+  },
+  {
+   "name": "scanelf",
+   "version": "1.3.8-r1",
+   "source": "pax-utils"
+  },
+  {
+   "name": "shared-mime-info",
+   "version": "2.4-r2",
+   "source": "shared-mime-info"
+  },
+  {
+   "name": "soxr",
+   "version": "0.1.3-r7",
+   "source": "soxr"
+  },
+  {
+   "name": "speexdsp",
+   "version": "1.2.1-r2",
+   "source": "speexdsp"
+  },
+  {
+   "name": "sqlite-libs",
+   "version": "3.48.0-r4",
+   "source": "sqlite"
+  },
+  {
+   "name": "ssl_client",
+   "version": "1.37.0-r14",
+   "source": "busybox"
+  },
+  {
+   "name": "tdb-libs",
+   "version": "1.4.12-r0",
+   "source": "tdb"
+  },
+  {
+   "name": "tiff",
+   "version": "4.7.2-r0",
+   "source": "tiff"
+  },
+  {
+   "name": "wayland-libs-client",
+   "version": "1.23.1-r0",
+   "source": "wayland"
+  },
+  {
+   "name": "wayland-libs-cursor",
+   "version": "1.23.1-r0",
+   "source": "wayland"
+  },
+  {
+   "name": "wayland-libs-egl",
+   "version": "1.23.1-r0",
+   "source": "wayland"
+  },
+  {
+   "name": "wayland-libs-server",
+   "version": "1.23.1-r0",
+   "source": "wayland"
+  },
+  {
+   "name": "webrtc-audio-processing-1",
+   "version": "1.3-r1",
+   "source": "webrtc-audio-processing-1"
+  },
+  {
+   "name": "x264-libs",
+   "version": "0.164.3108-r0",
+   "source": "x264"
+  },
+  {
+   "name": "x265-libs",
+   "version": "3.6-r0",
+   "source": "x265"
+  },
+  {
+   "name": "xdg-utils",
+   "version": "1.2.1-r1",
+   "source": "xdg-utils"
+  },
+  {
+   "name": "xkeyboard-config",
+   "version": "2.43-r0",
+   "source": "xkeyboard-config"
+  },
+  {
+   "name": "xprop",
+   "version": "1.2.8-r0",
+   "source": "xprop"
+  },
+  {
+   "name": "xset",
+   "version": "1.2.5-r1",
+   "source": "xset"
+  },
+  {
+   "name": "xvidcore",
+   "version": "1.3.7-r2",
+   "source": "xvidcore"
+  },
+  {
+   "name": "xz-libs",
+   "version": "5.8.4-r0",
+   "source": "xz"
+  },
+  {
+   "name": "yaml",
+   "version": "0.2.5-r2",
+   "source": "yaml"
+  },
+  {
+   "name": "zlib",
+   "version": "1.4-r0",
+   "source": "zlib"
+  },
+  {
+   "name": "zstd-libs",
+   "version": "1.6.0-r1",
+   "source": "zstd"
+  },
+  {
+   "name": "github.com/projectdiscovery/httpx",
+   "version": "v0.0.0-20250415114220-a10bd2d558be"
+  },
+  {
+   "name": "stdlib",
+   "version": "v1.26.11"
+  },
+  {
+   "name": "aead.dev/minisign",
+   "version": "v0.2.0"
+  },
+  {
+   "name": "github.com/Knetic/govaluate",
+   "version": "v3.0.1-0.20171022003610-9aa49832a739+incompatible"
+  },
+  {
+   "name": "github.com/Masterminds/semver/v3",
+   "version": "v3.2.1"
+  },
+  {
+   "name": "github.com/Mzack9999/gcache",
+   "version": "v0.0.0-20230410081825-519e28eab057"
+  },
+  {
+   "name": "github.com/Mzack9999/go-http-digest-auth-client",
+   "version": "v0.6.1-0.20220414142836-eb8883508809"
+  },
+  {
+   "name": "github.com/PuerkitoBio/goquery",
+   "version": "v1.8.1"
+  },
+  {
+   "name": "github.com/VividCortex/ewma",
+   "version": "v1.2.0"
+  },
+  {
+   "name": "github.com/akrylysov/pogreb",
+   "version": "v0.10.2"
+  },
+  {
+   "name": "github.com/alecthomas/chroma/v2",
+   "version": "v2.14.0"
+  },
+  {
+   "name": "github.com/andybalholm/brotli",
+   "version": "v1.1.0"
+  },
+  {
+   "name": "github.com/andybalholm/cascadia",
+   "version": "v1.3.2"
+  },
+  {
+   "name": "github.com/asaskevich/govalidator",
+   "version": "v0.0.0-20230301143203-a9d515a09cc2"
+  },
+  {
+   "name": "github.com/aymanbagabas/go-osc52/v2",
+   "version": "v2.0.1"
+  },
+  {
+   "name": "github.com/aymerick/douceur",
+   "version": "v0.2.0"
+  },
+  {
+   "name": "github.com/bits-and-blooms/bitset",
+   "version": "v1.13.0"
+  },
+  {
+   "name": "github.com/charmbracelet/glamour",
+   "version": "v0.8.0"
+  },
+  {
+   "name": "github.com/charmbracelet/lipgloss",
+   "version": "v0.13.0"
+  },
+  {
+   "name": "github.com/charmbracelet/x/ansi",
+   "version": "v0.3.2"
+  },
+  {
+   "name": "github.com/cheggaaa/pb/v3",
+   "version": "v3.1.4"
+  },
+  {
+   "name": "github.com/cloudflare/cfssl",
+   "version": "v1.6.4"
+  },
+  {
+   "name": "github.com/cloudflare/circl",
+   "version": "v1.3.8"
+  },
+  {
+   "name": "github.com/cnf/structhash",
+   "version": "v0.0.0-20201127153200-e1b16c1ebc08"
+  },
+  {
+   "name": "github.com/corona10/goimagehash",
+   "version": "v1.1.0"
+  },
+  {
+   "name": "github.com/dimchansky/utfbom",
+   "version": "v1.1.1"
+  },
+  {
+   "name": "github.com/dlclark/regexp2",
+   "version": "v1.11.4"
+  },
+  {
+   "name": "github.com/docker/go-units",
+   "version": "v0.5.0"
+  },
+  {
+   "name": "github.com/dsnet/compress",
+   "version": "v0.0.2-0.20210315054119-f66993602bf5"
+  },
+  {
+   "name": "github.com/fatih/color",
+   "version": "v1.16.0"
+  },
+  {
+   "name": "github.com/felixge/fgprof",
+   "version": "v0.9.5"
+  },
+  {
+   "name": "github.com/gaissmai/bart",
+   "version": "v0.9.5"
+  },
+  {
+   "name": "github.com/go-faker/faker/v4",
+   "version": "v4.1.1"
+  },
+  {
+   "name": "github.com/go-rod/rod",
+   "version": "v0.114.0"
+  },
+  {
+   "name": "github.com/go-viper/mapstructure/v2",
+   "version": "v2.1.0"
+  },
+  {
+   "name": "github.com/golang/snappy",
+   "version": "v0.0.4"
+  },
+  {
+   "name": "github.com/google/certificate-transparency-go",
+   "version": "v1.1.4"
+  },
+  {
+   "name": "github.com/google/go-github/v30",
+   "version": "v30.1.0"
+  },
+  {
+   "name": "github.com/google/go-querystring",
+   "version": "v1.1.0"
+  },
+  {
+   "name": "github.com/google/pprof",
+   "version": "v0.0.0-20240227163752-401108e1b7e7"
+  },
+  {
+   "name": "github.com/google/shlex",
+   "version": "v0.0.0-20191202100458-e7afc7fbc510"
+  },
+  {
+   "name": "github.com/google/uuid",
+   "version": "v1.6.0"
+  },
+  {
+   "name": "github.com/gorilla/css",
+   "version": "v1.0.1"
+  },
+  {
+   "name": "github.com/hashicorp/go-version",
+   "version": "v1.6.0"
+  },
+  {
+   "name": "github.com/hbakhtiyor/strsim",
+   "version": "v0.0.0-20190107154042-4d2bbb273edf"
+  },
+  {
+   "name": "github.com/hdm/jarm-go",
+   "version": "v0.0.7"
+  },
+  {
+   "name": "github.com/jaytaylor/html2text",
+   "version": "v0.0.0-20230321000545-74c2419ad056"
+  },
+  {
+   "name": "github.com/json-iterator/go",
+   "version": "v1.1.12"
+  },
+  {
+   "name": "github.com/kataras/jwt",
+   "version": "v0.1.10"
+  },
+  {
+   "name": "github.com/klauspost/compress",
+   "version": "v1.17.8"
+  },
+  {
+   "name": "github.com/klauspost/pgzip",
+   "version": "v1.2.6"
+  },
+  {
+   "name": "github.com/kljensen/snowball",
+   "version": "v0.8.0"
+  },
+  {
+   "name": "github.com/logrusorgru/aurora",
+   "version": "v2.0.3+incompatible"
+  },
+  {
+   "name": "github.com/lucasb-eyer/go-colorful",
+   "version": "v1.2.0"
+  },
+  {
+   "name": "github.com/mattn/go-colorable",
+   "version": "v0.1.13"
+  },
+  {
+   "name": "github.com/mattn/go-isatty",
+   "version": "v0.0.20"
+  },
+  {
+   "name": "github.com/mattn/go-runewidth",
+   "version": "v0.0.16"
+  },
+  {
+   "name": "github.com/mfonda/simhash",
+   "version": "v0.0.0-20151007195837-79f94a1100d6"
+  },
+  {
+   "name": "github.com/mholt/archiver/v3",
+   "version": "v3.5.1"
+  },
+  {
+   "name": "github.com/microcosm-cc/bluemonday",
+   "version": "v1.0.27"
+  },
+  {
+   "name": "github.com/miekg/dns",
+   "version": "v1.1.59"
+  },
+  {
+   "name": "github.com/minio/selfupdate",
+   "version": "v0.6.1-0.20230907112617-f11e74f84ca7"
+  },
+  {
+   "name": "github.com/modern-go/concurrent",
+   "version": "v0.0.0-20180306012644-bacd9c7ef1dd"
+  },
+  {
+   "name": "github.com/modern-go/reflect2",
+   "version": "v1.0.2"
+  },
+  {
+   "name": "github.com/muesli/reflow",
+   "version": "v0.3.0"
+  },
+  {
+   "name": "github.com/muesli/termenv",
+   "version": "v0.15.3-0.20240618155329-98d742f6907a"
+  },
+  {
+   "name": "github.com/nfnt/resize",
+   "version": "v0.0.0-20180221191011-83c6a9932646"
+  },
+  {
+   "name": "github.com/nwaples/rardecode",
+   "version": "v1.1.3"
+  },
+  {
+   "name": "github.com/olekukonko/tablewriter",
+   "version": "v0.0.5"
+  },
+  {
+   "name": "github.com/pierrec/lz4/v4",
+   "version": "v4.1.21"
+  },
+  {
+   "name": "github.com/pkg/errors",
+   "version": "v0.9.1"
+  },
+  {
+   "name": "github.com/projectdiscovery/asnmap",
+   "version": "v1.1.1"
+  },
+  {
+   "name": "github.com/projectdiscovery/blackrock",
+   "version": "v0.0.1"
+  },
+  {
+   "name": "github.com/projectdiscovery/cdncheck",
+   "version": "v1.1.0"
+  },
+  {
+   "name": "github.com/projectdiscovery/clistats",
+   "version": "v0.1.1"
+  },
+  {
+   "name": "github.com/projectdiscovery/dsl",
+   "version": "v0.3.13"
+  },
+  {
+   "name": "github.com/projectdiscovery/fastdialer",
+   "version": "v0.3.0"
+  },
+  {
+   "name": "github.com/projectdiscovery/fdmax",
+   "version": "v0.0.4"
+  },
+  {
+   "name": "github.com/projectdiscovery/freeport",
+   "version": "v0.0.7"
+  },
+  {
+   "name": "github.com/projectdiscovery/goconfig",
+   "version": "v0.0.1"
+  },
+  {
+   "name": "github.com/projectdiscovery/goflags",
+   "version": "v0.1.67"
+  },
+  {
+   "name": "github.com/projectdiscovery/gologger",
+   "version": "v1.1.41"
+  },
+  {
+   "name": "github.com/projectdiscovery/gostruct",
+   "version": "v0.0.2"
+  },
+  {
+   "name": "github.com/projectdiscovery/hmap",
+   "version": "v0.0.76"
+  },
+  {
+   "name": "github.com/projectdiscovery/machineid",
+   "version": "v0.0.0-20240226150047-2e2c51e35983"
+  },
+  {
+   "name": "github.com/projectdiscovery/mapcidr",
+   "version": "v1.1.34"
+  },
+  {
+   "name": "github.com/projectdiscovery/networkpolicy",
+   "version": "v0.1.1"
+  },
+  {
+   "name": "github.com/projectdiscovery/ratelimit",
+   "version": "v0.0.68"
+  },
+  {
+   "name": "github.com/projectdiscovery/rawhttp",
+   "version": "v0.1.84"
+  },
+  {
+   "name": "github.com/projectdiscovery/retryabledns",
+   "version": "v1.0.94"
+  },
+  {
+   "name": "github.com/projectdiscovery/retryablehttp-go",
+   "version": "v1.0.96"
+  },
+  {
+   "name": "github.com/projectdiscovery/tlsx",
+   "version": "v1.1.8"
+  },
+  {
+   "name": "github.com/projectdiscovery/useragent",
+   "version": "v0.0.87"
+  },
+  {
+   "name": "github.com/projectdiscovery/utils",
+   "version": "v0.4.8"
+  },
+  {
+   "name": "github.com/projectdiscovery/wappalyzergo",
+   "version": "v0.2.12"
+  },
+  {
+   "name": "github.com/refraction-networking/utls",
+   "version": "v1.6.7"
+  },
+  {
+   "name": "github.com/rivo/uniseg",
+   "version": "v0.4.7"
+  },
+  {
+   "name": "github.com/rs/xid",
+   "version": "v1.5.0"
+  },
+  {
+   "name": "github.com/saintfish/chardet",
+   "version": "v0.0.0-20230101081208-5e3ef4b5456d"
+  },
+  {
+   "name": "github.com/sashabaranov/go-openai",
+   "version": "v1.15.3"
+  },
+  {
+   "name": "github.com/shirou/gopsutil/v3",
+   "version": "v3.24.2"
+  },
+  {
+   "name": "github.com/spaolacci/murmur3",
+   "version": "v1.1.0"
+  },
+  {
+   "name": "github.com/ssor/bom",
+   "version": "v0.0.0-20170718123548-6386211fdfcf"
+  },
+  {
+   "name": "github.com/syndtr/goleveldb",
+   "version": "v1.0.0"
+  },
+  {
+   "name": "github.com/tidwall/btree",
+   "version": "v1.7.0"
+  },
+  {
+   "name": "github.com/tidwall/buntdb",
+   "version": "v1.3.1"
+  },
+  {
+   "name": "github.com/tidwall/gjson",
+   "version": "v1.17.1"
+  },
+  {
+   "name": "github.com/tidwall/grect",
+   "version": "v0.1.4"
+  },
+  {
+   "name": "github.com/tidwall/match",
+   "version": "v1.1.1"
+  },
+  {
+   "name": "github.com/tidwall/pretty",
+   "version": "v1.2.1"
+  },
+  {
+   "name": "github.com/tidwall/rtred",
+   "version": "v0.1.2"
+  },
+  {
+   "name": "github.com/tidwall/tinyqueue",
+   "version": "v0.1.1"
+  },
+  {
+   "name": "github.com/tklauser/go-sysconf",
+   "version": "v0.3.12"
+  },
+  {
+   "name": "github.com/tklauser/numcpus",
+   "version": "v0.6.1"
+  },
+  {
+   "name": "github.com/ulikunitz/xz",
+   "version": "v0.5.12"
+  },
+  {
+   "name": "github.com/weppos/publicsuffix-go",
+   "version": "v0.30.2"
+  },
+  {
+   "name": "github.com/xi2/xz",
+   "version": "v0.0.0-20171230120015-48954b6210f8"
+  },
+  {
+   "name": "github.com/ysmood/fetchup",
+   "version": "v0.2.3"
+  },
+  {
+   "name": "github.com/ysmood/goob",
+   "version": "v0.4.0"
+  },
+  {
+   "name": "github.com/ysmood/got",
+   "version": "v0.34.1"
+  },
+  {
+   "name": "github.com/ysmood/gson",
+   "version": "v0.7.3"
+  },
+  {
+   "name": "github.com/ysmood/leakless",
+   "version": "v0.8.0"
+  },
+  {
+   "name": "github.com/yuin/goldmark",
+   "version": "v1.7.4"
+  },
+  {
+   "name": "github.com/yuin/goldmark-emoji",
+   "version": "v1.0.3"
+  },
+  {
+   "name": "github.com/zcalusic/sysinfo",
+   "version": "v1.0.2"
+  },
+  {
+   "name": "github.com/zmap/rc2",
+   "version": "v0.0.0-20190804163417-abaa70531248"
+  },
+  {
+   "name": "github.com/zmap/zcrypto",
+   "version": "v0.0.0-20240512203510-0fef58d9a9db"
+  },
+  {
+   "name": "go.etcd.io/bbolt",
+   "version": "v1.3.10"
+  },
+  {
+   "name": "go.uber.org/multierr",
+   "version": "v1.11.0"
+  },
+  {
+   "name": "golang.org/x/crypto",
+   "version": "v0.32.0"
+  },
+  {
+   "name": "golang.org/x/exp",
+   "version": "v0.0.0-20240506185415-9bf2ced13842"
+  },
+  {
+   "name": "golang.org/x/net",
+   "version": "v0.34.0"
+  },
+  {
+   "name": "golang.org/x/oauth2",
+   "version": "v0.18.0"
+  },
+  {
+   "name": "golang.org/x/sync",
+   "version": "v0.10.0"
+  },
+  {
+   "name": "golang.org/x/sys",
+   "version": "v0.29.0"
+  },
+  {
+   "name": "golang.org/x/term",
+   "version": "v0.28.0"
+  },
+  {
+   "name": "golang.org/x/text",
+   "version": "v0.21.0"
+  },
+  {
+   "name": "golang.org/x/time",
+   "version": "v0.5.0"
+  },
+  {
+   "name": "gopkg.in/djherbis/times.v1",
+   "version": "v1.3.0"
+  },
+  {
+   "name": "gopkg.in/ini.v1",
+   "version": "v1.67.0"
+  },
+  {
+   "name": "gopkg.in/yaml.v3",
+   "version": "v3.0.1"
+  }
+ ],
+ "PackagesListed": true
+}

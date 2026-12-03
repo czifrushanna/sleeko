@@ -1,0 +1,93 @@
+{
+ "Result": {
+  "Vulnerabilities": [
+   {
+    "ID": "CVE-2022-37434",
+    "Package": "zlib",
+    "InstalledVersion": "1.2.12-r0",
+    "FixedVersion": "1.2.12-r2",
+    "Severity": 4
+   }
+  ]
+ },
+ "OS": "alpine 3.12.12",
+ "EOSL": true,
+ "Packages": [
+  {
+   "name": "alpine-baselayout",
+   "version": "3.2.0-r7",
+   "source": "alpine-baselayout"
+  },
+  {
+   "name": "alpine-keys",
+   "version": "2.4-r0",
+   "source": "alpine-keys"
+  },
+  {
+   "name": "apk-tools",
+   "version": "2.10.8-r1",
+   "source": "apk-tools"
+  },
+  {
+   "name": "busybox",
+   "version": "1.31.1-r22",
+   "source": "busybox"
+  },
+  {
+   "name": "ca-certificates-bundle",
+   "version": "20211220-r0",
+   "source": "ca-certificates"
+  },
+  {
+   "name": "libc-utils",
+   "version": "0.7.2-r3",
+   "source": "libc-dev"
+  },
+  {
+   "name": "libcrypto1.1",
+   "version": "1.1.1n-r0",
+   "source": "openssl"
+  },
+  {
+   "name": "libssl1.1",
+   "version": "1.1.1n-r0",
+   "source": "openssl"
+  },
+  {
+   "name": "libtls-standalone",
+   "version": "2.9.1-r1",
+   "source": "libtls-standalone"
+  },
+  {
+   "name": "musl",
+   "version": "1.1.24-r10",
+   "source": "musl"
+  },
+  {
+   "name": "musl-utils",
+   "version": "1.1.24-r10",
+   "source": "musl"
+  },
+  {
+   "name": "openssl",
+   "version": "1.1.1o-r0",
+   "source": "openssl"
+  },
+  {
+   "name": "scanelf",
+   "version": "1.2.6-r0",
+   "source": "pax-utils"
+  },
+  {
+   "name": "ssl_client",
+   "version": "1.31.1-r22",
+   "source": "busybox"
+  },
+  {
+   "name": "zlib",
+   "version": "1.2.12-r0",
+   "source": "zlib"
+  }
+ ],
+ "PackagesListed": true
+}

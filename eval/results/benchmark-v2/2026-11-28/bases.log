@@ -1,0 +1,286 @@
+11:08:04 demo-flask: measured (1 of 134)
+11:08:17 demo-express-backend: measured (2 of 134)
+11:08:22 demo-django: measured (3 of 134)
+11:08:22 demo-fastapi: measured (4 of 134)
+11:08:41 demo-apache-php: measured (5 of 134)
+11:08:46 demo-sparkjava: measured (6 of 134)
+11:08:53 demo-nodejs-web: measured (7 of 134)
+11:08:53 demo-golang-backend: measured (8 of 134)
+11:08:53 demo-traefik-golang: measured (9 of 134)
+11:08:54 demo-aspnet: measured (10 of 134)
+11:09:07 d3-astrbotdevs-astrbot: measured (11 of 134)
+11:09:20 d3-glimesh-broadcast-box: measured (12 of 134)
+11:09:20 d3-jfryy-qq: measured (13 of 134)
+11:09:21 d3-raywangqvq-bilibilitoolpro: measured (14 of 134)
+11:09:28 d3-tracecathq-tracecat-prod: measured (15 of 134)
+11:09:35 d3-badtuxx-girus-cli: measured (16 of 134)
+11:09:40 d3-bruin-data-bruin: measured (17 of 134)
+11:09:40 d3-cilium-tetragon-rthooks: measured (18 of 134)
+11:09:41 d3-datawhores-of-scraper: measured (19 of 134)
+11:09:44 d3-hanxi-xiaomusic-builder: measured (20 of 134)
+11:09:48 d3-langchain-ai-local-deep-researcher: measured (21 of 134)
+11:09:52 d3-lanyi1998-dnslog-go: measured (22 of 134)
+11:09:55 d3-marcopiovanello-yt-dlp-web-ui: measured (23 of 134)
+11:09:58 d3-markqvist-nomadnet: measured (24 of 134)
+11:10:00 d3-projectdiscovery-httpx: measured (25 of 134)
+11:10:01 d3-unitycatalog-unitycatalog: measured (26 of 134)
+11:10:07 d3-vogler-free-games-claimer: measured (27 of 134)
+11:10:11 f4d-18f-content-guide: measured (28 of 134)
+11:10:11 f4d-3scale-3scale-toolbox: measured (29 of 134)
+11:10:24 f4d-alexr1712-messenger-to-telegram: measured (30 of 134)
+11:10:32 f4d-amiralies-metalarchives-api: measured (31 of 134)
+11:10:32 f4d-appwish-graphqlapi: measured (32 of 134)
+11:10:33 f4d-ardalis-specification: measured (33 of 134)
+11:10:34 f4d-atifaziz-linqpadless: measured (34 of 134)
+11:10:46 f4d-atomheartother-wanwan-html5: measured (35 of 134)
+11:10:47 f4d-bizanc-bizanc-io-core: measured (36 of 134)
+11:10:54 f4d-centerforopenscience-cas-overlay: measured (37 of 134)
+11:11:00 f4d-code4sac-codeforsacramento-org: measured (38 of 134)
+11:11:06 f4d-couchrest-couchrest-model: measured (39 of 134)
+11:11:06 f4d-digimarc-corp-whalerator: measured (40 of 134)
+11:11:07 f4d-dsibilio-rsocket-demo: measured (41 of 134)
+11:11:09 f4d-eiriktsarpalis-typeshape: measured (42 of 134)
+11:11:09 f4d-ety001-online-clipboard: measured (43 of 134)
+11:11:28 f4d-flix-tech-avro-serde-php: measured (44 of 134)
+11:11:32 f4d-flores-moarcats-app: measured (45 of 134)
+11:11:33 f4d-fsprojects-argu: measured (46 of 134)
+11:11:35 f4d-hmbsbige-bilibilimangaautoclockin: measured (47 of 134)
+11:11:42 f4d-icemic-search-bakery-moe: measured (48 of 134)
+11:12:01 f4d-ideatosrl-idephix: measured (49 of 134)
+11:12:18 f4d-jaymoulin-guzzlehttp-cloudflare: measured (50 of 134)
+11:12:18 f4d-jeffreyksmithjr-galapagos-nao: measured (51 of 134)
+11:12:19 f4d-linux-china-mail-catcher: measured (52 of 134)
+11:12:30 f4d-minglecm-doc-to-dash: measured (53 of 134)
+11:12:30 f4d-mixcore-mix-core: measured (54 of 134)
+11:12:30 f4d-ponkotuy-myfleetgirls: measured (55 of 134)
+11:12:40 f4d-robinmonjo-coincoin: measured (56 of 134)
+11:12:48 f4d-wyhaya-updns: measured (57 of 134)
+11:13:00 f4d-joseki-jl-joseki-jl: measured (58 of 134)
+11:13:09 f4d-ronanrodrigo-frisbee: measured (59 of 134)
+11:13:09 f4d-dotenv-linter-dotenv-linter: measured (60 of 134)
+11:13:21 f4d-yixiangling-abp-ng-zorro: measured (61 of 134)
+11:13:23 f4d-edgurgel-httparrot: measured (62 of 134)
+11:13:23 f4d-mbraceproject-fspickler: measured (63 of 134)
+11:13:23 f4d-faradayio-cage: measured (64 of 134)
+11:13:23 f4d-wassuphq-wassup: measured (65 of 134)
+11:13:23 f4d-fsprojects-fsharp-formatting: measured (66 of 134)
+11:13:25 f4d-kpcyrd-mini-docker-rust: measured (67 of 134)
+11:13:31 f4d-poeticoding-phoenix-chat-example: measured (68 of 134)
+11:13:32 f4d-saltside-thrifter: measured (69 of 134)
+11:13:36 f4d-izelnakri-paper-trail: measured (70 of 134)
+11:13:36 f4d-mschwartau-keycloak-custom-protocol-mapper-example: measured (71 of 134)
+11:13:36 f4d-testlinkopensourcetrms-testlink-code: measured (72 of 134)
+11:13:40 f4d-realestate-com-au-akamai-rspec: measured (73 of 134)
+11:13:41 f4d-elixir-waffle-waffle-ecto: measured (74 of 134)
+11:13:45 f4d-zyclonite-nassh-relay: measured (75 of 134)
+11:13:45 f4d-matteosister-gitelephant: measured (76 of 134)
+11:13:47 f4d-ropensci-fishbaseapi: measured (77 of 134)
+11:13:54 f4d-kevoree-kevoree: measured (78 of 134)
+11:14:07 f4d-dejalus-djlu: measured (79 of 134)
+11:14:13 f4d-troessner-reek: measured (80 of 134)
+11:14:14 f4d-zachsaw-binaron-serializer: measured (81 of 134)
+11:14:16 f4d-vmware-wavefront-adapter-for-istio: measured (82 of 134)
+11:14:16 f4d-cumulusrdf-cumulusrdf: measured (83 of 134)
+11:14:16 f4d-codejamninja-easyappointments-docker: measured (84 of 134)
+11:14:18 f4d-tdtds-amazon-auth-proxy: measured (85 of 134)
+11:14:19 f4d-azure-azure-relay-bridge: measured (86 of 134)
+11:14:19 f4d-rnzsgh-eks-workshop-sample-api-service-go: measured (87 of 134)
+11:14:20 f4d-skx-markdownshare-com: measured (88 of 134)
+11:14:38 f4d-volkszaehler-volkszaehler-org: measured (89 of 134)
+11:14:38 f4d-pzread-judge: measured (90 of 134)
+11:14:48 f4d-stripe-example-terminal-backend: measured (91 of 134)
+11:14:48 f4d-unleash-unleash-client-dotnet: measured (92 of 134)
+11:14:48 f4d-getnelson-slipway: measured (93 of 134)
+11:14:54 f4d-menezes-ssz-feature-express: measured (94 of 134)
+11:14:54 f4d-driftphp-skeleton: measured (95 of 134)
+11:14:54 f4d-c4urself-bump2version: measured (96 of 134)
+11:14:56 f4d-geminabox-geminabox: measured (97 of 134)
+11:14:57 f4d-senvardarsemih-generic-for-core: measured (98 of 134)
+11:14:57 f4d-gbolo-aws-power-toggle: measured (99 of 134)
+11:15:02 f4d-thecreazy-chiccocoin: measured (100 of 134)
+11:15:20 f4d-lepiaf-sapient-bundle: measured (101 of 134)
+11:15:22 f4d-errbit-errbit: measured (102 of 134)
+11:15:23 f4d-aiursoftweb-tracer: measured (103 of 134)
+11:15:23 f4d-kmlucy-docker-assistant-relay: measured (104 of 134)
+11:15:35 f4d-malaohu-php-yahei-tz: measured (105 of 134)
+11:15:41 f4d-chloerei-alipay-demo: measured (106 of 134)
+11:15:41 f4d-snatch-dev-ntrada: measured (107 of 134)
+11:15:49 f4d-thejf-antennas: measured (108 of 134)
+11:16:03 f4d-phpdave11-php-survey-builder: measured (109 of 134)
+11:16:03 f4d-danieloliver-mssql-exporter: measured (110 of 134)
+11:16:04 f4d-steffendx-gonorth: measured (111 of 134)
+11:16:22 f4d-nabeelio-phpvms: measured (112 of 134)
+11:16:22 f4d-gigas002-gtiff2tiles: measured (113 of 134)
+11:16:29 f4d-serebrov-emoji-mart-vue: measured (114 of 134)
+11:16:47 f4d-hanhan1978-docker-laravel54-skelton: measured (115 of 134)
+11:17:01 f4d-rob3139-parse-server-example: measured (116 of 134)
+11:17:14 f4d-nanotools-nanonodemonitor: measured (117 of 134)
+11:17:26 f4d-nazar-pc-docker-phpmyadmin: measured (118 of 134)
+11:17:26 f4d-dmstr-docker-yii2-app: measured (119 of 134)
+11:17:28 f4d-dev-sec-example-puppet-hardening: measured (120 of 134)
+11:17:28 f4d-l3m0n-ctf-tools: measured (121 of 134)
+11:17:28 f4d-vgaidarji-android-github-actions-build: measured (122 of 134)
+11:17:28 f4d-onfido-k8s-rabbit-pod-autoscaler: measured (123 of 134)
+11:17:30 f4d-docker-hub-frolvlad-docker-alpine-python3: measuring again (1 of 2)
+11:17:31 f4d-docker-hub-frolvlad-docker-alpine-python3: measuring again (2 of 2)
+11:17:33 f4d-docker-hub-frolvlad-docker-alpine-python3: measured (124 of 134)
+11:17:34 f4d-kieranajp-k8s-php-fpm: measuring again (1 of 2)
+11:17:35 f4d-kieranajp-k8s-php-fpm: measuring again (2 of 2)
+11:17:36 f4d-kieranajp-k8s-php-fpm: measured (125 of 134)
+11:17:37 f4d-fortrabbit-phpco-docker: measuring again (1 of 2)
+11:17:38 f4d-fortrabbit-phpco-docker: measuring again (2 of 2)
+11:17:39 f4d-fortrabbit-phpco-docker: measured (126 of 134)
+11:17:40 f4d-xaljer-docker-kodexplorer: measuring again (1 of 2)
+11:17:41 f4d-xaljer-docker-kodexplorer: measuring again (2 of 2)
+11:17:43 f4d-xaljer-docker-kodexplorer: measured (127 of 134)
+11:17:44 f4d-dwimberger-ldap-ad-it: measuring again (1 of 2)
+11:17:45 f4d-dwimberger-ldap-ad-it: measuring again (2 of 2)
+11:17:46 f4d-dwimberger-ldap-ad-it: measured (128 of 134)
+11:17:47 f4d-headmelted-archie: measuring again (1 of 2)
+11:17:48 f4d-headmelted-archie: measuring again (2 of 2)
+11:17:49 f4d-headmelted-archie: measured (129 of 134)
+11:17:49 f4d-idoop-docker-apollo: measured (130 of 134)
+11:17:50 f4d-jkuri-alpine-xfce4: measuring again (1 of 2)
+11:17:51 f4d-jkuri-alpine-xfce4: measuring again (2 of 2)
+11:17:52 f4d-jkuri-alpine-xfce4: measured (131 of 134)
+11:17:52 f4d-erikap-docker-ruby-sinatra: measured (132 of 134)
+11:17:53 f4d-bump-sh-github-action: measured (133 of 134)
+11:17:54 f4d-pamendoz-personaldockercompose: measuring again (1 of 2)
+11:17:55 f4d-pamendoz-personaldockercompose: measuring again (2 of 2)
+11:17:56 f4d-pamendoz-personaldockercompose: measured (134 of 134)
+11:17:56 demo-flask: python:3.10-alpine (V 149) → python:3.13-alpine3.24 (V 48), python:3.14-alpine3.24 (V 48), python:3.15-alpine3.24 (V 48), python:3.12-alpine3.24 (V 119)
+11:17:56 demo-express-backend: node:lts-buster-slim (V 358, end of life) → node:24-trixie-slim (V 524), node:26-trixie-slim (V 537), node:22-trixie-slim (V 539), node:20-trixie-slim (V 1196)
+11:17:56 demo-django: python:3.7-alpine (V 189, end of life) → python:3.13-alpine3.24 (V 48), python:3.14-alpine3.24 (V 48), python:3.15-alpine3.24 (V 48), python:3.12-alpine3.24 (V 119)
+11:17:56 demo-fastapi: no table: tiangolo/uvicorn-gunicorn-fastapi:python3.9-slim is not an official image, whose tags the candidate rule knows
+11:17:56 demo-apache-php: php:8.0.9-apache (V 34758, end of life) → php:8.4-apache-trixie (V 2273), php:8.6-apache-trixie (V 2273), php:8.5-apache-trixie (V 2273), php:8.0-apache-bullseye (V 26460, end of life)
+11:17:56 demo-sparkjava: eclipse-temurin:17-jre-focal (V 16, end of life) → eclipse-temurin:17-jre-noble (V 247)
+11:17:56 demo-nodejs-web: node:14.17.3-alpine3.14 (V 462, end of life) → node:14-alpine3.17 (V 305, end of life)
+11:17:56 demo-golang-backend: no table: the final stage is built FROM scratch
+11:17:56 demo-traefik-golang: no table: the final stage is built FROM scratch
+11:17:56 demo-aspnet: mcr.microsoft.com/dotnet/aspnet:5.0 (V 647, end of life): no candidates
+11:17:56 d3-astrbotdevs-astrbot: python:3.10-slim (V 602) → python:3.12-slim-trixie (V 516), python:3.13-slim-trixie (V 535), python:3.14-slim-trixie (V 535), python:3.15-slim-trixie (V 535)
+11:17:56 d3-glimesh-broadcast-box: golang:alpine (V 18) → golang:1.26-alpine3.24 (V 18), golang:1.25-alpine3.24 (V 108), golang:1.24-alpine3.23 (V 357), golang:1.23-alpine3.22 (V 477)
+11:17:56 d3-jfryy-qq: no table: gcr.io/distroless/static:nonroot is not an official image, whose tags the candidate rule knows
+11:17:56 d3-raywangqvq-bilibilitoolpro: mcr.microsoft.com/dotnet/aspnet:8.0 (V 517): no candidates
+11:17:56 d3-tracecathq-tracecat-prod: node:22-alpine (V 88): no candidates
+11:17:56 d3-badtuxx-girus-cli: alpine:3.21 (V 2, end of life) → alpine:3.23 (V 18), alpine:3.24 (V 18), alpine:3.22 (V 30)
+11:17:56 d3-bruin-data-bruin: debian:12.8-slim (V 763) → debian:13-slim (V 469)
+11:17:56 d3-cilium-tetragon-rthooks: no table: docker.io/library/alpine:3.21.3@sha256:a8560b36e8b8210634f77d9f7f9efd7ffa463e380b75e2e74aff4511df3ef88c is pinned by digest
+11:17:56 d3-datawhores-of-scraper: no table: ghcr.io/astral-sh/uv:python3.11-bookworm-slim is not an official image, whose tags the candidate rule knows
+11:17:56 d3-hanxi-xiaomusic-builder: python:3.10.18-alpine3.22 (V 334) → python:3.13-alpine3.24 (V 48), python:3.14-alpine3.24 (V 48), python:3.15-alpine3.24 (V 48), python:3.10-alpine3.24 (V 149)
+11:17:56 d3-langchain-ai-local-deep-researcher: python:3.11-slim (V 529) → python:3.12-slim-trixie (V 516), python:3.13-slim-trixie (V 535), python:3.14-slim-trixie (V 535), python:3.15-slim-trixie (V 535)
+11:17:56 d3-lanyi1998-dnslog-go: alpine (V 18) → alpine:3.21 (V 2, end of life), alpine:3.20 (V 10, end of life), alpine:3.23 (V 18), alpine:3.22 (V 30)
+11:17:56 d3-marcopiovanello-yt-dlp-web-ui: python:3.13.2-alpine3.21 (V 287, end of life) → python:3.13-alpine3.24 (V 48), python:3.14-alpine3.24 (V 48), python:3.15-alpine3.24 (V 48)
+11:17:56 d3-markqvist-nomadnet: python:3.12-alpine (V 119) → python:3.13-alpine3.24 (V 48), python:3.14-alpine3.24 (V 48), python:3.15-alpine3.24 (V 48)
+11:17:56 d3-projectdiscovery-httpx: alpine:3.18.2 (V 122, end of life) → alpine:3.21 (V 2, end of life), alpine:3.23 (V 18), alpine:3.24 (V 18), alpine:3.22 (V 30)
+11:17:56 d3-unitycatalog-unitycatalog: alpine:3.20 (V 10, end of life) → alpine:3.21 (V 2, end of life), alpine:3.23 (V 18), alpine:3.24 (V 18), alpine:3.22 (V 30)
+11:17:56 d3-vogler-free-games-claimer: ubuntu:jammy (V 187) → ubuntu:24.04 (V 65), ubuntu:26.04 (V 119)
+11:17:56 f4d-18f-content-guide: ruby:2.7 (V 42691, end of life): no candidates
+11:17:56 f4d-3scale-3scale-toolbox: no table: registry.access.redhat.com/ubi9/ruby-30 is not an official image, whose tags the candidate rule knows
+11:17:56 f4d-alexr1712-messenger-to-telegram: node:alpine (V 73) → node:24-alpine3.24 (V 73), node:22-alpine3.24 (V 88), node:20-alpine3.23 (V 259), node:18-alpine3.21 (V 393, end of life)
+11:17:56 f4d-amiralies-metalarchives-api: node:carbon-alpine (V 503, end of life): no candidates
+11:17:56 f4d-appwish-graphqlapi: no table: azul/zulu-openjdk-alpine:11-jre is not an official image, whose tags the candidate rule knows
+11:17:56 f4d-ardalis-specification: mcr.microsoft.com/dotnet/sdk:6.0 (V 2347, end of life): no candidates
+11:17:56 f4d-atifaziz-linqpadless: no table: list tags of mcr.microsoft.com/dotnet/core/sdk:3.1.101-alpine3.10: list tags of dotnet/core/sdk: 404 Not Found: the registry does not list its tags
+11:17:56 f4d-atomheartother-wanwan-html5: nginx:alpine (V 47) → nginx:1.30-alpine3.24 (V 47), nginx:1.29-alpine3.23 (V 583), nginx:1.27-alpine3.21 (V 623, end of life), nginx:1.28-alpine3.23 (V 793)
+11:17:56 f4d-bizanc-bizanc-io-core: no table: list tags of mcr.microsoft.com/dotnet/core/aspnet:3.1.1: list tags of dotnet/core/aspnet: 404 Not Found: the registry does not list its tags
+11:17:56 f4d-centerforopenscience-cas-overlay: maven:3.3-jdk-8 (V 3845, end of life) → maven:3.6-jdk-8 (V 2111, end of life), maven:3.5-jdk-8 (V 3682, end of life), maven:3.8-jdk-8 (V 4574, end of life)
+11:17:56 f4d-code4sac-codeforsacramento-org: ruby:2.5 (V 9678, end of life) → ruby:2.7-bullseye (V 42691, end of life), ruby:2.6-bullseye (V 49065, end of life)
+11:17:56 f4d-couchrest-couchrest-model: ruby:2.3 (V 12100, end of life) → ruby:2.5-buster (V 9678, end of life), ruby:2.4-buster (V 14610, end of life), ruby:2.7-bullseye (V 42691, end of life), ruby:2.6-bullseye (V 49065, end of life)
+11:17:56 f4d-digimarc-corp-whalerator: mcr.microsoft.com/dotnet/aspnet:5.0 (V 647, end of life): no candidates
+11:17:56 f4d-dsibilio-rsocket-demo: maven:3.5-jdk-8 (V 3682, end of life) → maven:3.6-jdk-8 (V 2111, end of life), maven:3.8-jdk-8 (V 4574, end of life)
+11:17:56 f4d-eiriktsarpalis-typeshape: mcr.microsoft.com/dotnet/sdk:7.0-bullseye-slim (V 2667, end of life) → mcr.microsoft.com/dotnet/sdk:7.0-bookworm-slim (V 2435)
+11:17:56 f4d-ety001-online-clipboard: no table: ety001/swoole:latest is not an official image, whose tags the candidate rule knows
+11:17:56 f4d-flix-tech-avro-serde-php: php:8.1-cli-alpine (V 461, end of life) → php:8.4-cli-alpine3.24 (V 44), php:8.5-cli-alpine3.24 (V 44), php:8.6-cli-alpine3.24 (V 44), php:8.1-cli-alpine3.22 (V 496)
+11:17:56 f4d-flores-moarcats-app: docker.io/library/ruby:2.7-alpine (V 101, end of life): no candidates
+11:17:56 f4d-fsprojects-argu: mcr.microsoft.com/dotnet/sdk:6.0-bullseye-slim (V 2347, end of life) → mcr.microsoft.com/dotnet/sdk:6.0-bookworm-slim (V 2195)
+11:17:56 f4d-hmbsbige-bilibilimangaautoclockin: no table: list tags of mcr.microsoft.com/dotnet/core/runtime:3.1-buster-slim: list tags of dotnet/core/runtime: 404 Not Found: the registry does not list its tags
+11:17:56 f4d-icemic-search-bakery-moe: node:12-alpine3.11 (V 304, end of life) → node:12-alpine3.15 (V 268, end of life)
+11:17:56 f4d-ideatosrl-idephix: php:7.1-cli-alpine (V 190, end of life) → php:7.4-cli-alpine3.16 (V 275, end of life), php:7.2-cli-alpine3.12 (V 391, end of life), php:7.3-cli-alpine3.15 (V 461, end of life)
+11:17:56 f4d-jaymoulin-guzzlehttp-cloudflare: php:7.2-alpine (V 391, end of life) → php:7.4-alpine3.16 (V 275, end of life), php:7.3-alpine3.15 (V 461, end of life)
+11:17:56 f4d-jeffreyksmithjr-galapagos-nao: no table: jeffreyksmithjr/elixir-mxnet is not an official image, whose tags the candidate rule knows
+11:17:56 f4d-linux-china-mail-catcher: no table: gcr.io/distroless/java is not an official image, whose tags the candidate rule knows
+11:17:56 f4d-minglecm-doc-to-dash: ruby (V 3870) → ruby:3.4-trixie (V 3860), ruby:3.3-trixie (V 3864), ruby:3.2-trixie (V 29455), ruby:3.1-bookworm (V 33032)
+11:17:56 f4d-mixcore-mix-core: mcr.microsoft.com/dotnet/sdk:6.0 (V 2347, end of life): no candidates
+11:17:56 f4d-ponkotuy-myfleetgirls: no table: anapsix/alpine-java:8_jdk is not an official image, whose tags the candidate rule knows
+11:17:56 f4d-robinmonjo-coincoin: elixir:1.6.1-alpine (V 54, end of life) → elixir:1.18-alpine (V 2), elixir:1.19-alpine (V 2), elixir:1.20-alpine (V 2), elixir:1.6-alpine (V 10, end of life)
+11:17:56 f4d-wyhaya-updns: ubuntu (V 119) → ubuntu:18.04 (V 0, end of life), ubuntu:20.04 (V 4, end of life), ubuntu:24.04 (V 65), ubuntu:22.04 (V 187)
+11:17:56 f4d-joseki-jl-joseki-jl: julia:1.6 (V 1621) → julia:1.11-trixie (V 1062), julia:1.10-trixie (V 1104), julia:1.13-trixie (V 1261), julia:1.12-trixie (V 1953)
+11:17:56 f4d-ronanrodrigo-frisbee: swift:latest (V 2515) → swift:6.4-trixie (V 2993), swift:6.1-bookworm (V 4983), swift:6.2-bookworm (V 4983), swift:6.3-bookworm (V 4983)
+11:17:56 f4d-dotenv-linter-dotenv-linter: no table: the final stage is built FROM scratch
+11:17:56 f4d-yixiangling-abp-ng-zorro: nginx (V 810) → nginx:1.30-trixie (V 810), nginx:1.27-bookworm (V 1988), nginx:1.29-trixie (V 2406), nginx:1.28-trixie (V 2513)
+11:17:56 f4d-edgurgel-httparrot: alpine:3.9 (V 38, end of life) → alpine:3.21 (V 2, end of life), alpine:3.23 (V 18), alpine:3.24 (V 18), alpine:3.22 (V 30)
+11:17:56 f4d-mbraceproject-fspickler: no table: eiriktsarpalis/dotnet-sdk-mono:3.1.101-buster is not an official image, whose tags the candidate rule knows
+11:17:56 f4d-faradayio-cage: no table: ekidd/rust-musl-builder is not an official image, whose tags the candidate rule knows
+11:17:56 f4d-wassuphq-wassup: alpine:3.9 (V 38, end of life) → alpine:3.21 (V 2, end of life), alpine:3.23 (V 18), alpine:3.24 (V 18), alpine:3.22 (V 30)
+11:17:56 f4d-fsprojects-fsharp-formatting: no table: eiriktsarpalis/dotnet-sdk-mono:3.1.201-buster is not an official image, whose tags the candidate rule knows
+11:17:56 f4d-kpcyrd-mini-docker-rust: alpine:3.16 (V 14, end of life) → alpine:3.21 (V 2, end of life), alpine:3.23 (V 18), alpine:3.24 (V 18), alpine:3.22 (V 30)
+11:17:56 f4d-poeticoding-phoenix-chat-example: elixir:1.7.4-alpine (V 0, end of life) → elixir:1.17-alpine (V 2), elixir:1.18-alpine (V 2), elixir:1.19-alpine (V 2), elixir:1.20-alpine (V 2)
+11:17:56 f4d-saltside-thrifter: ruby:2.1 (V 12919, end of life) → ruby:2.5-buster (V 9678, end of life), ruby:2.4-buster (V 14610, end of life), ruby:2.7-bullseye (V 42691, end of life), ruby:2.6-bullseye (V 49065, end of life)
+11:17:56 f4d-izelnakri-paper-trail: elixir:1.11.2-alpine (V 224, end of life) → elixir:1.18-alpine (V 2), elixir:1.19-alpine (V 2), elixir:1.20-alpine (V 2), elixir:1.11-alpine (V 14, end of life)
+11:17:56 f4d-mschwartau-keycloak-custom-protocol-mapper-example: no table: quay.io/keycloak/keycloak:20.0.2 is not an official image, whose tags the candidate rule knows
+11:17:56 f4d-testlinkopensourcetrms-testlink-code: no table: pensiero/apache-php-mysql:latest is not an official image, whose tags the candidate rule knows
+11:17:56 f4d-realestate-com-au-akamai-rspec: ruby:2.2 (V 9366, end of life) → ruby:2.5-buster (V 9678, end of life), ruby:2.4-buster (V 14610, end of life), ruby:2.7-bullseye (V 42691, end of life), ruby:2.6-bullseye (V 49065, end of life)
+11:17:56 f4d-elixir-waffle-waffle-ecto: elixir:1.11-alpine (V 14, end of life) → elixir:1.17-alpine (V 2), elixir:1.18-alpine (V 2), elixir:1.19-alpine (V 2), elixir:1.20-alpine (V 2)
+11:17:56 f4d-zyclonite-nassh-relay: debian:bullseye-slim (V 1081, end of life) → debian:13-slim (V 469), debian:12-slim (V 499)
+11:17:56 f4d-matteosister-gitelephant: php:7.2-alpine (V 391, end of life) → php:7.4-alpine3.16 (V 275, end of life), php:7.3-alpine3.15 (V 461, end of life)
+11:17:56 f4d-ropensci-fishbaseapi: ruby:2.7.0 (V 14660, end of life) → ruby:2.7-bullseye (V 42691, end of life)
+11:17:56 f4d-kevoree-kevoree: maven:alpine (V 733, end of life) → maven:3.3-alpine (V 872, end of life), maven:3.5-alpine (V 893, end of life)
+11:17:56 f4d-dejalus-djlu: php:5.6 (V 3277, end of life): no candidates
+11:17:56 f4d-troessner-reek: ruby:2.6.0-alpine (V 121, end of life) → ruby:2.7-alpine3.16 (V 101, end of life), ruby:2.6-alpine3.15 (V 183, end of life)
+11:17:56 f4d-zachsaw-binaron-serializer: mcr.microsoft.com/dotnet/sdk:5.0-focal (V 721, end of life): no candidates
+11:17:56 f4d-vmware-wavefront-adapter-for-istio: photon:2.0 (V 0, end of life): no candidates
+11:17:56 f4d-cumulusrdf-cumulusrdf: maven:3.3-jdk-8 (V 3845, end of life) → maven:3.6-jdk-8 (V 2111, end of life), maven:3.5-jdk-8 (V 3682, end of life), maven:3.8-jdk-8 (V 4574, end of life)
+11:17:56 f4d-codejamninja-easyappointments-docker: no table: jamrizzi/php-nginx-alpine:php7 is not an official image, whose tags the candidate rule knows
+11:17:56 f4d-tdtds-amazon-auth-proxy: ruby:2.6 (V 49065, end of life) → ruby:2.7-bullseye (V 42691, end of life)
+11:17:56 f4d-azure-azure-relay-bridge: mcr.microsoft.com/dotnet/runtime:6.0 (V 1446, end of life): no candidates
+11:17:56 f4d-rnzsgh-eks-workshop-sample-api-service-go: no table: the final stage is built FROM scratch
+11:17:56 f4d-skx-markdownshare-com: ubuntu (V 119) → ubuntu:18.04 (V 0, end of life), ubuntu:20.04 (V 4, end of life), ubuntu:24.04 (V 65), ubuntu:22.04 (V 187)
+11:17:56 f4d-volkszaehler-volkszaehler-org: php:8.1-alpine (V 461, end of life) → php:8.4-alpine3.24 (V 44), php:8.5-alpine3.24 (V 44), php:8.6-alpine3.24 (V 44), php:8.1-alpine3.22 (V 496)
+11:17:56 f4d-pzread-judge: ubuntu:18.04 (V 0, end of life) → ubuntu:20.04 (V 4, end of life), ubuntu:24.04 (V 65), ubuntu:26.04 (V 119), ubuntu:22.04 (V 187)
+11:17:56 f4d-stripe-example-terminal-backend: ruby:3.1.2-alpine (V 206, end of life) → ruby:3.4-alpine3.24 (V 1), ruby:3.3-alpine3.24 (V 5), ruby:3.2-alpine3.23 (V 155), ruby:3.1-alpine3.21 (V 313, end of life)
+11:17:56 f4d-unleash-unleash-client-dotnet: no table: list tags of mcr.microsoft.com/dotnet/core/aspnet:3.0-buster-slim: list tags of dotnet/core/aspnet: 404 Not Found: the registry does not list its tags
+11:17:56 f4d-getnelson-slipway: no table: gcr.io/distroless/cc is not an official image, whose tags the candidate rule knows
+11:17:56 f4d-menezes-ssz-feature-express: node:8-alpine (V 503, end of life): no candidates
+11:17:56 f4d-driftphp-skeleton: no table: driftphp/base-php8 is not an official image, whose tags the candidate rule knows
+11:17:56 f4d-c4urself-bump2version: no table: themattrix/tox-base is not an official image, whose tags the candidate rule knows
+11:17:56 f4d-geminabox-geminabox: ruby:3.1.3 (V 44069, end of life) → ruby:3.4-trixie (V 3860), ruby:3.3-trixie (V 3864), ruby:3.2-trixie (V 29455), ruby:3.1-bookworm (V 33032)
+11:17:56 f4d-senvardarsemih-generic-for-core: no table: list tags of mcr.microsoft.com/dotnet/core/aspnet:3.1-buster-slim: list tags of dotnet/core/aspnet: 404 Not Found: the registry does not list its tags
+11:17:56 f4d-gbolo-aws-power-toggle: no table: gbolo/baseos:alpine is not an official image, whose tags the candidate rule knows
+11:17:56 f4d-thecreazy-chiccocoin: node:9.4.0-alpine (V 421, end of life): no candidates
+11:17:56 f4d-lepiaf-sapient-bundle: php:7.2-cli (V 4837, end of life) → php:7.4-cli-bullseye (V 28811, end of life), php:7.3-cli-bullseye (V 31352, end of life)
+11:17:56 f4d-errbit-errbit: ruby:2.7.6-alpine (V 161, end of life) → ruby:2.7-alpine3.16 (V 101, end of life)
+11:17:56 f4d-aiursoftweb-tracer: mcr.microsoft.com/dotnet/aspnet:6.0 (V 1451, end of life): no candidates
+11:17:56 f4d-kmlucy-docker-assistant-relay: node:8-alpine (V 503, end of life): no candidates
+11:17:56 f4d-malaohu-php-yahei-tz: php:5.6.30-apache (V 3966, end of life) → php:5.6-apache-stretch (V 4139, end of life)
+11:17:56 f4d-chloerei-alipay-demo: ruby:2.4-alpine (V 276, end of life) → ruby:2.7-alpine3.16 (V 101, end of life), ruby:2.6-alpine3.15 (V 183, end of life), ruby:2.5-alpine3.13 (V 293, end of life)
+11:17:56 f4d-snatch-dev-ntrada: no table: list tags of mcr.microsoft.com/dotnet/core/aspnet:3.1: list tags of dotnet/core/aspnet: 404 Not Found: the registry does not list its tags
+11:17:56 f4d-thejf-antennas: node:16-alpine (V 203, end of life): no candidates
+11:17:56 f4d-phpdave11-php-survey-builder: php:7.3-apache (V 32991, end of life) → php:7.4-apache-bullseye (V 30132, end of life)
+11:17:56 f4d-danieloliver-mssql-exporter: mcr.microsoft.com/dotnet/aspnet:6.0 (V 1451, end of life): no candidates
+11:17:56 f4d-steffendx-gonorth: mcr.microsoft.com/dotnet/aspnet:6.0 (V 1451, end of life): no candidates
+11:17:56 f4d-nabeelio-phpvms: php:8.1-fpm-alpine3.15 (V 276, end of life) → php:8.4-fpm-alpine3.24 (V 44), php:8.6-fpm-alpine3.24 (V 44), php:8.5-fpm-alpine3.24 (V 44), php:8.1-fpm-alpine3.22 (V 496)
+11:17:56 f4d-gigas002-gtiff2tiles: mcr.microsoft.com/dotnet/runtime:6.0 (V 1446, end of life): no candidates
+11:17:56 f4d-serebrov-emoji-mart-vue: node:14 (V 4662, end of life) → node:14-bullseye (V 44125, end of life)
+11:17:56 f4d-hanhan1978-docker-laravel54-skelton: php:7.1.7-fpm-alpine (V 434, end of life) → php:7.1-fpm-alpine3.10 (V 190, end of life), php:7.4-fpm-alpine3.16 (V 275, end of life), php:7.2-fpm-alpine3.12 (V 391, end of life), php:7.3-fpm-alpine3.15 (V 461, end of life)
+11:17:56 f4d-rob3139-parse-server-example: node:latest (V 3914) → node:24-trixie (V 3914), node:22-trixie (V 3929), node:20-trixie (V 29368), node:18-bookworm (V 32182)
+11:17:56 f4d-nanotools-nanonodemonitor: php:8.0-apache (V 26460, end of life) → php:8.3-apache-trixie (V 2273), php:8.4-apache-trixie (V 2273), php:8.6-apache-trixie (V 2273), php:8.5-apache-trixie (V 2273)
+11:17:56 f4d-nazar-pc-docker-phpmyadmin: php:7.4-apache (V 30132, end of life): no candidates
+11:17:56 f4d-dmstr-docker-yii2-app: no table: yiisoftware/yii2-php:7.3-apache is not an official image, whose tags the candidate rule knows
+11:17:56 f4d-dev-sec-example-puppet-hardening: ubuntu:trusty (V 0, end of life) → ubuntu:20.04 (V 4, end of life), ubuntu:24.04 (V 65), ubuntu:26.04 (V 119), ubuntu:22.04 (V 187)
+11:17:56 f4d-l3m0n-ctf-tools: ubuntu:trusty (V 0, end of life) → ubuntu:20.04 (V 4, end of life), ubuntu:24.04 (V 65), ubuntu:26.04 (V 119), ubuntu:22.04 (V 187)
+11:17:56 f4d-vgaidarji-android-github-actions-build: no table: vgaidarji/docker-android-build:v1.0.1 is not an official image, whose tags the candidate rule knows
+11:17:56 f4d-onfido-k8s-rabbit-pod-autoscaler: alpine:3.9 (V 38, end of life) → alpine:3.21 (V 2, end of life), alpine:3.23 (V 18), alpine:3.24 (V 18), alpine:3.22 (V 30)
+11:17:56 f4d-docker-hub-frolvlad-docker-alpine-python3: no table, measuring failed: measure alpine:3.17: inspect alpine:3.17: exit code 1: ERROR: unexpected status from HEAD request to https://registry-1.docker.io/v2/library/alpine/manifests/3.17: 429 Too Many Requests
+11:17:56 f4d-kieranajp-k8s-php-fpm: no table, measuring failed: measure php:7.2-fpm-alpine: inspect php:7.2-fpm-alpine: exit code 1: ERROR: unexpected status from HEAD request to https://registry-1.docker.io/v2/library/php/manifests/7.2-fpm-alpine: 429 Too Many Requests
+11:17:56 f4d-fortrabbit-phpco-docker: no table, measuring failed: measure php:7.4-cli-alpine: inspect php:7.4-cli-alpine: exit code 1: ERROR: unexpected status from HEAD request to https://registry-1.docker.io/v2/library/php/manifests/7.4-cli-alpine: 429 Too Many Requests
+11:17:56 f4d-xaljer-docker-kodexplorer: no table, measuring failed: measure php:7.3-alpine: inspect php:7.3-alpine: exit code 1: ERROR: unexpected status from HEAD request to https://registry-1.docker.io/v2/library/php/manifests/7.3-alpine: 429 Too Many Requests
+11:17:56 f4d-dwimberger-ldap-ad-it: no table, measuring failed: measure openjdk:8u111-jre-alpine: inspect openjdk:8u111-jre-alpine: exit code 1: ERROR: unexpected status from HEAD request to https://registry-1.docker.io/v2/library/openjdk/manifests/8u111-jre-alpine: 429 Too Many Requests
+11:17:56 f4d-headmelted-archie: no table, measuring failed: measure debian:stretch-slim: inspect debian:stretch-slim: exit code 1: ERROR: unexpected status from HEAD request to https://registry-1.docker.io/v2/library/debian/manifests/stretch-slim: 429 Too Many Requests
+11:17:56 f4d-idoop-docker-apollo: maven:alpine (V 733, end of life) → maven:3.3-alpine (V 872, end of life), maven:3.5-alpine (V 893, end of life)
+11:17:56 f4d-jkuri-alpine-xfce4: no table, measuring failed: measure alpine:latest: inspect alpine:latest: exit code 1: ERROR: unexpected status from HEAD request to https://registry-1.docker.io/v2/library/alpine/manifests/latest: 429 Too Many Requests
+11:17:56 f4d-erikap-docker-ruby-sinatra: ruby:2.7 (V 42691, end of life): no candidates
+11:17:56 f4d-bump-sh-github-action: ruby:2.6 (V 49065, end of life) → ruby:2.7-bullseye (V 42691, end of life)
+11:17:56 f4d-pamendoz-personaldockercompose: no table, measuring failed: measure nextcloud: inspect nextcloud: exit code 1: ERROR: unexpected status from HEAD request to https://registry-1.docker.io/v2/library/nextcloud/manifests/latest: 429 Too Many Requests
+11:17:56 134 items: 71 with a table, 23 with no candidates, 32 with no table, 8 failed to measure
+11:17:56 sleeko-eval: measuring failed for 8 items; run bases again

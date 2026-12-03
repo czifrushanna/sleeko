@@ -1,0 +1,365 @@
+{
+ "Result": {
+  "Vulnerabilities": []
+ },
+ "OS": "alpine 3.24.4",
+ "EOSL": false,
+ "Packages": [
+  {
+   "name": "alpine-baselayout",
+   "version": "3.7.2-r1",
+   "source": "alpine-baselayout"
+  },
+  {
+   "name": "alpine-baselayout-data",
+   "version": "3.7.2-r1",
+   "source": "alpine-baselayout"
+  },
+  {
+   "name": "alpine-keys",
+   "version": "2.6-r0",
+   "source": "alpine-keys"
+  },
+  {
+   "name": "alpine-release",
+   "version": "3.24.4-r0",
+   "source": "alpine-base"
+  },
+  {
+   "name": "aom-libs",
+   "version": "3.14.1-r0",
+   "source": "aom"
+  },
+  {
+   "name": "apk-tools",
+   "version": "3.0.9-r0",
+   "source": "apk-tools"
+  },
+  {
+   "name": "brotli-libs",
+   "version": "1.2.1-r0",
+   "source": "brotli"
+  },
+  {
+   "name": "busybox",
+   "version": "1.37.0-r31",
+   "source": "busybox"
+  },
+  {
+   "name": "busybox-binsh",
+   "version": "1.37.0-r31",
+   "source": "busybox"
+  },
+  {
+   "name": "c-ares",
+   "version": "1.34.9-r0",
+   "source": "c-ares"
+  },
+  {
+   "name": "ca-certificates",
+   "version": "20261020-r0",
+   "source": "ca-certificates"
+  },
+  {
+   "name": "ca-certificates-bundle",
+   "version": "20261020-r0",
+   "source": "ca-certificates"
+  },
+  {
+   "name": "curl",
+   "version": "8.23.0-r0",
+   "source": "curl"
+  },
+  {
+   "name": "fontconfig",
+   "version": "2.17.1-r1",
+   "source": "fontconfig"
+  },
+  {
+   "name": "freetype",
+   "version": "2.14.3-r0",
+   "source": "freetype"
+  },
+  {
+   "name": "geoip",
+   "version": "1.6.12-r6",
+   "source": "geoip"
+  },
+  {
+   "name": "gettext-envsubst",
+   "version": "1.0-r0",
+   "source": "gettext"
+  },
+  {
+   "name": "libapk",
+   "version": "3.0.9-r0",
+   "source": "apk-tools"
+  },
+  {
+   "name": "libavif",
+   "version": "1.4.1-r0",
+   "source": "libavif"
+  },
+  {
+   "name": "libbsd",
+   "version": "0.12.2-r0",
+   "source": "libbsd"
+  },
+  {
+   "name": "libbz2",
+   "version": "1.0.8-r6",
+   "source": "bzip2"
+  },
+  {
+   "name": "libcrypto3",
+   "version": "3.5.9-r1",
+   "source": "openssl"
+  },
+  {
+   "name": "libcurl",
+   "version": "8.23.0-r0",
+   "source": "curl"
+  },
+  {
+   "name": "libdav1d",
+   "version": "1.5.3-r0",
+   "source": "dav1d"
+  },
+  {
+   "name": "libedit",
+   "version": "20260508.3.1-r1",
+   "source": "libedit"
+  },
+  {
+   "name": "libexpat",
+   "version": "2.11.0-r0",
+   "source": "expat"
+  },
+  {
+   "name": "libgcc",
+   "version": "15.2.0-r5",
+   "source": "gcc"
+  },
+  {
+   "name": "libgd",
+   "version": "2.3.3-r10",
+   "source": "gd"
+  },
+  {
+   "name": "libice",
+   "version": "1.1.2-r0",
+   "source": "libice"
+  },
+  {
+   "name": "libidn2",
+   "version": "2.3.8-r0",
+   "source": "libidn2"
+  },
+  {
+   "name": "libintl",
+   "version": "1.0-r0",
+   "source": "gettext"
+  },
+  {
+   "name": "libjpeg-turbo",
+   "version": "3.1.3-r0",
+   "source": "libjpeg-turbo"
+  },
+  {
+   "name": "libmd",
+   "version": "1.2.0-r0",
+   "source": "libmd"
+  },
+  {
+   "name": "libncursesw",
+   "version": "6.6_p20260516-r0",
+   "source": "ncurses"
+  },
+  {
+   "name": "libpng",
+   "version": "1.6.59-r0",
+   "source": "libpng"
+  },
+  {
+   "name": "libpsl",
+   "version": "0.21.5-r3",
+   "source": "libpsl"
+  },
+  {
+   "name": "libsharpyuv",
+   "version": "1.6.0-r0",
+   "source": "libwebp"
+  },
+  {
+   "name": "libsm",
+   "version": "1.2.6-r0",
+   "source": "libsm"
+  },
+  {
+   "name": "libssl3",
+   "version": "3.5.9-r1",
+   "source": "openssl"
+  },
+  {
+   "name": "libstdc++",
+   "version": "15.2.0-r5",
+   "source": "gcc"
+  },
+  {
+   "name": "libunistring",
+   "version": "1.4.2-r0",
+   "source": "libunistring"
+  },
+  {
+   "name": "libuuid",
+   "version": "2.42.3-r1",
+   "source": "util-linux"
+  },
+  {
+   "name": "libwebp",
+   "version": "1.6.0-r0",
+   "source": "libwebp"
+  },
+  {
+   "name": "libx11",
+   "version": "1.8.14-r0",
+   "source": "libx11"
+  },
+  {
+   "name": "libxau",
+   "version": "1.0.12-r0",
+   "source": "libxau"
+  },
+  {
+   "name": "libxcb",
+   "version": "1.17.0-r2",
+   "source": "libxcb"
+  },
+  {
+   "name": "libxdmcp",
+   "version": "1.1.5-r1",
+   "source": "libxdmcp"
+  },
+  {
+   "name": "libxext",
+   "version": "1.3.7-r0",
+   "source": "libxext"
+  },
+  {
+   "name": "libxml2",
+   "version": "2.13.9-r5",
+   "source": "libxml2"
+  },
+  {
+   "name": "libxpm",
+   "version": "3.5.20-r0",
+   "source": "libxpm"
+  },
+  {
+   "name": "libxslt",
+   "version": "1.1.43-r4",
+   "source": "libxslt"
+  },
+  {
+   "name": "libxt",
+   "version": "1.3.1-r0",
+   "source": "libxt"
+  },
+  {
+   "name": "libyuv",
+   "version": "0.0.1928-r0",
+   "source": "libyuv"
+  },
+  {
+   "name": "musl",
+   "version": "1.2.6-r3",
+   "source": "musl"
+  },
+  {
+   "name": "musl-utils",
+   "version": "1.2.6-r3",
+   "source": "musl"
+  },
+  {
+   "name": "ncurses-terminfo-base",
+   "version": "6.6_p20260516-r0",
+   "source": "ncurses"
+  },
+  {
+   "name": "nghttp2-libs",
+   "version": "1.70.0-r0",
+   "source": "nghttp2"
+  },
+  {
+   "name": "nginx",
+   "version": "1.30.8-r1",
+   "source": "nginx"
+  },
+  {
+   "name": "nginx-module-acme",
+   "version": "1.30.8.0.4.2-r1",
+   "source": "nginx-module-acme"
+  },
+  {
+   "name": "nginx-module-geoip",
+   "version": "1.30.8-r1",
+   "source": "nginx-module-geoip"
+  },
+  {
+   "name": "nginx-module-image-filter",
+   "version": "1.30.8-r1",
+   "source": "nginx-module-image-filter"
+  },
+  {
+   "name": "nginx-module-njs",
+   "version": "1.30.8.1.0.2-r1",
+   "source": "nginx-module-njs"
+  },
+  {
+   "name": "nginx-module-xslt",
+   "version": "1.30.8-r1",
+   "source": "nginx-module-xslt"
+  },
+  {
+   "name": "pcre2",
+   "version": "10.49-r0",
+   "source": "pcre2"
+  },
+  {
+   "name": "scanelf",
+   "version": "1.3.9-r1",
+   "source": "pax-utils"
+  },
+  {
+   "name": "ssl_client",
+   "version": "1.37.0-r31",
+   "source": "busybox"
+  },
+  {
+   "name": "tiff",
+   "version": "4.7.2-r0",
+   "source": "tiff"
+  },
+  {
+   "name": "tzdata",
+   "version": "2026f-r0",
+   "source": "tzdata"
+  },
+  {
+   "name": "xz-libs",
+   "version": "5.8.4-r0",
+   "source": "xz"
+  },
+  {
+   "name": "zlib",
+   "version": "1.4-r0",
+   "source": "zlib"
+  },
+  {
+   "name": "zstd-libs",
+   "version": "1.5.7-r2",
+   "source": "zstd"
+  }
+ ],
+ "PackagesListed": true
+}

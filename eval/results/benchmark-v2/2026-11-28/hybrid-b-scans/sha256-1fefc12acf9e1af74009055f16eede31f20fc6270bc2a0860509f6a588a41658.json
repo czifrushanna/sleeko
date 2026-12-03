@@ -1,0 +1,1501 @@
+{
+ "Result": {
+  "Vulnerabilities": [
+   {
+    "ID": "CVE-2020-27193",
+    "Package": "ckeditor4",
+    "InstalledVersion": "4.14.0",
+    "FixedVersion": "4.15.1",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2021-26272",
+    "Package": "ckeditor4",
+    "InstalledVersion": "4.14.0",
+    "FixedVersion": "4.16.0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2021-32808",
+    "Package": "ckeditor4",
+    "InstalledVersion": "4.14.0",
+    "FixedVersion": "4.16.2",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2021-32809",
+    "Package": "ckeditor4",
+    "InstalledVersion": "4.14.0",
+    "FixedVersion": "4.16.2",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2021-33829",
+    "Package": "ckeditor4",
+    "InstalledVersion": "4.14.0",
+    "FixedVersion": "4.16.1",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2021-37695",
+    "Package": "ckeditor4",
+    "InstalledVersion": "4.14.0",
+    "FixedVersion": "4.16.2",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2021-41164",
+    "Package": "ckeditor4",
+    "InstalledVersion": "4.14.0",
+    "FixedVersion": "4.17.0",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2021-41165",
+    "Package": "ckeditor4",
+    "InstalledVersion": "4.14.0",
+    "FixedVersion": "4.17.0",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2022-24728",
+    "Package": "ckeditor4",
+    "InstalledVersion": "4.14.0",
+    "FixedVersion": "4.18.0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2023-4771",
+    "Package": "ckeditor4",
+    "InstalledVersion": "4.14.0",
+    "FixedVersion": "4.24.0-lts",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2024-24815",
+    "Package": "ckeditor4",
+    "InstalledVersion": "4.14.0",
+    "FixedVersion": "4.24.0-lts",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2024-24816",
+    "Package": "ckeditor4",
+    "InstalledVersion": "4.14.0",
+    "FixedVersion": "4.24.0-lts",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2024-43407",
+    "Package": "ckeditor4",
+    "InstalledVersion": "4.14.0",
+    "FixedVersion": "4.25.0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2025-27515",
+    "Package": "laravel/framework",
+    "InstalledVersion": "v9.52.24",
+    "FixedVersion": "12.1.1, 11.44.1, 10.48.29",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2025-46734",
+    "Package": "league/commonmark",
+    "InstalledVersion": "2.2.5",
+    "FixedVersion": "2.7.0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-0989",
+    "Package": "libxml2",
+    "InstalledVersion": "2.13.9-r2",
+    "FixedVersion": "2.13.9-r5",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2026-0990",
+    "Package": "libxml2",
+    "InstalledVersion": "2.13.9-r2",
+    "FixedVersion": "2.13.9-r4",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-0992",
+    "Package": "libxml2",
+    "InstalledVersion": "2.13.9-r2",
+    "FixedVersion": "2.13.9-r4",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2026-102279",
+    "Package": "laravel/framework",
+    "InstalledVersion": "v9.52.24",
+    "FixedVersion": "12.69.0, 13.30.0",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2026-114509",
+    "Package": "laravel/framework",
+    "InstalledVersion": "v9.52.24",
+    "FixedVersion": "13.27.0, 12.68.0, 11.56.1, 10.50.4",
+    "Severity": 4
+   },
+   {
+    "ID": "CVE-2026-11979",
+    "Package": "libxml2",
+    "InstalledVersion": "2.13.9-r2",
+    "FixedVersion": "2.13.9-r5",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-128083",
+    "Package": "laravel/framework",
+    "InstalledVersion": "v9.52.24",
+    "FixedVersion": "12.71.0, 13.40.0",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2026-1757",
+    "Package": "libxml2",
+    "InstalledVersion": "2.13.9-r2",
+    "FixedVersion": "2.13.9-r5",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-24765",
+    "Package": "phpunit/phpunit",
+    "InstalledVersion": "9.5.28",
+    "FixedVersion": "8.5.52, 9.6.33, 10.5.62, 11.5.50, 12.5.8",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-30838",
+    "Package": "league/commonmark",
+    "InstalledVersion": "2.2.5",
+    "FixedVersion": "2.8.1",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-48019",
+    "Package": "laravel/framework",
+    "InstalledVersion": "v9.52.24",
+    "FixedVersion": "13.10.0, 10.0.0, 11.0.0, 12.0.0, 12.60.0",
+    "Severity": 0
+   },
+   {
+    "ID": "CVE-2026-55568",
+    "Package": "guzzlehttp/guzzle",
+    "InstalledVersion": "7.4.5",
+    "FixedVersion": "7.12.1",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-55767",
+    "Package": "guzzlehttp/guzzle",
+    "InstalledVersion": "7.4.5",
+    "FixedVersion": "7.12.1",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-59883",
+    "Package": "guzzlehttp/guzzle",
+    "InstalledVersion": "7.4.5",
+    "FixedVersion": "7.12.3",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-67339",
+    "Package": "guzzlehttp/guzzle",
+    "InstalledVersion": "7.4.5",
+    "FixedVersion": "7.14.2",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-67353",
+    "Package": "guzzlehttp/guzzle",
+    "InstalledVersion": "7.4.5",
+    "FixedVersion": "7.15.1",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-67354",
+    "Package": "guzzlehttp/guzzle",
+    "InstalledVersion": "7.4.5",
+    "FixedVersion": "7.15.1",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-67355",
+    "Package": "guzzlehttp/guzzle",
+    "InstalledVersion": "7.4.5",
+    "FixedVersion": "7.15.1",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-69245",
+    "Package": "guzzlehttp/guzzle",
+    "InstalledVersion": "7.4.5",
+    "FixedVersion": "7.15.2, 8.0.1",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-69246",
+    "Package": "guzzlehttp/guzzle",
+    "InstalledVersion": "7.4.5",
+    "FixedVersion": "7.15.2, 8.0.1",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-71478",
+    "Package": "league/commonmark",
+    "InstalledVersion": "2.2.5",
+    "FixedVersion": "2.9.0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-71488",
+    "Package": "league/commonmark",
+    "InstalledVersion": "2.2.5",
+    "FixedVersion": "2.9.0",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-86137",
+    "Package": "libxml2",
+    "InstalledVersion": "2.13.9-r2",
+    "FixedVersion": "2.13.9-r4",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-86138",
+    "Package": "libxml2",
+    "InstalledVersion": "2.13.9-r2",
+    "FixedVersion": "2.13.9-r4",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-86139",
+    "Package": "libxml2",
+    "InstalledVersion": "2.13.9-r2",
+    "FixedVersion": "2.13.9-r4",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-86140",
+    "Package": "libxml2",
+    "InstalledVersion": "2.13.9-r2",
+    "FixedVersion": "2.13.9-r4",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-86141",
+    "Package": "libxml2",
+    "InstalledVersion": "2.13.9-r2",
+    "FixedVersion": "2.13.9-r4",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2026-86142",
+    "Package": "libxml2",
+    "InstalledVersion": "2.13.9-r2",
+    "FixedVersion": "2.13.9-r4",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-86143",
+    "Package": "libxml2",
+    "InstalledVersion": "2.13.9-r2",
+    "FixedVersion": "2.13.9-r4",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-86144",
+    "Package": "libxml2",
+    "InstalledVersion": "2.13.9-r2",
+    "FixedVersion": "2.13.9-r3",
+    "Severity": 3
+   },
+   {
+    "ID": "GHSA-3q6v-r5mr-hxv8",
+    "Package": "league/commonmark",
+    "InstalledVersion": "2.2.5",
+    "FixedVersion": "2.10.2",
+    "Severity": 3
+   },
+   {
+    "ID": "GHSA-5vg9-5847-vvmq",
+    "Package": "laravel/framework",
+    "InstalledVersion": "v9.52.24",
+    "FixedVersion": "13.10.0, 12.60.0",
+    "Severity": 3
+   },
+   {
+    "ID": "GHSA-8rr7-cvq3-gmfh",
+    "Package": "league/commonmark",
+    "InstalledVersion": "2.2.5",
+    "FixedVersion": "2.10.0",
+    "Severity": 3
+   },
+   {
+    "ID": "GHSA-97jj-33gv-5xf9",
+    "Package": "league/commonmark",
+    "InstalledVersion": "2.2.5",
+    "FixedVersion": "2.10.2",
+    "Severity": 2
+   },
+   {
+    "ID": "GHSA-c2pc-g5qf-rfrf",
+    "Package": "league/commonmark",
+    "InstalledVersion": "2.2.5",
+    "FixedVersion": "2.6.0",
+    "Severity": 3
+   },
+   {
+    "ID": "GHSA-crmm-hgp2-wgrp",
+    "Package": "laravel/framework",
+    "InstalledVersion": "v9.52.24",
+    "FixedVersion": "13.12.0, 12.61.1",
+    "Severity": 2
+   },
+   {
+    "ID": "GHSA-g2gp-3wwq-f4ph",
+    "Package": "league/commonmark",
+    "InstalledVersion": "2.2.5",
+    "FixedVersion": "2.9.0",
+    "Severity": 3
+   },
+   {
+    "ID": "GHSA-j8pm-gj4c-rq4x",
+    "Package": "league/commonmark",
+    "InstalledVersion": "2.2.5",
+    "FixedVersion": "2.9.1",
+    "Severity": 3
+   },
+   {
+    "ID": "GHSA-jfm3-95jq-q3rf",
+    "Package": "league/commonmark",
+    "InstalledVersion": "2.2.5",
+    "FixedVersion": "2.9.0",
+    "Severity": 3
+   },
+   {
+    "ID": "GHSA-jjv6-8j6v-6j52",
+    "Package": "league/commonmark",
+    "InstalledVersion": "2.2.5",
+    "FixedVersion": "2.9.1",
+    "Severity": 3
+   },
+   {
+    "ID": "GHSA-mh25-x5hq-wrqp",
+    "Package": "league/commonmark",
+    "InstalledVersion": "2.2.5",
+    "FixedVersion": "2.9.0",
+    "Severity": 3
+   },
+   {
+    "ID": "GHSA-mj63-m3rc-8ppr",
+    "Package": "league/commonmark",
+    "InstalledVersion": "2.2.5",
+    "FixedVersion": "2.9.0",
+    "Severity": 2
+   }
+  ]
+ },
+ "OS": "alpine 3.24.4",
+ "EOSL": false,
+ "Packages": [
+  {
+   "name": "acl-libs",
+   "version": "2.3.2-r1",
+   "source": "acl"
+  },
+  {
+   "name": "alpine-baselayout",
+   "version": "3.7.2-r1",
+   "source": "alpine-baselayout"
+  },
+  {
+   "name": "alpine-baselayout-data",
+   "version": "3.7.2-r1",
+   "source": "alpine-baselayout"
+  },
+  {
+   "name": "alpine-keys",
+   "version": "2.6-r0",
+   "source": "alpine-keys"
+  },
+  {
+   "name": "alpine-release",
+   "version": "3.24.4-r0",
+   "source": "alpine-base"
+  },
+  {
+   "name": "apk-tools",
+   "version": "3.0.9-r0",
+   "source": "apk-tools"
+  },
+  {
+   "name": "argon2-libs",
+   "version": "20190702-r5",
+   "source": "argon2"
+  },
+  {
+   "name": "brotli-libs",
+   "version": "1.2.1-r0",
+   "source": "brotli"
+  },
+  {
+   "name": "busybox",
+   "version": "1.37.0-r31",
+   "source": "busybox"
+  },
+  {
+   "name": "busybox-binsh",
+   "version": "1.37.0-r31",
+   "source": "busybox"
+  },
+  {
+   "name": "bzip2-dev",
+   "version": "1.0.8-r6",
+   "source": "bzip2"
+  },
+  {
+   "name": "c-ares",
+   "version": "1.34.9-r0",
+   "source": "c-ares"
+  },
+  {
+   "name": "ca-certificates",
+   "version": "20261020-r0",
+   "source": "ca-certificates"
+  },
+  {
+   "name": "ca-certificates-bundle",
+   "version": "20261020-r0",
+   "source": "ca-certificates"
+  },
+  {
+   "name": "curl",
+   "version": "8.23.0-r0",
+   "source": "curl"
+  },
+  {
+   "name": "gmp",
+   "version": "6.3.0-r4",
+   "source": "gmp"
+  },
+  {
+   "name": "gmp-dev",
+   "version": "6.3.0-r4",
+   "source": "gmp"
+  },
+  {
+   "name": "gnu-libiconv-libs",
+   "version": "1.18-r0",
+   "source": "gnu-libiconv"
+  },
+  {
+   "name": "icu",
+   "version": "78.1-r0",
+   "source": "icu"
+  },
+  {
+   "name": "icu-data-en",
+   "version": "78.1-r0",
+   "source": "icu"
+  },
+  {
+   "name": "icu-dev",
+   "version": "78.1-r0",
+   "source": "icu"
+  },
+  {
+   "name": "icu-libs",
+   "version": "78.1-r0",
+   "source": "icu"
+  },
+  {
+   "name": "libapk",
+   "version": "3.0.9-r0",
+   "source": "apk-tools"
+  },
+  {
+   "name": "libbz2",
+   "version": "1.0.8-r6",
+   "source": "bzip2"
+  },
+  {
+   "name": "libcrypto3",
+   "version": "3.5.9-r1",
+   "source": "openssl"
+  },
+  {
+   "name": "libcurl",
+   "version": "8.23.0-r0",
+   "source": "curl"
+  },
+  {
+   "name": "libgcc",
+   "version": "15.2.0-r5",
+   "source": "gcc"
+  },
+  {
+   "name": "libgmpxx",
+   "version": "6.3.0-r4",
+   "source": "gmp"
+  },
+  {
+   "name": "libidn2",
+   "version": "2.3.8-r0",
+   "source": "libidn2"
+  },
+  {
+   "name": "libncursesw",
+   "version": "6.6_p20260516-r0",
+   "source": "ncurses"
+  },
+  {
+   "name": "libpng",
+   "version": "1.6.59-r0",
+   "source": "libpng"
+  },
+  {
+   "name": "libpng-dev",
+   "version": "1.6.59-r0",
+   "source": "libpng"
+  },
+  {
+   "name": "libpsl",
+   "version": "0.21.5-r3",
+   "source": "libpsl"
+  },
+  {
+   "name": "libsodium",
+   "version": "1.0.22-r0",
+   "source": "libsodium"
+  },
+  {
+   "name": "libssl3",
+   "version": "3.5.9-r1",
+   "source": "openssl"
+  },
+  {
+   "name": "libstdc++",
+   "version": "15.2.0-r5",
+   "source": "gcc"
+  },
+  {
+   "name": "libunistring",
+   "version": "1.4.2-r0",
+   "source": "libunistring"
+  },
+  {
+   "name": "libxml2",
+   "version": "2.13.9-r2",
+   "source": "libxml2"
+  },
+  {
+   "name": "libzip",
+   "version": "1.11.4-r2",
+   "source": "libzip"
+  },
+  {
+   "name": "libzip-dev",
+   "version": "1.11.4-r2",
+   "source": "libzip"
+  },
+  {
+   "name": "libzip-tools",
+   "version": "1.11.4-r2",
+   "source": "libzip"
+  },
+  {
+   "name": "musl",
+   "version": "1.2.6-r3",
+   "source": "musl"
+  },
+  {
+   "name": "musl-utils",
+   "version": "1.2.6-r3",
+   "source": "musl"
+  },
+  {
+   "name": "ncurses-terminfo-base",
+   "version": "6.6_p20260516-r0",
+   "source": "ncurses"
+  },
+  {
+   "name": "nghttp2-libs",
+   "version": "1.70.0-r0",
+   "source": "nghttp2"
+  },
+  {
+   "name": "oniguruma",
+   "version": "6.9.10-r0",
+   "source": "oniguruma"
+  },
+  {
+   "name": "openssl",
+   "version": "3.5.9-r1",
+   "source": "openssl"
+  },
+  {
+   "name": "pkgconf",
+   "version": "2.5.1-r0",
+   "source": "pkgconf"
+  },
+  {
+   "name": "readline",
+   "version": "8.3.3-r1",
+   "source": "readline"
+  },
+  {
+   "name": "scanelf",
+   "version": "1.3.9-r1",
+   "source": "pax-utils"
+  },
+  {
+   "name": "sqlite-libs",
+   "version": "3.53.4-r0",
+   "source": "sqlite"
+  },
+  {
+   "name": "ssl_client",
+   "version": "1.37.0-r31",
+   "source": "busybox"
+  },
+  {
+   "name": "tar",
+   "version": "1.35-r5",
+   "source": "tar"
+  },
+  {
+   "name": "unzip",
+   "version": "6.0-r16",
+   "source": "unzip"
+  },
+  {
+   "name": "xz",
+   "version": "5.8.4-r0",
+   "source": "xz"
+  },
+  {
+   "name": "xz-dev",
+   "version": "5.8.4-r0",
+   "source": "xz"
+  },
+  {
+   "name": "xz-libs",
+   "version": "5.8.4-r0",
+   "source": "xz"
+  },
+  {
+   "name": "zip",
+   "version": "3.0-r13",
+   "source": "zip"
+  },
+  {
+   "name": "zlib",
+   "version": "1.4-r0",
+   "source": "zlib"
+  },
+  {
+   "name": "zlib-dev",
+   "version": "1.4-r0",
+   "source": "zlib"
+  },
+  {
+   "name": "zstd",
+   "version": "1.6.0-r1",
+   "source": "zstd"
+  },
+  {
+   "name": "zstd-dev",
+   "version": "1.6.0-r1",
+   "source": "zstd"
+  },
+  {
+   "name": "zstd-libs",
+   "version": "1.6.0-r1",
+   "source": "zstd"
+  },
+  {
+   "name": "ckeditor4",
+   "version": "4.14.0"
+  },
+  {
+   "name": "laratrust",
+   "version": "5.1.0"
+  },
+  {
+   "name": "akaunting/laravel-money",
+   "version": "2.1.0"
+  },
+  {
+   "name": "arrilot/laravel-widgets",
+   "version": "3.13.2"
+  },
+  {
+   "name": "barryvdh/laravel-debugbar",
+   "version": "v3.16.0"
+  },
+  {
+   "name": "brick/math",
+   "version": "0.11.0"
+  },
+  {
+   "name": "carbonphp/carbon-doctrine-types",
+   "version": "2.1.1"
+  },
+  {
+   "name": "clue/ndjson-react",
+   "version": "v1.3.0"
+  },
+  {
+   "name": "composer/ca-bundle",
+   "version": "1.6.1"
+  },
+  {
+   "name": "composer/class-map-generator",
+   "version": "1.9.0"
+  },
+  {
+   "name": "composer/composer",
+   "version": "2.11.3"
+  },
+  {
+   "name": "composer/installers",
+   "version": "v1.12.0"
+  },
+  {
+   "name": "composer/metadata-minifier",
+   "version": "1.0.1"
+  },
+  {
+   "name": "composer/pcre",
+   "version": "3.4.0"
+  },
+  {
+   "name": "composer/semver",
+   "version": "3.6.0"
+  },
+  {
+   "name": "composer/spdx-licenses",
+   "version": "1.6.0"
+  },
+  {
+   "name": "composer/xdebug-handler",
+   "version": "3.1.0"
+  },
+  {
+   "name": "dflydev/dot-access-data",
+   "version": "v3.0.3"
+  },
+  {
+   "name": "doctrine/dbal",
+   "version": "3.10.7"
+  },
+  {
+   "name": "doctrine/deprecations",
+   "version": "1.2.0"
+  },
+  {
+   "name": "doctrine/event-manager",
+   "version": "2.1.1"
+  },
+  {
+   "name": "doctrine/inflector",
+   "version": "2.1.1"
+  },
+  {
+   "name": "doctrine/instantiator",
+   "version": "2.2.0"
+  },
+  {
+   "name": "doctrine/lexer",
+   "version": "3.0.3"
+  },
+  {
+   "name": "dragonmantank/cron-expression",
+   "version": "v3.6.1"
+  },
+  {
+   "name": "egulias/email-validator",
+   "version": "4.0.5"
+  },
+  {
+   "name": "elcobvg/laravel-opcache",
+   "version": "0.4.1"
+  },
+  {
+   "name": "ergebnis/agent-detector",
+   "version": "2.2.0"
+  },
+  {
+   "name": "evenement/evenement",
+   "version": "v3.0.2"
+  },
+  {
+   "name": "fakerphp/faker",
+   "version": "v1.24.1"
+  },
+  {
+   "name": "fidry/cpu-core-counter",
+   "version": "1.4.1"
+  },
+  {
+   "name": "filp/whoops",
+   "version": "2.14.6"
+  },
+  {
+   "name": "fisharebest/ext-calendar",
+   "version": "2.6.1"
+  },
+  {
+   "name": "friendsofphp/php-cs-fixer",
+   "version": "v3.95.32"
+  },
+  {
+   "name": "fruitcake/php-cors",
+   "version": "v1.4.0"
+  },
+  {
+   "name": "graham-campbell/result-type",
+   "version": "v1.2.0"
+  },
+  {
+   "name": "guzzlehttp/guzzle",
+   "version": "7.4.5"
+  },
+  {
+   "name": "guzzlehttp/promises",
+   "version": "1.5.3"
+  },
+  {
+   "name": "guzzlehttp/psr7",
+   "version": "2.13.6"
+  },
+  {
+   "name": "guzzlehttp/uri-template",
+   "version": "v1.0.11"
+  },
+  {
+   "name": "hamcrest/hamcrest-php",
+   "version": "v3.0.0"
+  },
+  {
+   "name": "hashids/hashids",
+   "version": "4.1.0"
+  },
+  {
+   "name": "igaster/laravel-theme",
+   "version": "v2.0.24"
+  },
+  {
+   "name": "intervention/image",
+   "version": "2.7.2"
+  },
+  {
+   "name": "jeremykendall/php-domain-parser",
+   "version": "5.7.2"
+  },
+  {
+   "name": "jmikola/geojson",
+   "version": "1.0.3"
+  },
+  {
+   "name": "joshbrw/laravel-module-installer",
+   "version": "v2.0.1"
+  },
+  {
+   "name": "jpkleemans/attribute-events",
+   "version": "1.5.1"
+  },
+  {
+   "name": "justinrainbow/json-schema",
+   "version": "6.16.0"
+  },
+  {
+   "name": "kkszymanowski/traitor",
+   "version": "0.2.5"
+  },
+  {
+   "name": "laracasts/flash",
+   "version": "3.2.6"
+  },
+  {
+   "name": "laravel/framework",
+   "version": "v9.52.24"
+  },
+  {
+   "name": "laravel/helpers",
+   "version": "v1.9.0"
+  },
+  {
+   "name": "laravel/serializable-closure",
+   "version": "v1.3.7"
+  },
+  {
+   "name": "laravel/ui",
+   "version": "v3.4.6"
+  },
+  {
+   "name": "laravelcollective/html",
+   "version": "v6.3.0"
+  },
+  {
+   "name": "league/commonmark",
+   "version": "2.2.5"
+  },
+  {
+   "name": "league/config",
+   "version": "v1.2.0"
+  },
+  {
+   "name": "league/csv",
+   "version": "9.30.0"
+  },
+  {
+   "name": "league/flysystem",
+   "version": "3.36.0"
+  },
+  {
+   "name": "league/flysystem-local",
+   "version": "3.35.3"
+  },
+  {
+   "name": "league/geotools",
+   "version": "1.3.1"
+  },
+  {
+   "name": "league/iso3166",
+   "version": "4.7.1"
+  },
+  {
+   "name": "league/mime-type-detection",
+   "version": "1.17.0"
+  },
+  {
+   "name": "madnest/madzipper",
+   "version": "v1.3.2"
+  },
+  {
+   "name": "marc-mabe/php-enum",
+   "version": "v4.7.2"
+  },
+  {
+   "name": "markrogoyski/math-php",
+   "version": "v2.13.0"
+  },
+  {
+   "name": "mockery/mockery",
+   "version": "1.6.15"
+  },
+  {
+   "name": "monolog/monolog",
+   "version": "2.11.1"
+  },
+  {
+   "name": "myclabs/deep-copy",
+   "version": "1.10.3"
+  },
+  {
+   "name": "nabeel/vacentral",
+   "version": "2.1.0"
+  },
+  {
+   "name": "nesbot/carbon",
+   "version": "2.73.0"
+  },
+  {
+   "name": "nette/schema",
+   "version": "v1.4.0"
+  },
+  {
+   "name": "nette/utils",
+   "version": "v4.1.6"
+  },
+  {
+   "name": "nikic/php-parser",
+   "version": "v4.19.5"
+  },
+  {
+   "name": "nunomaduro/collision",
+   "version": "v6.4.0"
+  },
+  {
+   "name": "nunomaduro/termwind",
+   "version": "v1.17.0"
+  },
+  {
+   "name": "nwidart/laravel-modules",
+   "version": "v9.0.6"
+  },
+  {
+   "name": "oomphinc/composer-installers-extender",
+   "version": "2.0.1"
+  },
+  {
+   "name": "phar-io/manifest",
+   "version": "2.0.4"
+  },
+  {
+   "name": "phar-io/version",
+   "version": "3.2.1"
+  },
+  {
+   "name": "php-debugbar/php-debugbar",
+   "version": "v2.2.6"
+  },
+  {
+   "name": "php-http/discovery",
+   "version": "1.21.0"
+  },
+  {
+   "name": "php-units-of-measure/php-units-of-measure",
+   "version": "v2.1.0"
+  },
+  {
+   "name": "phpoption/phpoption",
+   "version": "1.10.0"
+  },
+  {
+   "name": "phpunit/php-code-coverage",
+   "version": "9.2.32"
+  },
+  {
+   "name": "phpunit/php-file-iterator",
+   "version": "3.0.6"
+  },
+  {
+   "name": "phpunit/php-invoker",
+   "version": "3.1.1"
+  },
+  {
+   "name": "phpunit/php-text-template",
+   "version": "2.0.4"
+  },
+  {
+   "name": "phpunit/php-timer",
+   "version": "5.0.3"
+  },
+  {
+   "name": "phpunit/phpunit",
+   "version": "9.5.28"
+  },
+  {
+   "name": "phpvms/sample-module",
+   "version": "1.0.2"
+  },
+  {
+   "name": "prettus/l5-repository",
+   "version": "2.8.0"
+  },
+  {
+   "name": "prettus/laravel-validation",
+   "version": "1.8.0"
+  },
+  {
+   "name": "psr/cache",
+   "version": "3.0.0"
+  },
+  {
+   "name": "psr/clock",
+   "version": "1.0.0"
+  },
+  {
+   "name": "psr/container",
+   "version": "1.1.1"
+  },
+  {
+   "name": "psr/event-dispatcher",
+   "version": "1.0.0"
+  },
+  {
+   "name": "psr/http-client",
+   "version": "1.0.3"
+  },
+  {
+   "name": "psr/http-factory",
+   "version": "1.1.0"
+  },
+  {
+   "name": "psr/http-message",
+   "version": "2.0"
+  },
+  {
+   "name": "psr/log",
+   "version": "1.1.4"
+  },
+  {
+   "name": "psr/simple-cache",
+   "version": "1.0.1"
+  },
+  {
+   "name": "queueworker/sansdaemon",
+   "version": "v1.2.7"
+  },
+  {
+   "name": "ralouphie/getallheaders",
+   "version": "3.0.3"
+  },
+  {
+   "name": "ramsey/collection",
+   "version": "2.1.1"
+  },
+  {
+   "name": "ramsey/uuid",
+   "version": "4.10.0"
+  },
+  {
+   "name": "react/cache",
+   "version": "v1.2.0"
+  },
+  {
+   "name": "react/child-process",
+   "version": "v0.6.7"
+  },
+  {
+   "name": "react/dns",
+   "version": "v1.14.0"
+  },
+  {
+   "name": "react/event-loop",
+   "version": "v1.6.0"
+  },
+  {
+   "name": "react/promise",
+   "version": "v3.3.0"
+  },
+  {
+   "name": "react/socket",
+   "version": "v1.17.0"
+  },
+  {
+   "name": "react/stream",
+   "version": "v1.4.0"
+  },
+  {
+   "name": "santigarcor/laratrust",
+   "version": "7.0.0"
+  },
+  {
+   "name": "sebastian/cli-parser",
+   "version": "1.0.2"
+  },
+  {
+   "name": "sebastian/code-unit",
+   "version": "1.0.8"
+  },
+  {
+   "name": "sebastian/code-unit-reverse-lookup",
+   "version": "2.0.3"
+  },
+  {
+   "name": "sebastian/comparator",
+   "version": "4.0.10"
+  },
+  {
+   "name": "sebastian/complexity",
+   "version": "2.0.3"
+  },
+  {
+   "name": "sebastian/diff",
+   "version": "4.0.6"
+  },
+  {
+   "name": "sebastian/environment",
+   "version": "5.1.5"
+  },
+  {
+   "name": "sebastian/exporter",
+   "version": "4.0.9"
+  },
+  {
+   "name": "sebastian/global-state",
+   "version": "5.0.8"
+  },
+  {
+   "name": "sebastian/lines-of-code",
+   "version": "1.0.4"
+  },
+  {
+   "name": "sebastian/object-enumerator",
+   "version": "4.0.4"
+  },
+  {
+   "name": "sebastian/object-reflector",
+   "version": "2.0.4"
+  },
+  {
+   "name": "sebastian/recursion-context",
+   "version": "4.0.7"
+  },
+  {
+   "name": "sebastian/resource-operations",
+   "version": "3.0.4"
+  },
+  {
+   "name": "sebastian/type",
+   "version": "3.2.1"
+  },
+  {
+   "name": "sebastian/version",
+   "version": "3.0.2"
+  },
+  {
+   "name": "seld/jsonlint",
+   "version": "1.12.2"
+  },
+  {
+   "name": "seld/phar-utils",
+   "version": "1.2.3"
+  },
+  {
+   "name": "seld/signal-handler",
+   "version": "2.0.2"
+  },
+  {
+   "name": "sempro/phpunit-pretty-print",
+   "version": "1.4.0"
+  },
+  {
+   "name": "semver/semver",
+   "version": "1.1.0"
+  },
+  {
+   "name": "spatie/backtrace",
+   "version": "1.8.2"
+  },
+  {
+   "name": "spatie/flare-client-php",
+   "version": "1.11.2"
+  },
+  {
+   "name": "spatie/ignition",
+   "version": "1.14.2"
+  },
+  {
+   "name": "spatie/laravel-ignition",
+   "version": "1.7.2"
+  },
+  {
+   "name": "spatie/valuestore",
+   "version": "1.3.3"
+  },
+  {
+   "name": "staudenmeir/belongs-to-through",
+   "version": "v2.12.1"
+  },
+  {
+   "name": "staudenmeir/eloquent-has-many-deep",
+   "version": "v1.15"
+  },
+  {
+   "name": "symfony/console",
+   "version": "v6.4.51"
+  },
+  {
+   "name": "symfony/css-selector",
+   "version": "v8.2.0"
+  },
+  {
+   "name": "symfony/deprecation-contracts",
+   "version": "v2.5.4"
+  },
+  {
+   "name": "symfony/error-handler",
+   "version": "v6.4.49"
+  },
+  {
+   "name": "symfony/event-dispatcher",
+   "version": "v7.4.17"
+  },
+  {
+   "name": "symfony/event-dispatcher-contracts",
+   "version": "v2.5.4"
+  },
+  {
+   "name": "symfony/filesystem",
+   "version": "v8.2.0"
+  },
+  {
+   "name": "symfony/finder",
+   "version": "v6.4.51"
+  },
+  {
+   "name": "symfony/flex",
+   "version": "v1.22.0"
+  },
+  {
+   "name": "symfony/http-client",
+   "version": "v6.4.51"
+  },
+  {
+   "name": "symfony/http-client-contracts",
+   "version": "v3.8.1"
+  },
+  {
+   "name": "symfony/http-foundation",
+   "version": "v6.4.51"
+  },
+  {
+   "name": "symfony/http-kernel",
+   "version": "v6.4.52"
+  },
+  {
+   "name": "symfony/mailer",
+   "version": "v6.4.51"
+  },
+  {
+   "name": "symfony/mailgun-mailer",
+   "version": "v6.4.52"
+  },
+  {
+   "name": "symfony/mime",
+   "version": "v6.4.51"
+  },
+  {
+   "name": "symfony/options-resolver",
+   "version": "v8.2.0"
+  },
+  {
+   "name": "symfony/polyfill-ctype",
+   "version": "v1.37.0"
+  },
+  {
+   "name": "symfony/polyfill-iconv",
+   "version": "v1.22.1"
+  },
+  {
+   "name": "symfony/polyfill-intl-grapheme",
+   "version": "v1.43.3"
+  },
+  {
+   "name": "symfony/polyfill-intl-icu",
+   "version": "v1.43.3"
+  },
+  {
+   "name": "symfony/polyfill-intl-idn",
+   "version": "v1.43.0"
+  },
+  {
+   "name": "symfony/polyfill-intl-normalizer",
+   "version": "v1.43.0"
+  },
+  {
+   "name": "symfony/polyfill-mbstring",
+   "version": "v1.43.3"
+  },
+  {
+   "name": "symfony/polyfill-php73",
+   "version": "v1.37.0"
+  },
+  {
+   "name": "symfony/polyfill-php80",
+   "version": "v1.43.0"
+  },
+  {
+   "name": "symfony/polyfill-php81",
+   "version": "v1.38.1"
+  },
+  {
+   "name": "symfony/polyfill-php83",
+   "version": "v1.43.0"
+  },
+  {
+   "name": "symfony/polyfill-php84",
+   "version": "v1.43.0"
+  },
+  {
+   "name": "symfony/polyfill-uuid",
+   "version": "v1.43.0"
+  },
+  {
+   "name": "symfony/process",
+   "version": "v6.4.49"
+  },
+  {
+   "name": "symfony/property-access",
+   "version": "v7.4.25"
+  },
+  {
+   "name": "symfony/property-info",
+   "version": "v8.2.0"
+  },
+  {
+   "name": "symfony/routing",
+   "version": "v6.4.51"
+  },
+  {
+   "name": "symfony/serializer",
+   "version": "v7.4.25"
+  },
+  {
+   "name": "symfony/service-contracts",
+   "version": "v3.8.1"
+  },
+  {
+   "name": "symfony/stopwatch",
+   "version": "v8.2.0"
+  },
+  {
+   "name": "symfony/string",
+   "version": "v7.4.25"
+  },
+  {
+   "name": "symfony/translation",
+   "version": "v6.4.51"
+  },
+  {
+   "name": "symfony/translation-contracts",
+   "version": "v3.8.1"
+  },
+  {
+   "name": "symfony/type-info",
+   "version": "v8.2.0"
+  },
+  {
+   "name": "symfony/uid",
+   "version": "v6.4.48"
+  },
+  {
+   "name": "symfony/var-dumper",
+   "version": "v6.4.51"
+  },
+  {
+   "name": "symfony/yaml",
+   "version": "v6.4.51"
+  },
+  {
+   "name": "theseer/tokenizer",
+   "version": "1.3.1"
+  },
+  {
+   "name": "tijsverkoyen/css-to-inline-styles",
+   "version": "v2.4.0"
+  },
+  {
+   "name": "tivie/php-os-detector",
+   "version": "1.1.0"
+  },
+  {
+   "name": "vlucas/phpdotenv",
+   "version": "v5.8.1"
+  },
+  {
+   "name": "voku/portable-ascii",
+   "version": "2.1.1"
+  },
+  {
+   "name": "webpatser/laravel-uuid",
+   "version": "4.0.2"
+  },
+  {
+   "name": "willdurand/geocoder",
+   "version": "5.0.0"
+  }
+ ],
+ "PackagesListed": true
+}

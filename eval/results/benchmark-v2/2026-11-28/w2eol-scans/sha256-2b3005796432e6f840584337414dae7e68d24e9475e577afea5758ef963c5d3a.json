@@ -1,0 +1,14 @@
+{
+ "Result": {
+  "Vulnerabilities": []
+ },
+ "OS": "",
+ "EOSL": false,
+ "Packages": [
+  {
+   "name": "stdlib",
+   "version": "v1.27.4"
+  }
+ ],
+ "PackagesListed": true
+}

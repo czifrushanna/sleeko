@@ -438,8 +438,8 @@ func TestRun_GateFailures(t *testing.T) {
 }
 
 // TestRun_RefinedG6: a new high finding in a package O′ already had fails
-// the strict G6 only; success follows the refined one, and the strict
-// outcome stays in the record.
+// G6_no_new_severe only; success follows G6_new_packages, and both stay in
+// the record.
 func TestRun_RefinedG6(t *testing.T) {
 	h := newHarness(t, &fakeOptimizer{candidate: candidate("# vulns=CVE-9:high:\n# size=900")})
 	writeOriginal(h, originalDockerfile+"# pkgs=pkg-CVE-9@\n")
@@ -451,7 +451,6 @@ func TestRun_RefinedG6(t *testing.T) {
 	require.Equal(t, fail, statuses[score.G6NoNewSevere])
 	require.Equal(t, pass, statuses[score.G6NewPackages])
 	require.True(t, rec.Success)
-	require.False(t, score.StrictSuccess(rec.Gates, rec.Components.DeltaV, rec.Components.DeltaS, score.DefaultSizeTolerance))
 }
 
 // TestRun_PassesTheBuildTarget: the optimizer learns which stage the item

@@ -36,7 +36,8 @@ type Failure struct {
 
 // Failures returns the measured attempts that failed a gate, keeping only
 // those failing gate (any gate when empty), the last record per attempt,
-// sorted by item and repetition.
+// sorted by item and repetition. G6 is the one success uses: a record with
+// G6_new_packages has its G6_no_new_severe ignored.
 func Failures(records []Record, gate score.GateID) []Failure {
 	last := map[attemptKey]Record{}
 	for _, r := range records {
@@ -48,7 +49,11 @@ func Failures(records []Record, gate score.GateID) []Failure {
 			continue
 		}
 		var failed []score.Gate
+		refined := score.HasRefinedG6(r.Gates)
 		for _, g := range r.Gates {
+			if g.ID == score.G6NoNewSevere && refined {
+				continue // only the G6 success uses counts
+			}
 			if g.Status == score.Fail && (gate == "" || g.ID == gate) {
 				failed = append(failed, g)
 			}

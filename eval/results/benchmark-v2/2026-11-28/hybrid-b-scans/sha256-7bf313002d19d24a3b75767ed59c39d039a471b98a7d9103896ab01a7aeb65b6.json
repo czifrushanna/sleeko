@@ -1,0 +1,679 @@
+{
+ "Result": {
+  "Vulnerabilities": [
+   {
+    "ID": "CVE-2023-42363",
+    "Package": "busybox",
+    "InstalledVersion": "1.36.1-r5",
+    "FixedVersion": "1.36.1-r7",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2023-42363",
+    "Package": "busybox-binsh",
+    "InstalledVersion": "1.36.1-r5",
+    "FixedVersion": "1.36.1-r7",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2023-42363",
+    "Package": "ssl_client",
+    "InstalledVersion": "1.36.1-r5",
+    "FixedVersion": "1.36.1-r7",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2023-42364",
+    "Package": "busybox",
+    "InstalledVersion": "1.36.1-r5",
+    "FixedVersion": "1.36.1-r7",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2023-42364",
+    "Package": "busybox-binsh",
+    "InstalledVersion": "1.36.1-r5",
+    "FixedVersion": "1.36.1-r7",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2023-42364",
+    "Package": "ssl_client",
+    "InstalledVersion": "1.36.1-r5",
+    "FixedVersion": "1.36.1-r7",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2023-42365",
+    "Package": "busybox",
+    "InstalledVersion": "1.36.1-r5",
+    "FixedVersion": "1.36.1-r7",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2023-42365",
+    "Package": "busybox-binsh",
+    "InstalledVersion": "1.36.1-r5",
+    "FixedVersion": "1.36.1-r7",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2023-42365",
+    "Package": "ssl_client",
+    "InstalledVersion": "1.36.1-r5",
+    "FixedVersion": "1.36.1-r7",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2023-42366",
+    "Package": "busybox",
+    "InstalledVersion": "1.36.1-r5",
+    "FixedVersion": "1.36.1-r6",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2023-42366",
+    "Package": "busybox-binsh",
+    "InstalledVersion": "1.36.1-r5",
+    "FixedVersion": "1.36.1-r6",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2023-42366",
+    "Package": "ssl_client",
+    "InstalledVersion": "1.36.1-r5",
+    "FixedVersion": "1.36.1-r6",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2024-0853",
+    "Package": "curl",
+    "InstalledVersion": "8.5.0-r0",
+    "FixedVersion": "8.6.0-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2024-0853",
+    "Package": "libcurl",
+    "InstalledVersion": "8.5.0-r0",
+    "FixedVersion": "8.6.0-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2024-11053",
+    "Package": "curl",
+    "InstalledVersion": "8.5.0-r0",
+    "FixedVersion": "8.11.1-r0",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2024-11053",
+    "Package": "libcurl",
+    "InstalledVersion": "8.5.0-r0",
+    "FixedVersion": "8.11.1-r0",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2024-13176",
+    "Package": "libcrypto3",
+    "InstalledVersion": "3.1.4-r6",
+    "FixedVersion": "3.1.8-r0",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2024-13176",
+    "Package": "libssl3",
+    "InstalledVersion": "3.1.4-r6",
+    "FixedVersion": "3.1.8-r0",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2024-13176",
+    "Package": "openssl",
+    "InstalledVersion": "3.1.4-r6",
+    "FixedVersion": "3.1.8-r0",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2024-2004",
+    "Package": "curl",
+    "InstalledVersion": "8.5.0-r0",
+    "FixedVersion": "8.7.1-r0",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2024-2004",
+    "Package": "libcurl",
+    "InstalledVersion": "8.5.0-r0",
+    "FixedVersion": "8.7.1-r0",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2024-2379",
+    "Package": "curl",
+    "InstalledVersion": "8.5.0-r0",
+    "FixedVersion": "8.7.1-r0",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2024-2379",
+    "Package": "libcurl",
+    "InstalledVersion": "8.5.0-r0",
+    "FixedVersion": "8.7.1-r0",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2024-2398",
+    "Package": "curl",
+    "InstalledVersion": "8.5.0-r0",
+    "FixedVersion": "8.7.1-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2024-2398",
+    "Package": "libcurl",
+    "InstalledVersion": "8.5.0-r0",
+    "FixedVersion": "8.7.1-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2024-2466",
+    "Package": "curl",
+    "InstalledVersion": "8.5.0-r0",
+    "FixedVersion": "8.7.1-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2024-2466",
+    "Package": "libcurl",
+    "InstalledVersion": "8.5.0-r0",
+    "FixedVersion": "8.7.1-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2024-34459",
+    "Package": "libxml2",
+    "InstalledVersion": "2.11.7-r0",
+    "FixedVersion": "2.11.8-r0",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2024-4603",
+    "Package": "libcrypto3",
+    "InstalledVersion": "3.1.4-r6",
+    "FixedVersion": "3.1.5-r0",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2024-4603",
+    "Package": "libssl3",
+    "InstalledVersion": "3.1.4-r6",
+    "FixedVersion": "3.1.5-r0",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2024-4603",
+    "Package": "openssl",
+    "InstalledVersion": "3.1.4-r6",
+    "FixedVersion": "3.1.5-r0",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2024-4741",
+    "Package": "libcrypto3",
+    "InstalledVersion": "3.1.4-r6",
+    "FixedVersion": "3.1.6-r0",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2024-4741",
+    "Package": "libssl3",
+    "InstalledVersion": "3.1.4-r6",
+    "FixedVersion": "3.1.6-r0",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2024-4741",
+    "Package": "openssl",
+    "InstalledVersion": "3.1.4-r6",
+    "FixedVersion": "3.1.6-r0",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2024-5535",
+    "Package": "libcrypto3",
+    "InstalledVersion": "3.1.4-r6",
+    "FixedVersion": "3.1.6-r0",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2024-5535",
+    "Package": "libssl3",
+    "InstalledVersion": "3.1.4-r6",
+    "FixedVersion": "3.1.6-r0",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2024-5535",
+    "Package": "openssl",
+    "InstalledVersion": "3.1.4-r6",
+    "FixedVersion": "3.1.6-r0",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2024-56171",
+    "Package": "libxml2",
+    "InstalledVersion": "2.11.7-r0",
+    "FixedVersion": "2.11.8-r1",
+    "Severity": 4
+   },
+   {
+    "ID": "CVE-2024-6119",
+    "Package": "libcrypto3",
+    "InstalledVersion": "3.1.4-r6",
+    "FixedVersion": "3.1.7-r0",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2024-6119",
+    "Package": "libssl3",
+    "InstalledVersion": "3.1.4-r6",
+    "FixedVersion": "3.1.7-r0",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2024-6119",
+    "Package": "openssl",
+    "InstalledVersion": "3.1.4-r6",
+    "FixedVersion": "3.1.7-r0",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2024-6197",
+    "Package": "curl",
+    "InstalledVersion": "8.5.0-r0",
+    "FixedVersion": "8.9.0-r0",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2024-6197",
+    "Package": "libcurl",
+    "InstalledVersion": "8.5.0-r0",
+    "FixedVersion": "8.9.0-r0",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2024-6874",
+    "Package": "curl",
+    "InstalledVersion": "8.5.0-r0",
+    "FixedVersion": "8.9.0-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2024-6874",
+    "Package": "libcurl",
+    "InstalledVersion": "8.5.0-r0",
+    "FixedVersion": "8.9.0-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2024-7264",
+    "Package": "curl",
+    "InstalledVersion": "8.5.0-r0",
+    "FixedVersion": "8.9.1-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2024-7264",
+    "Package": "libcurl",
+    "InstalledVersion": "8.5.0-r0",
+    "FixedVersion": "8.9.1-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2024-8096",
+    "Package": "curl",
+    "InstalledVersion": "8.5.0-r0",
+    "FixedVersion": "8.10.0-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2024-8096",
+    "Package": "libcurl",
+    "InstalledVersion": "8.5.0-r0",
+    "FixedVersion": "8.10.0-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2024-9143",
+    "Package": "libcrypto3",
+    "InstalledVersion": "3.1.4-r6",
+    "FixedVersion": "3.1.7-r1",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2024-9143",
+    "Package": "libssl3",
+    "InstalledVersion": "3.1.4-r6",
+    "FixedVersion": "3.1.7-r1",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2024-9143",
+    "Package": "openssl",
+    "InstalledVersion": "3.1.4-r6",
+    "FixedVersion": "3.1.7-r1",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2024-9681",
+    "Package": "curl",
+    "InstalledVersion": "8.5.0-r0",
+    "FixedVersion": "8.11.0-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2024-9681",
+    "Package": "libcurl",
+    "InstalledVersion": "8.5.0-r0",
+    "FixedVersion": "8.11.0-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2025-0167",
+    "Package": "curl",
+    "InstalledVersion": "8.5.0-r0",
+    "FixedVersion": "8.12.0-r0",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2025-0167",
+    "Package": "libcurl",
+    "InstalledVersion": "8.5.0-r0",
+    "FixedVersion": "8.12.0-r0",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2025-0665",
+    "Package": "curl",
+    "InstalledVersion": "8.5.0-r0",
+    "FixedVersion": "8.12.0-r0",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2025-0665",
+    "Package": "libcurl",
+    "InstalledVersion": "8.5.0-r0",
+    "FixedVersion": "8.12.0-r0",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2025-0725",
+    "Package": "curl",
+    "InstalledVersion": "8.5.0-r0",
+    "FixedVersion": "8.12.0-r0",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2025-0725",
+    "Package": "libcurl",
+    "InstalledVersion": "8.5.0-r0",
+    "FixedVersion": "8.12.0-r0",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2025-24928",
+    "Package": "libxml2",
+    "InstalledVersion": "2.11.7-r0",
+    "FixedVersion": "2.11.8-r1",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2025-26519",
+    "Package": "musl",
+    "InstalledVersion": "1.2.4-r2",
+    "FixedVersion": "1.2.4-r3",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2025-26519",
+    "Package": "musl-utils",
+    "InstalledVersion": "1.2.4-r2",
+    "FixedVersion": "1.2.4-r3",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2025-27113",
+    "Package": "libxml2",
+    "InstalledVersion": "2.11.7-r0",
+    "FixedVersion": "2.11.8-r2",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2025-31115",
+    "Package": "xz",
+    "InstalledVersion": "5.4.3-r0",
+    "FixedVersion": "5.4.3-r1",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2025-31115",
+    "Package": "xz-libs",
+    "InstalledVersion": "5.4.3-r0",
+    "FixedVersion": "5.4.3-r1",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2025-32414",
+    "Package": "libxml2",
+    "InstalledVersion": "2.11.7-r0",
+    "FixedVersion": "2.11.8-r3",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2025-32415",
+    "Package": "libxml2",
+    "InstalledVersion": "2.11.7-r0",
+    "FixedVersion": "2.11.8-r3",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2025-6965",
+    "Package": "sqlite-libs",
+    "InstalledVersion": "3.41.2-r3",
+    "FixedVersion": "3.41.2-r4",
+    "Severity": 3
+   }
+  ]
+ },
+ "OS": "alpine 3.18.6",
+ "EOSL": true,
+ "Packages": [
+  {
+   "name": "alpine-baselayout",
+   "version": "3.4.3-r1",
+   "source": "alpine-baselayout"
+  },
+  {
+   "name": "alpine-baselayout-data",
+   "version": "3.4.3-r1",
+   "source": "alpine-baselayout"
+  },
+  {
+   "name": "alpine-keys",
+   "version": "2.4-r1",
+   "source": "alpine-keys"
+  },
+  {
+   "name": "apk-tools",
+   "version": "2.14.0-r2",
+   "source": "apk-tools"
+  },
+  {
+   "name": "argon2-libs",
+   "version": "20190702-r4",
+   "source": "argon2"
+  },
+  {
+   "name": "brotli-libs",
+   "version": "1.0.9-r14",
+   "source": "brotli"
+  },
+  {
+   "name": "busybox",
+   "version": "1.36.1-r5",
+   "source": "busybox"
+  },
+  {
+   "name": "busybox-binsh",
+   "version": "1.36.1-r5",
+   "source": "busybox"
+  },
+  {
+   "name": "ca-certificates",
+   "version": "20230506-r0",
+   "source": "ca-certificates"
+  },
+  {
+   "name": "ca-certificates-bundle",
+   "version": "20230506-r0",
+   "source": "ca-certificates"
+  },
+  {
+   "name": "curl",
+   "version": "8.5.0-r0",
+   "source": "curl"
+  },
+  {
+   "name": "gnu-libiconv-libs",
+   "version": "1.17-r1",
+   "source": "gnu-libiconv"
+  },
+  {
+   "name": "libacl",
+   "version": "2.3.1-r3",
+   "source": "acl"
+  },
+  {
+   "name": "libc-utils",
+   "version": "0.7.2-r5",
+   "source": "libc-dev"
+  },
+  {
+   "name": "libcrypto3",
+   "version": "3.1.4-r6",
+   "source": "openssl"
+  },
+  {
+   "name": "libcurl",
+   "version": "8.5.0-r0",
+   "source": "curl"
+  },
+  {
+   "name": "libgcc",
+   "version": "12.2.1_git20220924-r10",
+   "source": "gcc"
+  },
+  {
+   "name": "libidn2",
+   "version": "2.3.4-r1",
+   "source": "libidn2"
+  },
+  {
+   "name": "libncursesw",
+   "version": "6.4_p20230506-r0",
+   "source": "ncurses"
+  },
+  {
+   "name": "libsodium",
+   "version": "1.0.18-r3",
+   "source": "libsodium"
+  },
+  {
+   "name": "libssl3",
+   "version": "3.1.4-r6",
+   "source": "openssl"
+  },
+  {
+   "name": "libunistring",
+   "version": "1.1-r1",
+   "source": "libunistring"
+  },
+  {
+   "name": "libxml2",
+   "version": "2.11.7-r0",
+   "source": "libxml2"
+  },
+  {
+   "name": "musl",
+   "version": "1.2.4-r2",
+   "source": "musl"
+  },
+  {
+   "name": "musl-utils",
+   "version": "1.2.4-r2",
+   "source": "musl"
+  },
+  {
+   "name": "ncurses-terminfo-base",
+   "version": "6.4_p20230506-r0",
+   "source": "ncurses"
+  },
+  {
+   "name": "nghttp2-libs",
+   "version": "1.57.0-r0",
+   "source": "nghttp2"
+  },
+  {
+   "name": "oniguruma",
+   "version": "6.9.8-r1",
+   "source": "oniguruma"
+  },
+  {
+   "name": "openssl",
+   "version": "3.1.4-r6",
+   "source": "openssl"
+  },
+  {
+   "name": "readline",
+   "version": "8.2.1-r1",
+   "source": "readline"
+  },
+  {
+   "name": "scanelf",
+   "version": "1.3.7-r1",
+   "source": "pax-utils"
+  },
+  {
+   "name": "sqlite-libs",
+   "version": "3.41.2-r3",
+   "source": "sqlite"
+  },
+  {
+   "name": "ssl_client",
+   "version": "1.36.1-r5",
+   "source": "busybox"
+  },
+  {
+   "name": "tar",
+   "version": "1.34-r3",
+   "source": "tar"
+  },
+  {
+   "name": "xz",
+   "version": "5.4.3-r0",
+   "source": "xz"
+  },
+  {
+   "name": "xz-libs",
+   "version": "5.4.3-r0",
+   "source": "xz"
+  },
+  {
+   "name": "zlib",
+   "version": "1.2.13-r1",
+   "source": "zlib"
+  }
+ ],
+ "PackagesListed": true
+}
