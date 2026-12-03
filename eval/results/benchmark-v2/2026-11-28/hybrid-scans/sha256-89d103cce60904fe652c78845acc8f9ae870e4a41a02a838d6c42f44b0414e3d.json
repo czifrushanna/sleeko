@@ -1,0 +1,5877 @@
+{
+ "Result": {
+  "Vulnerabilities": [
+   {
+    "ID": "CVE-2005-2541",
+    "Package": "tar",
+    "InstalledVersion": "1.35+dfsg-3.1",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2007-5686",
+    "Package": "login.defs",
+    "InstalledVersion": "1:4.17.4-2",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2007-5686",
+    "Package": "passwd",
+    "InstalledVersion": "1:4.17.4-2",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2010-4756",
+    "Package": "libc-bin",
+    "InstalledVersion": "2.41-12+deb13u5",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2010-4756",
+    "Package": "libc6",
+    "InstalledVersion": "2.41-12+deb13u5",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2011-3374",
+    "Package": "apt",
+    "InstalledVersion": "3.0.4",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2011-3374",
+    "Package": "libapt-pkg7.0",
+    "InstalledVersion": "3.0.4",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2011-3389",
+    "Package": "libgnutls30t64",
+    "InstalledVersion": "3.8.9-3+deb13u4",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2011-4116",
+    "Package": "perl-base",
+    "InstalledVersion": "5.40.1-6+deb13u1",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2013-4392",
+    "Package": "libsystemd0",
+    "InstalledVersion": "257.13-1~deb13u1",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2013-4392",
+    "Package": "libudev1",
+    "InstalledVersion": "257.13-1~deb13u1",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2015-3276",
+    "Package": "libldap2",
+    "InstalledVersion": "2.6.10+dfsg-1",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2017-14159",
+    "Package": "libldap2",
+    "InstalledVersion": "2.6.10+dfsg-1",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2017-17740",
+    "Package": "libldap2",
+    "InstalledVersion": "2.6.10+dfsg-1",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2017-18018",
+    "Package": "coreutils",
+    "InstalledVersion": "9.7-3",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2018-20796",
+    "Package": "libc-bin",
+    "InstalledVersion": "2.41-12+deb13u5",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2018-20796",
+    "Package": "libc6",
+    "InstalledVersion": "2.41-12+deb13u5",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2018-25032",
+    "Package": "Zlib_jll",
+    "InstalledVersion": "1.2.11+9",
+    "FixedVersion": "1.2.12+3",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2018-5709",
+    "Package": "libgssapi-krb5-2",
+    "InstalledVersion": "1.21.3-5+deb13u2",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2018-5709",
+    "Package": "libk5crypto3",
+    "InstalledVersion": "1.21.3-5+deb13u2",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2018-5709",
+    "Package": "libkrb5-3",
+    "InstalledVersion": "1.21.3-5+deb13u2",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2018-5709",
+    "Package": "libkrb5support0",
+    "InstalledVersion": "1.21.3-5+deb13u2",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2019-1010022",
+    "Package": "libc-bin",
+    "InstalledVersion": "2.41-12+deb13u5",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2019-1010022",
+    "Package": "libc6",
+    "InstalledVersion": "2.41-12+deb13u5",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2019-1010023",
+    "Package": "libc-bin",
+    "InstalledVersion": "2.41-12+deb13u5",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2019-1010023",
+    "Package": "libc6",
+    "InstalledVersion": "2.41-12+deb13u5",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2019-1010024",
+    "Package": "libc-bin",
+    "InstalledVersion": "2.41-12+deb13u5",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2019-1010024",
+    "Package": "libc6",
+    "InstalledVersion": "2.41-12+deb13u5",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2019-1010025",
+    "Package": "libc-bin",
+    "InstalledVersion": "2.41-12+deb13u5",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2019-1010025",
+    "Package": "libc6",
+    "InstalledVersion": "2.41-12+deb13u5",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2019-9192",
+    "Package": "libc-bin",
+    "InstalledVersion": "2.41-12+deb13u5",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2019-9192",
+    "Package": "libc6",
+    "InstalledVersion": "2.41-12+deb13u5",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2020-15719",
+    "Package": "libldap2",
+    "InstalledVersion": "2.6.10+dfsg-1",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2020-22218",
+    "Package": "LibSSH2_jll",
+    "InstalledVersion": "1.10.2+0",
+    "FixedVersion": "1.11.0+0",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2021-45346",
+    "Package": "libsqlite3-0",
+    "InstalledVersion": "3.46.1-7+deb13u2",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2022-0563",
+    "Package": "bsdutils",
+    "InstalledVersion": "1:2.41.5-0+deb13u1",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2022-0563",
+    "Package": "libblkid1",
+    "InstalledVersion": "2.41.5-0+deb13u1",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2022-0563",
+    "Package": "liblastlog2-2",
+    "InstalledVersion": "2.41.5-0+deb13u1",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2022-0563",
+    "Package": "libmount1",
+    "InstalledVersion": "2.41.5-0+deb13u1",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2022-0563",
+    "Package": "libsmartcols1",
+    "InstalledVersion": "2.41.5-0+deb13u1",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2022-0563",
+    "Package": "libuuid1",
+    "InstalledVersion": "2.41.5-0+deb13u1",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2022-0563",
+    "Package": "login",
+    "InstalledVersion": "1:4.16.0-2+really2.41.5-0+deb13u1",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2022-0563",
+    "Package": "mount",
+    "InstalledVersion": "2.41.5-0+deb13u1",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2022-0563",
+    "Package": "util-linux",
+    "InstalledVersion": "2.41.5-0+deb13u1",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2022-32221",
+    "Package": "LibCURL_jll",
+    "InstalledVersion": "7.84.0+0",
+    "FixedVersion": "7.87.0+0",
+    "Severity": 4
+   },
+   {
+    "ID": "CVE-2022-35252",
+    "Package": "LibCURL_jll",
+    "InstalledVersion": "7.84.0+0",
+    "FixedVersion": "7.87.0+0",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2022-35260",
+    "Package": "LibCURL_jll",
+    "InstalledVersion": "7.84.0+0",
+    "FixedVersion": "7.87.0+0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2022-35409",
+    "Package": "MbedTLS_jll",
+    "InstalledVersion": "2.28.0+0",
+    "FixedVersion": "2.28.2+0",
+    "Severity": 4
+   },
+   {
+    "ID": "CVE-2022-37434",
+    "Package": "Zlib_jll",
+    "InstalledVersion": "1.2.12+3",
+    "FixedVersion": "1.2.13+0",
+    "Severity": 4
+   },
+   {
+    "ID": "CVE-2022-42915",
+    "Package": "LibCURL_jll",
+    "InstalledVersion": "7.84.0+0",
+    "FixedVersion": "7.87.0+0",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2022-42916",
+    "Package": "LibCURL_jll",
+    "InstalledVersion": "7.84.0+0",
+    "FixedVersion": "7.87.0+0",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2022-43551",
+    "Package": "LibCURL_jll",
+    "InstalledVersion": "7.84.0+0",
+    "FixedVersion": "7.87.0+0",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2022-43552",
+    "Package": "LibCURL_jll",
+    "InstalledVersion": "7.84.0+0",
+    "FixedVersion": "7.87.0+0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2022-46392",
+    "Package": "MbedTLS_jll",
+    "InstalledVersion": "2.28.0+0",
+    "FixedVersion": "2.28.2+0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2022-46393",
+    "Package": "MbedTLS_jll",
+    "InstalledVersion": "2.28.0+0",
+    "FixedVersion": "2.28.2+0",
+    "Severity": 4
+   },
+   {
+    "ID": "CVE-2023-23914",
+    "Package": "LibCURL_jll",
+    "InstalledVersion": "7.84.0+0",
+    "FixedVersion": "7.88.1+0",
+    "Severity": 4
+   },
+   {
+    "ID": "CVE-2023-23915",
+    "Package": "LibCURL_jll",
+    "InstalledVersion": "7.84.0+0",
+    "FixedVersion": "7.88.1+0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2023-23916",
+    "Package": "LibCURL_jll",
+    "InstalledVersion": "7.84.0+0",
+    "FixedVersion": "7.88.1+0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2023-27533",
+    "Package": "LibCURL_jll",
+    "InstalledVersion": "7.84.0+0",
+    "FixedVersion": "8.0.1+0",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2023-27534",
+    "Package": "LibCURL_jll",
+    "InstalledVersion": "7.84.0+0",
+    "FixedVersion": "8.0.1+0",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2023-27535",
+    "Package": "LibCURL_jll",
+    "InstalledVersion": "7.84.0+0",
+    "FixedVersion": "8.0.1+0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2023-27536",
+    "Package": "LibCURL_jll",
+    "InstalledVersion": "7.84.0+0",
+    "FixedVersion": "8.0.1+0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2023-27538",
+    "Package": "LibCURL_jll",
+    "InstalledVersion": "7.84.0+0",
+    "FixedVersion": "8.0.1+0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2023-28319",
+    "Package": "LibCURL_jll",
+    "InstalledVersion": "7.84.0+0",
+    "FixedVersion": "8.2.1+0",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2023-28320",
+    "Package": "LibCURL_jll",
+    "InstalledVersion": "7.84.0+0",
+    "FixedVersion": "8.2.1+0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2023-28321",
+    "Package": "LibCURL_jll",
+    "InstalledVersion": "7.84.0+0",
+    "FixedVersion": "8.2.1+0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2023-28322",
+    "Package": "LibCURL_jll",
+    "InstalledVersion": "7.84.0+0",
+    "FixedVersion": "8.2.1+0",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2023-31437",
+    "Package": "libsystemd0",
+    "InstalledVersion": "257.13-1~deb13u1",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2023-31437",
+    "Package": "libudev1",
+    "InstalledVersion": "257.13-1~deb13u1",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2023-31438",
+    "Package": "libsystemd0",
+    "InstalledVersion": "257.13-1~deb13u1",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2023-31438",
+    "Package": "libudev1",
+    "InstalledVersion": "257.13-1~deb13u1",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2023-31439",
+    "Package": "libsystemd0",
+    "InstalledVersion": "257.13-1~deb13u1",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2023-31439",
+    "Package": "libudev1",
+    "InstalledVersion": "257.13-1~deb13u1",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2023-35945",
+    "Package": "nghttp2_jll",
+    "InstalledVersion": "1.48.0+0",
+    "FixedVersion": "1.58.0+0",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2023-38039",
+    "Package": "LibCURL_jll",
+    "InstalledVersion": "7.84.0+0",
+    "FixedVersion": "8.4.0+0",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2023-38545",
+    "Package": "LibCURL_jll",
+    "InstalledVersion": "7.84.0+0",
+    "FixedVersion": "8.4.0+0",
+    "Severity": 4
+   },
+   {
+    "ID": "CVE-2023-38546",
+    "Package": "LibCURL_jll",
+    "InstalledVersion": "7.84.0+0",
+    "FixedVersion": "8.4.0+0",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2023-43615",
+    "Package": "MbedTLS_jll",
+    "InstalledVersion": "2.28.0+0",
+    "FixedVersion": "2.28.6+0",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2023-44487",
+    "Package": "nghttp2_jll",
+    "InstalledVersion": "1.48.0+0",
+    "FixedVersion": "1.58.0+0",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2023-45853",
+    "Package": "Zlib_jll",
+    "InstalledVersion": "1.2.12+3",
+    "FixedVersion": "1.3.1+0",
+    "Severity": 4
+   },
+   {
+    "ID": "CVE-2023-46218",
+    "Package": "LibCURL_jll",
+    "InstalledVersion": "7.84.0+0",
+    "FixedVersion": "8.5.0+0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2023-46219",
+    "Package": "LibCURL_jll",
+    "InstalledVersion": "7.84.0+0",
+    "FixedVersion": "8.5.0+0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2023-48795",
+    "Package": "LibSSH2_jll",
+    "InstalledVersion": "1.10.2+0",
+    "FixedVersion": "1.11.3+0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2024-11053",
+    "Package": "LibCURL_jll",
+    "InstalledVersion": "7.84.0+0",
+    "FixedVersion": "8.11.1+0",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2024-23170",
+    "Package": "MbedTLS_jll",
+    "InstalledVersion": "2.28.6+0",
+    "FixedVersion": "2.28.10+0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2024-23775",
+    "Package": "MbedTLS_jll",
+    "InstalledVersion": "2.28.6+0",
+    "FixedVersion": "2.28.10+0",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2024-2398",
+    "Package": "LibCURL_jll",
+    "InstalledVersion": "7.84.0+0",
+    "FixedVersion": "8.7.1+0",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2024-26458",
+    "Package": "libgssapi-krb5-2",
+    "InstalledVersion": "1.21.3-5+deb13u2",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2024-26458",
+    "Package": "libk5crypto3",
+    "InstalledVersion": "1.21.3-5+deb13u2",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2024-26458",
+    "Package": "libkrb5-3",
+    "InstalledVersion": "1.21.3-5+deb13u2",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2024-26458",
+    "Package": "libkrb5support0",
+    "InstalledVersion": "1.21.3-5+deb13u2",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2024-26461",
+    "Package": "libgssapi-krb5-2",
+    "InstalledVersion": "1.21.3-5+deb13u2",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2024-26461",
+    "Package": "libk5crypto3",
+    "InstalledVersion": "1.21.3-5+deb13u2",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2024-26461",
+    "Package": "libkrb5-3",
+    "InstalledVersion": "1.21.3-5+deb13u2",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2024-26461",
+    "Package": "libkrb5support0",
+    "InstalledVersion": "1.21.3-5+deb13u2",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2024-28182",
+    "Package": "nghttp2_jll",
+    "InstalledVersion": "1.48.0+0",
+    "FixedVersion": "1.61.0+0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2024-28960",
+    "Package": "MbedTLS_jll",
+    "InstalledVersion": "2.28.6+0",
+    "FixedVersion": "2.28.10+0",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2024-45157",
+    "Package": "MbedTLS_jll",
+    "InstalledVersion": "2.28.6+0",
+    "FixedVersion": "2.28.10+0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2024-56433",
+    "Package": "login.defs",
+    "InstalledVersion": "1:4.17.4-2",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2024-56433",
+    "Package": "passwd",
+    "InstalledVersion": "1:4.17.4-2",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2024-7264",
+    "Package": "LibCURL_jll",
+    "InstalledVersion": "7.84.0+0",
+    "FixedVersion": "8.9.1+0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2024-8096",
+    "Package": "LibCURL_jll",
+    "InstalledVersion": "7.84.0+0",
+    "FixedVersion": "8.11.0+0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2024-9681",
+    "Package": "LibCURL_jll",
+    "InstalledVersion": "7.84.0+0",
+    "FixedVersion": "8.11.0+0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2025-0167",
+    "Package": "LibCURL_jll",
+    "InstalledVersion": "7.84.0+0",
+    "FixedVersion": "8.12.0+0",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2025-0725",
+    "Package": "LibCURL_jll",
+    "InstalledVersion": "7.84.0+0",
+    "FixedVersion": "8.12.0+0",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2025-10966",
+    "Package": "LibCURL_jll",
+    "InstalledVersion": "7.84.0+0",
+    "FixedVersion": "8.17.0+0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2025-10966",
+    "Package": "curl",
+    "InstalledVersion": "8.14.1-2+deb13u7",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2025-10966",
+    "Package": "libcurl4t64",
+    "InstalledVersion": "8.14.1-2+deb13u7",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2025-14017",
+    "Package": "LibCURL_jll",
+    "InstalledVersion": "7.84.0+0",
+    "FixedVersion": "8.18.0+0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2025-14017",
+    "Package": "curl",
+    "InstalledVersion": "8.14.1-2+deb13u7",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2025-14017",
+    "Package": "libcurl4t64",
+    "InstalledVersion": "8.14.1-2+deb13u7",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2025-14524",
+    "Package": "LibCURL_jll",
+    "InstalledVersion": "7.84.0+0",
+    "FixedVersion": "8.18.0+0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2025-15079",
+    "Package": "LibCURL_jll",
+    "InstalledVersion": "7.84.0+0",
+    "FixedVersion": "8.18.0+0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2025-15079",
+    "Package": "curl",
+    "InstalledVersion": "8.14.1-2+deb13u7",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2025-15079",
+    "Package": "libcurl4t64",
+    "InstalledVersion": "8.14.1-2+deb13u7",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2025-15224",
+    "Package": "LibCURL_jll",
+    "InstalledVersion": "7.84.0+0",
+    "FixedVersion": "8.18.0+0",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2025-15224",
+    "Package": "curl",
+    "InstalledVersion": "8.14.1-2+deb13u7",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2025-15224",
+    "Package": "libcurl4t64",
+    "InstalledVersion": "8.14.1-2+deb13u7",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2025-15661",
+    "Package": "LibSSH2_jll",
+    "InstalledVersion": "1.10.2+0",
+    "FixedVersion": "1.11.102+0",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2025-27809",
+    "Package": "MbedTLS_jll",
+    "InstalledVersion": "2.28.6+0",
+    "FixedVersion": "2.28.10+0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2025-27810",
+    "Package": "MbedTLS_jll",
+    "InstalledVersion": "2.28.6+0",
+    "FixedVersion": "2.28.10+0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2025-47917",
+    "Package": "MbedTLS_jll",
+    "InstalledVersion": "2.28.6+0",
+    "FixedVersion": "2.28.1010+0",
+    "Severity": 4
+   },
+   {
+    "ID": "CVE-2025-48965",
+    "Package": "MbedTLS_jll",
+    "InstalledVersion": "2.28.6+0",
+    "FixedVersion": "2.28.1010+0",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2025-52479",
+    "Package": "HTTP",
+    "InstalledVersion": "0.8.19",
+    "FixedVersion": "1.10.17",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2025-52496",
+    "Package": "MbedTLS_jll",
+    "InstalledVersion": "2.28.6+0",
+    "FixedVersion": "2.28.1010+0",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2025-52497",
+    "Package": "MbedTLS_jll",
+    "InstalledVersion": "2.28.6+0",
+    "FixedVersion": "2.28.1010+0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2025-5278",
+    "Package": "coreutils",
+    "InstalledVersion": "9.7-3",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2025-54764",
+    "Package": "MbedTLS_jll",
+    "InstalledVersion": "2.28.6+0",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2025-59438",
+    "Package": "MbedTLS_jll",
+    "InstalledVersion": "2.28.6+0",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2025-6141",
+    "Package": "libtinfo6",
+    "InstalledVersion": "6.5+20250216-2",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2025-6141",
+    "Package": "ncurses-base",
+    "InstalledVersion": "6.5+20250216-2",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2025-6141",
+    "Package": "ncurses-bin",
+    "InstalledVersion": "6.5+20250216-2",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2025-61689",
+    "Package": "HTTP",
+    "InstalledVersion": "0.8.19",
+    "FixedVersion": "1.10.19",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2025-66442",
+    "Package": "MbedTLS_jll",
+    "InstalledVersion": "2.28.6+0",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2025-69720",
+    "Package": "libtinfo6",
+    "InstalledVersion": "6.5+20250216-2",
+    "FixedVersion": "",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2025-69720",
+    "Package": "ncurses-base",
+    "InstalledVersion": "6.5+20250216-2",
+    "FixedVersion": "",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2025-69720",
+    "Package": "ncurses-bin",
+    "InstalledVersion": "6.5+20250216-2",
+    "FixedVersion": "",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2025-70873",
+    "Package": "libsqlite3-0",
+    "InstalledVersion": "3.46.1-7+deb13u2",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2026-100290",
+    "Package": "libc-bin",
+    "InstalledVersion": "2.41-12+deb13u5",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2026-100290",
+    "Package": "libc6",
+    "InstalledVersion": "2.41-12+deb13u5",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2026-102010",
+    "Package": "gcc-14-base",
+    "InstalledVersion": "14.2.0-19",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-102010",
+    "Package": "libgcc-s1",
+    "InstalledVersion": "14.2.0-19",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-102010",
+    "Package": "libstdc++6",
+    "InstalledVersion": "14.2.0-19",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-102473",
+    "Package": "dash",
+    "InstalledVersion": "0.5.12-12",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2026-102474",
+    "Package": "dash",
+    "InstalledVersion": "0.5.12-12",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2026-10536",
+    "Package": "curl",
+    "InstalledVersion": "8.14.1-2+deb13u7",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-10536",
+    "Package": "libcurl4t64",
+    "InstalledVersion": "8.14.1-2+deb13u7",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-107161",
+    "Package": "libsasl2-2",
+    "InstalledVersion": "2.1.28+dfsg1-9",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-107161",
+    "Package": "libsasl2-modules-db",
+    "InstalledVersion": "2.1.28+dfsg1-9",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-107493",
+    "Package": "libssl3t64",
+    "InstalledVersion": "3.5.9-1~deb13u1",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2026-107493",
+    "Package": "openssl",
+    "InstalledVersion": "3.5.9-1~deb13u1",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2026-107493",
+    "Package": "openssl-provider-legacy",
+    "InstalledVersion": "3.5.9-1~deb13u1",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2026-107494",
+    "Package": "libssl3t64",
+    "InstalledVersion": "3.5.9-1~deb13u1",
+    "FixedVersion": "",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-107494",
+    "Package": "openssl",
+    "InstalledVersion": "3.5.9-1~deb13u1",
+    "FixedVersion": "",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-107494",
+    "Package": "openssl-provider-legacy",
+    "InstalledVersion": "3.5.9-1~deb13u1",
+    "FixedVersion": "",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-107496",
+    "Package": "libssl3t64",
+    "InstalledVersion": "3.5.9-1~deb13u1",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-107496",
+    "Package": "openssl",
+    "InstalledVersion": "3.5.9-1~deb13u1",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-107496",
+    "Package": "openssl-provider-legacy",
+    "InstalledVersion": "3.5.9-1~deb13u1",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-107708",
+    "Package": "libgssapi-krb5-2",
+    "InstalledVersion": "1.21.3-5+deb13u2",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-107708",
+    "Package": "libk5crypto3",
+    "InstalledVersion": "1.21.3-5+deb13u2",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-107708",
+    "Package": "libkrb5-3",
+    "InstalledVersion": "1.21.3-5+deb13u2",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-107708",
+    "Package": "libkrb5support0",
+    "InstalledVersion": "1.21.3-5+deb13u2",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-107778",
+    "Package": "libgssapi-krb5-2",
+    "InstalledVersion": "1.21.3-5+deb13u2",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-107778",
+    "Package": "libk5crypto3",
+    "InstalledVersion": "1.21.3-5+deb13u2",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-107778",
+    "Package": "libkrb5-3",
+    "InstalledVersion": "1.21.3-5+deb13u2",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-107778",
+    "Package": "libkrb5support0",
+    "InstalledVersion": "1.21.3-5+deb13u2",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-107928",
+    "Package": "curl",
+    "InstalledVersion": "8.14.1-2+deb13u7",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2026-107928",
+    "Package": "libcurl4t64",
+    "InstalledVersion": "8.14.1-2+deb13u7",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2026-107929",
+    "Package": "curl",
+    "InstalledVersion": "8.14.1-2+deb13u7",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2026-107929",
+    "Package": "libcurl4t64",
+    "InstalledVersion": "8.14.1-2+deb13u7",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2026-114690",
+    "Package": "gcc-14-base",
+    "InstalledVersion": "14.2.0-19",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-114690",
+    "Package": "libgcc-s1",
+    "InstalledVersion": "14.2.0-19",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-114690",
+    "Package": "libstdc++6",
+    "InstalledVersion": "14.2.0-19",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-114691",
+    "Package": "gcc-14-base",
+    "InstalledVersion": "14.2.0-19",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-114691",
+    "Package": "libgcc-s1",
+    "InstalledVersion": "14.2.0-19",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-114691",
+    "Package": "libstdc++6",
+    "InstalledVersion": "14.2.0-19",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-115455",
+    "Package": "gcc-14-base",
+    "InstalledVersion": "14.2.0-19",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-115455",
+    "Package": "libgcc-s1",
+    "InstalledVersion": "14.2.0-19",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-115455",
+    "Package": "libstdc++6",
+    "InstalledVersion": "14.2.0-19",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-115456",
+    "Package": "gcc-14-base",
+    "InstalledVersion": "14.2.0-19",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2026-115456",
+    "Package": "libgcc-s1",
+    "InstalledVersion": "14.2.0-19",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2026-115456",
+    "Package": "libstdc++6",
+    "InstalledVersion": "14.2.0-19",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2026-115819",
+    "Package": "libc-bin",
+    "InstalledVersion": "2.41-12+deb13u5",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-115819",
+    "Package": "libc6",
+    "InstalledVersion": "2.41-12+deb13u5",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-11856",
+    "Package": "LibCURL_jll",
+    "InstalledVersion": "7.84.0+0",
+    "FixedVersion": "8.21.0+0",
+    "Severity": 4
+   },
+   {
+    "ID": "CVE-2026-11856",
+    "Package": "curl",
+    "InstalledVersion": "8.14.1-2+deb13u7",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-11856",
+    "Package": "libcurl4t64",
+    "InstalledVersion": "8.14.1-2+deb13u7",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-119371",
+    "Package": "libsqlite3-0",
+    "InstalledVersion": "3.46.1-7+deb13u2",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-119372",
+    "Package": "libsqlite3-0",
+    "InstalledVersion": "3.46.1-7+deb13u2",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-119373",
+    "Package": "libsqlite3-0",
+    "InstalledVersion": "3.46.1-7+deb13u2",
+    "FixedVersion": "",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-119374",
+    "Package": "libsqlite3-0",
+    "InstalledVersion": "3.46.1-7+deb13u2",
+    "FixedVersion": "",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-119375",
+    "Package": "libsqlite3-0",
+    "InstalledVersion": "3.46.1-7+deb13u2",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-119376",
+    "Package": "libsqlite3-0",
+    "InstalledVersion": "3.46.1-7+deb13u2",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-119377",
+    "Package": "libsqlite3-0",
+    "InstalledVersion": "3.46.1-7+deb13u2",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2026-119378",
+    "Package": "libsqlite3-0",
+    "InstalledVersion": "3.46.1-7+deb13u2",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-119379",
+    "Package": "libsqlite3-0",
+    "InstalledVersion": "3.46.1-7+deb13u2",
+    "FixedVersion": "",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-119591",
+    "Package": "libsqlite3-0",
+    "InstalledVersion": "3.46.1-7+deb13u2",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-12064",
+    "Package": "LibCURL_jll",
+    "InstalledVersion": "7.84.0+0",
+    "FixedVersion": "8.21.0+0",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-12064",
+    "Package": "curl",
+    "InstalledVersion": "8.14.1-2+deb13u7",
+    "FixedVersion": "",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-12064",
+    "Package": "libcurl4t64",
+    "InstalledVersion": "8.14.1-2+deb13u7",
+    "FixedVersion": "",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-121481",
+    "Package": "libssl3t64",
+    "InstalledVersion": "3.5.9-1~deb13u1",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2026-121481",
+    "Package": "openssl",
+    "InstalledVersion": "3.5.9-1~deb13u1",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2026-121481",
+    "Package": "openssl-provider-legacy",
+    "InstalledVersion": "3.5.9-1~deb13u1",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2026-121482",
+    "Package": "libssl3t64",
+    "InstalledVersion": "3.5.9-1~deb13u1",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-121482",
+    "Package": "openssl",
+    "InstalledVersion": "3.5.9-1~deb13u1",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-121482",
+    "Package": "openssl-provider-legacy",
+    "InstalledVersion": "3.5.9-1~deb13u1",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-121757",
+    "Package": "libc-bin",
+    "InstalledVersion": "2.41-12+deb13u5",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-121757",
+    "Package": "libc6",
+    "InstalledVersion": "2.41-12+deb13u5",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-121758",
+    "Package": "libc-bin",
+    "InstalledVersion": "2.41-12+deb13u5",
+    "FixedVersion": "",
+    "Severity": 0
+   },
+   {
+    "ID": "CVE-2026-121758",
+    "Package": "libc6",
+    "InstalledVersion": "2.41-12+deb13u5",
+    "FixedVersion": "",
+    "Severity": 0
+   },
+   {
+    "ID": "CVE-2026-124024",
+    "Package": "libc-bin",
+    "InstalledVersion": "2.41-12+deb13u5",
+    "FixedVersion": "",
+    "Severity": 0
+   },
+   {
+    "ID": "CVE-2026-124024",
+    "Package": "libc6",
+    "InstalledVersion": "2.41-12+deb13u5",
+    "FixedVersion": "",
+    "Severity": 0
+   },
+   {
+    "ID": "CVE-2026-124709",
+    "Package": "libssl3t64",
+    "InstalledVersion": "3.5.9-1~deb13u1",
+    "FixedVersion": "",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-124709",
+    "Package": "openssl",
+    "InstalledVersion": "3.5.9-1~deb13u1",
+    "FixedVersion": "",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-124709",
+    "Package": "openssl-provider-legacy",
+    "InstalledVersion": "3.5.9-1~deb13u1",
+    "FixedVersion": "",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-124851",
+    "Package": "libzstd1",
+    "InstalledVersion": "1.5.7+dfsg-1",
+    "FixedVersion": "1.5.7+dfsg-1+deb13u1",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-125709",
+    "Package": "gcc-14-base",
+    "InstalledVersion": "14.2.0-19",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-125709",
+    "Package": "libgcc-s1",
+    "InstalledVersion": "14.2.0-19",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-125709",
+    "Package": "libstdc++6",
+    "InstalledVersion": "14.2.0-19",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-126765",
+    "Package": "libc-bin",
+    "InstalledVersion": "2.41-12+deb13u5",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2026-126765",
+    "Package": "libc6",
+    "InstalledVersion": "2.41-12+deb13u5",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2026-127039",
+    "Package": "libgnutls30t64",
+    "InstalledVersion": "3.8.9-3+deb13u4",
+    "FixedVersion": "",
+    "Severity": 0
+   },
+   {
+    "ID": "CVE-2026-127040",
+    "Package": "libgnutls30t64",
+    "InstalledVersion": "3.8.9-3+deb13u4",
+    "FixedVersion": "",
+    "Severity": 0
+   },
+   {
+    "ID": "CVE-2026-127231",
+    "Package": "libgnutls30t64",
+    "InstalledVersion": "3.8.9-3+deb13u4",
+    "FixedVersion": "",
+    "Severity": 0
+   },
+   {
+    "ID": "CVE-2026-129483",
+    "Package": "libsasl2-2",
+    "InstalledVersion": "2.1.28+dfsg1-9",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2026-129483",
+    "Package": "libsasl2-modules-db",
+    "InstalledVersion": "2.1.28+dfsg1-9",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2026-135901",
+    "Package": "login.defs",
+    "InstalledVersion": "1:4.17.4-2",
+    "FixedVersion": "1:4.17.4-2+deb13u1",
+    "Severity": 0
+   },
+   {
+    "ID": "CVE-2026-135901",
+    "Package": "passwd",
+    "InstalledVersion": "1:4.17.4-2",
+    "FixedVersion": "1:4.17.4-2+deb13u1",
+    "Severity": 0
+   },
+   {
+    "ID": "CVE-2026-13608",
+    "Package": "curl",
+    "InstalledVersion": "8.14.1-2+deb13u7",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2026-13608",
+    "Package": "libcurl4t64",
+    "InstalledVersion": "8.14.1-2+deb13u7",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2026-13757",
+    "Package": "libp11-kit0",
+    "InstalledVersion": "0.25.5-3",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-15059",
+    "Package": "libsystemd0",
+    "InstalledVersion": "257.13-1~deb13u1",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-15059",
+    "Package": "libudev1",
+    "InstalledVersion": "257.13-1~deb13u1",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-15534",
+    "Package": "perl-base",
+    "InstalledVersion": "5.40.1-6+deb13u1",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-16742",
+    "Package": "libsystemd0",
+    "InstalledVersion": "257.13-1~deb13u1",
+    "FixedVersion": "",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-16742",
+    "Package": "libudev1",
+    "InstalledVersion": "257.13-1~deb13u1",
+    "FixedVersion": "",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-18477",
+    "Package": "tar",
+    "InstalledVersion": "1.35+dfsg-3.1",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-18508",
+    "Package": "tar",
+    "InstalledVersion": "1.35+dfsg-3.1",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-18924",
+    "Package": "curl",
+    "InstalledVersion": "8.14.1-2+deb13u7",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2026-18924",
+    "Package": "libcurl4t64",
+    "InstalledVersion": "8.14.1-2+deb13u7",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2026-18938",
+    "Package": "libp11-kit0",
+    "InstalledVersion": "0.25.5-3",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-1965",
+    "Package": "LibCURL_jll",
+    "InstalledVersion": "7.84.0+0",
+    "FixedVersion": "8.19.0+0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-19931",
+    "Package": "curl",
+    "InstalledVersion": "8.14.1-2+deb13u7",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-19931",
+    "Package": "libcurl4t64",
+    "InstalledVersion": "8.14.1-2+deb13u7",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-22185",
+    "Package": "libldap2",
+    "InstalledVersion": "2.6.10+dfsg-1",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2026-25835",
+    "Package": "MbedTLS_jll",
+    "InstalledVersion": "2.28.6+0",
+    "FixedVersion": "",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-27135",
+    "Package": "nghttp2_jll",
+    "InstalledVersion": "1.48.0+0",
+    "FixedVersion": "1.68.1+0",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-27171",
+    "Package": "Zlib_jll",
+    "InstalledVersion": "1.2.12+3",
+    "FixedVersion": "1.3.2+0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-3184",
+    "Package": "bsdutils",
+    "InstalledVersion": "1:2.41.5-0+deb13u1",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-3184",
+    "Package": "libblkid1",
+    "InstalledVersion": "2.41.5-0+deb13u1",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-3184",
+    "Package": "liblastlog2-2",
+    "InstalledVersion": "2.41.5-0+deb13u1",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-3184",
+    "Package": "libmount1",
+    "InstalledVersion": "2.41.5-0+deb13u1",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-3184",
+    "Package": "libsmartcols1",
+    "InstalledVersion": "2.41.5-0+deb13u1",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-3184",
+    "Package": "libuuid1",
+    "InstalledVersion": "2.41.5-0+deb13u1",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-3184",
+    "Package": "login",
+    "InstalledVersion": "1:4.16.0-2+really2.41.5-0+deb13u1",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-3184",
+    "Package": "mount",
+    "InstalledVersion": "2.41.5-0+deb13u1",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-3184",
+    "Package": "util-linux",
+    "InstalledVersion": "2.41.5-0+deb13u1",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-34871",
+    "Package": "MbedTLS_jll",
+    "InstalledVersion": "2.28.6+0",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-34872",
+    "Package": "MbedTLS_jll",
+    "InstalledVersion": "2.28.6+0",
+    "FixedVersion": "",
+    "Severity": 4
+   },
+   {
+    "ID": "CVE-2026-34877",
+    "Package": "MbedTLS_jll",
+    "InstalledVersion": "2.28.6+0",
+    "FixedVersion": "",
+    "Severity": 4
+   },
+   {
+    "ID": "CVE-2026-35190",
+    "Package": "libssl3t64",
+    "InstalledVersion": "3.5.9-1~deb13u1",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-35190",
+    "Package": "openssl",
+    "InstalledVersion": "3.5.9-1~deb13u1",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-35190",
+    "Package": "openssl-provider-legacy",
+    "InstalledVersion": "3.5.9-1~deb13u1",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-3783",
+    "Package": "LibCURL_jll",
+    "InstalledVersion": "7.84.0+0",
+    "FixedVersion": "8.19.0+0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-3784",
+    "Package": "LibCURL_jll",
+    "InstalledVersion": "7.84.0+0",
+    "FixedVersion": "8.18.0+0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-40558",
+    "Package": "perl-base",
+    "InstalledVersion": "5.40.1-6+deb13u1",
+    "FixedVersion": "",
+    "Severity": 0
+   },
+   {
+    "ID": "CVE-2026-42250",
+    "Package": "libbz2-1.0",
+    "InstalledVersion": "1.0.8-6",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-4873",
+    "Package": "LibCURL_jll",
+    "InstalledVersion": "7.84.0+0",
+    "FixedVersion": "8.20.0+0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-50812",
+    "Package": "libsqlite3-0",
+    "InstalledVersion": "3.46.1-7+deb13u2",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-50813",
+    "Package": "libsqlite3-0",
+    "InstalledVersion": "3.46.1-7+deb13u2",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-53910",
+    "Package": "diffutils",
+    "InstalledVersion": "1:3.10-4",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2026-54369",
+    "Package": "libacl1",
+    "InstalledVersion": "2.3.2-2+b1",
+    "FixedVersion": "",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-54370",
+    "Package": "libacl1",
+    "InstalledVersion": "2.3.2-2+b1",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-54371",
+    "Package": "libattr1",
+    "InstalledVersion": "1:2.5.2-3",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-54411",
+    "Package": "libpam-modules",
+    "InstalledVersion": "1.7.0-5",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-54411",
+    "Package": "libpam-modules-bin",
+    "InstalledVersion": "1.7.0-5",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-54411",
+    "Package": "libpam-runtime",
+    "InstalledVersion": "1.7.0-5",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-54411",
+    "Package": "libpam0g",
+    "InstalledVersion": "1.7.0-5",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-55199",
+    "Package": "LibSSH2_jll",
+    "InstalledVersion": "1.10.2+0",
+    "FixedVersion": "1.11.102+0",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-55200",
+    "Package": "LibSSH2_jll",
+    "InstalledVersion": "1.10.2+0",
+    "FixedVersion": "1.11.102+0",
+    "Severity": 4
+   },
+   {
+    "ID": "CVE-2026-5545",
+    "Package": "LibCURL_jll",
+    "InstalledVersion": "7.84.0+0",
+    "FixedVersion": "8.20.0+0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-56391",
+    "Package": "coreutils",
+    "InstalledVersion": "9.7-3",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2026-56392",
+    "Package": "coreutils",
+    "InstalledVersion": "9.7-3",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2026-5704",
+    "Package": "tar",
+    "InstalledVersion": "1.35+dfsg-3.1",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-5773",
+    "Package": "LibCURL_jll",
+    "InstalledVersion": "7.84.0+0",
+    "FixedVersion": "8.20.0+0",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-58050",
+    "Package": "LibSSH2_jll",
+    "InstalledVersion": "1.10.2+0",
+    "FixedVersion": "1.11.103+0",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-58051",
+    "Package": "LibSSH2_jll",
+    "InstalledVersion": "1.10.2+0",
+    "FixedVersion": "1.11.103+0",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-58052",
+    "Package": "p7zip_jll",
+    "InstalledVersion": "17.4.0+0",
+    "FixedVersion": "17.7.0+0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-58055",
+    "Package": "nghttp2_jll",
+    "InstalledVersion": "1.48.0+0",
+    "FixedVersion": "1.70.0+0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-6253",
+    "Package": "LibCURL_jll",
+    "InstalledVersion": "7.84.0+0",
+    "FixedVersion": "8.20.0+0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-6276",
+    "Package": "LibCURL_jll",
+    "InstalledVersion": "7.84.0+0",
+    "FixedVersion": "8.20.0+0",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-6429",
+    "Package": "LibCURL_jll",
+    "InstalledVersion": "7.84.0+0",
+    "FixedVersion": "8.20.0+0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-66032",
+    "Package": "LibSSH2_jll",
+    "InstalledVersion": "1.10.2+0",
+    "FixedVersion": "1.11.104+0",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-66033",
+    "Package": "LibSSH2_jll",
+    "InstalledVersion": "1.10.2+0",
+    "FixedVersion": "1.11.104+0",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-66034",
+    "Package": "LibSSH2_jll",
+    "InstalledVersion": "1.10.2+0",
+    "FixedVersion": "1.11.104+0",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-66035",
+    "Package": "LibSSH2_jll",
+    "InstalledVersion": "1.10.2+0",
+    "FixedVersion": "1.11.104+0",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-67693",
+    "Package": "libgnutls30t64",
+    "InstalledVersion": "3.8.9-3+deb13u4",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2026-7168",
+    "Package": "LibCURL_jll",
+    "InstalledVersion": "7.84.0+0",
+    "FixedVersion": "8.20.0+0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-7598",
+    "Package": "LibSSH2_jll",
+    "InstalledVersion": "1.10.2+0",
+    "FixedVersion": "1.11.101+0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-76642",
+    "Package": "bsdutils",
+    "InstalledVersion": "1:2.41.5-0+deb13u1",
+    "FixedVersion": "",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-76642",
+    "Package": "libblkid1",
+    "InstalledVersion": "2.41.5-0+deb13u1",
+    "FixedVersion": "",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-76642",
+    "Package": "liblastlog2-2",
+    "InstalledVersion": "2.41.5-0+deb13u1",
+    "FixedVersion": "",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-76642",
+    "Package": "libmount1",
+    "InstalledVersion": "2.41.5-0+deb13u1",
+    "FixedVersion": "",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-76642",
+    "Package": "libsmartcols1",
+    "InstalledVersion": "2.41.5-0+deb13u1",
+    "FixedVersion": "",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-76642",
+    "Package": "libuuid1",
+    "InstalledVersion": "2.41.5-0+deb13u1",
+    "FixedVersion": "",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-76642",
+    "Package": "login",
+    "InstalledVersion": "1:4.16.0-2+really2.41.5-0+deb13u1",
+    "FixedVersion": "",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-76642",
+    "Package": "mount",
+    "InstalledVersion": "2.41.5-0+deb13u1",
+    "FixedVersion": "",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-76642",
+    "Package": "util-linux",
+    "InstalledVersion": "2.41.5-0+deb13u1",
+    "FixedVersion": "",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-78408",
+    "Package": "bsdutils",
+    "InstalledVersion": "1:2.41.5-0+deb13u1",
+    "FixedVersion": "",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-78408",
+    "Package": "libblkid1",
+    "InstalledVersion": "2.41.5-0+deb13u1",
+    "FixedVersion": "",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-78408",
+    "Package": "liblastlog2-2",
+    "InstalledVersion": "2.41.5-0+deb13u1",
+    "FixedVersion": "",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-78408",
+    "Package": "libmount1",
+    "InstalledVersion": "2.41.5-0+deb13u1",
+    "FixedVersion": "",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-78408",
+    "Package": "libsmartcols1",
+    "InstalledVersion": "2.41.5-0+deb13u1",
+    "FixedVersion": "",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-78408",
+    "Package": "libuuid1",
+    "InstalledVersion": "2.41.5-0+deb13u1",
+    "FixedVersion": "",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-78408",
+    "Package": "login",
+    "InstalledVersion": "1:4.16.0-2+really2.41.5-0+deb13u1",
+    "FixedVersion": "",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-78408",
+    "Package": "mount",
+    "InstalledVersion": "2.41.5-0+deb13u1",
+    "FixedVersion": "",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-78408",
+    "Package": "util-linux",
+    "InstalledVersion": "2.41.5-0+deb13u1",
+    "FixedVersion": "",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-78409",
+    "Package": "bsdutils",
+    "InstalledVersion": "1:2.41.5-0+deb13u1",
+    "FixedVersion": "",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-78409",
+    "Package": "libblkid1",
+    "InstalledVersion": "2.41.5-0+deb13u1",
+    "FixedVersion": "",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-78409",
+    "Package": "liblastlog2-2",
+    "InstalledVersion": "2.41.5-0+deb13u1",
+    "FixedVersion": "",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-78409",
+    "Package": "libmount1",
+    "InstalledVersion": "2.41.5-0+deb13u1",
+    "FixedVersion": "",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-78409",
+    "Package": "libsmartcols1",
+    "InstalledVersion": "2.41.5-0+deb13u1",
+    "FixedVersion": "",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-78409",
+    "Package": "libuuid1",
+    "InstalledVersion": "2.41.5-0+deb13u1",
+    "FixedVersion": "",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-78409",
+    "Package": "login",
+    "InstalledVersion": "1:4.16.0-2+really2.41.5-0+deb13u1",
+    "FixedVersion": "",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-78409",
+    "Package": "mount",
+    "InstalledVersion": "2.41.5-0+deb13u1",
+    "FixedVersion": "",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-78409",
+    "Package": "util-linux",
+    "InstalledVersion": "2.41.5-0+deb13u1",
+    "FixedVersion": "",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-78410",
+    "Package": "bsdutils",
+    "InstalledVersion": "1:2.41.5-0+deb13u1",
+    "FixedVersion": "",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-78410",
+    "Package": "libblkid1",
+    "InstalledVersion": "2.41.5-0+deb13u1",
+    "FixedVersion": "",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-78410",
+    "Package": "liblastlog2-2",
+    "InstalledVersion": "2.41.5-0+deb13u1",
+    "FixedVersion": "",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-78410",
+    "Package": "libmount1",
+    "InstalledVersion": "2.41.5-0+deb13u1",
+    "FixedVersion": "",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-78410",
+    "Package": "libsmartcols1",
+    "InstalledVersion": "2.41.5-0+deb13u1",
+    "FixedVersion": "",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-78410",
+    "Package": "libuuid1",
+    "InstalledVersion": "2.41.5-0+deb13u1",
+    "FixedVersion": "",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-78410",
+    "Package": "login",
+    "InstalledVersion": "1:4.16.0-2+really2.41.5-0+deb13u1",
+    "FixedVersion": "",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-78410",
+    "Package": "mount",
+    "InstalledVersion": "2.41.5-0+deb13u1",
+    "FixedVersion": "",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-78410",
+    "Package": "util-linux",
+    "InstalledVersion": "2.41.5-0+deb13u1",
+    "FixedVersion": "",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-80229",
+    "Package": "curl",
+    "InstalledVersion": "8.14.1-2+deb13u7",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2026-80229",
+    "Package": "libcurl4t64",
+    "InstalledVersion": "8.14.1-2+deb13u7",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2026-80230",
+    "Package": "curl",
+    "InstalledVersion": "8.14.1-2+deb13u7",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2026-80230",
+    "Package": "libcurl4t64",
+    "InstalledVersion": "8.14.1-2+deb13u7",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2026-80255",
+    "Package": "curl",
+    "InstalledVersion": "8.14.1-2+deb13u7",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2026-80255",
+    "Package": "libcurl4t64",
+    "InstalledVersion": "8.14.1-2+deb13u7",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2026-82208",
+    "Package": "curl",
+    "InstalledVersion": "8.14.1-2+deb13u7",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2026-82208",
+    "Package": "libcurl4t64",
+    "InstalledVersion": "8.14.1-2+deb13u7",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2026-82209",
+    "Package": "curl",
+    "InstalledVersion": "8.14.1-2+deb13u7",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2026-82209",
+    "Package": "libcurl4t64",
+    "InstalledVersion": "8.14.1-2+deb13u7",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2026-82560",
+    "Package": "perl-base",
+    "InstalledVersion": "5.40.1-6+deb13u1",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-8286",
+    "Package": "LibCURL_jll",
+    "InstalledVersion": "7.84.0+0",
+    "FixedVersion": "8.21.0+0",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-84243",
+    "Package": "libc-bin",
+    "InstalledVersion": "2.41-12+deb13u5",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-84243",
+    "Package": "libc6",
+    "InstalledVersion": "2.41-12+deb13u5",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-8458",
+    "Package": "LibCURL_jll",
+    "InstalledVersion": "7.84.0+0",
+    "FixedVersion": "8.20.0+0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-8458",
+    "Package": "curl",
+    "InstalledVersion": "8.14.1-2+deb13u7",
+    "FixedVersion": "",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-8458",
+    "Package": "libcurl4t64",
+    "InstalledVersion": "8.14.1-2+deb13u7",
+    "FixedVersion": "",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-84785",
+    "Package": "libssl3t64",
+    "InstalledVersion": "3.5.9-1~deb13u1",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-84785",
+    "Package": "openssl",
+    "InstalledVersion": "3.5.9-1~deb13u1",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-84785",
+    "Package": "openssl-provider-legacy",
+    "InstalledVersion": "3.5.9-1~deb13u1",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-84786",
+    "Package": "libssl3t64",
+    "InstalledVersion": "3.5.9-1~deb13u1",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-84786",
+    "Package": "openssl",
+    "InstalledVersion": "3.5.9-1~deb13u1",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-84786",
+    "Package": "openssl-provider-legacy",
+    "InstalledVersion": "3.5.9-1~deb13u1",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-86409",
+    "Package": "curl",
+    "InstalledVersion": "8.14.1-2+deb13u7",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2026-86409",
+    "Package": "libcurl4t64",
+    "InstalledVersion": "8.14.1-2+deb13u7",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2026-86410",
+    "Package": "curl",
+    "InstalledVersion": "8.14.1-2+deb13u7",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2026-86410",
+    "Package": "libcurl4t64",
+    "InstalledVersion": "8.14.1-2+deb13u7",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2026-86414",
+    "Package": "curl",
+    "InstalledVersion": "8.14.1-2+deb13u7",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2026-86414",
+    "Package": "libcurl4t64",
+    "InstalledVersion": "8.14.1-2+deb13u7",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2026-87862",
+    "Package": "curl",
+    "InstalledVersion": "8.14.1-2+deb13u7",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2026-87862",
+    "Package": "libcurl4t64",
+    "InstalledVersion": "8.14.1-2+deb13u7",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2026-87863",
+    "Package": "curl",
+    "InstalledVersion": "8.14.1-2+deb13u7",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2026-87863",
+    "Package": "libcurl4t64",
+    "InstalledVersion": "8.14.1-2+deb13u7",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2026-87864",
+    "Package": "curl",
+    "InstalledVersion": "8.14.1-2+deb13u7",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2026-87864",
+    "Package": "libcurl4t64",
+    "InstalledVersion": "8.14.1-2+deb13u7",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2026-87865",
+    "Package": "curl",
+    "InstalledVersion": "8.14.1-2+deb13u7",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2026-87865",
+    "Package": "libcurl4t64",
+    "InstalledVersion": "8.14.1-2+deb13u7",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2026-87866",
+    "Package": "curl",
+    "InstalledVersion": "8.14.1-2+deb13u7",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2026-87866",
+    "Package": "libcurl4t64",
+    "InstalledVersion": "8.14.1-2+deb13u7",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2026-88647",
+    "Package": "libgnutls30t64",
+    "InstalledVersion": "3.8.9-3+deb13u4",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2026-88648",
+    "Package": "libgnutls30t64",
+    "InstalledVersion": "3.8.9-3+deb13u4",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2026-88822",
+    "Package": "libssl3t64",
+    "InstalledVersion": "3.5.9-1~deb13u1",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2026-88822",
+    "Package": "openssl",
+    "InstalledVersion": "3.5.9-1~deb13u1",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2026-88822",
+    "Package": "openssl-provider-legacy",
+    "InstalledVersion": "3.5.9-1~deb13u1",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2026-88823",
+    "Package": "libssl3t64",
+    "InstalledVersion": "3.5.9-1~deb13u1",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2026-88823",
+    "Package": "openssl",
+    "InstalledVersion": "3.5.9-1~deb13u1",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2026-88823",
+    "Package": "openssl-provider-legacy",
+    "InstalledVersion": "3.5.9-1~deb13u1",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2026-8924",
+    "Package": "LibCURL_jll",
+    "InstalledVersion": "7.84.0+0",
+    "FixedVersion": "8.21.0+0",
+    "Severity": 4
+   },
+   {
+    "ID": "CVE-2026-8926",
+    "Package": "curl",
+    "InstalledVersion": "8.14.1-2+deb13u7",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-8926",
+    "Package": "libcurl4t64",
+    "InstalledVersion": "8.14.1-2+deb13u7",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-8927",
+    "Package": "LibCURL_jll",
+    "InstalledVersion": "7.84.0+0",
+    "FixedVersion": "8.21.0+0",
+    "Severity": 4
+   },
+   {
+    "ID": "CVE-2026-8932",
+    "Package": "LibCURL_jll",
+    "InstalledVersion": "7.84.0+0",
+    "FixedVersion": "8.21.0+0",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-8932",
+    "Package": "curl",
+    "InstalledVersion": "8.14.1-2+deb13u7",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-8932",
+    "Package": "libcurl4t64",
+    "InstalledVersion": "8.14.1-2+deb13u7",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-9079",
+    "Package": "curl",
+    "InstalledVersion": "8.14.1-2+deb13u7",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-9079",
+    "Package": "libcurl4t64",
+    "InstalledVersion": "8.14.1-2+deb13u7",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-9080",
+    "Package": "curl",
+    "InstalledVersion": "8.14.1-2+deb13u7",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-9080",
+    "Package": "libcurl4t64",
+    "InstalledVersion": "8.14.1-2+deb13u7",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-91094",
+    "Package": "dpkg",
+    "InstalledVersion": "1.22.22",
+    "FixedVersion": "",
+    "Severity": 0
+   },
+   {
+    "ID": "CVE-2026-92386",
+    "Package": "curl",
+    "InstalledVersion": "8.14.1-2+deb13u7",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2026-92386",
+    "Package": "libcurl4t64",
+    "InstalledVersion": "8.14.1-2+deb13u7",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2026-92387",
+    "Package": "curl",
+    "InstalledVersion": "8.14.1-2+deb13u7",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2026-92387",
+    "Package": "libcurl4t64",
+    "InstalledVersion": "8.14.1-2+deb13u7",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2026-92388",
+    "Package": "curl",
+    "InstalledVersion": "8.14.1-2+deb13u7",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-92388",
+    "Package": "libcurl4t64",
+    "InstalledVersion": "8.14.1-2+deb13u7",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-92389",
+    "Package": "curl",
+    "InstalledVersion": "8.14.1-2+deb13u7",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2026-92389",
+    "Package": "libcurl4t64",
+    "InstalledVersion": "8.14.1-2+deb13u7",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2026-92390",
+    "Package": "curl",
+    "InstalledVersion": "8.14.1-2+deb13u7",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2026-92390",
+    "Package": "libcurl4t64",
+    "InstalledVersion": "8.14.1-2+deb13u7",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2026-92391",
+    "Package": "curl",
+    "InstalledVersion": "8.14.1-2+deb13u7",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2026-92391",
+    "Package": "libcurl4t64",
+    "InstalledVersion": "8.14.1-2+deb13u7",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2026-94266",
+    "Package": "curl",
+    "InstalledVersion": "8.14.1-2+deb13u7",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2026-94266",
+    "Package": "libcurl4t64",
+    "InstalledVersion": "8.14.1-2+deb13u7",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2026-95184",
+    "Package": "libgnutls30t64",
+    "InstalledVersion": "3.8.9-3+deb13u4",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2026-95210",
+    "Package": "libgnutls30t64",
+    "InstalledVersion": "3.8.9-3+deb13u4",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2026-9538",
+    "Package": "perl-base",
+    "InstalledVersion": "5.40.1-6+deb13u1",
+    "FixedVersion": "",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-9545",
+    "Package": "curl",
+    "InstalledVersion": "8.14.1-2+deb13u7",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-9545",
+    "Package": "libcurl4t64",
+    "InstalledVersion": "8.14.1-2+deb13u7",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-9547",
+    "Package": "LibCURL_jll",
+    "InstalledVersion": "7.84.0+0",
+    "FixedVersion": "8.21.0+0",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-9547",
+    "Package": "curl",
+    "InstalledVersion": "8.14.1-2+deb13u7",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2026-9547",
+    "Package": "libcurl4t64",
+    "InstalledVersion": "8.14.1-2+deb13u7",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2026-95619",
+    "Package": "gcc-14-base",
+    "InstalledVersion": "14.2.0-19",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-95619",
+    "Package": "libgcc-s1",
+    "InstalledVersion": "14.2.0-19",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-95619",
+    "Package": "libstdc++6",
+    "InstalledVersion": "14.2.0-19",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-95690",
+    "Package": "libssl3t64",
+    "InstalledVersion": "3.5.9-1~deb13u1",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-95690",
+    "Package": "openssl",
+    "InstalledVersion": "3.5.9-1~deb13u1",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-95690",
+    "Package": "openssl-provider-legacy",
+    "InstalledVersion": "3.5.9-1~deb13u1",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-95691",
+    "Package": "libssl3t64",
+    "InstalledVersion": "3.5.9-1~deb13u1",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-95691",
+    "Package": "openssl",
+    "InstalledVersion": "3.5.9-1~deb13u1",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-95691",
+    "Package": "openssl-provider-legacy",
+    "InstalledVersion": "3.5.9-1~deb13u1",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-95692",
+    "Package": "libssl3t64",
+    "InstalledVersion": "3.5.9-1~deb13u1",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-95692",
+    "Package": "openssl",
+    "InstalledVersion": "3.5.9-1~deb13u1",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-95692",
+    "Package": "openssl-provider-legacy",
+    "InstalledVersion": "3.5.9-1~deb13u1",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "JLSEC-2026-611",
+    "Package": "HTTP",
+    "InstalledVersion": "0.8.19",
+    "FixedVersion": "2.4.0",
+    "Severity": 0
+   },
+   {
+    "ID": "JLSEC-2026-612",
+    "Package": "HTTP",
+    "InstalledVersion": "0.8.19",
+    "FixedVersion": "2.4.0",
+    "Severity": 0
+   },
+   {
+    "ID": "JLSEC-2026-613",
+    "Package": "HTTP",
+    "InstalledVersion": "0.8.19",
+    "FixedVersion": "2.4.0",
+    "Severity": 0
+   },
+   {
+    "ID": "JLSEC-2026-614",
+    "Package": "HTTP",
+    "InstalledVersion": "0.8.19",
+    "FixedVersion": "2.4.0",
+    "Severity": 0
+   },
+   {
+    "ID": "JLSEC-2026-615",
+    "Package": "HTTP",
+    "InstalledVersion": "0.8.19",
+    "FixedVersion": "2.4.0",
+    "Severity": 0
+   },
+   {
+    "ID": "JLSEC-2026-616",
+    "Package": "HTTP",
+    "InstalledVersion": "0.8.19",
+    "FixedVersion": "2.4.0",
+    "Severity": 0
+   },
+   {
+    "ID": "JLSEC-2026-617",
+    "Package": "HTTP",
+    "InstalledVersion": "0.8.19",
+    "FixedVersion": "2.4.0",
+    "Severity": 0
+   },
+   {
+    "ID": "JLSEC-2026-618",
+    "Package": "HTTP",
+    "InstalledVersion": "0.8.19",
+    "FixedVersion": "2.4.0",
+    "Severity": 0
+   },
+   {
+    "ID": "JLSEC-2026-619",
+    "Package": "HTTP",
+    "InstalledVersion": "0.8.19",
+    "FixedVersion": "2.4.0",
+    "Severity": 0
+   },
+   {
+    "ID": "JLSEC-2026-620",
+    "Package": "HTTP",
+    "InstalledVersion": "0.8.19",
+    "FixedVersion": "2.4.0",
+    "Severity": 0
+   },
+   {
+    "ID": "JLSEC-2026-621",
+    "Package": "HTTP",
+    "InstalledVersion": "0.8.19",
+    "FixedVersion": "2.4.0",
+    "Severity": 0
+   },
+   {
+    "ID": "JLSEC-2026-622",
+    "Package": "HTTP",
+    "InstalledVersion": "0.8.19",
+    "FixedVersion": "2.4.0",
+    "Severity": 0
+   },
+   {
+    "ID": "JLSEC-2026-623",
+    "Package": "HTTP",
+    "InstalledVersion": "0.8.19",
+    "FixedVersion": "2.4.0",
+    "Severity": 0
+   },
+   {
+    "ID": "JLSEC-2026-624",
+    "Package": "HTTP",
+    "InstalledVersion": "0.8.19",
+    "FixedVersion": "2.4.0",
+    "Severity": 0
+   },
+   {
+    "ID": "TEMP-0000000-402D17",
+    "Package": "libseccomp2",
+    "InstalledVersion": "2.6.0-2",
+    "FixedVersion": "",
+    "Severity": 0
+   },
+   {
+    "ID": "TEMP-0000000-414660",
+    "Package": "libseccomp2",
+    "InstalledVersion": "2.6.0-2",
+    "FixedVersion": "",
+    "Severity": 0
+   },
+   {
+    "ID": "TEMP-0000000-43231F",
+    "Package": "libseccomp2",
+    "InstalledVersion": "2.6.0-2",
+    "FixedVersion": "",
+    "Severity": 0
+   },
+   {
+    "ID": "TEMP-0000000-AE2C66",
+    "Package": "libseccomp2",
+    "InstalledVersion": "2.6.0-2",
+    "FixedVersion": "",
+    "Severity": 0
+   },
+   {
+    "ID": "TEMP-0000000-ED49F3",
+    "Package": "libseccomp2",
+    "InstalledVersion": "2.6.0-2",
+    "FixedVersion": "",
+    "Severity": 0
+   },
+   {
+    "ID": "TEMP-0000000-F88C7E",
+    "Package": "libseccomp2",
+    "InstalledVersion": "2.6.0-2",
+    "FixedVersion": "",
+    "Severity": 0
+   },
+   {
+    "ID": "TEMP-0000000-FCA4C0",
+    "Package": "libseccomp2",
+    "InstalledVersion": "2.6.0-2",
+    "FixedVersion": "",
+    "Severity": 0
+   },
+   {
+    "ID": "TEMP-0290435-0B57B5",
+    "Package": "tar",
+    "InstalledVersion": "1.35+dfsg-3.1",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "TEMP-0517018-A83CE6",
+    "Package": "sysvinit-utils",
+    "InstalledVersion": "3.14-4",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "TEMP-0628843-DBAD28",
+    "Package": "login.defs",
+    "InstalledVersion": "1:4.17.4-2",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "TEMP-0628843-DBAD28",
+    "Package": "passwd",
+    "InstalledVersion": "1:4.17.4-2",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "TEMP-0841856-B18BAF",
+    "Package": "bash",
+    "InstalledVersion": "5.2.37-2+b10",
+    "FixedVersion": "",
+    "Severity": 1
+   }
+  ]
+ },
+ "OS": "debian 13.8",
+ "EOSL": false,
+ "Packages": [
+  {
+   "name": "adduser",
+   "version": "3.152",
+   "source": "adduser"
+  },
+  {
+   "name": "apt",
+   "version": "3.0.4",
+   "source": "apt"
+  },
+  {
+   "name": "base-files",
+   "version": "13.8+deb13u8",
+   "source": "base-files"
+  },
+  {
+   "name": "base-passwd",
+   "version": "3.6.7",
+   "source": "base-passwd"
+  },
+  {
+   "name": "bash",
+   "version": "5.2.37-2+b10",
+   "source": "bash"
+  },
+  {
+   "name": "bsdutils",
+   "version": "1:2.41.5-0+deb13u1",
+   "source": "util-linux"
+  },
+  {
+   "name": "ca-certificates",
+   "version": "20250419+deb13u1",
+   "source": "ca-certificates"
+  },
+  {
+   "name": "coreutils",
+   "version": "9.7-3",
+   "source": "coreutils"
+  },
+  {
+   "name": "curl",
+   "version": "8.14.1-2+deb13u7",
+   "source": "curl"
+  },
+  {
+   "name": "dash",
+   "version": "0.5.12-12",
+   "source": "dash"
+  },
+  {
+   "name": "debconf",
+   "version": "1.5.91",
+   "source": "debconf"
+  },
+  {
+   "name": "debian-archive-keyring",
+   "version": "2025.1",
+   "source": "debian-archive-keyring"
+  },
+  {
+   "name": "debianutils",
+   "version": "5.23.2",
+   "source": "debianutils"
+  },
+  {
+   "name": "diffutils",
+   "version": "1:3.10-4",
+   "source": "diffutils"
+  },
+  {
+   "name": "dpkg",
+   "version": "1.22.22",
+   "source": "dpkg"
+  },
+  {
+   "name": "findutils",
+   "version": "4.10.0-3",
+   "source": "findutils"
+  },
+  {
+   "name": "gcc-14-base",
+   "version": "14.2.0-19",
+   "source": "gcc-14"
+  },
+  {
+   "name": "grep",
+   "version": "3.11-4",
+   "source": "grep"
+  },
+  {
+   "name": "gzip",
+   "version": "1.13-1+deb13u1",
+   "source": "gzip"
+  },
+  {
+   "name": "hostname",
+   "version": "3.25",
+   "source": "hostname"
+  },
+  {
+   "name": "init-system-helpers",
+   "version": "1.69~deb13u1",
+   "source": "init-system-helpers"
+  },
+  {
+   "name": "libacl1",
+   "version": "2.3.2-2+b1",
+   "source": "acl"
+  },
+  {
+   "name": "libapt-pkg7.0",
+   "version": "3.0.4",
+   "source": "apt"
+  },
+  {
+   "name": "libattr1",
+   "version": "1:2.5.2-3",
+   "source": "attr"
+  },
+  {
+   "name": "libaudit-common",
+   "version": "1:4.0.2-2+deb13u1",
+   "source": "audit"
+  },
+  {
+   "name": "libaudit1",
+   "version": "1:4.0.2-2+deb13u1",
+   "source": "audit"
+  },
+  {
+   "name": "libblkid1",
+   "version": "2.41.5-0+deb13u1",
+   "source": "util-linux"
+  },
+  {
+   "name": "libbrotli1",
+   "version": "1.1.0-2+deb13u1",
+   "source": "brotli"
+  },
+  {
+   "name": "libbsd0",
+   "version": "0.12.2-2",
+   "source": "libbsd"
+  },
+  {
+   "name": "libbz2-1.0",
+   "version": "1.0.8-6",
+   "source": "bzip2"
+  },
+  {
+   "name": "libc-bin",
+   "version": "2.41-12+deb13u5",
+   "source": "glibc"
+  },
+  {
+   "name": "libc6",
+   "version": "2.41-12+deb13u5",
+   "source": "glibc"
+  },
+  {
+   "name": "libcap-ng0",
+   "version": "0.8.5-4+b1",
+   "source": "libcap-ng"
+  },
+  {
+   "name": "libcap2",
+   "version": "1:2.75-10+deb13u1+b3",
+   "source": "libcap2"
+  },
+  {
+   "name": "libcom-err2",
+   "version": "1.47.2-3+b12",
+   "source": "e2fsprogs"
+  },
+  {
+   "name": "libcrypt1",
+   "version": "1:4.4.38-1",
+   "source": "libxcrypt"
+  },
+  {
+   "name": "libcurl4t64",
+   "version": "8.14.1-2+deb13u7",
+   "source": "curl"
+  },
+  {
+   "name": "libdb5.3t64",
+   "version": "5.3.28+dfsg2-9",
+   "source": "db5.3"
+  },
+  {
+   "name": "libdebconfclient0",
+   "version": "0.280",
+   "source": "cdebconf"
+  },
+  {
+   "name": "libffi8",
+   "version": "3.4.8-2",
+   "source": "libffi"
+  },
+  {
+   "name": "libgcc-s1",
+   "version": "14.2.0-19",
+   "source": "gcc-14"
+  },
+  {
+   "name": "libgmp10",
+   "version": "2:6.3.0+dfsg-3",
+   "source": "gmp"
+  },
+  {
+   "name": "libgnutls30t64",
+   "version": "3.8.9-3+deb13u4",
+   "source": "gnutls28"
+  },
+  {
+   "name": "libgssapi-krb5-2",
+   "version": "1.21.3-5+deb13u2",
+   "source": "krb5"
+  },
+  {
+   "name": "libhogweed6t64",
+   "version": "3.10.1-1",
+   "source": "nettle"
+  },
+  {
+   "name": "libidn2-0",
+   "version": "2.3.8-2",
+   "source": "libidn2"
+  },
+  {
+   "name": "libk5crypto3",
+   "version": "1.21.3-5+deb13u2",
+   "source": "krb5"
+  },
+  {
+   "name": "libkeyutils1",
+   "version": "1.6.3-6",
+   "source": "keyutils"
+  },
+  {
+   "name": "libkrb5-3",
+   "version": "1.21.3-5+deb13u2",
+   "source": "krb5"
+  },
+  {
+   "name": "libkrb5support0",
+   "version": "1.21.3-5+deb13u2",
+   "source": "krb5"
+  },
+  {
+   "name": "liblastlog2-2",
+   "version": "2.41.5-0+deb13u1",
+   "source": "util-linux"
+  },
+  {
+   "name": "libldap2",
+   "version": "2.6.10+dfsg-1",
+   "source": "openldap"
+  },
+  {
+   "name": "liblz4-1",
+   "version": "1.10.0-4",
+   "source": "lz4"
+  },
+  {
+   "name": "liblzma5",
+   "version": "5.8.1-1+deb13u2",
+   "source": "xz-utils"
+  },
+  {
+   "name": "libmd0",
+   "version": "1.1.0-2+b1",
+   "source": "libmd"
+  },
+  {
+   "name": "libmount1",
+   "version": "2.41.5-0+deb13u1",
+   "source": "util-linux"
+  },
+  {
+   "name": "libnettle8t64",
+   "version": "3.10.1-1",
+   "source": "nettle"
+  },
+  {
+   "name": "libnghttp2-14",
+   "version": "1.64.0-1.1+deb13u2",
+   "source": "nghttp2"
+  },
+  {
+   "name": "libnghttp3-9",
+   "version": "1.8.0-1",
+   "source": "nghttp3"
+  },
+  {
+   "name": "libp11-kit0",
+   "version": "0.25.5-3",
+   "source": "p11-kit"
+  },
+  {
+   "name": "libpam-modules",
+   "version": "1.7.0-5",
+   "source": "pam"
+  },
+  {
+   "name": "libpam-modules-bin",
+   "version": "1.7.0-5",
+   "source": "pam"
+  },
+  {
+   "name": "libpam-runtime",
+   "version": "1.7.0-5",
+   "source": "pam"
+  },
+  {
+   "name": "libpam0g",
+   "version": "1.7.0-5",
+   "source": "pam"
+  },
+  {
+   "name": "libpcre2-8-0",
+   "version": "10.46-1~deb13u3",
+   "source": "pcre2"
+  },
+  {
+   "name": "libpsl5t64",
+   "version": "0.21.2-1.1+b1",
+   "source": "libpsl"
+  },
+  {
+   "name": "librtmp1",
+   "version": "2.4+20151223.gitfa8646d.1-2+b5",
+   "source": "rtmpdump"
+  },
+  {
+   "name": "libsasl2-2",
+   "version": "2.1.28+dfsg1-9",
+   "source": "cyrus-sasl2"
+  },
+  {
+   "name": "libsasl2-modules-db",
+   "version": "2.1.28+dfsg1-9",
+   "source": "cyrus-sasl2"
+  },
+  {
+   "name": "libseccomp2",
+   "version": "2.6.0-2",
+   "source": "libseccomp"
+  },
+  {
+   "name": "libselinux1",
+   "version": "3.8.1-1",
+   "source": "libselinux"
+  },
+  {
+   "name": "libsemanage-common",
+   "version": "3.8.1-1",
+   "source": "libsemanage"
+  },
+  {
+   "name": "libsemanage2",
+   "version": "3.8.1-1",
+   "source": "libsemanage"
+  },
+  {
+   "name": "libsepol2",
+   "version": "3.8.1-1",
+   "source": "libsepol"
+  },
+  {
+   "name": "libsmartcols1",
+   "version": "2.41.5-0+deb13u1",
+   "source": "util-linux"
+  },
+  {
+   "name": "libsqlite3-0",
+   "version": "3.46.1-7+deb13u2",
+   "source": "sqlite3"
+  },
+  {
+   "name": "libssh2-1t64",
+   "version": "1.11.1-1+deb13u2",
+   "source": "libssh2"
+  },
+  {
+   "name": "libssl3t64",
+   "version": "3.5.9-1~deb13u1",
+   "source": "openssl"
+  },
+  {
+   "name": "libstdc++6",
+   "version": "14.2.0-19",
+   "source": "gcc-14"
+  },
+  {
+   "name": "libsystemd0",
+   "version": "257.13-1~deb13u1",
+   "source": "systemd"
+  },
+  {
+   "name": "libtasn1-6",
+   "version": "4.20.0-2+deb13u1",
+   "source": "libtasn1-6"
+  },
+  {
+   "name": "libtinfo6",
+   "version": "6.5+20250216-2",
+   "source": "ncurses"
+  },
+  {
+   "name": "libudev1",
+   "version": "257.13-1~deb13u1",
+   "source": "systemd"
+  },
+  {
+   "name": "libunistring5",
+   "version": "1.3-2",
+   "source": "libunistring"
+  },
+  {
+   "name": "libuuid1",
+   "version": "2.41.5-0+deb13u1",
+   "source": "util-linux"
+  },
+  {
+   "name": "libxxhash0",
+   "version": "0.8.3-2",
+   "source": "xxhash"
+  },
+  {
+   "name": "libzstd1",
+   "version": "1.5.7+dfsg-1",
+   "source": "libzstd"
+  },
+  {
+   "name": "login",
+   "version": "1:4.16.0-2+really2.41.5-0+deb13u1",
+   "source": "util-linux"
+  },
+  {
+   "name": "login.defs",
+   "version": "1:4.17.4-2",
+   "source": "shadow"
+  },
+  {
+   "name": "mawk",
+   "version": "1.3.4.20250131-1",
+   "source": "mawk"
+  },
+  {
+   "name": "mount",
+   "version": "2.41.5-0+deb13u1",
+   "source": "util-linux"
+  },
+  {
+   "name": "ncurses-base",
+   "version": "6.5+20250216-2",
+   "source": "ncurses"
+  },
+  {
+   "name": "ncurses-bin",
+   "version": "6.5+20250216-2",
+   "source": "ncurses"
+  },
+  {
+   "name": "openssl",
+   "version": "3.5.9-1~deb13u1",
+   "source": "openssl"
+  },
+  {
+   "name": "openssl-provider-legacy",
+   "version": "3.5.9-1~deb13u1",
+   "source": "openssl"
+  },
+  {
+   "name": "passwd",
+   "version": "1:4.17.4-2",
+   "source": "shadow"
+  },
+  {
+   "name": "perl-base",
+   "version": "5.40.1-6+deb13u1",
+   "source": "perl"
+  },
+  {
+   "name": "sed",
+   "version": "4.9-2+deb13u1",
+   "source": "sed"
+  },
+  {
+   "name": "sqv",
+   "version": "1.3.0-3+b2",
+   "source": "rust-sequoia-sqv"
+  },
+  {
+   "name": "sysvinit-utils",
+   "version": "3.14-4",
+   "source": "sysvinit"
+  },
+  {
+   "name": "tar",
+   "version": "1.35+dfsg-3.1",
+   "source": "tar"
+  },
+  {
+   "name": "tzdata",
+   "version": "2026f-0+deb13u1",
+   "source": "tzdata"
+  },
+  {
+   "name": "util-linux",
+   "version": "2.41.5-0+deb13u1",
+   "source": "util-linux"
+  },
+  {
+   "name": "zlib1g",
+   "version": "1:1.3.dfsg+really1.3.1-1+deb13u1",
+   "source": "zlib"
+  },
+  {
+   "name": "Dates",
+   "version": "1.11.0"
+  },
+  {
+   "name": "HTTP",
+   "version": "0.8.19"
+  },
+  {
+   "name": "JSON",
+   "version": "0.21.2"
+  },
+  {
+   "name": "Sockets",
+   "version": "1.11.0"
+  },
+  {
+   "name": "Test",
+   "version": "1.11.0"
+  },
+  {
+   "name": "Artifacts",
+   "version": "1.11.0"
+  },
+  {
+   "name": "Base64",
+   "version": "1.11.0"
+  },
+  {
+   "name": "IniFile",
+   "version": "0.5.0"
+  },
+  {
+   "name": "InteractiveUtils",
+   "version": "1.11.0"
+  },
+  {
+   "name": "Libdl",
+   "version": "1.11.0"
+  },
+  {
+   "name": "Logging",
+   "version": "1.11.0"
+  },
+  {
+   "name": "Markdown",
+   "version": "1.11.0"
+  },
+  {
+   "name": "MbedTLS",
+   "version": "1.0.3"
+  },
+  {
+   "name": "MbedTLS_jll",
+   "version": "2.28.6+0"
+  },
+  {
+   "name": "Mmap",
+   "version": "1.11.0"
+  },
+  {
+   "name": "Parsers",
+   "version": "2.1.1"
+  },
+  {
+   "name": "Printf",
+   "version": "1.11.0"
+  },
+  {
+   "name": "Random",
+   "version": "1.11.0"
+  },
+  {
+   "name": "SHA",
+   "version": "0.7.0"
+  },
+  {
+   "name": "Serialization",
+   "version": "1.11.0"
+  },
+  {
+   "name": "Unicode",
+   "version": "1.11.0"
+  },
+  {
+   "name": "Documenter",
+   "version": "0.27.24"
+  },
+  {
+   "name": "ANSIColoredPrinters",
+   "version": "0.0.1"
+  },
+  {
+   "name": "Base64",
+   "version": "1.9.0"
+  },
+  {
+   "name": "Dates",
+   "version": "1.9.0"
+  },
+  {
+   "name": "DocStringExtensions",
+   "version": "0.9.3"
+  },
+  {
+   "name": "IOCapture",
+   "version": "0.2.3"
+  },
+  {
+   "name": "InteractiveUtils",
+   "version": "1.9.0"
+  },
+  {
+   "name": "JSON",
+   "version": "0.21.4"
+  },
+  {
+   "name": "LibGit2",
+   "version": "1.9.0"
+  },
+  {
+   "name": "Logging",
+   "version": "1.9.0"
+  },
+  {
+   "name": "Markdown",
+   "version": "1.9.0"
+  },
+  {
+   "name": "Mmap",
+   "version": "1.9.0"
+  },
+  {
+   "name": "NetworkOptions",
+   "version": "1.2.0"
+  },
+  {
+   "name": "Parsers",
+   "version": "2.5.10"
+  },
+  {
+   "name": "PrecompileTools",
+   "version": "1.1.1"
+  },
+  {
+   "name": "Preferences",
+   "version": "1.4.0"
+  },
+  {
+   "name": "Printf",
+   "version": "1.9.0"
+  },
+  {
+   "name": "REPL",
+   "version": "1.9.0"
+  },
+  {
+   "name": "Random",
+   "version": "1.9.0"
+  },
+  {
+   "name": "SHA",
+   "version": "0.7.0"
+  },
+  {
+   "name": "Serialization",
+   "version": "1.9.0"
+  },
+  {
+   "name": "Sockets",
+   "version": "1.9.0"
+  },
+  {
+   "name": "TOML",
+   "version": "1.0.3"
+  },
+  {
+   "name": "Test",
+   "version": "1.9.0"
+  },
+  {
+   "name": "UUIDs",
+   "version": "1.9.0"
+  },
+  {
+   "name": "Unicode",
+   "version": "1.9.0"
+  },
+  {
+   "name": "Logging",
+   "version": "unknown"
+  },
+  {
+   "name": "Random",
+   "version": "unknown"
+  },
+  {
+   "name": "Serialization",
+   "version": "unknown"
+  },
+  {
+   "name": "Logging",
+   "version": "1.7.0-DEV"
+  },
+  {
+   "name": "Random",
+   "version": "1.7.0-DEV"
+  },
+  {
+   "name": "Serialization",
+   "version": "1.7.0-DEV"
+  },
+  {
+   "name": "Logging",
+   "version": "1.7.0-DEV"
+  },
+  {
+   "name": "Random",
+   "version": "1.7.0-DEV"
+  },
+  {
+   "name": "Serialization",
+   "version": "1.7.0-DEV"
+  },
+  {
+   "name": "DelimitedFiles",
+   "version": "1.9.1"
+  },
+  {
+   "name": "Mmap",
+   "version": "unknown"
+  },
+  {
+   "name": "Example",
+   "version": "0.5.3"
+  },
+  {
+   "name": "B",
+   "version": "0.1.0"
+  },
+  {
+   "name": "B",
+   "version": "0.1.0"
+  },
+  {
+   "name": "C",
+   "version": "0.1.0"
+  },
+  {
+   "name": "D",
+   "version": "0.1.0"
+  },
+  {
+   "name": "D",
+   "version": "0.1.0"
+  },
+  {
+   "name": "B",
+   "version": "0.1.0"
+  },
+  {
+   "name": "Libdl",
+   "version": ""
+  },
+  {
+   "name": "Pkg",
+   "version": ""
+  },
+  {
+   "name": "Test",
+   "version": ""
+  },
+  {
+   "name": "Base64",
+   "version": ""
+  },
+  {
+   "name": "Dates",
+   "version": ""
+  },
+  {
+   "name": "Distributed",
+   "version": ""
+  },
+  {
+   "name": "InteractiveUtils",
+   "version": ""
+  },
+  {
+   "name": "LibGit2",
+   "version": ""
+  },
+  {
+   "name": "Logging",
+   "version": ""
+  },
+  {
+   "name": "Markdown",
+   "version": ""
+  },
+  {
+   "name": "Printf",
+   "version": ""
+  },
+  {
+   "name": "REPL",
+   "version": ""
+  },
+  {
+   "name": "Random",
+   "version": ""
+  },
+  {
+   "name": "SHA",
+   "version": ""
+  },
+  {
+   "name": "Serialization",
+   "version": ""
+  },
+  {
+   "name": "Sockets",
+   "version": ""
+  },
+  {
+   "name": "UUIDs",
+   "version": ""
+  },
+  {
+   "name": "Unicode",
+   "version": ""
+  },
+  {
+   "name": "Random",
+   "version": ""
+  },
+  {
+   "name": "Serialization",
+   "version": ""
+  },
+  {
+   "name": "Test",
+   "version": "unknown"
+  },
+  {
+   "name": "Base64",
+   "version": "unknown"
+  },
+  {
+   "name": "Distributed",
+   "version": "unknown"
+  },
+  {
+   "name": "InteractiveUtils",
+   "version": "unknown"
+  },
+  {
+   "name": "Libdl",
+   "version": "unknown"
+  },
+  {
+   "name": "LinearAlgebra",
+   "version": "unknown"
+  },
+  {
+   "name": "Logging",
+   "version": "unknown"
+  },
+  {
+   "name": "Markdown",
+   "version": "unknown"
+  },
+  {
+   "name": "Random",
+   "version": "unknown"
+  },
+  {
+   "name": "Serialization",
+   "version": "unknown"
+  },
+  {
+   "name": "Sockets",
+   "version": "unknown"
+  },
+  {
+   "name": "Test",
+   "version": "unknown"
+  },
+  {
+   "name": "Base64",
+   "version": "unknown"
+  },
+  {
+   "name": "Distributed",
+   "version": "unknown"
+  },
+  {
+   "name": "InteractiveUtils",
+   "version": "unknown"
+  },
+  {
+   "name": "Libdl",
+   "version": "unknown"
+  },
+  {
+   "name": "LinearAlgebra",
+   "version": "unknown"
+  },
+  {
+   "name": "Logging",
+   "version": "unknown"
+  },
+  {
+   "name": "Markdown",
+   "version": "unknown"
+  },
+  {
+   "name": "Random",
+   "version": "unknown"
+  },
+  {
+   "name": "Serialization",
+   "version": "unknown"
+  },
+  {
+   "name": "Sockets",
+   "version": "unknown"
+  },
+  {
+   "name": "BenchmarkTools",
+   "version": "0.4.2"
+  },
+  {
+   "name": "Pkg",
+   "version": ""
+  },
+  {
+   "name": "TOML",
+   "version": ""
+  },
+  {
+   "name": "Base64",
+   "version": ""
+  },
+  {
+   "name": "Dates",
+   "version": ""
+  },
+  {
+   "name": "Distributed",
+   "version": ""
+  },
+  {
+   "name": "InteractiveUtils",
+   "version": ""
+  },
+  {
+   "name": "JSON",
+   "version": "0.19.0"
+  },
+  {
+   "name": "LibGit2",
+   "version": ""
+  },
+  {
+   "name": "Libdl",
+   "version": ""
+  },
+  {
+   "name": "LinearAlgebra",
+   "version": ""
+  },
+  {
+   "name": "Logging",
+   "version": ""
+  },
+  {
+   "name": "Markdown",
+   "version": ""
+  },
+  {
+   "name": "Mmap",
+   "version": ""
+  },
+  {
+   "name": "Printf",
+   "version": ""
+  },
+  {
+   "name": "REPL",
+   "version": ""
+  },
+  {
+   "name": "Random",
+   "version": ""
+  },
+  {
+   "name": "SHA",
+   "version": ""
+  },
+  {
+   "name": "Serialization",
+   "version": ""
+  },
+  {
+   "name": "Sockets",
+   "version": ""
+  },
+  {
+   "name": "SparseArrays",
+   "version": ""
+  },
+  {
+   "name": "Statistics",
+   "version": "1.11"
+  },
+  {
+   "name": "Test",
+   "version": ""
+  },
+  {
+   "name": "UUIDs",
+   "version": ""
+  },
+  {
+   "name": "Unicode",
+   "version": ""
+  },
+  {
+   "name": "Example",
+   "version": "0.5.3"
+  },
+  {
+   "name": "Example",
+   "version": "0.5.1"
+  },
+  {
+   "name": "Base64",
+   "version": ""
+  },
+  {
+   "name": "Distributed",
+   "version": ""
+  },
+  {
+   "name": "InteractiveUtils",
+   "version": ""
+  },
+  {
+   "name": "Logging",
+   "version": ""
+  },
+  {
+   "name": "Markdown",
+   "version": ""
+  },
+  {
+   "name": "Random",
+   "version": ""
+  },
+  {
+   "name": "Serialization",
+   "version": ""
+  },
+  {
+   "name": "Sockets",
+   "version": ""
+  },
+  {
+   "name": "Test",
+   "version": ""
+  },
+  {
+   "name": "HasExtensions",
+   "version": "0.1.0"
+  },
+  {
+   "name": "IndirectArrays",
+   "version": "1.0.0"
+  },
+  {
+   "name": "OffsetArrays",
+   "version": "1.12.8"
+  },
+  {
+   "name": "Adapt",
+   "version": "3.4.0"
+  },
+  {
+   "name": "Artifacts",
+   "version": "1.11.0-DEV"
+  },
+  {
+   "name": "CompilerSupportLibraries_jll",
+   "version": "1.0.5+1"
+  },
+  {
+   "name": "Example",
+   "version": "0.5.3"
+  },
+  {
+   "name": "Libdl",
+   "version": "1.11.0-DEV"
+  },
+  {
+   "name": "LinearAlgebra",
+   "version": "1.11.0-DEV"
+  },
+  {
+   "name": "OpenBLAS_jll",
+   "version": "0.3.23+2"
+  },
+  {
+   "name": "libblastrampoline_jll",
+   "version": "5.8.0+1"
+  },
+  {
+   "name": "Example",
+   "version": "0.5.3"
+  },
+  {
+   "name": "Example",
+   "version": "0.4.0"
+  },
+  {
+   "name": "Example",
+   "version": "0.5.1+"
+  },
+  {
+   "name": "Example",
+   "version": "0.5.4"
+  },
+  {
+   "name": "Unregistered",
+   "version": "0.2.0"
+  },
+  {
+   "name": "Example",
+   "version": "0.5.3"
+  },
+  {
+   "name": "JSON",
+   "version": "0.19.0"
+  },
+  {
+   "name": "Random",
+   "version": "1.11.0"
+  },
+  {
+   "name": "Unregistered",
+   "version": "0.1.0"
+  },
+  {
+   "name": "Base64",
+   "version": "1.11.0"
+  },
+  {
+   "name": "Dates",
+   "version": "1.11.0"
+  },
+  {
+   "name": "Distributed",
+   "version": "1.11.0"
+  },
+  {
+   "name": "InteractiveUtils",
+   "version": "1.11.0"
+  },
+  {
+   "name": "Logging",
+   "version": "1.11.0"
+  },
+  {
+   "name": "Markdown",
+   "version": "1.11.0"
+  },
+  {
+   "name": "Mmap",
+   "version": "1.11.0"
+  },
+  {
+   "name": "Printf",
+   "version": "1.11.0"
+  },
+  {
+   "name": "SHA",
+   "version": "0.7.0"
+  },
+  {
+   "name": "Serialization",
+   "version": "1.11.0"
+  },
+  {
+   "name": "Sockets",
+   "version": "1.11.0"
+  },
+  {
+   "name": "StyledStrings",
+   "version": "1.11.0"
+  },
+  {
+   "name": "Test",
+   "version": "1.11.0"
+  },
+  {
+   "name": "Unicode",
+   "version": "1.11.0"
+  },
+  {
+   "name": "JSON",
+   "version": "0.20.0"
+  },
+  {
+   "name": "Base64",
+   "version": "1.11.0"
+  },
+  {
+   "name": "Dates",
+   "version": "1.11.0"
+  },
+  {
+   "name": "Distributed",
+   "version": "1.11.0"
+  },
+  {
+   "name": "InteractiveUtils",
+   "version": "1.11.0"
+  },
+  {
+   "name": "Logging",
+   "version": "1.11.0"
+  },
+  {
+   "name": "Markdown",
+   "version": "1.11.0"
+  },
+  {
+   "name": "Mmap",
+   "version": "1.11.0"
+  },
+  {
+   "name": "Printf",
+   "version": "1.11.0"
+  },
+  {
+   "name": "Random",
+   "version": "1.11.0"
+  },
+  {
+   "name": "SHA",
+   "version": "0.7.0"
+  },
+  {
+   "name": "Serialization",
+   "version": "1.11.0"
+  },
+  {
+   "name": "Sockets",
+   "version": "1.11.0"
+  },
+  {
+   "name": "StyledStrings",
+   "version": "1.11.0"
+  },
+  {
+   "name": "Test",
+   "version": "1.11.0"
+  },
+  {
+   "name": "Unicode",
+   "version": "1.11.0"
+  },
+  {
+   "name": "JSON",
+   "version": "0.20.0"
+  },
+  {
+   "name": "Test",
+   "version": "1.11.0"
+  },
+  {
+   "name": "Base64",
+   "version": "1.11.0"
+  },
+  {
+   "name": "Dates",
+   "version": "1.11.0"
+  },
+  {
+   "name": "Distributed",
+   "version": "1.11.0"
+  },
+  {
+   "name": "InteractiveUtils",
+   "version": "1.11.0"
+  },
+  {
+   "name": "Logging",
+   "version": "1.11.0"
+  },
+  {
+   "name": "Markdown",
+   "version": "1.11.0"
+  },
+  {
+   "name": "Mmap",
+   "version": "1.11.0"
+  },
+  {
+   "name": "Printf",
+   "version": "1.11.0"
+  },
+  {
+   "name": "Random",
+   "version": "1.11.0"
+  },
+  {
+   "name": "SHA",
+   "version": "0.7.0"
+  },
+  {
+   "name": "Serialization",
+   "version": "1.11.0"
+  },
+  {
+   "name": "Sockets",
+   "version": "1.11.0"
+  },
+  {
+   "name": "StyledStrings",
+   "version": "1.11.0"
+  },
+  {
+   "name": "Unicode",
+   "version": "1.11.0"
+  },
+  {
+   "name": "Example",
+   "version": "0.4.0"
+  },
+  {
+   "name": "Foo",
+   "version": "0.1.0"
+  },
+  {
+   "name": "Preferences",
+   "version": "1.2.3"
+  },
+  {
+   "name": "Dates",
+   "version": "1.7.0"
+  },
+  {
+   "name": "Printf",
+   "version": "1.7.0"
+  },
+  {
+   "name": "TOML",
+   "version": "1.7.0"
+  },
+  {
+   "name": "Unicode",
+   "version": "1.7.0"
+  },
+  {
+   "name": "Example",
+   "version": "0.4.0"
+  },
+  {
+   "name": "Foo",
+   "version": "0.1.0"
+  },
+  {
+   "name": "Example",
+   "version": "0.5.1"
+  },
+  {
+   "name": "JSON",
+   "version": "0.20.0"
+  },
+  {
+   "name": "Base64",
+   "version": "1.11.0"
+  },
+  {
+   "name": "Dates",
+   "version": "1.11.0"
+  },
+  {
+   "name": "Distributed",
+   "version": "1.11.0"
+  },
+  {
+   "name": "InteractiveUtils",
+   "version": "1.11.0"
+  },
+  {
+   "name": "Logging",
+   "version": "1.11.0"
+  },
+  {
+   "name": "Markdown",
+   "version": "1.11.0"
+  },
+  {
+   "name": "Mmap",
+   "version": "1.11.0"
+  },
+  {
+   "name": "Printf",
+   "version": "1.11.0"
+  },
+  {
+   "name": "Random",
+   "version": "1.11.0"
+  },
+  {
+   "name": "SHA",
+   "version": "0.7.0"
+  },
+  {
+   "name": "Serialization",
+   "version": "1.11.0"
+  },
+  {
+   "name": "Sockets",
+   "version": "1.11.0"
+  },
+  {
+   "name": "StyledStrings",
+   "version": "1.11.0"
+  },
+  {
+   "name": "Test",
+   "version": "1.11.0"
+  },
+  {
+   "name": "Unicode",
+   "version": "1.11.0"
+  },
+  {
+   "name": "JSON",
+   "version": "0.21.0"
+  },
+  {
+   "name": "Base64",
+   "version": ""
+  },
+  {
+   "name": "Dates",
+   "version": ""
+  },
+  {
+   "name": "Distributed",
+   "version": ""
+  },
+  {
+   "name": "InteractiveUtils",
+   "version": ""
+  },
+  {
+   "name": "Logging",
+   "version": ""
+  },
+  {
+   "name": "Markdown",
+   "version": ""
+  },
+  {
+   "name": "Mmap",
+   "version": ""
+  },
+  {
+   "name": "Parsers",
+   "version": "0.3.7"
+  },
+  {
+   "name": "Printf",
+   "version": ""
+  },
+  {
+   "name": "Random",
+   "version": ""
+  },
+  {
+   "name": "Serialization",
+   "version": ""
+  },
+  {
+   "name": "Sockets",
+   "version": ""
+  },
+  {
+   "name": "Test",
+   "version": ""
+  },
+  {
+   "name": "Unicode",
+   "version": ""
+  },
+  {
+   "name": "LazyJSON",
+   "version": "0.1.0"
+  },
+  {
+   "name": "Base64",
+   "version": ""
+  },
+  {
+   "name": "DataStructures",
+   "version": "0.17.0"
+  },
+  {
+   "name": "Dates",
+   "version": ""
+  },
+  {
+   "name": "Distributed",
+   "version": ""
+  },
+  {
+   "name": "InteractiveUtils",
+   "version": ""
+  },
+  {
+   "name": "JSON",
+   "version": "0.21.0"
+  },
+  {
+   "name": "Logging",
+   "version": ""
+  },
+  {
+   "name": "Markdown",
+   "version": ""
+  },
+  {
+   "name": "Mmap",
+   "version": ""
+  },
+  {
+   "name": "OrderedCollections",
+   "version": "1.1.0"
+  },
+  {
+   "name": "Parsers",
+   "version": "0.3.7"
+  },
+  {
+   "name": "Printf",
+   "version": ""
+  },
+  {
+   "name": "Random",
+   "version": ""
+  },
+  {
+   "name": "Serialization",
+   "version": ""
+  },
+  {
+   "name": "Sockets",
+   "version": ""
+  },
+  {
+   "name": "Test",
+   "version": ""
+  },
+  {
+   "name": "Unicode",
+   "version": ""
+  },
+  {
+   "name": "ArrayInterface",
+   "version": "0.1.1"
+  },
+  {
+   "name": "Base64",
+   "version": ""
+  },
+  {
+   "name": "Distributed",
+   "version": ""
+  },
+  {
+   "name": "InteractiveUtils",
+   "version": ""
+  },
+  {
+   "name": "Logging",
+   "version": ""
+  },
+  {
+   "name": "Markdown",
+   "version": ""
+  },
+  {
+   "name": "Random",
+   "version": ""
+  },
+  {
+   "name": "Requires",
+   "version": "0.5.2"
+  },
+  {
+   "name": "Serialization",
+   "version": ""
+  },
+  {
+   "name": "Sockets",
+   "version": ""
+  },
+  {
+   "name": "Test",
+   "version": ""
+  },
+  {
+   "name": "LightGraphs",
+   "version": "1.0.1"
+  },
+  {
+   "name": "ArgTools",
+   "version": "1.1.1"
+  },
+  {
+   "name": "Arpack",
+   "version": "0.3.1"
+  },
+  {
+   "name": "Artifacts",
+   "version": "1.9.0-DEV"
+  },
+  {
+   "name": "Base64",
+   "version": "1.9.0-DEV"
+  },
+  {
+   "name": "BinaryProvider",
+   "version": "0.5.6"
+  },
+  {
+   "name": "CSTParser",
+   "version": "0.6.2"
+  },
+  {
+   "name": "CodecZlib",
+   "version": "0.6.0"
+  },
+  {
+   "name": "Compat",
+   "version": "2.1.0"
+  },
+  {
+   "name": "CompilerSupportLibraries_jll",
+   "version": "0.5.2+0"
+  },
+  {
+   "name": "DataStructures",
+   "version": "0.17.0"
+  },
+  {
+   "name": "Dates",
+   "version": "1.9.0-DEV"
+  },
+  {
+   "name": "DelimitedFiles",
+   "version": "1.9.0"
+  },
+  {
+   "name": "Distributed",
+   "version": "1.9.0-DEV"
+  },
+  {
+   "name": "Downloads",
+   "version": "1.6.0"
+  },
+  {
+   "name": "FileWatching",
+   "version": "1.9.0-DEV"
+  },
+  {
+   "name": "InteractiveUtils",
+   "version": "1.9.0-DEV"
+  },
+  {
+   "name": "LibCURL",
+   "version": "0.6.3"
+  },
+  {
+   "name": "LibCURL_jll",
+   "version": "7.84.0+0"
+  },
+  {
+   "name": "LibGit2",
+   "version": "1.9.0-DEV"
+  },
+  {
+   "name": "LibSSH2_jll",
+   "version": "1.10.2+0"
+  },
+  {
+   "name": "Libdl",
+   "version": "1.9.0-DEV"
+  },
+  {
+   "name": "LinearAlgebra",
+   "version": "1.9.0-DEV"
+  },
+  {
+   "name": "Logging",
+   "version": "1.9.0-DEV"
+  },
+  {
+   "name": "MacroTools",
+   "version": "0.5.1"
+  },
+  {
+   "name": "Markdown",
+   "version": "1.9.0-DEV"
+  },
+  {
+   "name": "MbedTLS_jll",
+   "version": "2.28.0+0"
+  },
+  {
+   "name": "Mmap",
+   "version": "1.9.0-DEV"
+  },
+  {
+   "name": "MozillaCACerts_jll",
+   "version": "2022.2.1"
+  },
+  {
+   "name": "NetworkOptions",
+   "version": "1.2.0"
+  },
+  {
+   "name": "OpenBLAS_jll",
+   "version": "0.3.20+0"
+  },
+  {
+   "name": "OrderedCollections",
+   "version": "1.1.0"
+  },
+  {
+   "name": "Pkg",
+   "version": "1.8.0"
+  },
+  {
+   "name": "Printf",
+   "version": "1.9.0-DEV"
+  },
+  {
+   "name": "REPL",
+   "version": "1.9.0-DEV"
+  },
+  {
+   "name": "Random",
+   "version": "1.9.0-DEV"
+  },
+  {
+   "name": "SHA",
+   "version": "0.7.0"
+  },
+  {
+   "name": "Serialization",
+   "version": "1.9.0-DEV"
+  },
+  {
+   "name": "SharedArrays",
+   "version": "1.9.0-DEV"
+  },
+  {
+   "name": "SimpleTraits",
+   "version": "0.9.0"
+  },
+  {
+   "name": "Sockets",
+   "version": "1.9.0-DEV"
+  },
+  {
+   "name": "SparseArrays",
+   "version": "1.9.0-DEV"
+  },
+  {
+   "name": "Statistics",
+   "version": "1.11"
+  },
+  {
+   "name": "SuiteSparse_jll",
+   "version": "5.10.1+0"
+  },
+  {
+   "name": "TOML",
+   "version": "1.0.0"
+  },
+  {
+   "name": "Tar",
+   "version": "1.10.0"
+  },
+  {
+   "name": "Test",
+   "version": "1.9.0-DEV"
+  },
+  {
+   "name": "Tokenize",
+   "version": "0.5.6"
+  },
+  {
+   "name": "TranscodingStreams",
+   "version": "0.9.5"
+  },
+  {
+   "name": "UUIDs",
+   "version": "1.9.0-DEV"
+  },
+  {
+   "name": "Unicode",
+   "version": "1.9.0-DEV"
+  },
+  {
+   "name": "Zlib_jll",
+   "version": "1.2.12+3"
+  },
+  {
+   "name": "libblastrampoline_jll",
+   "version": "5.1.1+0"
+  },
+  {
+   "name": "nghttp2_jll",
+   "version": "1.48.0+0"
+  },
+  {
+   "name": "p7zip_jll",
+   "version": "17.4.0+0"
+  },
+  {
+   "name": "Example",
+   "version": "0.3.0"
+  },
+  {
+   "name": "Markdown",
+   "version": ""
+  },
+  {
+   "name": "Base64",
+   "version": ""
+  },
+  {
+   "name": "Example",
+   "version": "0.5.3"
+  },
+  {
+   "name": "Unregistered",
+   "version": "0.2.0"
+  },
+  {
+   "name": "Example",
+   "version": "0.5.3"
+  },
+  {
+   "name": "Test",
+   "version": "unknown"
+  },
+  {
+   "name": "Unregistered",
+   "version": "0.2.0"
+  },
+  {
+   "name": "Base64",
+   "version": "unknown"
+  },
+  {
+   "name": "Distributed",
+   "version": "unknown"
+  },
+  {
+   "name": "Example",
+   "version": "0.5.3"
+  },
+  {
+   "name": "InteractiveUtils",
+   "version": "unknown"
+  },
+  {
+   "name": "Logging",
+   "version": "unknown"
+  },
+  {
+   "name": "Markdown",
+   "version": "unknown"
+  },
+  {
+   "name": "Random",
+   "version": "unknown"
+  },
+  {
+   "name": "Serialization",
+   "version": "unknown"
+  },
+  {
+   "name": "Sockets",
+   "version": "unknown"
+  },
+  {
+   "name": "Unregistered",
+   "version": "0.2.0"
+  },
+  {
+   "name": "Example",
+   "version": "0.5.3"
+  },
+  {
+   "name": "Test",
+   "version": "unknown"
+  },
+  {
+   "name": "Base64",
+   "version": "unknown"
+  },
+  {
+   "name": "Distributed",
+   "version": "unknown"
+  },
+  {
+   "name": "InteractiveUtils",
+   "version": "unknown"
+  },
+  {
+   "name": "Logging",
+   "version": "unknown"
+  },
+  {
+   "name": "Markdown",
+   "version": "unknown"
+  },
+  {
+   "name": "Random",
+   "version": "unknown"
+  },
+  {
+   "name": "Serialization",
+   "version": "unknown"
+  },
+  {
+   "name": "Sockets",
+   "version": "unknown"
+  },
+  {
+   "name": "JSON",
+   "version": "0.19.0"
+  },
+  {
+   "name": "Random",
+   "version": ""
+  },
+  {
+   "name": "Unregistered",
+   "version": "0.1.0"
+  },
+  {
+   "name": "Base64",
+   "version": ""
+  },
+  {
+   "name": "Dates",
+   "version": ""
+  },
+  {
+   "name": "Distributed",
+   "version": ""
+  },
+  {
+   "name": "InteractiveUtils",
+   "version": ""
+  },
+  {
+   "name": "Logging",
+   "version": ""
+  },
+  {
+   "name": "Markdown",
+   "version": ""
+  },
+  {
+   "name": "Mmap",
+   "version": ""
+  },
+  {
+   "name": "Printf",
+   "version": ""
+  },
+  {
+   "name": "Serialization",
+   "version": ""
+  },
+  {
+   "name": "Sockets",
+   "version": ""
+  },
+  {
+   "name": "Test",
+   "version": ""
+  },
+  {
+   "name": "Unicode",
+   "version": ""
+  },
+  {
+   "name": "JSON",
+   "version": "0.20.0"
+  },
+  {
+   "name": "Base64",
+   "version": "unknown"
+  },
+  {
+   "name": "Dates",
+   "version": "unknown"
+  },
+  {
+   "name": "Distributed",
+   "version": "unknown"
+  },
+  {
+   "name": "InteractiveUtils",
+   "version": "unknown"
+  },
+  {
+   "name": "Logging",
+   "version": "unknown"
+  },
+  {
+   "name": "Markdown",
+   "version": "unknown"
+  },
+  {
+   "name": "Mmap",
+   "version": "unknown"
+  },
+  {
+   "name": "Printf",
+   "version": "unknown"
+  },
+  {
+   "name": "Random",
+   "version": "unknown"
+  },
+  {
+   "name": "Serialization",
+   "version": "unknown"
+  },
+  {
+   "name": "Sockets",
+   "version": "unknown"
+  },
+  {
+   "name": "Test",
+   "version": "unknown"
+  },
+  {
+   "name": "Unicode",
+   "version": "unknown"
+  },
+  {
+   "name": "Test",
+   "version": "unknown"
+  },
+  {
+   "name": "Base64",
+   "version": "unknown"
+  },
+  {
+   "name": "Distributed",
+   "version": "unknown"
+  },
+  {
+   "name": "InteractiveUtils",
+   "version": "unknown"
+  },
+  {
+   "name": "Logging",
+   "version": "unknown"
+  },
+  {
+   "name": "Markdown",
+   "version": "unknown"
+  },
+  {
+   "name": "Random",
+   "version": "unknown"
+  },
+  {
+   "name": "Serialization",
+   "version": "unknown"
+  },
+  {
+   "name": "Sockets",
+   "version": "unknown"
+  },
+  {
+   "name": "Example",
+   "version": "0.4.0"
+  },
+  {
+   "name": "Example",
+   "version": "0.5.1"
+  },
+  {
+   "name": "Base64",
+   "version": ""
+  },
+  {
+   "name": "Distributed",
+   "version": ""
+  },
+  {
+   "name": "InteractiveUtils",
+   "version": ""
+  },
+  {
+   "name": "Logging",
+   "version": ""
+  },
+  {
+   "name": "Markdown",
+   "version": ""
+  },
+  {
+   "name": "Random",
+   "version": ""
+  },
+  {
+   "name": "Serialization",
+   "version": ""
+  },
+  {
+   "name": "Sockets",
+   "version": ""
+  },
+  {
+   "name": "Test",
+   "version": ""
+  },
+  {
+   "name": "BenchmarkTools",
+   "version": "0.5.0"
+  },
+  {
+   "name": "PkgBenchmark",
+   "version": "0.2.10"
+  },
+  {
+   "name": "Random",
+   "version": "unknown"
+  },
+  {
+   "name": "StableRNGs",
+   "version": "0.1.1"
+  },
+  {
+   "name": "TOML",
+   "version": "0.1.0"
+  },
+  {
+   "name": "AbstractTrees",
+   "version": "0.3.3"
+  },
+  {
+   "name": "Base64",
+   "version": "unknown"
+  },
+  {
+   "name": "Dates",
+   "version": "unknown"
+  },
+  {
+   "name": "Distributed",
+   "version": "unknown"
+  },
+  {
+   "name": "InteractiveUtils",
+   "version": "unknown"
+  },
+  {
+   "name": "JSON",
+   "version": "0.21.0"
+  },
+  {
+   "name": "LeftChildRightSiblingTrees",
+   "version": "0.1.2"
+  },
+  {
+   "name": "LibGit2",
+   "version": "unknown"
+  },
+  {
+   "name": "Libdl",
+   "version": "unknown"
+  },
+  {
+   "name": "LinearAlgebra",
+   "version": "unknown"
+  },
+  {
+   "name": "Logging",
+   "version": "unknown"
+  },
+  {
+   "name": "Markdown",
+   "version": "unknown"
+  },
+  {
+   "name": "Mmap",
+   "version": "unknown"
+  },
+  {
+   "name": "Parsers",
+   "version": "1.0.10"
+  },
+  {
+   "name": "Pkg",
+   "version": "unknown"
+  },
+  {
+   "name": "Printf",
+   "version": "unknown"
+  },
+  {
+   "name": "ProgressLogging",
+   "version": "0.1.3"
+  },
+  {
+   "name": "REPL",
+   "version": "unknown"
+  },
+  {
+   "name": "SHA",
+   "version": "unknown"
+  },
+  {
+   "name": "Serialization",
+   "version": "unknown"
+  },
+  {
+   "name": "Sockets",
+   "version": "unknown"
+  },
+  {
+   "name": "SparseArrays",
+   "version": "unknown"
+  },
+  {
+   "name": "Statistics",
+   "version": "unknown"
+  },
+  {
+   "name": "TerminalLoggers",
+   "version": "0.1.2"
+  },
+  {
+   "name": "Test",
+   "version": "unknown"
+  },
+  {
+   "name": "UUIDs",
+   "version": "unknown"
+  },
+  {
+   "name": "Unicode",
+   "version": "unknown"
+  },
+  {
+   "name": "Documenter",
+   "version": "0.25.1"
+  },
+  {
+   "name": "TOML",
+   "version": "0.1.0"
+  },
+  {
+   "name": "Base64",
+   "version": "unknown"
+  },
+  {
+   "name": "Dates",
+   "version": "unknown"
+  },
+  {
+   "name": "Distributed",
+   "version": "unknown"
+  },
+  {
+   "name": "DocStringExtensions",
+   "version": "0.8.2"
+  },
+  {
+   "name": "InteractiveUtils",
+   "version": "unknown"
+  },
+  {
+   "name": "JSON",
+   "version": "0.21.0"
+  },
+  {
+   "name": "LibGit2",
+   "version": "unknown"
+  },
+  {
+   "name": "Libdl",
+   "version": "unknown"
+  },
+  {
+   "name": "Logging",
+   "version": "unknown"
+  },
+  {
+   "name": "Markdown",
+   "version": "unknown"
+  },
+  {
+   "name": "Mmap",
+   "version": "unknown"
+  },
+  {
+   "name": "Parsers",
+   "version": "1.0.10"
+  },
+  {
+   "name": "Pkg",
+   "version": "unknown"
+  },
+  {
+   "name": "Printf",
+   "version": "unknown"
+  },
+  {
+   "name": "REPL",
+   "version": "unknown"
+  },
+  {
+   "name": "Random",
+   "version": "unknown"
+  },
+  {
+   "name": "SHA",
+   "version": "unknown"
+  },
+  {
+   "name": "Serialization",
+   "version": "unknown"
+  },
+  {
+   "name": "Sockets",
+   "version": "unknown"
+  },
+  {
+   "name": "Test",
+   "version": "unknown"
+  },
+  {
+   "name": "UUIDs",
+   "version": "unknown"
+  },
+  {
+   "name": "Unicode",
+   "version": "unknown"
+  },
+  {
+   "name": "BenchmarkTools",
+   "version": "0.5.0"
+  },
+  {
+   "name": "CodecZlib",
+   "version": "0.7.0"
+  },
+  {
+   "name": "Printf",
+   "version": "unknown"
+  },
+  {
+   "name": "Random",
+   "version": "unknown"
+  },
+  {
+   "name": "Tar",
+   "version": "1.3.1"
+  },
+  {
+   "name": "TranscodingStreams",
+   "version": "0.9.5"
+  },
+  {
+   "name": "Base64",
+   "version": "unknown"
+  },
+  {
+   "name": "Dates",
+   "version": "unknown"
+  },
+  {
+   "name": "Distributed",
+   "version": "unknown"
+  },
+  {
+   "name": "InteractiveUtils",
+   "version": "unknown"
+  },
+  {
+   "name": "JSON",
+   "version": "0.21.0"
+  },
+  {
+   "name": "LibGit2",
+   "version": "unknown"
+  },
+  {
+   "name": "Libdl",
+   "version": "unknown"
+  },
+  {
+   "name": "LinearAlgebra",
+   "version": "unknown"
+  },
+  {
+   "name": "Logging",
+   "version": "unknown"
+  },
+  {
+   "name": "Markdown",
+   "version": "unknown"
+  },
+  {
+   "name": "Mmap",
+   "version": "unknown"
+  },
+  {
+   "name": "Parsers",
+   "version": "1.0.2"
+  },
+  {
+   "name": "Pkg",
+   "version": "unknown"
+  },
+  {
+   "name": "REPL",
+   "version": "unknown"
+  },
+  {
+   "name": "SHA",
+   "version": "unknown"
+  },
+  {
+   "name": "Serialization",
+   "version": "unknown"
+  },
+  {
+   "name": "Sockets",
+   "version": "unknown"
+  },
+  {
+   "name": "SparseArrays",
+   "version": "unknown"
+  },
+  {
+   "name": "Statistics",
+   "version": "unknown"
+  },
+  {
+   "name": "Test",
+   "version": "unknown"
+  },
+  {
+   "name": "UUIDs",
+   "version": "unknown"
+  },
+  {
+   "name": "Unicode",
+   "version": "unknown"
+  },
+  {
+   "name": "Zlib_jll",
+   "version": "1.2.11+9"
+  },
+  {
+   "name": "Random",
+   "version": "unknown"
+  },
+  {
+   "name": "Foreign",
+   "version": "0.1.0"
+  },
+  {
+   "name": "Libdl",
+   "version": "1.8.3"
+  },
+  {
+   "name": "Libdl",
+   "version": "1.9.0-DEV"
+  },
+  {
+   "name": "Foreign",
+   "version": "0.1.0"
+  },
+  {
+   "name": "Libdl",
+   "version": "1.8.3"
+  },
+  {
+   "name": "CyclicExtensions",
+   "version": "0.1.0"
+  },
+  {
+   "name": "ExtDep",
+   "version": "0.1.0"
+  },
+  {
+   "name": "SomeOtherPackage",
+   "version": "0.1.0"
+  },
+  {
+   "name": "SomePackage",
+   "version": "0.1.0"
+  },
+  {
+   "name": "ExtDep",
+   "version": "0.1.0"
+  },
+  {
+   "name": "SomeOtherPackage",
+   "version": "0.1.0"
+  },
+  {
+   "name": "SomePackage",
+   "version": "0.1.0"
+  },
+  {
+   "name": "ExtDep",
+   "version": "0.1.0"
+  },
+  {
+   "name": "ExtDep2",
+   "version": "0.1.0"
+  },
+  {
+   "name": "SomePackage",
+   "version": "0.1.0"
+  },
+  {
+   "name": "SomeOtherPackage",
+   "version": "0.1.0"
+  },
+  {
+   "name": "ExtDep",
+   "version": "0.1.0"
+  },
+  {
+   "name": "HasExtensions",
+   "version": "0.1.0"
+  },
+  {
+   "name": "SomePackage",
+   "version": "0.1.0"
+  },
+  {
+   "name": "SomeOtherPackage",
+   "version": "0.1.0"
+  },
+  {
+   "name": "ExtDep",
+   "version": "0.1.0"
+  },
+  {
+   "name": "HasExtensions",
+   "version": "0.2.0"
+  },
+  {
+   "name": "SomePackage",
+   "version": "0.1.0"
+  },
+  {
+   "name": "SomeOtherPackage",
+   "version": "0.1.0"
+  },
+  {
+   "name": "ExtDep",
+   "version": "0.1.0"
+  },
+  {
+   "name": "SomeOtherPackage",
+   "version": "0.1.0"
+  },
+  {
+   "name": "SomePackage",
+   "version": "0.1.0"
+  },
+  {
+   "name": "ExtDep",
+   "version": "0.1.0"
+  },
+  {
+   "name": "ExtDep2",
+   "version": "0.1.0"
+  },
+  {
+   "name": "ExtDep3",
+   "version": "0.1.0"
+  },
+  {
+   "name": "HasExtensions",
+   "version": "0.1.0"
+  },
+  {
+   "name": "SomeOtherPackage",
+   "version": "0.1.0"
+  },
+  {
+   "name": "SomePackage",
+   "version": "0.1.0"
+  },
+  {
+   "name": "ExtDep3",
+   "version": "0.1.0"
+  },
+  {
+   "name": "DepWithParentExt",
+   "version": "0.1.0"
+  },
+  {
+   "name": "Bar",
+   "version": "unknown"
+  },
+  {
+   "name": "Foo",
+   "version": "unknown"
+  },
+  {
+   "name": "Baz",
+   "version": "unknown"
+  },
+  {
+   "name": "Foo",
+   "version": "unknown"
+  },
+  {
+   "name": "Qux",
+   "version": "unknown"
+  },
+  {
+   "name": "LibGit2",
+   "version": "1.11.0"
+  },
+  {
+   "name": "NetworkOptions",
+   "version": "1.2.0"
+  },
+  {
+   "name": "Printf",
+   "version": "1.11.0"
+  },
+  {
+   "name": "SHA",
+   "version": "0.7.0"
+  },
+  {
+   "name": "Unicode",
+   "version": "1.11.0"
+  }
+ ],
+ "PackagesListed": true
+}

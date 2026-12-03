@@ -1,0 +1,1434 @@
+=== d3-bruin-data-bruin  Rebase #1
+G6_new_packages: new critical/high in packages new to the image: CVE-2026-119373 in libsqlite3-0, CVE-2026-119374 in libsqlite3-0, CVE-2026-119379 in libsqlite3-0
+- FROM debian:12.8-slim
++ FROM debian:13-slim
+  
+  RUN apt-get update && apt-get install -y curl git
+  
+  RUN  adduser --disabled-password --gecos '' bruin
+  
+  USER bruin
+  
+  ARG VERSION=latest
+  
+  RUN curl -LsSf https://raw.githubusercontent.com/bruin-data/bruin/refs/heads/main/install.sh | sh -s -- -d ${VERSION}
+  
+  ENV PATH="/home/bruin/.local/bin:${PATH}"
+  
+  CMD ["bruin"]
+
+=== d3-hanxi-xiaomusic-builder  Rebase #1
+G6_new_packages: new critical/high in packages new to the image: CVE-2026-114613 in msgpack, CVE-2026-97687 in urllib3, CVE-2026-97689 in urllib3, GHSA-6v7p-g79w-8964 in msgpack
+  FROM python:3.10.18-alpine3.22 AS builder
+  
+  RUN apk add --no-cache --virtual .build-deps build-base python3-dev libffi-dev openssl-dev zlib-dev jpeg-dev libc6-compat gcc musl-dev
+  RUN pip install -U pdm
+  ENV PDM_CHECK_UPDATE=false
+  WORKDIR /app
+  COPY pyproject.toml README.md ./
+  
+  RUN pdm install --prod --no-editable
+  
+- FROM python:3.10.18-alpine3.22
++ FROM python:3.13-alpine3.24
+  
+  WORKDIR /app
+  
+  COPY --from=builder /app/.venv ./.venv
+  
+  COPY xiaomusic/ ./xiaomusic/
+  COPY plugins/ ./plugins/
+  COPY holiday/ ./holiday/
+  COPY xiaomusic.py .
+
+=== d3-marcopiovanello-yt-dlp-web-ui  Rebase #1
+G6_new_packages: new critical/high in packages new to the image: CVE-2025-47273 in setuptools, CVE-2026-114613 in msgpack, CVE-2026-97687 in urllib3, CVE-2026-97689 in urllib3, GHSA-6v7p-g79w-8964 in msgpack
++ # sleeko: these values of the original looked like secrets and were removed before
++ # it was sent to the model; they are not restored, and read __REDACTED__ below:
++ #   ENV JWT_SECRET (line 40)
++ # Set them again before building, preferably as build secrets
++ # (RUN --mount=type=secret) rather than as ENV or ARG values in the image.
+  # Node (pnpm) ------------------------------------------------------------------
+  FROM node:22-slim AS ui
+  ENV PNPM_HOME="/pnpm"
+  ENV PATH="$PNPM_HOME:$PATH"
+  RUN corepack prepare pnpm@10.0.0 --activate && corepack enable
+  COPY . /usr/src/yt-dlp-webui
+  
+  WORKDIR /usr/src/yt-dlp-webui/frontend
+  
+  RUN rm -rf node_modules
+  
+  RUN pnpm install
+  RUN pnpm run build
+  # -----------------------------------------------------------------------------
+  
+  # Go --------------------------------------------------------------------------
+  FROM golang AS build
+  
+  WORKDIR /usr/src/yt-dlp-webui
+  
+  COPY . .
+  COPY --from=ui /usr/src/yt-dlp-webui/frontend /usr/src/yt-dlp-webui/frontend
+  
+  RUN CGO_ENABLED=0 GOOS=linux go build -o yt-dlp-webui
+  # -----------------------------------------------------------------------------
+  
+  # Runtime ---------------------------------------------------------------------
+- FROM python:3.13.2-alpine3.21
++ FROM python:3.13-alpine3.24
+  
+  RUN apk update && \
+  apk add ffmpeg ca-certificates curl wget gnutls && \
+  pip install "yt-dlp[default,curl-cffi,mutagen,pycryptodomex,phantomjs,secretstorage]"
+  
+  VOLUME /downloads /config
+  
+  WORKDIR /app
+  
+  COPY --from=build /usr/src/yt-dlp-webui/yt-dlp-webui /app
+  
+- ENV JWT_SECRET=secret
++ ENV JWT_SECRET=__REDACTED__
+  
+  EXPOSE 3033
+  ENTRYPOINT [ "./yt-dlp-webui" , "--out", "/downloads", "--conf", "/config/config.yml", "--db", "/config/local.db" ]
+
+=== d3-markqvist-nomadnet  Rebase #1
+G5_behaviour: smoke test: exited with code 1 within 10s, want it running or exit code 0: Traceback (most recent call last):
+  File "/opt/venv/bin/nomadnet", line 5, in <module>
+    from nomadnet.nomadnet import main
+ModuleNotFoundError: No module named 'nomadnet'
+G6_new_packages: new critical/high in packages new to the image: CVE-2025-47273 in setuptools, CVE-2026-114613 in msgpack, CVE-2026-97687 in urllib3, CVE-2026-97689 in urllib3, GHSA-6v7p-g79w-8964 in msgpack
+  FROM python:3.12-alpine as build
+  
+  RUN apk add --no-cache build-base linux-headers libffi-dev cargo
+  
+  # Create a virtualenv that we'll copy to the published image
+  RUN python -m venv /opt/venv
+  ENV PATH="/opt/venv/bin:$PATH"
+  RUN pip3 install setuptools-rust pyopenssl cryptography
+  
+  COPY . /app/
+  RUN cd /app/ && pip3 install .
+  
+  # Use multi-stage build, as we don't need rust compilation on the final image
+- FROM python:3.12-alpine
++ FROM python:3.13-alpine3.24
+  
+  LABEL org.opencontainers.image.documentation="https://github.com/markqvist/NomadNet#nomad-network-daemon-with-docker"
+  
+  ENV PATH="/opt/venv/bin:$PATH"
+  ENV PYTHONUNBUFFERED="yes"
+  COPY --from=build /opt/venv /opt/venv
+  
+  VOLUME /root/.reticulum
+  VOLUME /root/.nomadnetwork
+  
+  ENTRYPOINT ["nomadnet"]
+  CMD ["--daemon"]
+
+=== d3-vogler-free-games-claimer  Rebase #1
+G4_build: docker build: exit code 1:   35 | >>>       libcairo2 \
+  36 | >>>       libgdk-pixbuf-2.0-0 \
+  37 | >>>       libdbus-glib-1-2 \
+  38 | >>>       libxcursor1 \
+  39 | >>>     && apt-get autoremove -y \
+  40 | >>>     && apt-get clean \
+  41 | >>>     && rm -rf \
+  42 | >>>       /tmp/* \
+  43 | >>>       /usr/share/doc/* \
+  44 | >>>       /var/cache/* \
+  45 | >>>       /var/lib/apt/lists/* \
+  46 | >>>       /var/tmp/*
+  47 |     
+--------------------
+ERROR: failed to build: failed to solve: process "/bin/bash -o pipefail -c apt-get update     && apt-get install --no-install-recommends -y curl ca-certificates gnupg     && mkdir -p /etc/apt/keyrings     && curl -fsSL https://deb.nodesource.com/gpgkey/nodesource-repo.gpg.key | gpg --dearmor -o /etc/apt/keyrings/nodesource.gpg     && echo \"deb [signed-by=/etc/apt/keyrings/nodesource.gpg] https://deb.nodesource.com/node_20.x nodistro main\" | tee /etc/apt/sources.list.d/nodesource.list     && apt-get update     && apt-get install --no-install-recommends -y       nodejs       xvfb       x11vnc       tini       novnc websockify       dos2unix       python3-pip     && apt-get install --no-install-recommends -y       libgtk-3-0       libasound2       libxcomposite1       libpangocairo-1.0-0       libpango-1.0-0       libatk1.0-0       libcairo-gobject2       libcairo2       libgdk-pixbuf-2.0-0       libdbus-glib-1-2       libxcursor1     && apt-get autoremove -y     && apt-get clean     && rm -rf       /tmp/*       /usr/share/doc/*       /var/cache/*       /var/lib/apt/lists/*       /var/tmp/*" did not complete successfully: exit code: 100
+  # FROM mcr.microsoft.com/playwright:v1.20.0
+  # Partially from https://github.com/microsoft/playwright/blob/main/utils/docker/Dockerfile.focal
+- FROM ubuntu:jammy
++ FROM ubuntu:24.04
+  
+  # Configuration variables are at the end!
+  
+  # https://github.com/hadolint/hadolint/wiki/DL4006
+  SHELL ["/bin/bash", "-o", "pipefail", "-c"]
+  ARG DEBIAN_FRONTEND=noninteractive
+  
+  # Install up-to-date node & npm, deps for virtual screen & noVNC, firefox, pip for apprise.
+  RUN apt-get update \
+      && apt-get install --no-install-recommends -y curl ca-certificates gnupg \
+      && mkdir -p /etc/apt/keyrings \
+      && curl -fsSL https://deb.nodesource.com/gpgkey/nodesource-repo.gpg.key | gpg --dearmor -o /etc/apt/keyrings/nodesource.gpg \
+      && echo "deb [signed-by=/etc/apt/keyrings/nodesource.gpg] https://deb.nodesource.com/node_20.x nodistro main" | tee /etc/apt/sources.list.d/nodesource.list \
+      && apt-get update \
+      && apt-get install --no-install-recommends -y \
+        nodejs \
+        xvfb \
+        x11vnc \
+        tini \
+        novnc websockify \
+        dos2unix \
+        python3-pip \
+      # && npx playwright install-deps firefox \
+      && apt-get install --no-install-recommends -y \
+        libgtk-3-0 \
+        libasound2 \
+        libxcomposite1 \
+        libpangocairo-1.0-0 \
+        libpango-1.0-0 \
+        libatk1.0-0 \
+        libcairo-gobject2 \
+        libcairo2 \
+        libgdk-pixbuf-2.0-0 \
+        libdbus-glib-1-2 \
+        libxcursor1 \
+      && apt-get autoremove -y \
+      && apt-get clean \
+      && rm -rf \
+        /tmp/* \
+        /usr/share/doc/* \
+        /var/cache/* \
+        /var/lib/apt/lists/* \
+        /var/tmp/*
+  
+  # RUN node --version
+  # RUN npm --version
+  
+  RUN ln -s /usr/share/novnc/vnc_auto.html /usr/share/novnc/index.html
+  RUN pip install --no-cache-dir apprise
+  
+  WORKDIR /fgc
+  COPY package*.json ./
+  
+  # Playwright installs patched firefox to ~/.cache/ms-playwright/firefox-*
+  # Requires some system deps to run (see inlined install-deps above).
+  RUN npm install
+  # Old: PLAYWRIGHT_SKIP_BROWSER_DOWNLOAD + install firefox (had to be done after `npm install` to get the correct version). Now: playwright-firefox as npm dep and `npm install` will only install that.
+  # From 1.38 Playwright will no longer install browser automatically for playwright, but apparently still for playwright-firefox: https://github.com/microsoft/playwright/releases/tag/v1.38.0
+  # RUN npx playwright install firefox
+  
+  COPY . .
+  
+  # Shell scripts need Linux line endings. On Windows, git might be configured to check out dos/CRLF line endings, so we convert them for those people in case they want to build the image. They could also use --config core.autocrlf=input
+  RUN dos2unix ./*.sh && chmod +x ./*.sh
+  COPY docker-entrypoint.sh /usr/local/bin/
+  
+  ARG COMMIT=""
+  ARG BRANCH=""
+  ARG NOW=""
+  ENV COMMIT=${COMMIT}
+  ENV BRANCH=${BRANCH}
+  ENV NOW=${NOW}
+  
+  # added by docker/metadata-action using data from GitHub
+  # LABEL org.opencontainers.image.title="free-games-claimer" \
+  #       org.opencontainers.image.url="https://github.com/vogler/free-games-claimer" \
+  #       org.opencontainers.image.source="https://github.com/vogler/free-games-claimer"
+  
+  # Configure VNC via environment variables:
+  ENV VNC_PORT=5900
+  ENV NOVNC_PORT=6080
+  EXPOSE 5900
+  EXPOSE 6080
+  
+  # Configure Xvfb via environment variables:
+  ENV WIDTH=1920
+  ENV HEIGHT=1080
+  ENV DEPTH=24
+  
+  # Show browser instead of running headless
+  ENV SHOW=1
+  
+  # Script to setup display server & VNC is always executed.
+  ENTRYPOINT ["docker-entrypoint.sh"]
+  # Default command to run. This is replaced by appending own command, e.g. `docker run ... node prime-gaming` to only run this script.
+  CMD node epic-games; node prime-gaming; node gog
+
+=== demo-django  Rebase #1
+G5_behaviour: smoke test: exited with code 1 within 10s, want it running or exit code 0: File "/usr/local/lib/python3.13/importlib/__init__.py", line 88, in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<frozen importlib._bootstrap>", line 1404, in _gcd_import
+  File "<frozen importlib._bootstrap>", line 1369, in _find_and_load
+  File "<frozen importlib._bootstrap>", line 1340, in _find_and_load_unlocked
+  File "<frozen importlib._bootstrap>", line 935, in _load_unlocked
+  File "<frozen importlib._bootstrap_external>", line 1027, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/app/example/settings.py", line 15, in <module>
+    from environs import Env
+  File "/usr/local/lib/python3.13/site-packages/environs/__init__.py", line 21, in <module>
+    MARSHMALLOW_VERSION_INFO = tuple(int(part) for part in ma.__version__.split(".") if part.isdigit())
+                                                           ^^^^^^^^^^^^^^
+AttributeError: module 'marshmallow' has no attribute '__version__'
+G6_new_packages: new critical/high in packages new to the image: CVE-2026-114613 in msgpack, CVE-2026-97687 in urllib3, CVE-2026-97689 in urllib3, GHSA-6v7p-g79w-8964 in msgpack
+  # syntax=docker/dockerfile:1.4
+  
+- FROM --platform=$BUILDPLATFORM python:3.7-alpine AS builder
++ FROM --platform=$BUILDPLATFORM python:3.13-alpine3.24 AS builder
+  EXPOSE 8000
+  WORKDIR /app 
+  COPY requirements.txt /app
+  RUN pip3 install -r requirements.txt --no-cache-dir
+  COPY . /app 
+  ENTRYPOINT ["python3"] 
+  CMD ["manage.py", "runserver", "0.0.0.0:8000"]
+  
+  FROM builder as dev-envs
+  RUN <<EOF
+  apk update
+  apk add git
+  EOF
+  
+  RUN <<EOF
+  addgroup -S docker
+  adduser -S --shell /bin/bash --ingroup docker vscode
+  EOF
+  # install Docker tools (cli, buildx, compose)
+  COPY --from=gloursdocker/docker / /
+  CMD ["manage.py", "runserver", "0.0.0.0:8000"]
+
+=== demo-flask  Rebase #1
+G6_new_packages: new critical/high in packages new to the image: CVE-2025-47273 in setuptools, CVE-2026-114613 in msgpack, CVE-2026-97687 in urllib3, CVE-2026-97689 in urllib3, GHSA-6v7p-g79w-8964 in msgpack
+  # syntax=docker/dockerfile:1.4
+- FROM --platform=$BUILDPLATFORM python:3.10-alpine AS builder
++ FROM --platform=$BUILDPLATFORM python:3.13-alpine3.24 AS builder
+  
+  WORKDIR /app
+  
+  COPY requirements.txt /app
+  RUN --mount=type=cache,target=/root/.cache/pip \
+      pip3 install -r requirements.txt
+  
+  COPY . /app
+  
+  ENTRYPOINT ["python3"]
+  CMD ["app.py"]
+  
+  FROM builder as dev-envs
+  
+  RUN <<EOF
+  apk update
+  apk add git
+  EOF
+  
+  RUN <<EOF
+  addgroup -S docker
+  adduser -S --shell /bin/bash --ingroup docker vscode
+  EOF
+  # install Docker tools (cli, buildx, compose)
+  COPY --from=gloursdocker/docker / /
+
+=== f4d-bump-sh-github-action  Rebase #1
+G6_new_packages: new critical/high in packages new to the image: CVE-2025-61594 in uri
+- FROM ruby:2.6
++ FROM ruby:2.7-bullseye
+  COPY entrypoint.sh /entrypoint.sh
+  ENTRYPOINT ["/entrypoint.sh"]
+
+=== f4d-centerforopenscience-cas-overlay  Rebase #1
+G4_build: docker build: exit code 1: 82.60 [ERROR] For more information about the errors and possible solutions, please read the following articles:
+82.60 [ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/PluginConfigurationException
+------
+
+ [33m1 warning found (use docker --debug to expand):
+[0m - LegacyKeyValueFormat: "ENV key=value" should be used instead of legacy "ENV key value" format (line 8)
+Dockerfile:13
+--------------------
+  11 |     ENV MAVEN_OPTS=-Dmaven.repo.local=/root/.m2repo/
+  12 |     
+  13 | >>> RUN mvn clean package -P nocheck
+  14 |     
+  15 |     ### Dist
+--------------------
+ERROR: failed to build: failed to solve: process "/bin/sh -c mvn clean package -P nocheck" did not complete successfully: exit code: 1
+- FROM maven:3.3-jdk-8 AS app
++ FROM maven:3.6-jdk-8 AS app
+  
+  RUN mkdir -p /code
+  WORKDIR /code
+  COPY ./ /code
+  
+  ARG GIT_COMMIT=
+  ENV GIT_COMMIT ${GIT_COMMIT}
+  
+  # Artifact caching for Multi-stage Builds : https://github.com/carlossg/docker-maven/issues/36
+  ENV MAVEN_OPTS=-Dmaven.repo.local=/root/.m2repo/
+  
+  RUN mvn clean package -P nocheck
+  
+  ### Dist
+  FROM jetty:9.3-jre8-alpine AS dist
+  
+  USER root
+  
+  COPY ./etc/cas.properties ./etc/institutions-auth.xsl ./etc/log4j2.xml /etc/cas/
+  COPY ./etc/services /etc/cas/services
+  RUN mkdir -p /home/jetty \
+      && chown -R jetty:jetty /home/jetty /etc/cas
+  
+  USER jetty
+  
+  COPY --from=app /code/cas-server-webapp/target/cas.war /var/lib/jetty/webapps/
+  
+  RUN java -jar "$JETTY_HOME/start.jar" --add-to-startd=http-forwarded \
+      && java -jar "$JETTY_HOME/start.jar" --add-to-startd=rewrite \
+      && sed -i \
+          -e "s|^osf.api.institutions.auth.xslLocation=.*|osf.api.institutions.auth.xslLocation=file:/etc/cas/institutions-auth.xsl|" \
+          -e "s|^log4j.config.location=.*|log4j.config.location=file:/etc/cas/log4j2.xml|" \
+          -e "s|^service.registry.config.location=.*|service.registry.config.location=file:/etc/cas/services|" \
+          /etc/cas/cas.properties
+  
+  RUN echo \
+          '<?xml version="1.0" encoding="UTF-8"?> \
+          <!DOCTYPE Configure PUBLIC \
+              "-//Mort Bay Consulting//DTD Configure//EN" \
+              "http://www.eclipse.org/jetty/configure_9_0.dtd"> \
+          \
+          <Configure class="org.eclipse.jetty.webapp.WebAppContext"> \
+              <Set name="allowDuplicateFragmentNames">false</Set> \
+              <Set name="contextPath">/</Set> \
+              <Set name="war">/var/lib/jetty/webapps/cas.war</Set> \
+          \
+              <Call name="setAttribute"> \
+                  <Arg>org.eclipse.jetty.server.webapp.WebInfIncludeJarPattern</Arg> \
+                  <Arg>.*/spring-security[^/]*\.jar$|.*/spring-web[^/]*\.jar$|.*/classes/.*</Arg> \
+              </Call> \
+          \
+              <Call name="insertHandler"> \
+                  <Arg> \
+                      <New id="Rewrite" class="org.eclipse.jetty.rewrite.handler.RewriteHandler"> \
+                          <Set name="rewriteRequestURI"><Property name="jetty.rewrite.rewriteRequestURI" deprecated="rewrite.rewriteRequestURI" default="true"/></Set> \
+                          <Set name="rewritePathInfo"><Property name="jetty.rewrite.rewritePathInfo" deprecated="rewrite.rewritePathInfo" default="false"/></Set> \
+                          <Set name="originalPathAttribute"><Property name="jetty.rewrite.originalPathAttribute" deprecated="rewrite.originalPathAttribute" default="requestedPath"/></Set> \
+                          <Call name="addRule"> \
+                              <Arg> \
+                                  <New class="org.eclipse.jetty.rewrite.handler.HeaderPatternRule"> \
+                                      <Set name="pattern">/*</Set> \
+                                      <Set name="name">Cache-Control</Set> \
+                                      <Set name="value">no-cache,no-store,max-age=0,must-revalidate</Set> \
+                                  </New> \
+                              </Arg> \
+                          </Call> \
+                          <Call name="addRule"> \
+                              <Arg> \
+                                  <New class="org.eclipse.jetty.rewrite.handler.HeaderPatternRule"> \
+                                      <Set name="pattern">/*</Set> \
+                                      <Set name="name">Expires</Set> \
+                                      <Set name="value">Mon, 01 Jan 1990 00:00:00 GMT</Set> \
+                                  </New> \
+                              </Arg> \
+                          </Call> \
+                          <Call name="addRule"> \
+                              <Arg> \
+                                  <New class="org.eclipse.jetty.rewrite.handler.HeaderPatternRule"> \
+                                      <Set name="pattern">/*</Set> \
+                                      <Set name="name">Pragma</Set> \
+                                      <Set name="value">no-cache</Set> \
+                                  </New> \
+                              </Arg> \
+                          </Call> \
+                      </New> \
+                  </Arg> \
+              </Call> \
+          </Configure>' >> /var/lib/jetty/webapps/cas.xml
+  
+  CMD ["java","-jar","/usr/local/jetty/start.jar","-Dcas.properties.filepath=file:/etc/cas/cas.properties","-Dlog4j.configurationFile=file:/etc/cas/log4j2.xml"]
+  
+  ### Dev
+  FROM app AS dev
+  
+  RUN mvn install -P nocheck
+  
+  # WOKRAROUND: Force maven to install jetty/build dependencies
+  RUN mvn install jetty:help
+  
+  ENTRYPOINT []
+  
+  CMD ["/usr/bin/mvn", "-pl", "cas-server-webapp", "jetty:run"]
+
+=== f4d-chloerei-alipay-demo  Rebase #1
+G4_build: docker build: exit code 1: 0.425 	from /usr/local/bin/bundle:23:in `<main>'
+------
+
+ [33m2 warnings found (use docker --debug to expand):
+[0m - ConsistentInstructionCasing: Command 'Add' should match the case of the command majority (uppercase) (line 11)
+ - ConsistentInstructionCasing: Command 'Add' should match the case of the command majority (uppercase) (line 12)
+Dockerfile:13
+--------------------
+  11 |     Add Gemfile /app/Gemfile
+  12 |     Add Gemfile.lock /app/Gemfile.lock
+  13 | >>> RUN bundle
+  14 |     ADD . /app
+  15 |     
+--------------------
+ERROR: failed to build: failed to solve: process "/bin/sh -c bundle" did not complete successfully: exit code: 1
+- FROM ruby:2.4-alpine
++ FROM ruby:2.7-alpine3.16
+  
+  RUN apk add --no-cache \
+    build-base \
+    git \
+    nodejs \
+    tzdata
+  
+  WORKDIR /app
+  
+  Add Gemfile /app/Gemfile
+  Add Gemfile.lock /app/Gemfile.lock
+  RUN bundle
+  ADD . /app
+
+=== f4d-couchrest-couchrest-model  Rebase #1
+G6_new_packages: new critical/high in packages new to the image: CVE-2019-12290 in libidn2-dev, CVE-2019-20454 in libpcre2-8-0, CVE-2020-19498 in libheif1, CVE-2020-19499 in libheif1, CVE-2020-21598 in libde265-0, CVE-2020-23109 in libheif1, CVE-2020-25613 in webrick, CVE-2021-36409 in libde265-0, CVE-2021-41817 in date, CVE-2022-1586 in libpcre2-8-0, CVE-2022-1587 in libpcre2-8-0, CVE-2022-25308 in libfribidi0, CVE-2022-3204 in libunbound8, CVE-2022-47655 in libde265-0, CVE-2022-47664 in libde265-0, CVE-2022-47665 in libde265-0, CVE-2023-0996 in libheif1, CVE-2023-25221 in libde265-0, CVE-2023-27103 in libde265-0, CVE-2023-43887 in libde265-0, CVE-2023-49465 in libde265-0, CVE-2023-49467 in libde265-0, CVE-2023-49468 in libde265-0, CVE-2023-50387 in libunbound8, CVE-2023-50868 in libunbound8, CVE-2024-27280 in stringio, CVE-2026-27820 in zlib
+- FROM ruby:2.3
++ FROM ruby:2.5-buster
+  
+  ENV WORK_DIR /usr/lib/couchrest_model
+  
+  RUN mkdir -p $WORK_DIR
+  WORKDIR $WORK_DIR
+  
+  COPY . $WORK_DIR
+  
+  RUN bundle install --jobs=3 --retry=3
+
+=== f4d-cumulusrdf-cumulusrdf  Rebase #1
+G6_new_packages: new critical/high in packages new to the image: CVE-2019-12290 in libidn2-0, CVE-2019-20454 in libpcre2-8-0, CVE-2020-11080 in libnghttp2-14, CVE-2021-3520 in liblz4-1, CVE-2022-1586 in libpcre2-8-0, CVE-2022-1587 in libpcre2-8-0, CVE-2022-29599 in org.apache.maven.shared:maven-shared-utils, CVE-2022-3515 in libksba8, CVE-2022-47629 in libksba8, CVE-2023-44487 in libnghttp2-14
+- FROM maven:3.3-jdk-8
++ FROM maven:3.6-jdk-8
+  RUN useradd cumulusrdf -d /usr/src/app -m -s /bin/bash
+  ADD . /usr/src/app/
+  RUN chown -R cumulusrdf:cumulusrdf /usr/src/app
+  
+  USER cumulusrdf
+  WORKDIR /usr/src/app
+  RUN mvn -DskipTests install -Pcassandra2x-cql-full-tp-index 
+  WORKDIR cumulusrdf-web-module/
+  
+  EXPOSE 9090
+  ENTRYPOINT ["mvn"]
+  CMD ["farsandra:start", "cargo:run","-Pcassandra2x-cql-full-tp-index"]
+
+=== f4d-docker-hub-frolvlad-docker-alpine-python3  Rebase #1
+G4_build: docker build: exit code 1: Dockerfile:7
+--------------------
+   6 |     
+   7 | >>> RUN echo "**** install Python ****" && \
+   8 | >>>     apk add --no-cache python3 && \
+   9 | >>>     if [ ! -e /usr/bin/python ]; then ln -sf python3 /usr/bin/python ; fi && \
+  10 | >>>     \
+  11 | >>>     echo "**** install pip ****" && \
+  12 | >>>     python3 -m ensurepip && \
+  13 | >>>     rm -r /usr/lib/python*/ensurepip && \
+  14 | >>>     pip3 install --no-cache --upgrade pip setuptools wheel && \
+  15 | >>>     if [ ! -e /usr/bin/pip ]; then ln -s pip3 /usr/bin/pip ; fi
+  16 |     
+--------------------
+ERROR: failed to build: failed to solve: process "/bin/sh -c echo \"**** install Python ****\" &&     apk add --no-cache python3 &&     if [ ! -e /usr/bin/python ]; then ln -sf python3 /usr/bin/python ; fi &&         echo \"**** install pip ****\" &&     python3 -m ensurepip &&     rm -r /usr/lib/python*/ensurepip &&     pip3 install --no-cache --upgrade pip setuptools wheel &&     if [ ! -e /usr/bin/pip ]; then ln -s pip3 /usr/bin/pip ; fi" did not complete successfully: exit code: 1
+- FROM alpine:3.17
++ FROM alpine:3.21
+  
+  # This hack is widely applied to avoid python printing issues in docker containers.
+  # See: https://github.com/Docker-Hub-frolvlad/docker-alpine-python3/pull/13
+  ENV PYTHONUNBUFFERED=1
+  
+  RUN echo "**** install Python ****" && \
+      apk add --no-cache python3 && \
+      if [ ! -e /usr/bin/python ]; then ln -sf python3 /usr/bin/python ; fi && \
+      \
+      echo "**** install pip ****" && \
+      python3 -m ensurepip && \
+      rm -r /usr/lib/python*/ensurepip && \
+      pip3 install --no-cache --upgrade pip setuptools wheel && \
+      if [ ! -e /usr/bin/pip ]; then ln -s pip3 /usr/bin/pip ; fi
+
+=== f4d-dotenv-linter-dotenv-linter  Rebase #1
+G4_build: docker build: exit code 1: 45.87    Compiling idna_adapter v1.2.2
+46.42    Compiling idna v1.1.0
+48.00    Compiling url v2.5.9
+50.37    Compiling ureq v2.12.1
+52.40    Compiling update-informer v0.6.0
+52.42 Trace/breakpoint trap
+------
+Dockerfile:13
+--------------------
+  12 |     
+  13 | >>> RUN cargo build --release \
+  14 | >>>  && cargo install --target x86_64-unknown-linux-musl --path dotenv-linter
+  15 |     
+--------------------
+ERROR: failed to build: failed to solve: process "/bin/sh -c cargo build --release  && cargo install --target x86_64-unknown-linux-musl --path dotenv-linter" did not complete successfully: exit code: 133
+  FROM messense/rust-musl-cross:x86_64-musl AS builder
+  
+  WORKDIR /
+  
+  RUN cargo new dotenv-linter
+  COPY Cargo.toml ./
+  COPY dotenv-lookup dotenv-lookup
+  COPY dotenv-linter/Cargo.toml dotenv-linter/Cargo.toml
+  COPY dotenv-linter/src dotenv-linter/src
+  COPY dotenv-linter/benches dotenv-linter/benches
+  COPY .cargo .cargo
+  
+  RUN cargo build --release \
+   && cargo install --target x86_64-unknown-linux-musl --path dotenv-linter
+  
+  FROM scratch
+  COPY --from=builder /root/.cargo/bin/dotenv-linter /
+  ENTRYPOINT ["/dotenv-linter"]
+
+=== f4d-dsibilio-rsocket-demo  Rebase #1
+G6_new_packages: new critical/high in packages new to the image: CVE-2019-20454 in libpcre2-8-0, CVE-2022-1586 in libpcre2-8-0, CVE-2022-1587 in libpcre2-8-0
+- FROM maven:3.5-jdk-8
++ FROM maven:3.6-jdk-8
+  COPY ./pom.xml ./pom.xml
+  RUN mvn -B dependency:resolve dependency:resolve-plugins
+  COPY ./src ./src
+  RUN mvn package -DskipTests
+  RUN mv ./target/rsocket-demo-*.jar ./target/rsocket-demo.jar
+  ENV SPRING_PROFILES_ACTIVE=prod
+  CMD ["java", "-Djava.security.egd=file:/dev/./urandom", "-jar", "./target/rsocket-demo.jar"]
+
+=== f4d-eiriktsarpalis-typeshape  Rebase #1
+G6_new_packages: new critical/high in packages new to the image: CVE-2026-4878 in libcap2
+- FROM mcr.microsoft.com/dotnet/sdk:7.0-bullseye-slim
++ FROM mcr.microsoft.com/dotnet/sdk:7.0-bookworm-slim
+  
+  # allow pushing docs & tags using docker builds:
+  # pass git credentials using $GITHUB_TOKEN environment variable
+  ARG GIT_ASKPASS=/root/.git-askpass
+  ENV GIT_ASKPASS=$GIT_ASKPASS
+  RUN echo 'echo $GITHUB_TOKEN' > $GIT_ASKPASS && \
+  	chmod +x $GIT_ASKPASS
+  
+  # configure git name & email using params
+  ARG GIT_USER_NAME
+  ARG GIT_USER_EMAIL
+  RUN git config --global user.name "$GIT_USER_NAME" && \
+  	git config --global user.email "$GIT_USER_EMAIL"
+  
+  WORKDIR /app
+  COPY . .
+  
+  ENV TARGET=Bundle
+  CMD ./build.sh -t $TARGET
+
+=== f4d-elixir-waffle-waffle-ecto  Rebase #1
+G4_build: docker build: exit code 1: 7.483     (elixir 1.17.3) lib/file.ex:380: File.read!/1
+7.483     /srv/app/deps/decimal/mix.exs:1: (module)
+------
+
+ [33m1 warning found (use docker --debug to expand):
+[0m - JSONArgsRecommended: JSON arguments recommended for CMD to prevent unintended behavior related to OS signals (line 14)
+Dockerfile:12
+--------------------
+  10 |     ENV MIX_ENV=test
+  11 |     
+  12 | >>> RUN mix deps.get && mix deps.compile
+  13 |     
+  14 |     CMD mix test
+--------------------
+ERROR: failed to build: failed to solve: process "/bin/sh -c mix deps.get && mix deps.compile" did not complete successfully: exit code: 1
+- FROM elixir:1.11-alpine
++ FROM elixir:1.17-alpine
+  
+  RUN mix local.hex --force && \
+      mix local.rebar --force
+  
+  WORKDIR /srv/app
+  
+  COPY . .
+  
+  ENV MIX_ENV=test
+  
+  RUN mix deps.get && mix deps.compile
+  
+  CMD mix test
+
+=== f4d-errbit-errbit  Rebase #1
+G4_build: docker build: exit code 1: [0m - LegacyKeyValueFormat: "ENV key=value" should be used instead of legacy "ENV key value" format (line 42)
+ - LegacyKeyValueFormat: "ENV key=value" should be used instead of legacy "ENV key value" format (line 38)
+ - LegacyKeyValueFormat: "ENV key=value" should be used instead of legacy "ENV key value" format (line 40)
+Dockerfile:25
+--------------------
+  24 |     
+  25 | >>> RUN apk add --no-cache --virtual build-dependencies build-base \
+  26 | >>>   && bundle config build.nokogiri --use-system-libraries \
+  27 | >>>   && bundle config set without 'test development no_docker' \
+  28 | >>>   && bundle install -j "$(getconf _NPROCESSORS_ONLN)" --retry 5 \
+  29 | >>>   && bundle clean --force \
+  30 | >>>   && apk del build-dependencies
+  31 |     
+--------------------
+ERROR: failed to build: failed to solve: process "/bin/sh -c apk add --no-cache --virtual build-dependencies build-base   && bundle config build.nokogiri --use-system-libraries   && bundle config set without 'test development no_docker'   && bundle install -j \"$(getconf _NPROCESSORS_ONLN)\" --retry 5   && bundle clean --force   && apk del build-dependencies" did not complete successfully: exit code: 18
+- FROM ruby:2.7.6-alpine
++ FROM ruby:2.7-alpine3.16
+  LABEL maintainer="David Papp <david@ghostmonitor.com>"
+  
+  ENV RUBYGEMS_VERSION=3.3.21
+  ENV BUNDLER_VERSION=2.3.21
+  
+  WORKDIR /app
+  
+  # throw errors if Gemfile has been modified since Gemfile.lock
+  RUN echo "gem: --no-document" >> /etc/gemrc \
+    && bundle config --global frozen 1 \
+    && bundle config --global disable_shared_gems false \
+    && gem update --system "$RUBYGEMS_VERSION" \
+    && gem install bundler --version "$BUNDLER_VERSION" \
+    && apk add --no-cache \
+      curl \
+      less \
+      libxml2-dev \
+      libxslt-dev \
+      nodejs \
+      tzdata
+  
+  COPY [".ruby-version", "Gemfile", "Gemfile.lock", "/app/"]
+  
+  RUN apk add --no-cache --virtual build-dependencies build-base \
+    && bundle config build.nokogiri --use-system-libraries \
+    && bundle config set without 'test development no_docker' \
+    && bundle install -j "$(getconf _NPROCESSORS_ONLN)" --retry 5 \
+    && bundle clean --force \
+    && apk del build-dependencies
+  
+  COPY . /app
+  
+  RUN RAILS_ENV=production bundle exec rake assets:precompile \
+    && rm -rf /app/tmp/* \
+    && chmod 777 /app/tmp
+  
+  ENV RAILS_ENV production
+  
+  ENV RAILS_LOG_TO_STDOUT true
+  
+  ENV RAILS_SERVE_STATIC_FILES true
+  
+  EXPOSE 8080
+  
+  HEALTHCHECK CMD curl --fail "http://$(/bin/hostname -i | /usr/bin/awk '{ print $1 }'):${PORT:-8080}/users/sign_in" || exit 1
+  
+  CMD ["bundle", "exec", "puma", "-C", "config/puma.default.rb"]
+
+=== f4d-flix-tech-avro-serde-php  Rebase #1
+G4_build: docker build: exit code 1:    9 |     
+  10 | >>> RUN apk add --no-cache --virtual .build-deps $PHPIZE_DEPS \
+  11 | >>>     && apk add --no-cache --virtual .runtime-deps git libzip-dev \
+  12 | >>>     && docker-php-source extract \
+  13 | >>>     && docker-php-ext-configure zip \
+  14 | >>>     && docker-php-ext-install zip \
+  15 | >>>     && mkdir -p /usr/src/php/ext/xdebug \
+  16 | >>>     && curl -fsSL https://github.com/xdebug/xdebug/archive/$XDEBUG_VERSION.tar.gz | tar xvz -C /usr/src/php/ext/xdebug --strip 1 \
+  17 | >>>     && docker-php-ext-install xdebug \
+  18 | >>>     && docker-php-ext-enable xdebug \
+  19 | >>>     && docker-php-source delete \
+  20 | >>>     && apk del .build-deps
+  21 |     
+--------------------
+ERROR: failed to build: failed to solve: process "/bin/sh -c apk add --no-cache --virtual .build-deps $PHPIZE_DEPS     && apk add --no-cache --virtual .runtime-deps git libzip-dev     && docker-php-source extract     && docker-php-ext-configure zip     && docker-php-ext-install zip     && mkdir -p /usr/src/php/ext/xdebug     && curl -fsSL https://github.com/xdebug/xdebug/archive/$XDEBUG_VERSION.tar.gz | tar xvz -C /usr/src/php/ext/xdebug --strip 1     && docker-php-ext-install xdebug     && docker-php-ext-enable xdebug     && docker-php-source delete     && apk del .build-deps" did not complete successfully: exit code: 1
+  ARG PHP_VERSION=8.1
+  
+- FROM php:${PHP_VERSION}-cli-alpine
++ FROM php:8.4-cli-alpine3.24
+  
+  ARG XDEBUG_VERSION=3.1.5
+  
+  COPY --from=composer /usr/bin/composer /usr/bin/composer
+  RUN composer --version
+  
+  RUN apk add --no-cache --virtual .build-deps $PHPIZE_DEPS \
+      && apk add --no-cache --virtual .runtime-deps git libzip-dev \
+      && docker-php-source extract \
+      && docker-php-ext-configure zip \
+      && docker-php-ext-install zip \
+      && mkdir -p /usr/src/php/ext/xdebug \
+      && curl -fsSL https://github.com/xdebug/xdebug/archive/$XDEBUG_VERSION.tar.gz | tar xvz -C /usr/src/php/ext/xdebug --strip 1 \
+      && docker-php-ext-install xdebug \
+      && docker-php-ext-enable xdebug \
+      && docker-php-source delete \
+      && apk del .build-deps
+
+=== f4d-fsprojects-argu  Rebase #1
+G6_new_packages: new critical/high in packages new to the image: CVE-2026-4878 in libcap2
+- FROM mcr.microsoft.com/dotnet/sdk:6.0-bullseye-slim
++ FROM mcr.microsoft.com/dotnet/sdk:6.0-bookworm-slim
+  
+  # allow pushing docs & tags using docker builds:
+  # pass git credentials using $GITHUB_TOKEN environment variable
+  ARG GIT_ASKPASS=/root/.git-askpass
+  ENV GIT_ASKPASS=$GIT_ASKPASS
+  RUN echo 'echo $GITHUB_TOKEN' > $GIT_ASKPASS && \
+  	chmod +x $GIT_ASKPASS
+  
+  # configure git name & email using params
+  ARG GIT_USER_NAME
+  ARG GIT_USER_EMAIL
+  RUN git config --global user.name "$GIT_USER_NAME" && \
+  	git config --global user.email "$GIT_USER_EMAIL"
+  
+  WORKDIR /app
+  COPY . .
+  
+  CMD ./build.sh -t Bundle
+
+=== f4d-geminabox-geminabox  Rebase #1
+G5_behaviour: smoke test: exited with code 1 within 10s, want it running or exit code 0: from /usr/src/app/config.ru:2:in 'block in <main>'
+	from /usr/local/bundle/gems/rack-2.2.26/lib/rack/builder.rb:116:in 'Kernel#eval'
+	from /usr/local/bundle/gems/rack-2.2.26/lib/rack/builder.rb:116:in 'Rack::Builder.new_from_string'
+	from /usr/local/bundle/gems/rack-2.2.26/lib/rack/builder.rb:105:in 'Rack::Builder.load_file'
+	from /usr/local/bundle/gems/rack-2.2.26/lib/rack/builder.rb:66:in 'Rack::Builder.parse_file'
+	from /usr/local/bundle/gems/rack-2.2.26/lib/rack/server.rb:349:in 'Rack::Server#build_app_and_options_from_config'
+	from /usr/local/bundle/gems/rack-2.2.26/lib/rack/server.rb:249:in 'Rack::Server#app'
+	from /usr/local/bundle/gems/rack-2.2.26/lib/rack/server.rb:422:in 'Rack::Server#wrapped_app'
+	from /usr/local/bundle/gems/rack-2.2.26/lib/rack/server.rb:312:in 'block in Rack::Server#start'
+	from /usr/local/bundle/gems/rack-2.2.26/lib/rack/server.rb:379:in 'Rack::Server#handle_profiling'
+	from /usr/local/bundle/gems/rack-2.2.26/lib/rack/server.rb:311:in 'Rack::Server#start'
+	from /usr/local/bundle/gems/rack-2.2.26/lib/rack/server.rb:168:in 'Rack::Server.start'
+	from /usr/local/bundle/gems/rack-2.2.26/bin/rackup:5:in '<top (required)>'
+	from /usr/local/bundle/bin/rackup:25:in 'Kernel#load'
+	from /usr/local/bundle/bin/rackup:25:in '<main>'
+- FROM ruby:3.1.3
++ FROM ruby:3.4-trixie
+  
+  RUN mkdir -p /usr/src/app
+  WORKDIR /usr/src/app
+  
+  COPY . /usr/src/app
+  RUN bundle install
+  
+  EXPOSE 9292
+  
+  ENTRYPOINT ["rackup", "--host", "0.0.0.0"]
+
+=== f4d-izelnakri-paper-trail  Rebase #1
+G4_build: docker build: exit code 1: 11.78              {kernel,start,[normal,[]]}}
+11.78     type: permanent
+11.78 
+12.29 Kernel pid terminated (application_controller) ("{application_start_failure,kernel,{{shutdown,{failed_to_start_child,user,nouser}},{kernel,start,[normal,[]]}}}")
+done
+------
+Dockerfile:8
+--------------------
+   6 |     WORKDIR /code/
+   7 |     
+   8 | >>> RUN echo "y" | mix local.hex --if-missing && echo "y" | mix local.rebar --if-missing
+   9 |     
+  10 |     ADD ["mix.lock", "mix.exs", "/code/"]
+--------------------
+ERROR: failed to build: failed to solve: process "/bin/sh -c echo \"y\" | mix local.hex --if-missing && echo \"y\" | mix local.rebar --if-missing" did not complete successfully: exit code: 1
+- FROM "elixir:1.11.2-alpine"
++ FROM elixir:1.18-alpine
+  
+  ARG MIX_ENV=dev
+  ENV MIX_ENV=$MIX_ENV
+  
+  WORKDIR /code/
+  
+  RUN echo "y" | mix local.hex --if-missing && echo "y" | mix local.rebar --if-missing
+  
+  ADD ["mix.lock", "mix.exs", "/code/"]
+  
+  RUN mix deps.get && MIX_ENV=test mix deps.compile && \
+    MIX_ENV=$MIX_ENV mix deps.compile
+  
+  ADD ["config", "lib", "priv", "/code/"]
+  
+  RUN MIX_ENV=$MIX_ENV mix compile
+  
+  ADD ["test", "/code/"]
+  
+  RUN MIX_ENV=test mix compile && MIX_ENV=$MIX_ENV mix compile
+  
+  ADD . /code/
+  
+  RUN MIX_ENV=test mix compile && MIX_ENV=$MIX_ENV mix compile
+  
+  CMD ["/bin/sh"]
+  
+  # mix ecto.create
+  # mix ecto.migrate
+
+=== f4d-jkuri-alpine-xfce4  Rebase #1
+G6_new_packages: new critical/high in packages new to the image: CVE-2024-11403 in libjxl, CVE-2024-11498 in libjxl, CVE-2024-55549 in libxslt, CVE-2024-7055 in ffmpeg-libavcodec, CVE-2024-7055 in ffmpeg-libavfilter, CVE-2024-7055 in ffmpeg-libavformat, CVE-2024-7055 in ffmpeg-libavutil, CVE-2024-7055 in ffmpeg-libpostproc, CVE-2024-7055 in ffmpeg-libswresample, CVE-2024-7055 in ffmpeg-libswscale, CVE-2025-15467 in libcrypto3, CVE-2025-15467 in libssl3, CVE-2025-15467 in openssl, CVE-2025-1594 in ffmpeg-libavcodec, CVE-2025-1594 in ffmpeg-libavfilter, CVE-2025-1594 in ffmpeg-libavformat, CVE-2025-1594 in ffmpeg-libavutil, CVE-2025-1594 in ffmpeg-libpostproc, CVE-2025-1594 in ffmpeg-libswresample, CVE-2025-1594 in ffmpeg-libswscale, CVE-2025-24855 in libxslt, CVE-2025-3887 in gst-plugins-bad, CVE-2025-48071 in openexr-libiex, CVE-2025-48071 in openexr-libilmthread, CVE-2025-48071 in openexr-libopenexr, CVE-2025-48071 in openexr-libopenexrcore, CVE-2025-48072 in openexr-libiex, CVE-2025-48072 in openexr-libilmthread, CVE-2025-48072 in openexr-libopenexr, CVE-2025-48072 in openexr-libopenexrcore, CVE-2025-49175 in xorg-server-common, CVE-2025-49175 in xvfb, CVE-2025-49176 in xorg-server-common, CVE-2025-49176 in xvfb, CVE-2025-49177 in xorg-server-common, CVE-2025-49177 in xvfb, CVE-2025-49179 in xorg-server-common, CVE-2025-49179 in xvfb, CVE-2025-49180 in xorg-server-common, CVE-2025-49180 in xvfb, CVE-2025-5318 in libssh, CVE-2025-5372 in libssh, CVE-2025-58050 in pcre2, CVE-2025-59728 in ffmpeg-libavcodec, CVE-2025-59728 in ffmpeg-libavfilter, CVE-2025-59728 in ffmpeg-libavformat, CVE-2025-59728 in ffmpeg-libavutil, CVE-2025-59728 in ffmpeg-libpostproc, CVE-2025-59728 in ffmpeg-libswresample, CVE-2025-59728 in ffmpeg-libswscale, CVE-2025-59732 in ffmpeg-libavcodec, CVE-2025-59732 in ffmpeg-libavfilter, CVE-2025-59732 in ffmpeg-libavformat, CVE-2025-59732 in ffmpeg-libavutil, CVE-2025-59732 in ffmpeg-libpostproc, CVE-2025-59732 in ffmpeg-libswresample, CVE-2025-59732 in ffmpeg-libswscale, CVE-2025-59733 in ffmpeg-libavcodec, CVE-2025-59733 in ffmpeg-libavfilter, CVE-2025-59733 in ffmpeg-libavformat, CVE-2025-59733 in ffmpeg-libavutil, CVE-2025-59733 in ffmpeg-libpostproc, CVE-2025-59733 in ffmpeg-libswresample, CVE-2025-59733 in ffmpeg-libswscale, CVE-2025-59734 in ffmpeg-libavcodec, CVE-2025-59734 in ffmpeg-libavfilter, CVE-2025-59734 in ffmpeg-libavformat, CVE-2025-59734 in ffmpeg-libavutil, CVE-2025-59734 in ffmpeg-libpostproc, CVE-2025-59734 in ffmpeg-libswresample, CVE-2025-59734 in ffmpeg-libswscale, CVE-2025-5987 in libssh, CVE-2025-6663 in gst-plugins-bad, CVE-2025-69421 in libcrypto3, CVE-2025-69421 in libssl3, CVE-2025-69421 in openssl, CVE-2026-0966 in libssh, CVE-2026-103111 in pcre2, CVE-2026-109089 in libxi, CVE-2026-109090 in libxi, CVE-2026-109092 in xorg-server-common, CVE-2026-109092 in xvfb, CVE-2026-109094 in xorg-server-common, CVE-2026-109094 in xvfb, CVE-2026-109095 in xorg-server-common, CVE-2026-109095 in xvfb, CVE-2026-109096 in xorg-server-common, CVE-2026-109096 in xvfb, CVE-2026-111497 in brotli-libs, CVE-2026-11352 in curl, CVE-2026-11352 in libcurl, CVE-2026-11586 in curl, CVE-2026-11586 in libcurl, CVE-2026-11979 in libxml2, CVE-2026-12064 in curl, CVE-2026-12064 in libcurl, CVE-2026-125350 in libxslt, CVE-2026-14456 in libcrypto3, CVE-2026-14456 in libssl3, CVE-2026-14456 in openssl, CVE-2026-15370 in libssh, CVE-2026-23868 in giflib, CVE-2026-28387 in libcrypto3, CVE-2026-28387 in libssl3, CVE-2026-28387 in openssl, CVE-2026-28388 in libcrypto3, CVE-2026-28388 in libssl3, CVE-2026-28388 in openssl, CVE-2026-28389 in libcrypto3, CVE-2026-28389 in libssl3, CVE-2026-28389 in openssl, CVE-2026-28390 in libcrypto3, CVE-2026-28390 in libssl3, CVE-2026-28390 in openssl, CVE-2026-31789 in libcrypto3, CVE-2026-31789 in libssl3, CVE-2026-31789 in openssl, CVE-2026-33164 in libde265, CVE-2026-33999 in xorg-server-common, CVE-2026-33999 in xvfb, CVE-2026-34000 in xorg-server-common, CVE-2026-34000 in xvfb, CVE-2026-34001 in xorg-server-common, CVE-2026-34001 in xvfb, CVE-2026-34002 in xorg-server-common, CVE-2026-34002 in xvfb, CVE-2026-34003 in xorg-server-common, CVE-2026-34003 in xvfb, CVE-2026-34379 in openexr-libiex, CVE-2026-34379 in openexr-libilmthread, CVE-2026-34379 in openexr-libopenexr, CVE-2026-34379 in openexr-libopenexrcore, CVE-2026-34543 in openexr-libiex, CVE-2026-34543 in openexr-libilmthread, CVE-2026-34543 in openexr-libopenexr, CVE-2026-34543 in openexr-libopenexrcore, CVE-2026-34544 in openexr-libiex, CVE-2026-34544 in openexr-libilmthread, CVE-2026-34544 in openexr-libopenexr, CVE-2026-34544 in openexr-libopenexrcore, CVE-2026-34588 in openexr-libiex, CVE-2026-34588 in openexr-libilmthread, CVE-2026-34588 in openexr-libopenexr, CVE-2026-34588 in openexr-libopenexrcore, CVE-2026-40200 in musl, CVE-2026-40200 in musl-utils, CVE-2026-40244 in openexr-libiex, CVE-2026-40244 in openexr-libilmthread, CVE-2026-40244 in openexr-libopenexr, CVE-2026-40244 in openexr-libopenexrcore, CVE-2026-40250 in openexr-libiex, CVE-2026-40250 in openexr-libilmthread, CVE-2026-40250 in openexr-libopenexr, CVE-2026-40250 in openexr-libopenexrcore, CVE-2026-41142 in openexr-libiex, CVE-2026-41142 in openexr-libilmthread, CVE-2026-41142 in openexr-libopenexr, CVE-2026-41142 in openexr-libopenexrcore, CVE-2026-42216 in openexr-libiex, CVE-2026-42216 in openexr-libilmthread, CVE-2026-42216 in openexr-libopenexr, CVE-2026-42216 in openexr-libopenexrcore, CVE-2026-42217 in openexr-libiex, CVE-2026-42217 in openexr-libilmthread, CVE-2026-42217 in openexr-libopenexr, CVE-2026-42217 in openexr-libopenexrcore, CVE-2026-44663 in openexr-libiex, CVE-2026-44663 in openexr-libilmthread, CVE-2026-44663 in openexr-libopenexr, CVE-2026-44663 in openexr-libopenexrcore, CVE-2026-44950 in libxfont2, CVE-2026-45447 in libcrypto3, CVE-2026-45447 in libssl3, CVE-2026-45447 in openssl, CVE-2026-55999 in xorg-server-common, CVE-2026-55999 in xvfb, CVE-2026-56000 in xorg-server-common, CVE-2026-56000 in xvfb, CVE-2026-56001 in libxfont2, CVE-2026-56002 in libxfont2, CVE-2026-56003 in libxfont2, CVE-2026-5773 in curl, CVE-2026-5773 in libcurl, CVE-2026-59184 in openexr-libiex, CVE-2026-59184 in openexr-libilmthread, CVE-2026-59184 in openexr-libopenexr, CVE-2026-59184 in openexr-libopenexrcore, CVE-2026-59186 in openexr-libiex, CVE-2026-59186 in openexr-libilmthread, CVE-2026-59186 in openexr-libopenexr, CVE-2026-59186 in openexr-libopenexrcore, CVE-2026-59187 in openexr-libiex, CVE-2026-59187 in openexr-libilmthread, CVE-2026-59187 in openexr-libopenexr, CVE-2026-59187 in openexr-libopenexrcore, CVE-2026-59189 in openexr-libiex, CVE-2026-59189 in openexr-libilmthread, CVE-2026-59189 in openexr-libopenexr, CVE-2026-59189 in openexr-libopenexrcore, CVE-2026-59679 in libxfont2, CVE-2026-59847 in libssh, CVE-2026-59849 in libssh, CVE-2026-59850 in libssh, CVE-2026-59851 in libssh, CVE-2026-59981 in openexr-libiex, CVE-2026-59981 in openexr-libilmthread, CVE-2026-59981 in openexr-libopenexr, CVE-2026-59981 in openexr-libopenexrcore, CVE-2026-59982 in openexr-libiex, CVE-2026-59982 in openexr-libilmthread, CVE-2026-59982 in openexr-libopenexr, CVE-2026-59982 in openexr-libopenexrcore, CVE-2026-6276 in curl, CVE-2026-6276 in libcurl, CVE-2026-6732 in libxml2, CVE-2026-68513 in openexr-libiex, CVE-2026-68513 in openexr-libilmthread, CVE-2026-68513 in openexr-libopenexr, CVE-2026-68513 in openexr-libopenexrcore, CVE-2026-76642 in libblkid, CVE-2026-76642 in libmount, CVE-2026-76642 in libuuid, CVE-2026-78408 in libblkid, CVE-2026-78408 in libmount, CVE-2026-78408 in libuuid, CVE-2026-78409 in libblkid, CVE-2026-78409 in libmount, CVE-2026-78409 in libuuid, CVE-2026-78410 in libblkid, CVE-2026-78410 in libmount, CVE-2026-78410 in libuuid, CVE-2026-8286 in curl, CVE-2026-8286 in libcurl, CVE-2026-8458 in curl, CVE-2026-8458 in libcurl, CVE-2026-8461 in ffmpeg-libavcodec, CVE-2026-8461 in ffmpeg-libavfilter, CVE-2026-8461 in ffmpeg-libavformat, CVE-2026-8461 in ffmpeg-libavutil, CVE-2026-8461 in ffmpeg-libpostproc, CVE-2026-8461 in ffmpeg-libswresample, CVE-2026-8461 in ffmpeg-libswscale, CVE-2026-86138 in libxml2, CVE-2026-86139 in libxml2, CVE-2026-86140 in libxml2, CVE-2026-86142 in libxml2, CVE-2026-86143 in libxml2, CVE-2026-86144 in libxml2, CVE-2026-86145 in pcre2, CVE-2026-87636 in libxslt, CVE-2026-88806 in libx11, CVE-2026-88807 in libxrender, CVE-2026-88812 in xorg-server-common, CVE-2026-88812 in xvfb, CVE-2026-89157 in pcre2, CVE-2026-89161 in pcre2, CVE-2026-8925 in curl, CVE-2026-8925 in libcurl, CVE-2026-8927 in curl, CVE-2026-8927 in libcurl, CVE-2026-92392 in curl, CVE-2026-92392 in libcurl, CVE-2026-93516 in xorg-server-common, CVE-2026-93516 in xvfb, CVE-2026-93521 in xorg-server-common, CVE-2026-93521 in xvfb, CVE-2026-93522 in xorg-server-common, CVE-2026-93522 in xvfb, CVE-2026-93523 in xorg-server-common, CVE-2026-93523 in xvfb, CVE-2026-94286 in libxtst, CVE-2026-94422 in xdg-dbus-proxy, CVE-2026-9547 in curl, CVE-2026-9547 in libcurl, CVE-2026-9947 in libxslt
+- FROM alpine:latest
++ FROM alpine:3.21
+  
+  LABEL maintainer="Jan Kuri <jkuri88@gmail.com>"
+  
+  ENV DISPLAY :99
+  ENV RESOLUTION 1920x1080x24
+  
+  RUN echo "http://dl-cdn.alpinelinux.org/alpine/edge/testing" >> /etc/apk/repositories \
+      && apk add --no-cache ca-certificates curl openssl sudo xvfb x11vnc xfce4 faenza-icon-theme bash \
+      && adduser -h /home/alpine -s /bin/bash -S -D alpine && echo -e "alpine\nalpine" | passwd alpine \
+      && echo 'alpine ALL=(ALL) NOPASSWD:ALL' >> /etc/sudoers
+  
+  USER alpine
+  WORKDIR /home/alpine
+  
+  RUN mkdir -p /home/alpine/.vnc && x11vnc -storepasswd alpine /home/alpine/.vnc/passwd
+  
+  COPY entry.sh /entry.sh
+  
+  CMD [ "/bin/bash", "/entry.sh" ]
+
+=== f4d-joseki-jl-joseki-jl  Rebase #1
+G6_new_packages: new critical/high in packages new to the image: CVE-2026-119373 in libsqlite3-0, CVE-2026-119374 in libsqlite3-0, CVE-2026-119379 in libsqlite3-0
+- FROM julia:1.6
++ FROM julia:1.11-trixie
+  
+  # Here, we add the Joseki package to the docker container and then activate
+  # it as an environment.  Users should create a project that includes Joseki
+  # in Project.toml and add that to the container instead.
+  
+  # Only add Project.toml, Manifest.toml, docker-simple.jl, and /src
+  ADD *.toml /Joseki/
+  ADD /examples /Joseki/examples
+  ADD /src /Joseki/src/
+  WORKDIR /Joseki
+  
+  # Install dependencies
+  RUN julia -e 'using Pkg; Pkg.activate("."); Pkg.instantiate()'
+  
+  CMD julia --project ./examples/docker-simple.jl
+
+=== f4d-matteosister-gitelephant  Rebase #1
+G4_build: docker build: exit code 1: 16.84 Alternatively, you may set the environment variables LIBZIP_CFLAGS
+16.84 and LIBZIP_LIBS to avoid the need to call pkg-config.
+16.84 See the pkg-config man page for more details.
+------
+Dockerfile:8
+--------------------
+   7 |     
+   8 | >>> RUN php -r "readfile('https://getcomposer.org/installer');" > composer-setup.php \
+   9 | >>>     && php composer-setup.php \
+  10 | >>>     && php -r "unlink('composer-setup.php');" \
+  11 | >>>     && mv composer.phar /usr/local/bin/composer \
+  12 | >>> 	&& docker-php-ext-install zip
+  13 |     
+--------------------
+ERROR: failed to build: failed to solve: process "/bin/sh -c php -r \"readfile('https://getcomposer.org/installer');\" > composer-setup.php     && php composer-setup.php     && php -r \"unlink('composer-setup.php');\"     && mv composer.phar /usr/local/bin/composer \t&& docker-php-ext-install zip" did not complete successfully: exit code: 1
+- FROM php:7.2-alpine
++ FROM php:7.4-alpine3.16
+  
+  RUN apk update \
+      && apk add git zlib-dev \
+  	&& git config --global user.email "test@gitelephant.org" \
+      && git config --global user.name "GitElephant tests"
+  
+  RUN php -r "readfile('https://getcomposer.org/installer');" > composer-setup.php \
+      && php composer-setup.php \
+      && php -r "unlink('composer-setup.php');" \
+      && mv composer.phar /usr/local/bin/composer \
+  	&& docker-php-ext-install zip
+
+=== f4d-mbraceproject-fspickler  Rebase #1
+G5_behaviour: smoke test: exited with code 139 within 10s, want it running or exit code 0: ./build.sh: line 9:     9 Segmentation fault      dotnet tool restore
+  FROM eiriktsarpalis/dotnet-sdk-mono:3.1.101-buster
+  
+  # allow pushing docs & tags using docker builds:
+  # pass git credentials using $GITHUB_TOKEN environment variable
+  ARG GIT_ASKPASS=/root/.git-askpass
+  ENV GIT_ASKPASS=$GIT_ASKPASS
+  RUN echo 'echo $GITHUB_TOKEN' > $GIT_ASKPASS && \
+  	chmod +x $GIT_ASKPASS
+  
+  # configure git name & email using params
+  ARG GIT_USER_NAME
+  ARG GIT_USER_EMAIL
+  RUN git config --global user.name "$GIT_USER_NAME" && \
+  	git config --global user.email "$GIT_USER_EMAIL"
+  
+  WORKDIR /app
+  COPY . .
+  
+  CMD ./build.sh -t Bundle
+
+=== f4d-mixcore-mix-core  Rebase #1
+G4_build: build took longer than 10m0s
+  # https://hub.docker.com/_/microsoft-dotnet-sdk
+  
+  FROM mcr.microsoft.com/dotnet/sdk:6.0 AS build-env
+  WORKDIR /app
+  
+  # Copy everything else and build
+  COPY src/. ./
+  # RUN dotnet restore Mix.Cms.Web/Mixcore.csproj
+  RUN dotnet publish Mix.Cms.Web/Mixcore.csproj -c Release
+  
+  # Build runtime image
+  FROM mcr.microsoft.com/dotnet/sdk:6.0 AS runtime
+  WORKDIR /app
+  # COPY --from=node-env /app/Mix.Cms.Web/wwwroot .
+  COPY --from=build-env /app/Mix.Cms.Web/bin/Release/net6.0/publish .
+  ENV ASPNETCORE_URLS=http://+:80
+  EXPOSE 80
+  ENTRYPOINT ["dotnet", "mixcore.dll"]
+  
+  
+  #############################
+  # PUBLISH NEW IMAGE GUIDELINE
+  #############################
+  # Build -> Tag -> Push process
+  # docker build -t mixcoreimage -f Dockerfile .
+  # docker tag mixcoreimage mixcore/mix.core:v1.0.0-alpha.1
+  # docker push mixcore/mix.core:v1.0.0-alpha.1
+  # docker run -it --rm -p 5000:80 --name aspnetcore_sample mixcoreimage
+  # Server=db;Database=master;User=sa;Password=P@ssw0rd;
+  # docker-compose build
+  # docker-compose up
+
+=== f4d-nabeelio-phpvms  Rebase #1
+G4_build: build took longer than 10m0s
+- FROM php:8.1-fpm-alpine3.15
++ FROM php:8.4-fpm-alpine3.24
+  
+  WORKDIR /var/www/
+  
+  # Setup composer
+  COPY --from=composer:2.2.7 /usr/bin/composer /usr/local/bin/composer
+  
+  RUN apk add gmp-dev icu-dev zlib-dev libpng-dev libzip-dev zip
+  
+  # Copy any config files in
+  COPY resources/docker/php/ext-opcache.ini $PHP_INI_DIR/conf.d/
+  COPY resources/docker/php/www.conf /usr/local/etc/php-fpm.d/www.conf
+  
+  RUN docker-php-ext-install \
+    calendar \
+    intl \
+    pdo_mysql \
+    gd \
+    gmp \
+    bcmath \
+    opcache \
+    zip && \
+    docker-php-ext-enable pdo_mysql opcache bcmath zip intl
+  
+  COPY . /var/www/
+  RUN composer install \
+      --ignore-platform-reqs \
+      --no-interaction \
+      --no-plugins \
+      --no-scripts \
+      --prefer-dist
+  
+  #RUN chown -R www-data:www-data /var/www
+  
+  EXPOSE 9000
+
+=== f4d-robinmonjo-coincoin  Rebase #1
+G4_build: docker build: exit code 1: done
+12.31 make: *** [Makefile:14: dep] Error 1
+------
+
+ [33m1 warning found (use docker --debug to expand):
+[0m - JSONArgsRecommended: JSON arguments recommended for CMD to prevent unintended behavior related to OS signals (line 8)
+Dockerfile:7
+--------------------
+   5 |     ADD . /app
+   6 |     WORKDIR /app
+   7 | >>> RUN make release
+   8 |     CMD _build/prod/rel/coincoin/bin/coincoin console
+   9 |     
+--------------------
+ERROR: failed to build: failed to solve: process "/bin/sh -c make release" did not complete successfully: exit code: 2
+- FROM elixir:1.6.1-alpine
++ FROM elixir:1.18-alpine
+  
+  RUN apk update && apk add bash make git
+  
+  ADD . /app
+  WORKDIR /app
+  RUN make release
+  CMD _build/prod/rel/coincoin/bin/coincoin console
+
+=== f4d-saltside-thrifter  Rebase #1
+G4_build: docker build: exit code 1: 63.94 
+63.94 In Gemfile:
+63.94   sidekiq-thrift_arguments was resolved to 0.2.0, which depends on
+63.94     thrift-base64 was resolved to 0.1.1, which depends on
+63.94       thrift
+------
+Dockerfile:13
+--------------------
+  11 |     ADD lib/thrifter/version.rb /app/lib/thrifter/
+  12 |     
+  13 | >>> RUN bundle install -j $(nproc)
+  14 |     
+  15 |     CMD [ "bundle", "console" ]
+--------------------
+ERROR: failed to build: failed to solve: process "/bin/sh -c bundle install -j $(nproc)" did not complete successfully: exit code: 5
+- FROM ruby:2.1
++ FROM ruby:2.5-buster
+  
+  RUN mkdir -p /app/lib/thrifter
+  
+  WORKDIR /app
+  
+  # Add only the files that are required to run bundle installer.
+  # Remaining library code will be provided via a volume
+  ADD Gemfile /app/
+  ADD thrifter.gemspec /app/
+  ADD lib/thrifter/version.rb /app/lib/thrifter/
+  
+  RUN bundle install -j $(nproc)
+  
+  CMD [ "bundle", "console" ]
+
+=== f4d-stripe-example-terminal-backend  Rebase #1
+G4_build: docker build: exit code 1: #11 0.676 Your Ruby version is 3.4.13, but your Gemfile specified 3.1.2
+#11 ERROR: process "/bin/sh -c bundle install" did not complete successfully: exit code: 18
+------
+ > [7/7] RUN bundle install:
+0.676 Your Ruby version is 3.4.13, but your Gemfile specified 3.1.2
+------
+Dockerfile:8
+--------------------
+   6 |     WORKDIR /www/example-terminal-backend
+   7 |     COPY . .
+   8 | >>> RUN bundle install
+   9 |     EXPOSE 4567
+  10 |     
+--------------------
+ERROR: failed to build: failed to solve: process "/bin/sh -c bundle install" did not complete successfully: exit code: 18
+- FROM ruby:3.1.2-alpine
++ FROM ruby:3.4-alpine3.24
+  
+  RUN apk add build-base
+  RUN gem install bundler:2.3.24
+  RUN mkdir -p /www/example-terminal-backend
+  WORKDIR /www/example-terminal-backend
+  COPY . .
+  RUN bundle install
+  EXPOSE 4567
+  
+  ENTRYPOINT ["ruby", "web.rb", "-o", "0.0.0.0"]
+
+=== f4d-tdtds-amazon-auth-proxy  Rebase #1
+G4_build: docker build: exit code 1: 0.621 	from /usr/local/lib/ruby/2.7.0/rubygems.rb:296:in `activate_bin_path'
+0.621 	from /usr/local/bin/bundle:23:in `<main>'
+------
+
+ [33m1 warning found (use docker --debug to expand):
+[0m - LegacyKeyValueFormat: "LABEL key=value" should be used instead of legacy "LABEL key value" format (line 9)
+Dockerfile:15
+--------------------
+  13 |     
+  14 |     WORKDIR /app
+  15 | >>> RUN bundle --path=vendor/bundle --without=development:test --jobs=4 --retry=3
+  16 |     COPY [".", "/app/"]
+  17 |     
+--------------------
+ERROR: failed to build: failed to solve: process "/bin/sh -c bundle --path=vendor/bundle --without=development:test --jobs=4 --retry=3" did not complete successfully: exit code: 1
+  #
+  # Dockerfile for Amazon Auth Proxy
+  #
+  # need some ENVs:
+  #   AMAZON_ACCESS_KEY
+  #   AMAZON_SECRET_KEY
+  #
+- FROM ruby:2.6
++ FROM ruby:2.7-bullseye
+  LABEL maintainer "@tdtds <t@tdtds.jp>"
+  
+  RUN mkdir /app
+  COPY ["Gemfile", "Gemfile.lock", "/app/"]
+  
+  WORKDIR /app
+  RUN bundle --path=vendor/bundle --without=development:test --jobs=4 --retry=3
+  COPY [".", "/app/"]
+  
+  ENV RACK_ENV=production
+  ENV TZ=Asia/Tokyo
+  EXPOSE 80
+  CMD ["bundle", "exec", "thin", "start", "-p", "80"]
+
+=== f4d-troessner-reek  Rebase #1
+G6_new_packages: new critical/high in packages new to the image: CVE-2025-61594 in uri
+  # CodeClimate specification: https://github.com/codeclimate/spec/blob/master/SPEC.md
+  #
+  # Build and run via:
+  #   docker build -t codeclimate/codeclimate-reek . && docker run codeclimate/codeclimate-reek
+  
+- FROM ruby:2.6.0-alpine
++ FROM ruby:2.7-alpine3.16
+  
+  MAINTAINER The Reek core team
+  
+  ENV code_dir /code
+  ENV app_dir /usr/src/app
+  ENV user app
+  
+  RUN apk --update add git build-base
+  ADD . ${app_dir}
+  
+  RUN adduser -u 9000 -D ${user}
+  RUN chown -R ${user}:${user} ${app_dir}
+  USER ${user}
+  
+  WORKDIR ${app_dir}
+  
+  RUN gem install rake
+  RUN bundle install --without debugging development
+  RUN gem install codeclimate-engine-rb
+  
+  VOLUME ${code_dir}
+  WORKDIR ${code_dir}
+  
+  CMD [ "/usr/src/app/bin/code_climate_reek" ]
+
+=== f4d-volkszaehler-volkszaehler-org  Rebase #1
+G5_behaviour: smoke test: exited with code 1 within 10s, want it running or exit code 0: sent                                                                        
+                                                                               
+
+start [--bridge BRIDGE] [--host HOST] [--port PORT] [--workers WORKERS] [--app-env APP-ENV] [--debug DEBUG] [--logging LOGGING] [--static-directory STATIC-DIRECTORY] [--max-requests MAX-REQUESTS] [--max-execution-time MAX-EXECUTION-TIME] [--memory-limit MEMORY-LIMIT] [--limit-concurrent-requests LIMIT-CONCURRENT-REQUESTS] [--request-body-buffer REQUEST-BODY-BUFFER] [--ttl TTL] [--populate-server-var POPULATE-SERVER-VAR] [--bootstrap BOOTSTRAP] [--cgi-path CGI-PATH] [--socket-path SOCKET-PATH] [--pidfile PIDFILE] [--reload-timeout RELOAD-TIMEOUT] [-c|--config CONFIG] [--] [<working-directory>]
+
+
+In ProcessManager.php line 562:
+                                                                               
+  Warning: file_get_contents(.ppm/ppm.pid): Failed to open stream: No such fi  
+  le or directory                                                              
+                                                                               
+
+start [--bridge BRIDGE] [--host HOST] [--port PORT] [--workers WORKERS] [--app-env APP-ENV] [--debug DEBUG] [--logging LOGGING] [--static-directory STATIC-DIRECTORY] [--max-requests MAX-REQUESTS] [--max-execution-time MAX-EXECUTION-TIME] [--memory-limit MEMORY-LIMIT] [--limit-concurrent-requests LIMIT-CONCURRENT-REQUESTS] [--request-body-buffer REQUEST-BODY-BUFFER] [--ttl TTL] [--populate-server-var POPULATE-SERVER-VAR] [--bootstrap BOOTSTRAP] [--cgi-path CGI-PATH] [--socket-path SOCKET-PATH] [--pidfile PIDFILE] [--reload-timeout RELOAD-TIMEOUT] [-c|--config CONFIG] [--] [<working-directory>]
+
+2026-11-28T15:40:27+00:00 [warning] Uncaught Warning: file_get_contents(.ppm/ppm.pid): Failed to open stream: No such file or directory
+  # Copyright (c) 2019 Andreas Goetz <cpuidle@gmx.de>
+  
+  ARG PHP_IMAGE_TAG=8.1-alpine
+  
+  FROM php:$PHP_IMAGE_TAG AS builder
+  
+  WORKDIR /vz
+  
+  COPY --from=composer:2 /usr/bin/composer /usr/bin/composer
+  COPY composer.json /vz
+  
+  RUN composer install --ignore-platform-reqs --no-ansi --no-scripts --no-dev --no-interaction --no-progress --optimize-autoloader
+  
+  COPY . /vz
+  
+  
+- FROM php:$PHP_IMAGE_TAG
++ FROM php:8.4-alpine3.24
+  
+  EXPOSE 8080
+  EXPOSE 8082
+  EXPOSE 5582
+  
+  RUN apk add --no-cache postgresql-libs postgresql-dev \
+      && docker-php-ext-install pcntl pdo_mysql pdo_pgsql mysqli \
+      && apk del postgresql-dev
+  
+  COPY --from=builder /vz /vz
+  COPY --from=builder /vz/etc/config.dist.yaml /vz/etc/config.yaml
+  
+  # modify options.js
+  RUN sed -i "s/url: 'api'/url: '',/" /vz/htdocs/js/options.js
+  
+  CMD /vz/vendor/bin/ppm start -c /vz/etc/middleware.json --static-directory /vz/htdocs --cgi-path=/usr/local/bin/php
+
+=== f4d-wassuphq-wassup  Rebase #1
+G4_build: docker build: exit code 1:  - SecretsUsedInArgOrEnv: Do not use ARG or ENV instructions for sensitive data (ENV "GOOGLE_CLIENT_SECRET") (line 61)
+ - LegacyKeyValueFormat: "ENV key=value" should be used instead of legacy "ENV key value" format (line 66)
+ - LegacyKeyValueFormat: "ENV key=value" should be used instead of legacy "ENV key value" format (line 15)
+ - LegacyKeyValueFormat: "ENV key=value" should be used instead of legacy "ENV key value" format (line 53)
+ - SecretsUsedInArgOrEnv: Do not use ARG or ENV instructions for sensitive data (ENV "SECRET_KEY_BASE") (line 57)
+ - LegacyKeyValueFormat: "ENV key=value" should be used instead of legacy "ENV key value" format (line 65)
+Dockerfile.prod:21
+--------------------
+  19 |     COPY config config
+  20 |     RUN mix deps.get --only prod
+  21 | >>> RUN mix deps.compile
+  22 |     
+  23 |     # build assets
+--------------------
+ERROR: failed to build: failed to solve: process "/bin/sh -c mix deps.compile" did not complete successfully: exit code: 1
+  FROM elixir:1.9.2-alpine as build
+  
+  # install build dependencies
+  RUN apk add --update git build-base nodejs npm yarn python
+  
+  # prepare build dir
+  RUN mkdir /app
+  WORKDIR /app
+  
+  # install hex + rebar
+  RUN mix local.hex --force && \
+      mix local.rebar --force
+  
+  # set build ENV
+  ENV MIX_ENV prod
+  
+  # install mix dependencies
+  COPY mix.exs mix.lock ./
+  COPY config config
+  RUN mix deps.get --only prod
+  RUN mix deps.compile
+  
+  # build assets
+  COPY assets assets
+  COPY priv priv
+  RUN cd assets && npm install && npm run deploy
+  RUN mix phx.digest
+  
+  # build project
+  COPY lib lib
+  RUN mix compile
+  
+  # build release (uncomment COPY if rel/ exists)
+  # COPY rel rel
+  RUN mix release --overwrite
+  
+  # prepare release image
+- FROM alpine:3.9 AS app
++ FROM alpine:3.21 AS app
+  RUN apk add --update bash openssl
+  
+  RUN mkdir /app
+  WORKDIR /app
+  
+  COPY --from=build /app/_build/prod/rel/wassup_app ./
+  RUN chown -R nobody: /app
+  USER nobody
+  
+  ENV HOME=/app
+  
+  # set runtime ENV; for details check '.env.example'
+  ENV MIX_ENV prod
+  ENV APP_NAME $APP_NAME
+  ENV APP_URL $APP_URL
+  ENV APP_HOSTNAME $APP_HOSTNAME
+  ENV PORT $PORT
+  ENV MAIL_SENDER_EMAIL $MAIL_SENDER_EMAIL
+  ENV SECRET_KEY_BASE $SECRET_KEY_BASE
+  ENV DATABASE_URL $DATABASE_URL
+  ENV POOL_SIZE $POOL_SIZE
+  ENV GOOGLE_CLIENT_ID $GOOGLE_CLIENT_ID
+  ENV GOOGLE_CLIENT_SECRET $GOOGLE_CLIENT_SECRET
+  ENV GOOGLE_REDIRECT_URI $GOOGLE_REDIRECT_URI
+  ENV REGISTRATION_DISABLED $REGISTRATION_DISABLED
+  ENV SMTP_PROVIDER_DOMAIN $SMTP_PROVIDER_DOMAIN
+  ENV SMTP_USERNAME $SMTP_USERNAME
+  ENV SMTP_PASSWORD $SMTP_PASSWORD
+  ENV GOOGLE_ANALYTICS_TRACKING_ID $GOOGLE_ANALYTICS_TRACKING_ID
+  
+  EXPOSE $PORT
+  
+  # Start the containers using:
+  #
+  #   docker run --rm -d --name wassup_app -p 80:4000 \
+  #     -e SECRET_KEY_BASE=XXXX \
+  #     -e DATABASE_URL=XXXXX \
+  #     wassuphq/wassup:latest \
+  #     bin/wassup_app start
+
+=== f4d-wyhaya-updns  Rebase #1
+G5_behaviour: smoke test: exited with code 1 within 10s, want it running or exit code 0: ./updns: /lib/x86_64-linux-gnu/libc.so.6: weak version `GLIBC_2.28' not found (required by ./updns)
+./updns: /lib/x86_64-linux-gnu/libc.so.6: weak version `GLIBC_2.29' not found (required by ./updns)
+./updns: /lib/x86_64-linux-gnu/libc.so.6: weak version `GLIBC_2.30' not found (required by ./updns)
+./updns: /lib/x86_64-linux-gnu/libc.so.6: version `GLIBC_2.32' not found (required by ./updns)
+./updns: /lib/x86_64-linux-gnu/libc.so.6: version `GLIBC_2.33' not found (required by ./updns)
+./updns: /lib/x86_64-linux-gnu/libc.so.6: version `GLIBC_2.34' not found (required by ./updns)
+./updns: /lib/x86_64-linux-gnu/libc.so.6: weak version `GLIBC_2.39' not found (required by ./updns)
+  
+  
+  FROM rust as builder
+  WORKDIR /root
+  COPY . /root
+  RUN cargo build --release
+  
+- FROM ubuntu
++ FROM ubuntu:18.04
+  EXPOSE 53/udp
+  WORKDIR /root
+  COPY --from=builder ./root/target/release/updns .
+  ENV LOG=info,warn,error
+  CMD ["./updns"]
+
+=== f4d-xaljer-docker-kodexplorer  Rebase #1
+G4_build: docker build: exit code 1: 30.11 configure: error: unrecognized options: --with-freetype-dir, --with-jpeg-dir
+------
+Dockerfile:14
+--------------------
+  13 |     
+  14 | >>> RUN set -x \
+  15 | >>>   && apk add --no-cache --update \
+  16 | >>>         freetype libpng libjpeg-turbo \
+  17 | >>>         freetype-dev libpng-dev libjpeg-turbo-dev \
+  18 | >>>   && docker-php-ext-configure gd --with-freetype-dir=/usr/include/ --with-jpeg-dir=/usr/include/ \
+  19 | >>>   && docker-php-ext-install -j "$(getconf _NPROCESSORS_ONLN)" gd \
+  20 | >>>   && apk del --no-cache freetype-dev libpng-dev libjpeg-turbo-dev
+  21 |     
+--------------------
+ERROR: failed to build: failed to solve: process "/bin/sh -c set -x   && apk add --no-cache --update         freetype libpng libjpeg-turbo         freetype-dev libpng-dev libjpeg-turbo-dev   && docker-php-ext-configure gd --with-freetype-dir=/usr/include/ --with-jpeg-dir=/usr/include/   && docker-php-ext-install -j \"$(getconf _NPROCESSORS_ONLN)\" gd   && apk del --no-cache freetype-dev libpng-dev libjpeg-turbo-dev" did not complete successfully: exit code: 1
+- FROM php:7.3-alpine
++ FROM php:7.4-alpine3.16
+  LABEL maintainer="xaljer@outlook.com"
+  
+  ARG KODEXPLORER_VERSION=4.39
+  ARG KODEXPLORER_URL="https://github.com/kalcaddle/KodExplorer/archive/${KODEXPLORER_VERSION}.tar.gz"
+  
+  RUN set -x \
+    && mkdir -p /usr/src/kodexplorer \
+    && apk --update --no-cache add wget bash \
+    && wget -q -O /tmp/kodexplorer.tar.gz "$KODEXPLORER_URL" \
+    && tar -xzf /tmp/kodexplorer.tar.gz -C /usr/src/kodexplorer/ --strip-components=1 \
+    && rm -rf /tmp/*
+  
+  RUN set -x \
+    && apk add --no-cache --update \
+          freetype libpng libjpeg-turbo \
+          freetype-dev libpng-dev libjpeg-turbo-dev \
+    && docker-php-ext-configure gd --with-freetype-dir=/usr/include/ --with-jpeg-dir=/usr/include/ \
+    && docker-php-ext-install -j "$(getconf _NPROCESSORS_ONLN)" gd \
+    && apk del --no-cache freetype-dev libpng-dev libjpeg-turbo-dev
+  
+  WORKDIR /var/www/html
+  
+  COPY entrypoint.sh /usr/local/bin/
+  RUN chmod a+x /usr/local/bin/entrypoint.sh
+  
+  EXPOSE 80
+  
+  ENTRYPOINT ["entrypoint.sh"]
+  CMD [ "php", "-S", "0000:80", "-t", "/var/www/html" ]
+
+=== f4d-zyclonite-nassh-relay  Rebase #1
+G6_new_packages: new critical/high in packages new to the image: CVE-2026-119373 in libsqlite3-0, CVE-2026-119374 in libsqlite3-0, CVE-2026-119379 in libsqlite3-0
+  FROM maven:3.8.7-eclipse-temurin-17 as maven
+  
+  WORKDIR /src
+  
+  ADD . /src
+  RUN mvn -B clean package
+  RUN /opt/java/openjdk/bin/jlink \
+    --no-header-files \
+    --no-man-pages \
+    --add-modules java.base,java.naming,java.management,java.logging,java.sql,java.xml,java.compiler,jdk.naming.dns,jdk.unsupported \
+    --compress 2 \
+    --output /opt/java/openjdk-17-slim
+  
+- FROM debian:bullseye-slim
++ FROM debian:13-slim
+  
+  ENV JAVA_HOME /usr/local/openjdk-17
+  ENV PATH $JAVA_HOME/bin:$PATH
+  ENV LANG C.UTF-8
+  
+  WORKDIR /opt
+  
+  COPY --from=maven --chown=nobody:nogroup /src/src/docker/* /src/target/nassh-relay-app.jar /opt/
+  COPY --from=maven /opt/java/openjdk-17-slim /usr/local/openjdk-17
+  
+  USER nobody
+  
+  ENTRYPOINT ["java", "-jar", "nassh-relay-app.jar" ]
+  
+  CMD ["-conf", "config.json", "-cp", "."]
+  
+  EXPOSE 8022
+

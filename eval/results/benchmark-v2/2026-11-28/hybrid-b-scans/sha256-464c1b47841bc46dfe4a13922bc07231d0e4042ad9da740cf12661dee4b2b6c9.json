@@ -1,0 +1,196 @@
+{
+ "Result": {
+  "Vulnerabilities": []
+ },
+ "OS": "debian 13.8",
+ "EOSL": false,
+ "Packages": [
+  {
+   "name": "base-files",
+   "version": "13.8+deb13u8",
+   "source": "base-files"
+  },
+  {
+   "name": "ca-certificates",
+   "version": "20250419+deb13u1",
+   "source": "ca-certificates"
+  },
+  {
+   "name": "media-types",
+   "version": "13.0.0",
+   "source": "media-types"
+  },
+  {
+   "name": "netbase",
+   "version": "6.5",
+   "source": "netbase"
+  },
+  {
+   "name": "tzdata",
+   "version": "2026f-0+deb13u1",
+   "source": "tzdata"
+  },
+  {
+   "name": "tzdata-legacy",
+   "version": "2026f-0+deb13u1",
+   "source": "tzdata"
+  },
+  {
+   "name": "github.com/JFryy/qq",
+   "version": "v0.0.0-20250221045014-fdc28b39b6fe+dirty"
+  },
+  {
+   "name": "stdlib",
+   "version": "v1.26.11"
+  },
+  {
+   "name": "github.com/BurntSushi/toml",
+   "version": "v1.4.0"
+  },
+  {
+   "name": "github.com/agext/levenshtein",
+   "version": "v1.2.3"
+  },
+  {
+   "name": "github.com/alecthomas/chroma",
+   "version": "v0.10.0"
+  },
+  {
+   "name": "github.com/apparentlymart/go-textseg/v15",
+   "version": "v15.0.0"
+  },
+  {
+   "name": "github.com/atotto/clipboard",
+   "version": "v0.1.4"
+  },
+  {
+   "name": "github.com/aymanbagabas/go-osc52/v2",
+   "version": "v2.0.1"
+  },
+  {
+   "name": "github.com/charmbracelet/bubbles",
+   "version": "v0.20.0"
+  },
+  {
+   "name": "github.com/charmbracelet/bubbletea",
+   "version": "v1.3.3"
+  },
+  {
+   "name": "github.com/charmbracelet/lipgloss",
+   "version": "v1.0.0"
+  },
+  {
+   "name": "github.com/charmbracelet/x/ansi",
+   "version": "v0.8.0"
+  },
+  {
+   "name": "github.com/charmbracelet/x/term",
+   "version": "v0.2.1"
+  },
+  {
+   "name": "github.com/clbanning/mxj/v2",
+   "version": "v2.7.0"
+  },
+  {
+   "name": "github.com/dlclark/regexp2",
+   "version": "v1.11.5"
+  },
+  {
+   "name": "github.com/goccy/go-json",
+   "version": "v0.10.5"
+  },
+  {
+   "name": "github.com/goccy/go-yaml",
+   "version": "v1.15.23"
+  },
+  {
+   "name": "github.com/google/go-cmp",
+   "version": "v0.6.0"
+  },
+  {
+   "name": "github.com/hashicorp/hcl/v2",
+   "version": "v2.23.0"
+  },
+  {
+   "name": "github.com/itchyny/gojq",
+   "version": "v0.12.17"
+  },
+  {
+   "name": "github.com/itchyny/timefmt-go",
+   "version": "v0.1.6"
+  },
+  {
+   "name": "github.com/lucasb-eyer/go-colorful",
+   "version": "v1.2.0"
+  },
+  {
+   "name": "github.com/mattn/go-isatty",
+   "version": "v0.0.20"
+  },
+  {
+   "name": "github.com/mattn/go-runewidth",
+   "version": "v0.0.16"
+  },
+  {
+   "name": "github.com/mitchellh/go-wordwrap",
+   "version": "v1.0.1"
+  },
+  {
+   "name": "github.com/mitchellh/mapstructure",
+   "version": "v1.5.0"
+  },
+  {
+   "name": "github.com/muesli/ansi",
+   "version": "v0.0.0-20230316100256-276c6243b2f6"
+  },
+  {
+   "name": "github.com/muesli/cancelreader",
+   "version": "v0.2.2"
+  },
+  {
+   "name": "github.com/muesli/termenv",
+   "version": "v0.15.2"
+  },
+  {
+   "name": "github.com/rivo/uniseg",
+   "version": "v0.4.7"
+  },
+  {
+   "name": "github.com/spf13/cobra",
+   "version": "v1.9.1"
+  },
+  {
+   "name": "github.com/spf13/pflag",
+   "version": "v1.0.6"
+  },
+  {
+   "name": "github.com/tmccombs/hcl2json",
+   "version": "v0.6.5"
+  },
+  {
+   "name": "github.com/zclconf/go-cty",
+   "version": "v1.16.2"
+  },
+  {
+   "name": "golang.org/x/net",
+   "version": "v0.62.0"
+  },
+  {
+   "name": "golang.org/x/sync",
+   "version": "v0.24.0"
+  },
+  {
+   "name": "golang.org/x/sys",
+   "version": "v0.49.0"
+  },
+  {
+   "name": "golang.org/x/text",
+   "version": "v0.43.0"
+  },
+  {
+   "name": "gopkg.in/ini.v1",
+   "version": "v1.67.0"
+  }
+ ],
+ "PackagesListed": true
+}

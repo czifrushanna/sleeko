@@ -1,19 +1,25 @@
 # Reproducing the evaluation
 
-This guide reproduces the evaluation of the TDK paper *Automated Generation of
-Optimized Dockerfiles in Harbor* (BME VIK, 2026): the W0, W0+W1 and W0+W1+W2
-pipelines on the benchmark in `eval/benchmark/v1.yaml`, the rule-based
-baseline for W2, the reports, the statistical analyses and the figures. Everything below runs from this
-branch (`pipeline`).
+This guide runs the evaluation of Sleeko's optimization pipelines and
+recreates its reports, statistical analyses and figures. The results are in
+two parts, one for each version of the benchmark
+([`eval/results/`](results/README.md)):
 
-## The paper's results
+- **The final study** on benchmark v2 (`eval/benchmark/v2.yaml`, 134
+  projects), 28–29 November 2026: six arms, the base image rule and the
+  model, alone and combined, and with build feedback. Its records, reports,
+  analyses and figures are in
+  [`eval/results/benchmark-v2/`](results/benchmark-v2/README.md). Steps 1–3
+  run it and recreate its outputs.
+- **The earlier study** on benchmark v1 (`eval/benchmark/v1.yaml`, 57
+  projects), October 2026, in
+  [`eval/results/benchmark-v1/`](results/benchmark-v1/README.md). Steps 4–10
+  run it and recreate its outputs.
 
-Everything the paper reports was computed from the files in
-[`eval/results/benchmark-v1/`](results/benchmark-v1/README.md): the records of every attempt, the
-scans of every image, the run logs, the reports and analyses, and the
-figures. They can be recreated from these files directly, without running
-the study again; the commands of [step 8](#8-recreate-the-papers-results)
-reproduce every report, analysis and figure byte for byte.
+The two are separate studies (different projects, base image snapshots,
+vulnerability databases and code), so compare numbers only within one.
+Every output can be recreated from the committed records directly, without
+running a study again.
 
 ## Requirements
 
@@ -21,14 +27,14 @@ reproduce every report, analysis and figure byte for byte.
   of memory, or run with `CONCURRENCY=1`.
 - A Docker Hub login (`docker login`): base images are pulled and listed with
   it, since anonymous pulls are rate limited.
-- An OpenAI-compatible chat completion endpoint serving the model. The paper
-  used Qwen3.8-27B (`qwen3.8-27b-fp16`) through CERN's LLM gateway.
+- An OpenAI-compatible chat completion endpoint serving the model. Both
+  studies used Qwen3.8-27B (`qwen3.8-27b-fp16`) through CERN's LLM gateway.
 - Python 3.9–3.12 for the figures, with
   `pip install -r eval/plots/requirements.txt` (the pinned NumPy has no
   release for newer Pythons).
 - Network access to GitHub (the benchmark projects are cloned at the recorded
-  commits), and enough free disk for the images of 56 projects and the
-  Trivy cache (several GB).
+  commits), and enough free disk for the images of the projects and the
+  Trivy cache (several GB for v1, tens of GB for v2's 134 projects).
 
 Trivy (`aquasec/trivy:0.75.0`) and Hadolint (`hadolint/hadolint:v2.12.0`) run
 from their pinned container images; nothing else needs to be installed.
@@ -47,7 +53,90 @@ checkouts and caches, in the default working directory
 which the run scripts also use. If a database is already there, `db` keeps
 it; `bin/sleeko-eval db -replace` downloads a new one.
 
-## 2. Run the study
+## The final study, on benchmark v2
+
+### 2. Run the final study
+
+```sh
+bin/sleeko-eval db -replace     # a fresh database for the new study
+export LLMGW_API_BASE_URL=https://<gateway>/chat/completions
+export LLMGW_API_KEY=<key>
+export LLMGW_MODEL=<model>
+MANIFEST=eval/benchmark/v2.yaml eval/runs/final.sh FINAL_DIR
+```
+
+Run it from a committed tree, so that the code version recorded with the
+results names a commit.
+
+`final.sh` runs six arms over the
+benchmark (`MANIFEST`, by default `eval/benchmark/v1.yaml`; the final study
+used `MANIFEST=eval/benchmark/v2.yaml`) on one snapshot
+of the base images: W0 and W0+W1+W2-EOL (3 repetitions each), the rule
+alone ignoring end of life (`Rebase`) and avoiding it (`Rebase-EOL`, 1 each,
+as the rule is deterministic), the hybrid, and the hybrid with the build
+stage, which builds with placeholders for the project's files as
+production would (`Hybrid+B`, 3 each).
+It first measures every base image table into `bases.jsonl`, which all arms
+replay, and stops before any arm when measuring failed for a project (run it
+again; the rule's own refusals, such as an image that is not official, are
+not failures). Then it runs every arm twice, the second pass retrying harness
+errors, and writes each arm's report and failures, and the comparisons
+`w0-vs-w2eol.md`, `rule-vs-rule-eol.md`, `rule-eol-vs-w2eol.md`,
+`w2eol-vs-hybrid.md`, `rule-eol-vs-hybrid.md` and `hybrid-vs-hybrid-b.md`.
+Running it again resumes it. When the gateway cannot be reached (the VPN
+session to CERN's network expires after 12 hours), the run pauses, logging
+"LLM gateway unreachable: no new attempt until it answers", and carries on
+once it answers again; the attempt that found it unreachable is retried in
+the second pass. Every arm shares one O′ per project only while it is
+younger than `MAX_ORIGINAL_AGE` (96 hours), so finish the study within
+four days of starting it.
+
+### 3. Recreate the final study's results
+
+The final study's records are in `eval/results/benchmark-v2/2026-11-28/`,
+and its outputs are recreated from them as in step 10 for v1, without a registry or
+a model:
+
+```sh
+D=eval/results/benchmark-v2/2026-11-28
+ARMS="$D/rule.jsonl $D/rule-eol.jsonl $D/w0.jsonl $D/w2eol.jsonl $D/hybrid.jsonl $D/hybrid-b.jsonl"
+bin/sleeko-eval report --out OUT/hybrid-report.md $D/hybrid.jsonl     # and every other arm
+bin/sleeko-eval failures --out OUT/hybrid-failures $D/hybrid.jsonl > OUT/hybrid-failures.txt
+bin/sleeko-eval compare --a W0+W1+W2-EOL --b Hybrid --out OUT/w2eol-vs-hybrid.md \
+  $D/w2eol.jsonl $D/hybrid.jsonl                                       # and the other comparisons of final.sh
+bin/sleeko-eval analyze -pipelines Rebase,Rebase-EOL,W0,W0+W1+W2-EOL,Hybrid,Hybrid+B \
+  -lint-gates OUT/lint-gates.jsonl -out OUT/analysis.md $ARMS
+bin/sleeko-eval ecosystems -manifest eval/benchmark/v2.yaml \
+  -pipelines Rebase,Rebase-EOL,W0,W0+W1+W2-EOL,Hybrid,Hybrid+B -out OUT/ecosystems.md $ARMS
+bin/sleeko-eval secrets -out OUT/secrets.md $ARMS
+python3 eval/plots/energy.py --gpu-watts 400 $ARMS --out OUT/cost.md
+python3 eval/plots/build_failures.py $D OUT/build-failures.md
+python3 eval/plots/figures.py $D
+```
+
+`energy.py` takes 400 W, the maximum board power of the NVIDIA H100 NVL
+that served the model, so its energy is an upper bound (see step 7).
+`build_failures.py` and `figures.py` tell the final study from the v1 study
+by its files (it has no `w1.jsonl`) and read its six arms from the one
+directory; `figures.py` draws the rule arms as the reference points, after
+the model arms, and the gate figure's G6 is the refined one. It also draws
+`fig5-without-g6`, the projects solved with G6 and with every gate but G6.
+`figures.py` rewrites `$D/figures/`. `visibility` and `inventory` (step 7)
+are not needed: every scan of the final study lists all packages of its
+image, and success already uses the refined G6.
+
+## The earlier study, on benchmark v1
+
+Steps 4–10 reproduce the evaluation of the TDK paper *Automated Generation of
+Optimized Dockerfiles in Harbor* (BME VIK, 2026), called "the paper" below:
+the W0, W0+W1 and W0+W1+W2 pipelines on `eval/benchmark/v1.yaml`, the
+rule-based baseline for W2, the reports, the statistical analyses and the
+figures. Everything the paper reports was computed from the files in
+[`eval/results/benchmark-v1/`](results/benchmark-v1/README.md); the
+commands of [step 10](#10-recreate-the-papers-results) reproduce every
+report, analysis and figure byte for byte. Step 1 applies here too.
+
+### 4. Run the study
 
 ```sh
 export LLMGW_API_BASE_URL=https://<gateway>/chat/completions
@@ -76,7 +165,7 @@ It writes, for each pipeline `wN`:
 and the pairwise comparisons `w0-vs-w1.md`, `w1-vs-w2.md` and `w0-vs-w2.md`
 (McNemar and Wilcoxon).
 
-## 3. Run the rule-based baseline
+### 5. Run the rule-based baseline
 
 ```sh
 eval/runs/baseline.sh BASELINE_DIR RESULTS_DIR/w2.jsonl
@@ -94,9 +183,9 @@ Like the study, run it from a committed tree.
 
 It writes `baseline.jsonl`, `baseline.runs.jsonl` (which also records the
 replayed file and its checksum), `baseline-scans/`, `baseline-report.md` and
-`baseline-failures.txt`, as in step 2.
+`baseline-failures.txt`, as in step 4.
 
-## 4. Analyses and figures
+### 6. Analyses and figures
 
 ```sh
 bin/sleeko-eval analyze -lint-gates RESULTS_DIR/lint-gates.jsonl \
@@ -116,7 +205,7 @@ the findings are cached, so later runs take seconds. `figures.py` writes the
 paper's figures to `RESULTS_DIR/figures/`; with `--baseline`, every figure
 also shows the baseline next to the pipelines.
 
-## 5. Scanner visibility and cost
+### 7. Scanner visibility and cost
 
 ```sh
 bin/sleeko-eval inventory -manifest eval/benchmark/v1.yaml \
@@ -145,17 +234,19 @@ the 28 projects with a G6 failure in any pipeline, on 29 October 2026.
 
 Runs since the paper need neither step: every scan lists all packages of
 the image (`Packages` in each saved scan), and each record carries G6 twice.
-`G6_no_new_severe` is the strict G6 above, the paper's; `G6_new_packages` is
-the refined one, which success uses: a new critical or high finding counts
+`G6_no_new_severe` is the paper's G6 above; `G6_new_packages` is the
+refined one, which success uses: a new critical or high finding counts
 only in a package new to C, one O′ does not have under its name, its source
 package (`libssl1.1` and `libssl3` are both `openssl`), a small table of
 libraries renamed between releases, or another version line of a source
 that carries its line in its name (`gcc-6` and `gcc-8`, `mariadb-10.1` and
 `mariadb-10.3`) when C no longer has O′'s line, so C replaced it rather
 than added the other beside it; or one O′ has only at a newer version (C
-downgraded it). `report` adds success under the strict G6 to its table, and
-`analyze` a rule for it, so new results stay comparable with the paper's;
-for records from before, which have only the strict G6, both are unchanged.
+downgraded it). For such records, `report`, `analyze` and `failures` show
+only `G6_new_packages`: `G6_no_new_severe` stays in the records but is not
+used, since it counts as new the findings that moving off an end-of-life
+release only makes visible. Records from before have only
+`G6_no_new_severe`, which stays their G6.
 
 `prompts` reconstructs every model call of every attempt from the records,
 the run info and O′'s saved scan, with the code and settings of the run;
@@ -175,7 +266,7 @@ the model's inference from figures it is given rather than assumes:
 from EcoLogits' methodology for the serving model's size, or `--gpu-watts`,
 the serving GPUs' power, times the latency (an upper bound).
 
-## 6. Quality of service across ecosystems
+### 8. Quality of service across ecosystems
 
 ```sh
 bin/sleeko-eval ecosystems -manifest eval/benchmark/v1.yaml -out OUT/ecosystems.md \
@@ -192,7 +283,7 @@ or pip with an unknown package source: G3's own reasons for skipping), or
 *not covered* (no check knows its manager).
 Repeat it on the records of later runs to compare.
 
-## 7. Secrets in the original Dockerfiles
+### 9. Secrets in the original Dockerfiles
 
 ```sh
 bin/sleeko-eval secrets -out eval/results/benchmark-v1/secrets.md \
@@ -206,7 +297,7 @@ removal over each project's original Dockerfile, so it shows which projects a
 run now sends with a value replaced. In the study that is one project of 56,
 whose `JWT_SECRET` has a default value.
 
-## 8. Recreate the paper's results
+### 10. Recreate the paper's results
 
 With the committed results, the paper's outputs are recreated without
 running anything against a registry or a model:
@@ -238,36 +329,7 @@ Hadolint container for G7 (its first run takes about 20 minutes), and
 `figures.py` rewrites `eval/results/benchmark-v1/2026-10-21/figures/`, the paper's
 figures.
 
-## 9. Run the final study
-
-```sh
-bin/sleeko-eval db -replace     # a fresh database for the new study
-eval/runs/final.sh FINAL_DIR
-```
-
-With the gateway variables of step 2, `final.sh` runs six arms over the
-benchmark (`MANIFEST`, by default `eval/benchmark/v1.yaml`) on one snapshot
-of the base images: W0 and W0+W1+W2-EOL (3 repetitions each), the rule
-alone ignoring end of life (`Rebase`) and avoiding it (`Rebase-EOL`, 1 each,
-as the rule is deterministic), the hybrid, and the hybrid with the build
-stage, which builds with placeholders for the project's files as
-production would (`Hybrid+B`, 3 each).
-It first measures every base image table into `bases.jsonl`, which all arms
-replay, and stops before any arm when measuring failed for a project (run it
-again; the rule's own refusals, such as an image that is not official, are
-not failures). Then it runs every arm twice, the second pass retrying harness
-errors, and writes each arm's report and failures, and the comparisons
-`w0-vs-w2eol.md`, `rule-vs-rule-eol.md`, `rule-eol-vs-w2eol.md`,
-`w2eol-vs-hybrid.md`, `rule-eol-vs-hybrid.md` and `hybrid-vs-hybrid-b.md`.
-Running it again resumes it. When the gateway cannot be reached (the VPN
-session to CERN's network expires after 12 hours), the run pauses, logging
-"LLM gateway unreachable: no new attempt until it answers", and carries on
-once it answers again; the attempt that found it unreachable is retried in
-the second pass. Every arm shares one O′ per project only while it is
-younger than `MAX_ORIGINAL_AGE` (96 hours), so finish the study within
-four days of starting it.
-
-## Where the paper's numbers come from
+### Where the paper's numbers come from
 
 | In the paper | File |
 |---|---|
@@ -283,7 +345,7 @@ four days of starting it.
 | Scanner visibility of G6 failures | `visibility.md`, `visibility-baseline.md` (with the inventories) |
 | Latency, model calls and tokens per proposal | `cost.md` |
 
-## What will differ
+### What will differ in a new v1 run
 
 The procedure is fixed, but a new run will not give exactly the paper's
 numbers:

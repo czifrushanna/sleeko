@@ -1,0 +1,537 @@
+{
+ "Result": {
+  "Vulnerabilities": [
+   {
+    "ID": "CVE-2026-107496",
+    "Package": "libcrypto3",
+    "InstalledVersion": "3.5.9-r0",
+    "FixedVersion": "3.5.9-r1",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-107496",
+    "Package": "libssl3",
+    "InstalledVersion": "3.5.9-r0",
+    "FixedVersion": "3.5.9-r1",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-107496",
+    "Package": "openssl",
+    "InstalledVersion": "3.5.9-r0",
+    "FixedVersion": "3.5.9-r1",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-109908",
+    "Package": "libfontenc",
+    "InstalledVersion": "1.1.9-r0",
+    "FixedVersion": "1.1.10-r0",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-124317",
+    "Package": "libexpat",
+    "InstalledVersion": "2.10.0-r0",
+    "FixedVersion": "2.11.0-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-127039",
+    "Package": "gnutls",
+    "InstalledVersion": "3.8.13-r0",
+    "FixedVersion": "3.8.14-r0",
+    "Severity": 0
+   },
+   {
+    "ID": "CVE-2026-127040",
+    "Package": "gnutls",
+    "InstalledVersion": "3.8.13-r0",
+    "FixedVersion": "3.8.14-r0",
+    "Severity": 0
+   },
+   {
+    "ID": "CVE-2026-127231",
+    "Package": "gnutls",
+    "InstalledVersion": "3.8.13-r0",
+    "FixedVersion": "3.8.14-r0",
+    "Severity": 0
+   },
+   {
+    "ID": "CVE-2026-128241",
+    "Package": "libexpat",
+    "InstalledVersion": "2.10.0-r0",
+    "FixedVersion": "2.11.0-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-134703",
+    "Package": "libexpat",
+    "InstalledVersion": "2.10.0-r0",
+    "FixedVersion": "2.11.0-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-4738",
+    "Package": "zlib",
+    "InstalledVersion": "1.3.2-r1",
+    "FixedVersion": "1.4-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-88822",
+    "Package": "libcrypto3",
+    "InstalledVersion": "3.5.9-r0",
+    "FixedVersion": "3.5.9-r1",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2026-88822",
+    "Package": "libssl3",
+    "InstalledVersion": "3.5.9-r0",
+    "FixedVersion": "3.5.9-r1",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2026-88822",
+    "Package": "openssl",
+    "InstalledVersion": "3.5.9-r0",
+    "FixedVersion": "3.5.9-r1",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2026-88823",
+    "Package": "libcrypto3",
+    "InstalledVersion": "3.5.9-r0",
+    "FixedVersion": "3.5.9-r1",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2026-88823",
+    "Package": "libssl3",
+    "InstalledVersion": "3.5.9-r0",
+    "FixedVersion": "3.5.9-r1",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2026-88823",
+    "Package": "openssl",
+    "InstalledVersion": "3.5.9-r0",
+    "FixedVersion": "3.5.9-r1",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2026-95691",
+    "Package": "libcrypto3",
+    "InstalledVersion": "3.5.9-r0",
+    "FixedVersion": "3.5.9-r1",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-95691",
+    "Package": "libssl3",
+    "InstalledVersion": "3.5.9-r0",
+    "FixedVersion": "3.5.9-r1",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-95691",
+    "Package": "openssl",
+    "InstalledVersion": "3.5.9-r0",
+    "FixedVersion": "3.5.9-r1",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-95692",
+    "Package": "libcrypto3",
+    "InstalledVersion": "3.5.9-r0",
+    "FixedVersion": "3.5.9-r1",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-95692",
+    "Package": "libssl3",
+    "InstalledVersion": "3.5.9-r0",
+    "FixedVersion": "3.5.9-r1",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-95692",
+    "Package": "openssl",
+    "InstalledVersion": "3.5.9-r0",
+    "FixedVersion": "3.5.9-r1",
+    "Severity": 2
+   }
+  ]
+ },
+ "OS": "alpine 3.24.4",
+ "EOSL": false,
+ "Packages": [
+  {
+   "name": "acl-libs",
+   "version": "2.3.2-r1",
+   "source": "acl"
+  },
+  {
+   "name": "alpine-baselayout",
+   "version": "3.7.2-r1",
+   "source": "alpine-baselayout"
+  },
+  {
+   "name": "alpine-baselayout-data",
+   "version": "3.7.2-r1",
+   "source": "alpine-baselayout"
+  },
+  {
+   "name": "alpine-keys",
+   "version": "2.6-r0",
+   "source": "alpine-keys"
+  },
+  {
+   "name": "alpine-release",
+   "version": "3.24.4-r0",
+   "source": "alpine-base"
+  },
+  {
+   "name": "apk-tools",
+   "version": "3.0.9-r0",
+   "source": "apk-tools"
+  },
+  {
+   "name": "brotli-libs",
+   "version": "1.2.1-r0",
+   "source": "brotli"
+  },
+  {
+   "name": "busybox",
+   "version": "1.37.0-r31",
+   "source": "busybox"
+  },
+  {
+   "name": "busybox-binsh",
+   "version": "1.37.0-r31",
+   "source": "busybox"
+  },
+  {
+   "name": "ca-certificates",
+   "version": "20261020-r0",
+   "source": "ca-certificates"
+  },
+  {
+   "name": "ca-certificates-bundle",
+   "version": "20261020-r0",
+   "source": "ca-certificates"
+  },
+  {
+   "name": "coreutils",
+   "version": "9.11-r0",
+   "source": "coreutils"
+  },
+  {
+   "name": "coreutils-env",
+   "version": "9.11-r0",
+   "source": "coreutils"
+  },
+  {
+   "name": "coreutils-fmt",
+   "version": "9.11-r0",
+   "source": "coreutils"
+  },
+  {
+   "name": "coreutils-sha512sum",
+   "version": "9.11-r0",
+   "source": "coreutils"
+  },
+  {
+   "name": "encodings",
+   "version": "1.1.0-r0",
+   "source": "encodings"
+  },
+  {
+   "name": "font-dejavu",
+   "version": "2.37-r6",
+   "source": "font-dejavu"
+  },
+  {
+   "name": "fontconfig",
+   "version": "2.17.1-r1",
+   "source": "fontconfig"
+  },
+  {
+   "name": "freetype",
+   "version": "2.14.3-r0",
+   "source": "freetype"
+  },
+  {
+   "name": "gdbm",
+   "version": "1.26-r0",
+   "source": "gdbm"
+  },
+  {
+   "name": "gmp",
+   "version": "6.3.0-r4",
+   "source": "gmp"
+  },
+  {
+   "name": "gnupg",
+   "version": "2.4.9-r1",
+   "source": "gnupg"
+  },
+  {
+   "name": "gnupg-dirmngr",
+   "version": "2.4.9-r1",
+   "source": "gnupg"
+  },
+  {
+   "name": "gnupg-gpgconf",
+   "version": "2.4.9-r1",
+   "source": "gnupg"
+  },
+  {
+   "name": "gnupg-keyboxd",
+   "version": "2.4.9-r1",
+   "source": "gnupg"
+  },
+  {
+   "name": "gnupg-utils",
+   "version": "2.4.9-r1",
+   "source": "gnupg"
+  },
+  {
+   "name": "gnupg-wks-client",
+   "version": "2.4.9-r1",
+   "source": "gnupg"
+  },
+  {
+   "name": "gnutls",
+   "version": "3.8.13-r0",
+   "source": "gnutls"
+  },
+  {
+   "name": "gpg",
+   "version": "2.4.9-r1",
+   "source": "gnupg"
+  },
+  {
+   "name": "gpg-agent",
+   "version": "2.4.9-r1",
+   "source": "gnupg"
+  },
+  {
+   "name": "gpg-wks-server",
+   "version": "2.4.9-r1",
+   "source": "gnupg"
+  },
+  {
+   "name": "gpgsm",
+   "version": "2.4.9-r1",
+   "source": "gnupg"
+  },
+  {
+   "name": "gpgv",
+   "version": "2.4.9-r1",
+   "source": "gnupg"
+  },
+  {
+   "name": "libapk",
+   "version": "3.0.9-r0",
+   "source": "apk-tools"
+  },
+  {
+   "name": "libassuan",
+   "version": "3.0.2-r0",
+   "source": "libassuan"
+  },
+  {
+   "name": "libattr",
+   "version": "2.5.2-r2",
+   "source": "attr"
+  },
+  {
+   "name": "libbz2",
+   "version": "1.0.8-r6",
+   "source": "bzip2"
+  },
+  {
+   "name": "libcrypto3",
+   "version": "3.5.9-r0",
+   "source": "openssl"
+  },
+  {
+   "name": "libexpat",
+   "version": "2.10.0-r0",
+   "source": "expat"
+  },
+  {
+   "name": "libffi",
+   "version": "3.5.2-r1",
+   "source": "libffi"
+  },
+  {
+   "name": "libfontenc",
+   "version": "1.1.9-r0",
+   "source": "libfontenc"
+  },
+  {
+   "name": "libgcrypt",
+   "version": "1.12.2-r0",
+   "source": "libgcrypt"
+  },
+  {
+   "name": "libgpg-error",
+   "version": "1.61-r0",
+   "source": "libgpg-error"
+  },
+  {
+   "name": "libidn2",
+   "version": "2.3.8-r0",
+   "source": "libidn2"
+  },
+  {
+   "name": "libintl",
+   "version": "1.0-r0",
+   "source": "gettext"
+  },
+  {
+   "name": "libksba",
+   "version": "1.7.0-r0",
+   "source": "libksba"
+  },
+  {
+   "name": "libldap",
+   "version": "2.6.15-r0",
+   "source": "openldap"
+  },
+  {
+   "name": "libncursesw",
+   "version": "6.6_p20260516-r0",
+   "source": "ncurses"
+  },
+  {
+   "name": "libpng",
+   "version": "1.6.59-r0",
+   "source": "libpng"
+  },
+  {
+   "name": "libsasl",
+   "version": "2.1.28-r9",
+   "source": "cyrus-sasl"
+  },
+  {
+   "name": "libssl3",
+   "version": "3.5.9-r0",
+   "source": "openssl"
+  },
+  {
+   "name": "libtasn1",
+   "version": "4.21.0-r0",
+   "source": "libtasn1"
+  },
+  {
+   "name": "libunistring",
+   "version": "1.4.2-r0",
+   "source": "libunistring"
+  },
+  {
+   "name": "mkfontscale",
+   "version": "1.2.4-r0",
+   "source": "mkfontscale"
+  },
+  {
+   "name": "musl",
+   "version": "1.2.6-r3",
+   "source": "musl"
+  },
+  {
+   "name": "musl-locales",
+   "version": "0.1.0-r1",
+   "source": "musl-locales"
+  },
+  {
+   "name": "musl-locales-lang",
+   "version": "0.1.0-r1",
+   "source": "musl-locales"
+  },
+  {
+   "name": "musl-utils",
+   "version": "1.2.6-r3",
+   "source": "musl"
+  },
+  {
+   "name": "ncurses-terminfo-base",
+   "version": "6.6_p20260516-r0",
+   "source": "ncurses"
+  },
+  {
+   "name": "nettle",
+   "version": "3.10.2-r0",
+   "source": "nettle"
+  },
+  {
+   "name": "npth",
+   "version": "1.8-r0",
+   "source": "npth"
+  },
+  {
+   "name": "openssl",
+   "version": "3.5.9-r0",
+   "source": "openssl"
+  },
+  {
+   "name": "p11-kit",
+   "version": "0.26.2-r0",
+   "source": "p11-kit"
+  },
+  {
+   "name": "p11-kit-trust",
+   "version": "0.26.2-r0",
+   "source": "p11-kit"
+  },
+  {
+   "name": "pinentry",
+   "version": "1.3.2-r0",
+   "source": "pinentry"
+  },
+  {
+   "name": "scanelf",
+   "version": "1.3.9-r1",
+   "source": "pax-utils"
+  },
+  {
+   "name": "skalibs-libs",
+   "version": "2.15.0.0-r0",
+   "source": "skalibs"
+  },
+  {
+   "name": "sqlite-libs",
+   "version": "3.53.4-r0",
+   "source": "sqlite"
+  },
+  {
+   "name": "ssl_client",
+   "version": "1.37.0-r31",
+   "source": "busybox"
+  },
+  {
+   "name": "tzdata",
+   "version": "2026f-r0",
+   "source": "tzdata"
+  },
+  {
+   "name": "utmps-libs",
+   "version": "0.1.3.3-r0",
+   "source": "utmps"
+  },
+  {
+   "name": "zlib",
+   "version": "1.3.2-r1",
+   "source": "zlib"
+  },
+  {
+   "name": "zstd-libs",
+   "version": "1.5.7-r2",
+   "source": "zstd"
+  }
+ ],
+ "PackagesListed": true
+}

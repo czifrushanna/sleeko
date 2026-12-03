@@ -1,0 +1,1557 @@
+{
+ "Result": {
+  "Vulnerabilities": [
+   {
+    "ID": "CVE-2018-25032",
+    "Package": "zlib",
+    "InstalledVersion": "1.2.11-r3",
+    "FixedVersion": "1.2.12-r0",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2018-25032",
+    "Package": "zlib-dev",
+    "InstalledVersion": "1.2.11-r3",
+    "FixedVersion": "1.2.12-r0",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2021-20193",
+    "Package": "tar",
+    "InstalledVersion": "1.33-r1",
+    "FixedVersion": "1.34-r0",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2021-22876",
+    "Package": "curl",
+    "InstalledVersion": "7.74.0-r0",
+    "FixedVersion": "7.76.0-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2021-22876",
+    "Package": "libcurl",
+    "InstalledVersion": "7.74.0-r0",
+    "FixedVersion": "7.76.0-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2021-22890",
+    "Package": "curl",
+    "InstalledVersion": "7.74.0-r0",
+    "FixedVersion": "7.76.0-r0",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2021-22890",
+    "Package": "libcurl",
+    "InstalledVersion": "7.74.0-r0",
+    "FixedVersion": "7.76.0-r0",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2021-22898",
+    "Package": "curl",
+    "InstalledVersion": "7.74.0-r0",
+    "FixedVersion": "7.77.0-r0",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2021-22898",
+    "Package": "libcurl",
+    "InstalledVersion": "7.74.0-r0",
+    "FixedVersion": "7.77.0-r0",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2021-22901",
+    "Package": "curl",
+    "InstalledVersion": "7.74.0-r0",
+    "FixedVersion": "7.77.0-r0",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2021-22901",
+    "Package": "libcurl",
+    "InstalledVersion": "7.74.0-r0",
+    "FixedVersion": "7.77.0-r0",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2021-22922",
+    "Package": "curl",
+    "InstalledVersion": "7.74.0-r0",
+    "FixedVersion": "7.78.0-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2021-22922",
+    "Package": "libcurl",
+    "InstalledVersion": "7.74.0-r0",
+    "FixedVersion": "7.78.0-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2021-22923",
+    "Package": "curl",
+    "InstalledVersion": "7.74.0-r0",
+    "FixedVersion": "7.78.0-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2021-22923",
+    "Package": "libcurl",
+    "InstalledVersion": "7.74.0-r0",
+    "FixedVersion": "7.78.0-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2021-22924",
+    "Package": "curl",
+    "InstalledVersion": "7.74.0-r0",
+    "FixedVersion": "7.78.0-r0",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2021-22924",
+    "Package": "libcurl",
+    "InstalledVersion": "7.74.0-r0",
+    "FixedVersion": "7.78.0-r0",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2021-22925",
+    "Package": "curl",
+    "InstalledVersion": "7.74.0-r0",
+    "FixedVersion": "7.78.0-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2021-22925",
+    "Package": "libcurl",
+    "InstalledVersion": "7.74.0-r0",
+    "FixedVersion": "7.78.0-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2021-22945",
+    "Package": "curl",
+    "InstalledVersion": "7.74.0-r0",
+    "FixedVersion": "7.79.0-r0",
+    "Severity": 4
+   },
+   {
+    "ID": "CVE-2021-22945",
+    "Package": "libcurl",
+    "InstalledVersion": "7.74.0-r0",
+    "FixedVersion": "7.79.0-r0",
+    "Severity": 4
+   },
+   {
+    "ID": "CVE-2021-22946",
+    "Package": "curl",
+    "InstalledVersion": "7.74.0-r0",
+    "FixedVersion": "7.79.0-r0",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2021-22946",
+    "Package": "libcurl",
+    "InstalledVersion": "7.74.0-r0",
+    "FixedVersion": "7.79.0-r0",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2021-22947",
+    "Package": "curl",
+    "InstalledVersion": "7.74.0-r0",
+    "FixedVersion": "7.79.0-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2021-22947",
+    "Package": "libcurl",
+    "InstalledVersion": "7.74.0-r0",
+    "FixedVersion": "7.79.0-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2021-23839",
+    "Package": "openssl",
+    "InstalledVersion": "1.1.1i-r0",
+    "FixedVersion": "1.1.1j-r0",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2021-23840",
+    "Package": "openssl",
+    "InstalledVersion": "1.1.1i-r0",
+    "FixedVersion": "1.1.1j-r0",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2021-23841",
+    "Package": "openssl",
+    "InstalledVersion": "1.1.1i-r0",
+    "FixedVersion": "1.1.1j-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2021-28831",
+    "Package": "busybox",
+    "InstalledVersion": "1.32.1-r0",
+    "FixedVersion": "1.32.1-r4",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2021-28831",
+    "Package": "ssl_client",
+    "InstalledVersion": "1.32.1-r0",
+    "FixedVersion": "1.32.1-r4",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2021-30139",
+    "Package": "apk-tools",
+    "InstalledVersion": "2.12.0-r4",
+    "FixedVersion": "2.12.5-r0",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2021-3449",
+    "Package": "openssl",
+    "InstalledVersion": "1.1.1i-r0",
+    "FixedVersion": "1.1.1k-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2021-3450",
+    "Package": "openssl",
+    "InstalledVersion": "1.1.1i-r0",
+    "FixedVersion": "1.1.1k-r0",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2021-3517",
+    "Package": "libxml2",
+    "InstalledVersion": "2.9.10-r6",
+    "FixedVersion": "2.9.10-r7",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2021-3518",
+    "Package": "libxml2",
+    "InstalledVersion": "2.9.10-r6",
+    "FixedVersion": "2.9.10-r7",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2021-3537",
+    "Package": "libxml2",
+    "InstalledVersion": "2.9.10-r6",
+    "FixedVersion": "2.9.10-r7",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2021-3541",
+    "Package": "libxml2",
+    "InstalledVersion": "2.9.10-r6",
+    "FixedVersion": "2.9.11-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2021-36159",
+    "Package": "apk-tools",
+    "InstalledVersion": "2.12.0-r4",
+    "FixedVersion": "2.12.6-r0",
+    "Severity": 4
+   },
+   {
+    "ID": "CVE-2021-3711",
+    "Package": "openssl",
+    "InstalledVersion": "1.1.1i-r0",
+    "FixedVersion": "1.1.1l-r0",
+    "Severity": 4
+   },
+   {
+    "ID": "CVE-2021-3712",
+    "Package": "openssl",
+    "InstalledVersion": "1.1.1i-r0",
+    "FixedVersion": "1.1.1l-r0",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2021-3995",
+    "Package": "libblkid",
+    "InstalledVersion": "2.36.1-r1",
+    "FixedVersion": "2.37.3-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2021-3995",
+    "Package": "libmount",
+    "InstalledVersion": "2.36.1-r1",
+    "FixedVersion": "2.37.3-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2021-3996",
+    "Package": "libblkid",
+    "InstalledVersion": "2.36.1-r1",
+    "FixedVersion": "2.37.3-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2021-3996",
+    "Package": "libmount",
+    "InstalledVersion": "2.36.1-r1",
+    "FixedVersion": "2.37.3-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2021-41267",
+    "Package": "symfony/http-kernel",
+    "InstalledVersion": "v5.3.9",
+    "FixedVersion": "5.3.0, 5.3.12",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2021-42374",
+    "Package": "busybox",
+    "InstalledVersion": "1.32.1-r0",
+    "FixedVersion": "1.32.1-r7",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2021-42374",
+    "Package": "ssl_client",
+    "InstalledVersion": "1.32.1-r0",
+    "FixedVersion": "1.32.1-r7",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2021-42375",
+    "Package": "busybox",
+    "InstalledVersion": "1.32.1-r0",
+    "FixedVersion": "1.32.1-r7",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2021-42375",
+    "Package": "ssl_client",
+    "InstalledVersion": "1.32.1-r0",
+    "FixedVersion": "1.32.1-r7",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2021-42378",
+    "Package": "busybox",
+    "InstalledVersion": "1.32.1-r0",
+    "FixedVersion": "1.32.1-r7",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2021-42378",
+    "Package": "ssl_client",
+    "InstalledVersion": "1.32.1-r0",
+    "FixedVersion": "1.32.1-r7",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2021-42379",
+    "Package": "busybox",
+    "InstalledVersion": "1.32.1-r0",
+    "FixedVersion": "1.32.1-r7",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2021-42379",
+    "Package": "ssl_client",
+    "InstalledVersion": "1.32.1-r0",
+    "FixedVersion": "1.32.1-r7",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2021-42380",
+    "Package": "busybox",
+    "InstalledVersion": "1.32.1-r0",
+    "FixedVersion": "1.32.1-r7",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2021-42380",
+    "Package": "ssl_client",
+    "InstalledVersion": "1.32.1-r0",
+    "FixedVersion": "1.32.1-r7",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2021-42381",
+    "Package": "busybox",
+    "InstalledVersion": "1.32.1-r0",
+    "FixedVersion": "1.32.1-r7",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2021-42381",
+    "Package": "ssl_client",
+    "InstalledVersion": "1.32.1-r0",
+    "FixedVersion": "1.32.1-r7",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2021-42382",
+    "Package": "busybox",
+    "InstalledVersion": "1.32.1-r0",
+    "FixedVersion": "1.32.1-r7",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2021-42382",
+    "Package": "ssl_client",
+    "InstalledVersion": "1.32.1-r0",
+    "FixedVersion": "1.32.1-r7",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2021-42383",
+    "Package": "busybox",
+    "InstalledVersion": "1.32.1-r0",
+    "FixedVersion": "1.32.1-r7",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2021-42383",
+    "Package": "ssl_client",
+    "InstalledVersion": "1.32.1-r0",
+    "FixedVersion": "1.32.1-r7",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2021-42384",
+    "Package": "busybox",
+    "InstalledVersion": "1.32.1-r0",
+    "FixedVersion": "1.32.1-r7",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2021-42384",
+    "Package": "ssl_client",
+    "InstalledVersion": "1.32.1-r0",
+    "FixedVersion": "1.32.1-r7",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2021-42385",
+    "Package": "busybox",
+    "InstalledVersion": "1.32.1-r0",
+    "FixedVersion": "1.32.1-r7",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2021-42385",
+    "Package": "ssl_client",
+    "InstalledVersion": "1.32.1-r0",
+    "FixedVersion": "1.32.1-r7",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2021-42386",
+    "Package": "busybox",
+    "InstalledVersion": "1.32.1-r0",
+    "FixedVersion": "1.32.1-r7",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2021-42386",
+    "Package": "ssl_client",
+    "InstalledVersion": "1.32.1-r0",
+    "FixedVersion": "1.32.1-r7",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2021-43618",
+    "Package": "gmp",
+    "InstalledVersion": "6.2.1-r0",
+    "FixedVersion": "6.2.1-r1",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2022-0563",
+    "Package": "libblkid",
+    "InstalledVersion": "2.36.1-r1",
+    "FixedVersion": "2.37.4-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2022-0563",
+    "Package": "libmount",
+    "InstalledVersion": "2.36.1-r1",
+    "FixedVersion": "2.37.4-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2022-0778",
+    "Package": "libcrypto1.1",
+    "InstalledVersion": "1.1.1l-r0",
+    "FixedVersion": "1.1.1n-r0",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2022-0778",
+    "Package": "libssl1.1",
+    "InstalledVersion": "1.1.1l-r0",
+    "FixedVersion": "1.1.1n-r0",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2022-0778",
+    "Package": "openssl",
+    "InstalledVersion": "1.1.1i-r0",
+    "FixedVersion": "1.1.1n-r0",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2022-0778",
+    "Package": "openssl-dev",
+    "InstalledVersion": "1.1.1l-r0",
+    "FixedVersion": "1.1.1n-r0",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2022-1271",
+    "Package": "xz",
+    "InstalledVersion": "5.2.5-r0",
+    "FixedVersion": "5.2.5-r1",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2022-1271",
+    "Package": "xz-dev",
+    "InstalledVersion": "5.2.5-r0",
+    "FixedVersion": "5.2.5-r1",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2022-1271",
+    "Package": "xz-libs",
+    "InstalledVersion": "5.2.5-r0",
+    "FixedVersion": "5.2.5-r1",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2022-2097",
+    "Package": "libcrypto1.1",
+    "InstalledVersion": "1.1.1l-r0",
+    "FixedVersion": "1.1.1q-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2022-2097",
+    "Package": "libssl1.1",
+    "InstalledVersion": "1.1.1l-r0",
+    "FixedVersion": "1.1.1q-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2022-2097",
+    "Package": "openssl",
+    "InstalledVersion": "1.1.1i-r0",
+    "FixedVersion": "1.1.1q-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2022-2097",
+    "Package": "openssl-dev",
+    "InstalledVersion": "1.1.1l-r0",
+    "FixedVersion": "1.1.1q-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2022-22576",
+    "Package": "curl",
+    "InstalledVersion": "7.74.0-r0",
+    "FixedVersion": "7.79.1-r1",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2022-22576",
+    "Package": "libcurl",
+    "InstalledVersion": "7.74.0-r0",
+    "FixedVersion": "7.79.1-r1",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2022-2309",
+    "Package": "libxml2",
+    "InstalledVersion": "2.9.10-r6",
+    "FixedVersion": "2.9.14-r1",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2022-23308",
+    "Package": "libxml2",
+    "InstalledVersion": "2.9.10-r6",
+    "FixedVersion": "2.9.13-r0",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2022-24407",
+    "Package": "libsasl",
+    "InstalledVersion": "2.1.27-r10",
+    "FixedVersion": "2.1.28-r0",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2022-24894",
+    "Package": "symfony/http-kernel",
+    "InstalledVersion": "v5.3.9",
+    "FixedVersion": "3.1.0, 4.2.0, 4.4.50, 2.3.0, 2.7.0, 3.0.0, 3.2.0, 4.1.0, 4.3.0, 5.1.0, 6.0.20, 2.2.0, 2.6.0, 3.3.0, 5.3.0, 5.4.20, 6.2.6, 2.1.0, 2.4.0, 3.4.0, 4.0.0, 4.4.0, 5.2.0, 5.4.0, 6.1.12, 2.5.0, 2.8.0",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2022-2509",
+    "Package": "gnutls",
+    "InstalledVersion": "3.7.1-r0",
+    "FixedVersion": "3.7.1-r1",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2022-27774",
+    "Package": "curl",
+    "InstalledVersion": "7.74.0-r0",
+    "FixedVersion": "7.79.1-r1",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2022-27774",
+    "Package": "libcurl",
+    "InstalledVersion": "7.74.0-r0",
+    "FixedVersion": "7.79.1-r1",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2022-27775",
+    "Package": "curl",
+    "InstalledVersion": "7.74.0-r0",
+    "FixedVersion": "7.79.1-r1",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2022-27775",
+    "Package": "libcurl",
+    "InstalledVersion": "7.74.0-r0",
+    "FixedVersion": "7.79.1-r1",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2022-27776",
+    "Package": "curl",
+    "InstalledVersion": "7.74.0-r0",
+    "FixedVersion": "7.79.1-r1",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2022-27776",
+    "Package": "libcurl",
+    "InstalledVersion": "7.74.0-r0",
+    "FixedVersion": "7.79.1-r1",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2022-27781",
+    "Package": "curl",
+    "InstalledVersion": "7.74.0-r0",
+    "FixedVersion": "7.79.1-r2",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2022-27781",
+    "Package": "libcurl",
+    "InstalledVersion": "7.74.0-r0",
+    "FixedVersion": "7.79.1-r2",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2022-27782",
+    "Package": "curl",
+    "InstalledVersion": "7.74.0-r0",
+    "FixedVersion": "7.79.1-r2",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2022-27782",
+    "Package": "libcurl",
+    "InstalledVersion": "7.74.0-r0",
+    "FixedVersion": "7.79.1-r2",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2022-28391",
+    "Package": "busybox",
+    "InstalledVersion": "1.32.1-r0",
+    "FixedVersion": "1.32.1-r8",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2022-28391",
+    "Package": "ssl_client",
+    "InstalledVersion": "1.32.1-r0",
+    "FixedVersion": "1.32.1-r8",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2022-29458",
+    "Package": "ncurses-libs",
+    "InstalledVersion": "6.2_p20210109-r0",
+    "FixedVersion": "6.2_p20210109-r1",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2022-29458",
+    "Package": "ncurses-terminfo-base",
+    "InstalledVersion": "6.2_p20210109-r0",
+    "FixedVersion": "6.2_p20210109-r1",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2022-29824",
+    "Package": "libxml2",
+    "InstalledVersion": "2.9.10-r6",
+    "FixedVersion": "2.9.14-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2022-30065",
+    "Package": "busybox",
+    "InstalledVersion": "1.32.1-r0",
+    "FixedVersion": "1.32.1-r9",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2022-30065",
+    "Package": "ssl_client",
+    "InstalledVersion": "1.32.1-r0",
+    "FixedVersion": "1.32.1-r9",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2022-32205",
+    "Package": "curl",
+    "InstalledVersion": "7.74.0-r0",
+    "FixedVersion": "7.79.1-r2",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2022-32205",
+    "Package": "libcurl",
+    "InstalledVersion": "7.74.0-r0",
+    "FixedVersion": "7.79.1-r2",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2022-32206",
+    "Package": "curl",
+    "InstalledVersion": "7.74.0-r0",
+    "FixedVersion": "7.79.1-r2",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2022-32206",
+    "Package": "libcurl",
+    "InstalledVersion": "7.74.0-r0",
+    "FixedVersion": "7.79.1-r2",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2022-32207",
+    "Package": "curl",
+    "InstalledVersion": "7.74.0-r0",
+    "FixedVersion": "7.79.1-r2",
+    "Severity": 4
+   },
+   {
+    "ID": "CVE-2022-32207",
+    "Package": "libcurl",
+    "InstalledVersion": "7.74.0-r0",
+    "FixedVersion": "7.79.1-r2",
+    "Severity": 4
+   },
+   {
+    "ID": "CVE-2022-32208",
+    "Package": "curl",
+    "InstalledVersion": "7.74.0-r0",
+    "FixedVersion": "7.79.1-r2",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2022-32208",
+    "Package": "libcurl",
+    "InstalledVersion": "7.74.0-r0",
+    "FixedVersion": "7.79.1-r2",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2022-34903",
+    "Package": "gnupg",
+    "InstalledVersion": "2.2.31-r0",
+    "FixedVersion": "2.2.31-r1",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2022-35252",
+    "Package": "curl",
+    "InstalledVersion": "7.74.0-r0",
+    "FixedVersion": "7.79.1-r3",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2022-35252",
+    "Package": "libcurl",
+    "InstalledVersion": "7.74.0-r0",
+    "FixedVersion": "7.79.1-r3",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2022-36032",
+    "Package": "react/http",
+    "InstalledVersion": "v1.5.0",
+    "FixedVersion": "1.7.0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2022-37434",
+    "Package": "zlib",
+    "InstalledVersion": "1.2.11-r3",
+    "FixedVersion": "1.2.12-r2",
+    "Severity": 4
+   },
+   {
+    "ID": "CVE-2022-37434",
+    "Package": "zlib-dev",
+    "InstalledVersion": "1.2.11-r3",
+    "FixedVersion": "1.2.12-r2",
+    "Severity": 4
+   },
+   {
+    "ID": "CVE-2022-40303",
+    "Package": "libxml2",
+    "InstalledVersion": "2.9.10-r6",
+    "FixedVersion": "2.9.14-r2",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2022-40304",
+    "Package": "libxml2",
+    "InstalledVersion": "2.9.10-r6",
+    "FixedVersion": "2.9.14-r2",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2023-26044",
+    "Package": "react/http",
+    "InstalledVersion": "v1.5.0",
+    "FixedVersion": "1.9.0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2024-50345",
+    "Package": "symfony/http-foundation",
+    "InstalledVersion": "v5.3.7",
+    "FixedVersion": "6.4.0, 6.4.14, 7.1.7, 4.0.0, 5.2.0, 6.1.0, 6.3.0, 3.0.0, 5.0.0, 5.1.0, 7.1.0, 5.3.0, 5.4.0, 5.4.46, 6.2.0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2025-64500",
+    "Package": "symfony/http-foundation",
+    "InstalledVersion": "v5.3.7",
+    "FixedVersion": "3.0.0, 5.0.0, 5.4.50, 7.1.0, 5.2.0, 6.2.0, 6.4.0, 7.2.0, 6.1.0, 6.4.29, 7.3.0, 7.3.7, 4.0.0, 5.1.0, 5.3.0, 5.4.0, 6.3.0",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-104827",
+    "Package": "react/http",
+    "InstalledVersion": "v1.5.0",
+    "FixedVersion": "1.11.1",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-109413",
+    "Package": "symfony/yaml",
+    "InstalledVersion": "v5.3.6",
+    "FixedVersion": "6.1.0, 6.4.0, 7.2.0, 8.1.0, 4.0.0, 5.1.0, 5.2.0, 7.1.0, 7.4.18, 8.1.6, 5.4.54, 6.2.0, 7.4.0, 5.4.0, 6.3.0, 6.4.45, 7.3.0, 3.0.0, 5.0.0, 5.3.0",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-118514",
+    "Package": "symfony/http-foundation",
+    "InstalledVersion": "v5.3.7",
+    "FixedVersion": "5.4.0, 7.3.0, 7.4.23, 5.4.56, 6.2.0, 8.1.11, 4.0.0, 5.0.0, 6.4.50, 8.1.0, 3.0.0, 5.3.0, 6.1.0, 6.3.0, 6.4.0, 7.1.0, 7.2.0, 7.4.0, 5.1.0, 5.2.0",
+    "Severity": 0
+   },
+   {
+    "ID": "CVE-2026-118516",
+    "Package": "symfony/routing",
+    "InstalledVersion": "v5.3.7",
+    "FixedVersion": "4.2.0, 5.3.0, 5.4.0, 6.4.0, 7.1.0, 7.3.0, 4.3.0, 4.4.0, 5.4.56, 6.1.0, 6.2.0, 7.4.0, 5.0.0, 5.2.0, 6.4.50, 7.2.0, 8.1.0, 5.1.0, 6.3.0, 7.4.23, 8.1.11",
+    "Severity": 0
+   },
+   {
+    "ID": "CVE-2026-123339",
+    "Package": "symfony/http-kernel",
+    "InstalledVersion": "v5.3.9",
+    "FixedVersion": "4.0.0, 5.4.56, 3.0.0, 7.3.0, 5.2.0, 5.4.0, 6.4.0, 7.1.0, 7.2.0, 7.4.0, 7.4.23, 8.1.0, 5.0.0, 5.1.0, 5.3.0, 6.1.0, 6.2.0, 6.3.0, 6.4.50, 8.1.11",
+    "Severity": 0
+   },
+   {
+    "ID": "CVE-2026-123792",
+    "Package": "symfony/yaml",
+    "InstalledVersion": "v5.3.6",
+    "FixedVersion": "5.0.0, 5.1.0, 5.2.0, 7.2.0, 7.3.0, 7.4.23, 4.0.0, 5.4.0, 6.4.0, 7.4.0, 8.1.11, 3.0.0, 5.4.56, 6.4.50, 8.1.0, 5.3.0, 6.1.0, 6.2.0, 6.3.0, 7.1.0",
+    "Severity": 0
+   },
+   {
+    "ID": "CVE-2026-123824",
+    "Package": "symfony/config",
+    "InstalledVersion": "v5.3.4",
+    "FixedVersion": "4.0.0, 6.1.0, 6.4.50, 7.2.0, 7.3.0, 8.1.11, 5.3.0, 5.4.0, 7.4.0, 7.4.23, 5.0.0, 5.1.0, 5.4.56, 6.3.0, 8.1.0, 3.0.0, 5.2.0, 6.2.0, 6.4.0, 7.1.0",
+    "Severity": 0
+   },
+   {
+    "ID": "CVE-2026-133743",
+    "Package": "symfony/http-kernel",
+    "InstalledVersion": "v5.3.9",
+    "FixedVersion": "5.1.0, 6.3.0, 6.4.51, 7.2.0, 7.4.24, 3.0.0, 4.0.0, 5.4.0, 6.1.0, 6.2.0, 6.4.0, 5.0.0, 5.2.0, 5.3.0, 7.1.0, 7.3.0, 7.4.0, 8.1.12, 5.4.57, 8.1.0",
+    "Severity": 0
+   },
+   {
+    "ID": "CVE-2026-133746",
+    "Package": "symfony/routing",
+    "InstalledVersion": "v5.3.7",
+    "FixedVersion": "5.0.0, 5.1.0, 5.4.0, 6.4.0, 6.4.51, 7.3.0, 7.1.0, 8.1.0, 8.1.12, 5.2.0, 5.3.0, 6.1.0, 6.3.0, 3.0.0, 4.0.0, 5.4.57, 6.2.0, 7.2.0, 7.4.0, 7.4.24",
+    "Severity": 0
+   },
+   {
+    "ID": "CVE-2026-133748",
+    "Package": "symfony/http-foundation",
+    "InstalledVersion": "v5.3.7",
+    "FixedVersion": "5.4.57, 6.1.0, 6.2.0, 6.4.0, 7.2.0, 7.4.23, 5.0.0, 5.3.0, 7.3.0, 8.1.0, 4.0.0, 5.1.0, 5.2.0, 6.3.0, 7.4.0, 3.0.0, 5.4.0, 8.1.11, 6.4.50, 7.1.0",
+    "Severity": 0
+   },
+   {
+    "ID": "CVE-2026-133754",
+    "Package": "symfony/routing",
+    "InstalledVersion": "v5.3.7",
+    "FixedVersion": "5.4.0, 6.1.0, 5.4.57, 7.1.0, 7.2.0, 7.4.24, 8.1.12, 6.4.51, 3.0.0, 6.4.0, 5.1.0, 6.2.0, 6.3.0, 7.3.0, 7.4.0, 8.1.0, 4.0.0, 5.0.0, 5.2.0, 5.3.0",
+    "Severity": 0
+   },
+   {
+    "ID": "CVE-2026-135802",
+    "Package": "symfony/http-foundation",
+    "InstalledVersion": "v5.3.7",
+    "FixedVersion": "6.4.0, 6.2.0, 3.4.0, 5.1.0, 5.2.0, 6.1.0, 6.4.50, 3.1.0, 4.4.0, 7.1.0, 7.3.0, 2.3.0, 6.3.0, 2.1.0, 2.4.0, 4.1.0, 5.4.56, 2.5.0, 2.7.0, 5.0.0, 5.3.0, 8.1.11, 2.6.0, 2.8.0, 3.0.0, 3.2.0, 3.3.0, 4.0.0, 7.2.0, 7.4.23, 4.2.0, 8.1.0, 2.2.0, 4.3.0, 5.4.0, 7.4.0",
+    "Severity": 0
+   },
+   {
+    "ID": "CVE-2026-45065",
+    "Package": "symfony/routing",
+    "InstalledVersion": "v5.3.7",
+    "FixedVersion": "6.1.0, 7.4.0, 4.0.0, 5.1.0, 5.2.0, 5.3.0, 5.4.52, 6.2.0, 6.3.0, 6.4.0, 3.0.0, 6.4.40, 7.1.0, 7.2.0, 7.3.0, 8.0.12, 5.0.0, 5.4.0, 7.4.12",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-45073",
+    "Package": "symfony/cache",
+    "InstalledVersion": "v5.3.8",
+    "FixedVersion": "3.0.0, 5.2.0, 5.4.52, 7.2.0, 7.4.0, 7.4.12, 6.2.0, 7.1.0, 5.0.0, 6.3.0, 7.3.0, 8.0.12, 4.0.0, 5.1.0, 5.3.0, 5.4.0, 6.1.0, 6.4.0, 6.4.40",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-45133",
+    "Package": "symfony/yaml",
+    "InstalledVersion": "v5.3.6",
+    "FixedVersion": "5.4.0, 5.4.52, 6.4.40, 7.1.0, 7.4.0, 4.0.0, 5.0.0, 5.2.0, 5.3.0, 5.1.0, 6.1.0, 6.2.0, 6.4.0, 7.3.0, 7.4.12, 3.0.0, 6.3.0, 7.2.0, 8.0.12",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-45304",
+    "Package": "symfony/yaml",
+    "InstalledVersion": "v5.3.6",
+    "FixedVersion": "6.3.0, 6.4.40, 7.3.0, 7.4.12, 5.2.0, 6.1.0, 6.2.0, 7.4.0, 8.0.12, 7.1.0, 4.0.0, 5.0.0, 7.2.0, 5.1.0, 6.4.0, 3.0.0, 5.3.0, 5.4.0, 5.4.52",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-45305",
+    "Package": "symfony/yaml",
+    "InstalledVersion": "v5.3.6",
+    "FixedVersion": "7.3.0, 7.4.0, 6.4.40, 7.1.0, 4.0.0, 5.0.0, 5.3.0, 6.1.0, 6.2.0, 5.4.52, 6.4.0, 3.0.0, 5.1.0, 6.3.0, 7.2.0, 7.4.12, 8.0.12, 5.2.0, 5.4.0",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-48784",
+    "Package": "symfony/routing",
+    "InstalledVersion": "v5.3.7",
+    "FixedVersion": "7.1.0, 7.2.0, 7.3.0, 7.4.13, 5.1.0, 5.4.0, 5.4.53, 6.2.0, 6.3.0, 6.4.41, 8.0.13, 3.0.0, 4.0.0, 5.2.0, 5.3.0, 6.1.0, 7.4.0, 5.0.0, 6.4.0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-84997",
+    "Package": "react/http",
+    "InstalledVersion": "v1.5.0",
+    "FixedVersion": "1.11.1",
+    "Severity": 3
+   }
+  ]
+ },
+ "OS": "alpine 3.13.0",
+ "EOSL": true,
+ "Packages": [
+  {
+   "name": "alpine-baselayout",
+   "version": "3.2.0-r8",
+   "source": "alpine-baselayout"
+  },
+  {
+   "name": "alpine-keys",
+   "version": "2.2-r0",
+   "source": "alpine-keys"
+  },
+  {
+   "name": "apk-tools",
+   "version": "2.12.0-r4",
+   "source": "apk-tools"
+  },
+  {
+   "name": "argon2-libs",
+   "version": "20190702-r1",
+   "source": "argon2"
+  },
+  {
+   "name": "brotli-libs",
+   "version": "1.0.9-r3",
+   "source": "brotli"
+  },
+  {
+   "name": "busybox",
+   "version": "1.32.1-r0",
+   "source": "busybox"
+  },
+  {
+   "name": "ca-certificates",
+   "version": "20191127-r5",
+   "source": "ca-certificates"
+  },
+  {
+   "name": "ca-certificates-bundle",
+   "version": "20191127-r5",
+   "source": "ca-certificates"
+  },
+  {
+   "name": "curl",
+   "version": "7.74.0-r0",
+   "source": "curl"
+  },
+  {
+   "name": "gdbm",
+   "version": "1.19-r0",
+   "source": "gdbm"
+  },
+  {
+   "name": "glib",
+   "version": "2.66.8-r0",
+   "source": "glib"
+  },
+  {
+   "name": "gmp",
+   "version": "6.2.1-r0",
+   "source": "gmp"
+  },
+  {
+   "name": "gnupg",
+   "version": "2.2.31-r0",
+   "source": "gnupg"
+  },
+  {
+   "name": "gnutls",
+   "version": "3.7.1-r0",
+   "source": "gnutls"
+  },
+  {
+   "name": "libacl",
+   "version": "2.2.53-r0",
+   "source": "acl"
+  },
+  {
+   "name": "libassuan",
+   "version": "2.5.4-r0",
+   "source": "libassuan"
+  },
+  {
+   "name": "libblkid",
+   "version": "2.36.1-r1",
+   "source": "util-linux"
+  },
+  {
+   "name": "libbz2",
+   "version": "1.0.8-r1",
+   "source": "bzip2"
+  },
+  {
+   "name": "libc-utils",
+   "version": "0.7.2-r3",
+   "source": "libc-dev"
+  },
+  {
+   "name": "libcap",
+   "version": "2.46-r0",
+   "source": "libcap"
+  },
+  {
+   "name": "libcrypto1.1",
+   "version": "1.1.1l-r0",
+   "source": "openssl"
+  },
+  {
+   "name": "libcurl",
+   "version": "7.74.0-r0",
+   "source": "curl"
+  },
+  {
+   "name": "libedit",
+   "version": "20191231.3.1-r1",
+   "source": "libedit"
+  },
+  {
+   "name": "libffi",
+   "version": "3.3-r2",
+   "source": "libffi"
+  },
+  {
+   "name": "libgcrypt",
+   "version": "1.8.8-r1",
+   "source": "libgcrypt"
+  },
+  {
+   "name": "libgpg-error",
+   "version": "1.41-r0",
+   "source": "libgpg-error"
+  },
+  {
+   "name": "libintl",
+   "version": "0.20.2-r2",
+   "source": "gettext"
+  },
+  {
+   "name": "libksba",
+   "version": "1.5.0-r0",
+   "source": "libksba"
+  },
+  {
+   "name": "libldap",
+   "version": "2.4.57-r1",
+   "source": "openldap"
+  },
+  {
+   "name": "libmount",
+   "version": "2.36.1-r1",
+   "source": "util-linux"
+  },
+  {
+   "name": "libsasl",
+   "version": "2.1.27-r10",
+   "source": "cyrus-sasl"
+  },
+  {
+   "name": "libsecret",
+   "version": "0.20.4-r0",
+   "source": "libsecret"
+  },
+  {
+   "name": "libsodium",
+   "version": "1.0.18-r0",
+   "source": "libsodium"
+  },
+  {
+   "name": "libssl1.1",
+   "version": "1.1.1l-r0",
+   "source": "openssl"
+  },
+  {
+   "name": "libtasn1",
+   "version": "4.16.0-r1",
+   "source": "libtasn1"
+  },
+  {
+   "name": "libtls-standalone",
+   "version": "2.9.1-r1",
+   "source": "libtls-standalone"
+  },
+  {
+   "name": "libunistring",
+   "version": "0.9.10-r0",
+   "source": "libunistring"
+  },
+  {
+   "name": "libxml2",
+   "version": "2.9.10-r6",
+   "source": "libxml2"
+  },
+  {
+   "name": "libzip",
+   "version": "1.7.3-r2",
+   "source": "libzip"
+  },
+  {
+   "name": "libzip-dev",
+   "version": "1.7.3-r2",
+   "source": "libzip"
+  },
+  {
+   "name": "musl",
+   "version": "1.2.2-r1",
+   "source": "musl"
+  },
+  {
+   "name": "musl-utils",
+   "version": "1.2.2_pre7-r0",
+   "source": "musl"
+  },
+  {
+   "name": "ncurses-libs",
+   "version": "6.2_p20210109-r0",
+   "source": "ncurses"
+  },
+  {
+   "name": "ncurses-terminfo-base",
+   "version": "6.2_p20210109-r0",
+   "source": "ncurses"
+  },
+  {
+   "name": "nettle",
+   "version": "3.7.3-r0",
+   "source": "nettle"
+  },
+  {
+   "name": "nghttp2-libs",
+   "version": "1.42.0-r1",
+   "source": "nghttp2"
+  },
+  {
+   "name": "npth",
+   "version": "1.6-r0",
+   "source": "npth"
+  },
+  {
+   "name": "oniguruma",
+   "version": "6.9.6-r0",
+   "source": "oniguruma"
+  },
+  {
+   "name": "openssl",
+   "version": "1.1.1i-r0",
+   "source": "openssl"
+  },
+  {
+   "name": "openssl-dev",
+   "version": "1.1.1l-r0",
+   "source": "openssl"
+  },
+  {
+   "name": "p11-kit",
+   "version": "0.23.22-r0",
+   "source": "p11-kit"
+  },
+  {
+   "name": "pcre",
+   "version": "8.44-r0",
+   "source": "pcre"
+  },
+  {
+   "name": "pinentry",
+   "version": "1.1.1-r0",
+   "source": "pinentry"
+  },
+  {
+   "name": "pkgconf",
+   "version": "1.7.3-r0",
+   "source": "pkgconf"
+  },
+  {
+   "name": "scanelf",
+   "version": "1.2.8-r0",
+   "source": "pax-utils"
+  },
+  {
+   "name": "sqlite-libs",
+   "version": "3.34.0-r1",
+   "source": "sqlite"
+  },
+  {
+   "name": "ssl_client",
+   "version": "1.32.1-r0",
+   "source": "busybox"
+  },
+  {
+   "name": "tar",
+   "version": "1.33-r1",
+   "source": "tar"
+  },
+  {
+   "name": "unzip",
+   "version": "6.0-r9",
+   "source": "unzip"
+  },
+  {
+   "name": "xz",
+   "version": "5.2.5-r0",
+   "source": "xz"
+  },
+  {
+   "name": "xz-dev",
+   "version": "5.2.5-r0",
+   "source": "xz"
+  },
+  {
+   "name": "xz-libs",
+   "version": "5.2.5-r0",
+   "source": "xz"
+  },
+  {
+   "name": "zip",
+   "version": "3.0-r9",
+   "source": "zip"
+  },
+  {
+   "name": "zlib",
+   "version": "1.2.11-r3",
+   "source": "zlib"
+  },
+  {
+   "name": "zlib-dev",
+   "version": "1.2.11-r3",
+   "source": "zlib"
+  },
+  {
+   "name": "clue/block-react",
+   "version": "v1.5.0"
+  },
+  {
+   "name": "clue/stream-filter",
+   "version": "v1.5.0"
+  },
+  {
+   "name": "clue/zlib-react",
+   "version": "v0.2.2"
+  },
+  {
+   "name": "drift/console-bridge",
+   "version": "0.1.2"
+  },
+  {
+   "name": "drift/event-loop-utils",
+   "version": "0.1.1"
+  },
+  {
+   "name": "drift/http-kernel",
+   "version": "0.1.17"
+  },
+  {
+   "name": "drift/react-functions",
+   "version": "0.1.2"
+  },
+  {
+   "name": "drift/server",
+   "version": "0.1.25"
+  },
+  {
+   "name": "evenement/evenement",
+   "version": "v3.0.1"
+  },
+  {
+   "name": "psr/cache",
+   "version": "2.0.0"
+  },
+  {
+   "name": "psr/container",
+   "version": "1.1.1"
+  },
+  {
+   "name": "psr/event-dispatcher",
+   "version": "1.0.0"
+  },
+  {
+   "name": "psr/http-message",
+   "version": "1.0.1"
+  },
+  {
+   "name": "psr/log",
+   "version": "2.0.0"
+  },
+  {
+   "name": "react/cache",
+   "version": "v1.1.1"
+  },
+  {
+   "name": "react/child-process",
+   "version": "v0.6.4"
+  },
+  {
+   "name": "react/dns",
+   "version": "v1.8.0"
+  },
+  {
+   "name": "react/event-loop",
+   "version": "v1.2.0"
+  },
+  {
+   "name": "react/http",
+   "version": "v1.5.0"
+  },
+  {
+   "name": "react/promise",
+   "version": "v2.8.0"
+  },
+  {
+   "name": "react/promise-stream",
+   "version": "v1.3.0"
+  },
+  {
+   "name": "react/promise-timer",
+   "version": "v1.7.0"
+  },
+  {
+   "name": "react/socket",
+   "version": "v1.9.0"
+  },
+  {
+   "name": "react/stream",
+   "version": "v1.2.0"
+  },
+  {
+   "name": "ringcentral/psr7",
+   "version": "1.3.0"
+  },
+  {
+   "name": "symfony/cache",
+   "version": "v5.3.8"
+  },
+  {
+   "name": "symfony/cache-contracts",
+   "version": "v2.4.0"
+  },
+  {
+   "name": "symfony/config",
+   "version": "v5.3.4"
+  },
+  {
+   "name": "symfony/console",
+   "version": "v5.3.7"
+  },
+  {
+   "name": "symfony/dependency-injection",
+   "version": "v5.3.8"
+  },
+  {
+   "name": "symfony/deprecation-contracts",
+   "version": "v2.4.0"
+  },
+  {
+   "name": "symfony/dotenv",
+   "version": "v5.3.8"
+  },
+  {
+   "name": "symfony/error-handler",
+   "version": "v5.3.7"
+  },
+  {
+   "name": "symfony/event-dispatcher",
+   "version": "v5.3.7"
+  },
+  {
+   "name": "symfony/event-dispatcher-contracts",
+   "version": "v2.4.0"
+  },
+  {
+   "name": "symfony/filesystem",
+   "version": "v5.3.4"
+  },
+  {
+   "name": "symfony/finder",
+   "version": "v5.3.7"
+  },
+  {
+   "name": "symfony/framework-bundle",
+   "version": "v5.3.8"
+  },
+  {
+   "name": "symfony/http-client-contracts",
+   "version": "v2.4.0"
+  },
+  {
+   "name": "symfony/http-foundation",
+   "version": "v5.3.7"
+  },
+  {
+   "name": "symfony/http-kernel",
+   "version": "v5.3.9"
+  },
+  {
+   "name": "symfony/polyfill-ctype",
+   "version": "v1.23.0"
+  },
+  {
+   "name": "symfony/polyfill-intl-grapheme",
+   "version": "v1.23.1"
+  },
+  {
+   "name": "symfony/polyfill-intl-normalizer",
+   "version": "v1.23.0"
+  },
+  {
+   "name": "symfony/polyfill-mbstring",
+   "version": "v1.23.1"
+  },
+  {
+   "name": "symfony/polyfill-php73",
+   "version": "v1.23.0"
+  },
+  {
+   "name": "symfony/polyfill-php80",
+   "version": "v1.23.1"
+  },
+  {
+   "name": "symfony/polyfill-php81",
+   "version": "v1.23.0"
+  },
+  {
+   "name": "symfony/routing",
+   "version": "v5.3.7"
+  },
+  {
+   "name": "symfony/service-contracts",
+   "version": "v2.4.0"
+  },
+  {
+   "name": "symfony/stopwatch",
+   "version": "v5.3.4"
+  },
+  {
+   "name": "symfony/string",
+   "version": "v5.3.7"
+  },
+  {
+   "name": "symfony/var-dumper",
+   "version": "v5.3.8"
+  },
+  {
+   "name": "symfony/var-exporter",
+   "version": "v5.3.8"
+  },
+  {
+   "name": "symfony/yaml",
+   "version": "v5.3.6"
+  }
+ ],
+ "PackagesListed": true
+}

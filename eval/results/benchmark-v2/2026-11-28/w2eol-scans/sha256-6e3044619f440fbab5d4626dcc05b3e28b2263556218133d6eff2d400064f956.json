@@ -1,0 +1,2241 @@
+{
+ "Result": {
+  "Vulnerabilities": [
+   {
+    "ID": "CVE-2019-11045",
+    "Package": "php7",
+    "InstalledVersion": "7.2.24-r0",
+    "FixedVersion": "7.2.26-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2019-11045",
+    "Package": "php7-common",
+    "InstalledVersion": "7.2.24-r0",
+    "FixedVersion": "7.2.26-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2019-11045",
+    "Package": "php7-dev",
+    "InstalledVersion": "7.2.24-r0",
+    "FixedVersion": "7.2.26-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2019-11045",
+    "Package": "php7-dom",
+    "InstalledVersion": "7.2.24-r0",
+    "FixedVersion": "7.2.26-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2019-11045",
+    "Package": "php7-fpm",
+    "InstalledVersion": "7.2.24-r0",
+    "FixedVersion": "7.2.26-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2019-11045",
+    "Package": "php7-json",
+    "InstalledVersion": "7.2.24-r0",
+    "FixedVersion": "7.2.26-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2019-11045",
+    "Package": "php7-mbstring",
+    "InstalledVersion": "7.2.24-r0",
+    "FixedVersion": "7.2.26-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2019-11045",
+    "Package": "php7-mysqli",
+    "InstalledVersion": "7.2.24-r0",
+    "FixedVersion": "7.2.26-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2019-11045",
+    "Package": "php7-mysqlnd",
+    "InstalledVersion": "7.2.24-r0",
+    "FixedVersion": "7.2.26-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2019-11045",
+    "Package": "php7-opcache",
+    "InstalledVersion": "7.2.24-r0",
+    "FixedVersion": "7.2.26-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2019-11045",
+    "Package": "php7-openssl",
+    "InstalledVersion": "7.2.24-r0",
+    "FixedVersion": "7.2.26-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2019-11045",
+    "Package": "php7-pcntl",
+    "InstalledVersion": "7.2.24-r0",
+    "FixedVersion": "7.2.26-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2019-11045",
+    "Package": "php7-pdo",
+    "InstalledVersion": "7.2.24-r0",
+    "FixedVersion": "7.2.26-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2019-11045",
+    "Package": "php7-pdo_mysql",
+    "InstalledVersion": "7.2.24-r0",
+    "FixedVersion": "7.2.26-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2019-11045",
+    "Package": "php7-pdo_sqlite",
+    "InstalledVersion": "7.2.24-r0",
+    "FixedVersion": "7.2.26-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2019-11045",
+    "Package": "php7-pear",
+    "InstalledVersion": "7.2.24-r0",
+    "FixedVersion": "7.2.26-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2019-11045",
+    "Package": "php7-sqlite3",
+    "InstalledVersion": "7.2.24-r0",
+    "FixedVersion": "7.2.26-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2019-11045",
+    "Package": "php7-xml",
+    "InstalledVersion": "7.2.24-r0",
+    "FixedVersion": "7.2.26-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2019-11045",
+    "Package": "php7-xmlreader",
+    "InstalledVersion": "7.2.24-r0",
+    "FixedVersion": "7.2.26-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2019-11045",
+    "Package": "php7-xmlrpc",
+    "InstalledVersion": "7.2.24-r0",
+    "FixedVersion": "7.2.26-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2019-11045",
+    "Package": "php7-xsl",
+    "InstalledVersion": "7.2.24-r0",
+    "FixedVersion": "7.2.26-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2019-11047",
+    "Package": "php7",
+    "InstalledVersion": "7.2.24-r0",
+    "FixedVersion": "7.2.26-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2019-11047",
+    "Package": "php7-common",
+    "InstalledVersion": "7.2.24-r0",
+    "FixedVersion": "7.2.26-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2019-11047",
+    "Package": "php7-dev",
+    "InstalledVersion": "7.2.24-r0",
+    "FixedVersion": "7.2.26-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2019-11047",
+    "Package": "php7-dom",
+    "InstalledVersion": "7.2.24-r0",
+    "FixedVersion": "7.2.26-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2019-11047",
+    "Package": "php7-fpm",
+    "InstalledVersion": "7.2.24-r0",
+    "FixedVersion": "7.2.26-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2019-11047",
+    "Package": "php7-json",
+    "InstalledVersion": "7.2.24-r0",
+    "FixedVersion": "7.2.26-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2019-11047",
+    "Package": "php7-mbstring",
+    "InstalledVersion": "7.2.24-r0",
+    "FixedVersion": "7.2.26-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2019-11047",
+    "Package": "php7-mysqli",
+    "InstalledVersion": "7.2.24-r0",
+    "FixedVersion": "7.2.26-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2019-11047",
+    "Package": "php7-mysqlnd",
+    "InstalledVersion": "7.2.24-r0",
+    "FixedVersion": "7.2.26-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2019-11047",
+    "Package": "php7-opcache",
+    "InstalledVersion": "7.2.24-r0",
+    "FixedVersion": "7.2.26-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2019-11047",
+    "Package": "php7-openssl",
+    "InstalledVersion": "7.2.24-r0",
+    "FixedVersion": "7.2.26-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2019-11047",
+    "Package": "php7-pcntl",
+    "InstalledVersion": "7.2.24-r0",
+    "FixedVersion": "7.2.26-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2019-11047",
+    "Package": "php7-pdo",
+    "InstalledVersion": "7.2.24-r0",
+    "FixedVersion": "7.2.26-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2019-11047",
+    "Package": "php7-pdo_mysql",
+    "InstalledVersion": "7.2.24-r0",
+    "FixedVersion": "7.2.26-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2019-11047",
+    "Package": "php7-pdo_sqlite",
+    "InstalledVersion": "7.2.24-r0",
+    "FixedVersion": "7.2.26-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2019-11047",
+    "Package": "php7-pear",
+    "InstalledVersion": "7.2.24-r0",
+    "FixedVersion": "7.2.26-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2019-11047",
+    "Package": "php7-sqlite3",
+    "InstalledVersion": "7.2.24-r0",
+    "FixedVersion": "7.2.26-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2019-11047",
+    "Package": "php7-xml",
+    "InstalledVersion": "7.2.24-r0",
+    "FixedVersion": "7.2.26-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2019-11047",
+    "Package": "php7-xmlreader",
+    "InstalledVersion": "7.2.24-r0",
+    "FixedVersion": "7.2.26-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2019-11047",
+    "Package": "php7-xmlrpc",
+    "InstalledVersion": "7.2.24-r0",
+    "FixedVersion": "7.2.26-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2019-11047",
+    "Package": "php7-xsl",
+    "InstalledVersion": "7.2.24-r0",
+    "FixedVersion": "7.2.26-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2019-11048",
+    "Package": "php7",
+    "InstalledVersion": "7.2.24-r0",
+    "FixedVersion": "7.2.31-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2019-11048",
+    "Package": "php7-common",
+    "InstalledVersion": "7.2.24-r0",
+    "FixedVersion": "7.2.31-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2019-11048",
+    "Package": "php7-dev",
+    "InstalledVersion": "7.2.24-r0",
+    "FixedVersion": "7.2.31-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2019-11048",
+    "Package": "php7-dom",
+    "InstalledVersion": "7.2.24-r0",
+    "FixedVersion": "7.2.31-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2019-11048",
+    "Package": "php7-fpm",
+    "InstalledVersion": "7.2.24-r0",
+    "FixedVersion": "7.2.31-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2019-11048",
+    "Package": "php7-json",
+    "InstalledVersion": "7.2.24-r0",
+    "FixedVersion": "7.2.31-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2019-11048",
+    "Package": "php7-mbstring",
+    "InstalledVersion": "7.2.24-r0",
+    "FixedVersion": "7.2.31-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2019-11048",
+    "Package": "php7-mysqli",
+    "InstalledVersion": "7.2.24-r0",
+    "FixedVersion": "7.2.31-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2019-11048",
+    "Package": "php7-mysqlnd",
+    "InstalledVersion": "7.2.24-r0",
+    "FixedVersion": "7.2.31-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2019-11048",
+    "Package": "php7-opcache",
+    "InstalledVersion": "7.2.24-r0",
+    "FixedVersion": "7.2.31-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2019-11048",
+    "Package": "php7-openssl",
+    "InstalledVersion": "7.2.24-r0",
+    "FixedVersion": "7.2.31-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2019-11048",
+    "Package": "php7-pcntl",
+    "InstalledVersion": "7.2.24-r0",
+    "FixedVersion": "7.2.31-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2019-11048",
+    "Package": "php7-pdo",
+    "InstalledVersion": "7.2.24-r0",
+    "FixedVersion": "7.2.31-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2019-11048",
+    "Package": "php7-pdo_mysql",
+    "InstalledVersion": "7.2.24-r0",
+    "FixedVersion": "7.2.31-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2019-11048",
+    "Package": "php7-pdo_sqlite",
+    "InstalledVersion": "7.2.24-r0",
+    "FixedVersion": "7.2.31-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2019-11048",
+    "Package": "php7-pear",
+    "InstalledVersion": "7.2.24-r0",
+    "FixedVersion": "7.2.31-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2019-11048",
+    "Package": "php7-sqlite3",
+    "InstalledVersion": "7.2.24-r0",
+    "FixedVersion": "7.2.31-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2019-11048",
+    "Package": "php7-xml",
+    "InstalledVersion": "7.2.24-r0",
+    "FixedVersion": "7.2.31-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2019-11048",
+    "Package": "php7-xmlreader",
+    "InstalledVersion": "7.2.24-r0",
+    "FixedVersion": "7.2.31-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2019-11048",
+    "Package": "php7-xmlrpc",
+    "InstalledVersion": "7.2.24-r0",
+    "FixedVersion": "7.2.31-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2019-11048",
+    "Package": "php7-xsl",
+    "InstalledVersion": "7.2.24-r0",
+    "FixedVersion": "7.2.31-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2019-11050",
+    "Package": "php7",
+    "InstalledVersion": "7.2.24-r0",
+    "FixedVersion": "7.2.26-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2019-11050",
+    "Package": "php7-common",
+    "InstalledVersion": "7.2.24-r0",
+    "FixedVersion": "7.2.26-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2019-11050",
+    "Package": "php7-dev",
+    "InstalledVersion": "7.2.24-r0",
+    "FixedVersion": "7.2.26-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2019-11050",
+    "Package": "php7-dom",
+    "InstalledVersion": "7.2.24-r0",
+    "FixedVersion": "7.2.26-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2019-11050",
+    "Package": "php7-fpm",
+    "InstalledVersion": "7.2.24-r0",
+    "FixedVersion": "7.2.26-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2019-11050",
+    "Package": "php7-json",
+    "InstalledVersion": "7.2.24-r0",
+    "FixedVersion": "7.2.26-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2019-11050",
+    "Package": "php7-mbstring",
+    "InstalledVersion": "7.2.24-r0",
+    "FixedVersion": "7.2.26-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2019-11050",
+    "Package": "php7-mysqli",
+    "InstalledVersion": "7.2.24-r0",
+    "FixedVersion": "7.2.26-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2019-11050",
+    "Package": "php7-mysqlnd",
+    "InstalledVersion": "7.2.24-r0",
+    "FixedVersion": "7.2.26-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2019-11050",
+    "Package": "php7-opcache",
+    "InstalledVersion": "7.2.24-r0",
+    "FixedVersion": "7.2.26-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2019-11050",
+    "Package": "php7-openssl",
+    "InstalledVersion": "7.2.24-r0",
+    "FixedVersion": "7.2.26-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2019-11050",
+    "Package": "php7-pcntl",
+    "InstalledVersion": "7.2.24-r0",
+    "FixedVersion": "7.2.26-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2019-11050",
+    "Package": "php7-pdo",
+    "InstalledVersion": "7.2.24-r0",
+    "FixedVersion": "7.2.26-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2019-11050",
+    "Package": "php7-pdo_mysql",
+    "InstalledVersion": "7.2.24-r0",
+    "FixedVersion": "7.2.26-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2019-11050",
+    "Package": "php7-pdo_sqlite",
+    "InstalledVersion": "7.2.24-r0",
+    "FixedVersion": "7.2.26-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2019-11050",
+    "Package": "php7-pear",
+    "InstalledVersion": "7.2.24-r0",
+    "FixedVersion": "7.2.26-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2019-11050",
+    "Package": "php7-sqlite3",
+    "InstalledVersion": "7.2.24-r0",
+    "FixedVersion": "7.2.26-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2019-11050",
+    "Package": "php7-xml",
+    "InstalledVersion": "7.2.24-r0",
+    "FixedVersion": "7.2.26-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2019-11050",
+    "Package": "php7-xmlreader",
+    "InstalledVersion": "7.2.24-r0",
+    "FixedVersion": "7.2.26-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2019-11050",
+    "Package": "php7-xmlrpc",
+    "InstalledVersion": "7.2.24-r0",
+    "FixedVersion": "7.2.26-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2019-11050",
+    "Package": "php7-xsl",
+    "InstalledVersion": "7.2.24-r0",
+    "FixedVersion": "7.2.26-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2019-13117",
+    "Package": "libxslt",
+    "InstalledVersion": "1.1.33-r2",
+    "FixedVersion": "1.1.33-r3",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2019-13118",
+    "Package": "libxslt",
+    "InstalledVersion": "1.1.33-r2",
+    "FixedVersion": "1.1.33-r3",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2019-1547",
+    "Package": "libcrypto1.1",
+    "InstalledVersion": "1.1.1b-r1",
+    "FixedVersion": "1.1.1d-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2019-1547",
+    "Package": "libssl1.1",
+    "InstalledVersion": "1.1.1b-r1",
+    "FixedVersion": "1.1.1d-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2019-1549",
+    "Package": "libcrypto1.1",
+    "InstalledVersion": "1.1.1b-r1",
+    "FixedVersion": "1.1.1d-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2019-1549",
+    "Package": "libssl1.1",
+    "InstalledVersion": "1.1.1b-r1",
+    "FixedVersion": "1.1.1d-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2019-1551",
+    "Package": "libcrypto1.1",
+    "InstalledVersion": "1.1.1b-r1",
+    "FixedVersion": "1.1.1d-r2",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2019-1551",
+    "Package": "libssl1.1",
+    "InstalledVersion": "1.1.1b-r1",
+    "FixedVersion": "1.1.1d-r2",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2019-1563",
+    "Package": "libcrypto1.1",
+    "InstalledVersion": "1.1.1b-r1",
+    "FixedVersion": "1.1.1d-r0",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2019-1563",
+    "Package": "libssl1.1",
+    "InstalledVersion": "1.1.1b-r1",
+    "FixedVersion": "1.1.1d-r0",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2019-19242",
+    "Package": "sqlite-libs",
+    "InstalledVersion": "3.28.0-r1",
+    "FixedVersion": "3.28.0-r2",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2019-19244",
+    "Package": "sqlite-libs",
+    "InstalledVersion": "3.28.0-r1",
+    "FixedVersion": "3.28.0-r2",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2019-19956",
+    "Package": "libxml2",
+    "InstalledVersion": "2.9.9-r1",
+    "FixedVersion": "2.9.9-r2",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2020-10543",
+    "Package": "perl",
+    "InstalledVersion": "5.26.3-r0",
+    "FixedVersion": "5.26.3-r1",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2020-10878",
+    "Package": "perl",
+    "InstalledVersion": "5.26.3-r0",
+    "FixedVersion": "5.26.3-r1",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2020-11655",
+    "Package": "sqlite-libs",
+    "InstalledVersion": "3.28.0-r1",
+    "FixedVersion": "3.28.0-r3",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2020-12723",
+    "Package": "perl",
+    "InstalledVersion": "5.26.3-r0",
+    "FixedVersion": "5.26.3-r1",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2020-14155",
+    "Package": "libpcre16",
+    "InstalledVersion": "8.42-r1",
+    "FixedVersion": "8.42-r2",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2020-14155",
+    "Package": "libpcre32",
+    "InstalledVersion": "8.42-r1",
+    "FixedVersion": "8.42-r2",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2020-14155",
+    "Package": "libpcrecpp",
+    "InstalledVersion": "8.42-r1",
+    "FixedVersion": "8.42-r2",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2020-14155",
+    "Package": "pcre",
+    "InstalledVersion": "8.42-r1",
+    "FixedVersion": "8.42-r2",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2020-14155",
+    "Package": "pcre-dev",
+    "InstalledVersion": "8.42-r1",
+    "FixedVersion": "8.42-r2",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2020-1967",
+    "Package": "libcrypto1.1",
+    "InstalledVersion": "1.1.1b-r1",
+    "FixedVersion": "1.1.1g-r0",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2020-1967",
+    "Package": "libssl1.1",
+    "InstalledVersion": "1.1.1b-r1",
+    "FixedVersion": "1.1.1g-r0",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2020-1971",
+    "Package": "libcrypto1.1",
+    "InstalledVersion": "1.1.1b-r1",
+    "FixedVersion": "1.1.1i-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2020-1971",
+    "Package": "libssl1.1",
+    "InstalledVersion": "1.1.1b-r1",
+    "FixedVersion": "1.1.1i-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2020-24977",
+    "Package": "libxml2",
+    "InstalledVersion": "2.9.9-r1",
+    "FixedVersion": "2.9.9-r3",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2020-28928",
+    "Package": "musl",
+    "InstalledVersion": "1.1.20-r5",
+    "FixedVersion": "1.1.20-r6",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2020-28928",
+    "Package": "musl-utils",
+    "InstalledVersion": "1.1.20-r5",
+    "FixedVersion": "1.1.20-r6",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2020-7059",
+    "Package": "php7",
+    "InstalledVersion": "7.2.24-r0",
+    "FixedVersion": "7.2.27-r0",
+    "Severity": 4
+   },
+   {
+    "ID": "CVE-2020-7059",
+    "Package": "php7-common",
+    "InstalledVersion": "7.2.24-r0",
+    "FixedVersion": "7.2.27-r0",
+    "Severity": 4
+   },
+   {
+    "ID": "CVE-2020-7059",
+    "Package": "php7-dev",
+    "InstalledVersion": "7.2.24-r0",
+    "FixedVersion": "7.2.27-r0",
+    "Severity": 4
+   },
+   {
+    "ID": "CVE-2020-7059",
+    "Package": "php7-dom",
+    "InstalledVersion": "7.2.24-r0",
+    "FixedVersion": "7.2.27-r0",
+    "Severity": 4
+   },
+   {
+    "ID": "CVE-2020-7059",
+    "Package": "php7-fpm",
+    "InstalledVersion": "7.2.24-r0",
+    "FixedVersion": "7.2.27-r0",
+    "Severity": 4
+   },
+   {
+    "ID": "CVE-2020-7059",
+    "Package": "php7-json",
+    "InstalledVersion": "7.2.24-r0",
+    "FixedVersion": "7.2.27-r0",
+    "Severity": 4
+   },
+   {
+    "ID": "CVE-2020-7059",
+    "Package": "php7-mbstring",
+    "InstalledVersion": "7.2.24-r0",
+    "FixedVersion": "7.2.27-r0",
+    "Severity": 4
+   },
+   {
+    "ID": "CVE-2020-7059",
+    "Package": "php7-mysqli",
+    "InstalledVersion": "7.2.24-r0",
+    "FixedVersion": "7.2.27-r0",
+    "Severity": 4
+   },
+   {
+    "ID": "CVE-2020-7059",
+    "Package": "php7-mysqlnd",
+    "InstalledVersion": "7.2.24-r0",
+    "FixedVersion": "7.2.27-r0",
+    "Severity": 4
+   },
+   {
+    "ID": "CVE-2020-7059",
+    "Package": "php7-opcache",
+    "InstalledVersion": "7.2.24-r0",
+    "FixedVersion": "7.2.27-r0",
+    "Severity": 4
+   },
+   {
+    "ID": "CVE-2020-7059",
+    "Package": "php7-openssl",
+    "InstalledVersion": "7.2.24-r0",
+    "FixedVersion": "7.2.27-r0",
+    "Severity": 4
+   },
+   {
+    "ID": "CVE-2020-7059",
+    "Package": "php7-pcntl",
+    "InstalledVersion": "7.2.24-r0",
+    "FixedVersion": "7.2.27-r0",
+    "Severity": 4
+   },
+   {
+    "ID": "CVE-2020-7059",
+    "Package": "php7-pdo",
+    "InstalledVersion": "7.2.24-r0",
+    "FixedVersion": "7.2.27-r0",
+    "Severity": 4
+   },
+   {
+    "ID": "CVE-2020-7059",
+    "Package": "php7-pdo_mysql",
+    "InstalledVersion": "7.2.24-r0",
+    "FixedVersion": "7.2.27-r0",
+    "Severity": 4
+   },
+   {
+    "ID": "CVE-2020-7059",
+    "Package": "php7-pdo_sqlite",
+    "InstalledVersion": "7.2.24-r0",
+    "FixedVersion": "7.2.27-r0",
+    "Severity": 4
+   },
+   {
+    "ID": "CVE-2020-7059",
+    "Package": "php7-pear",
+    "InstalledVersion": "7.2.24-r0",
+    "FixedVersion": "7.2.27-r0",
+    "Severity": 4
+   },
+   {
+    "ID": "CVE-2020-7059",
+    "Package": "php7-sqlite3",
+    "InstalledVersion": "7.2.24-r0",
+    "FixedVersion": "7.2.27-r0",
+    "Severity": 4
+   },
+   {
+    "ID": "CVE-2020-7059",
+    "Package": "php7-xml",
+    "InstalledVersion": "7.2.24-r0",
+    "FixedVersion": "7.2.27-r0",
+    "Severity": 4
+   },
+   {
+    "ID": "CVE-2020-7059",
+    "Package": "php7-xmlreader",
+    "InstalledVersion": "7.2.24-r0",
+    "FixedVersion": "7.2.27-r0",
+    "Severity": 4
+   },
+   {
+    "ID": "CVE-2020-7059",
+    "Package": "php7-xmlrpc",
+    "InstalledVersion": "7.2.24-r0",
+    "FixedVersion": "7.2.27-r0",
+    "Severity": 4
+   },
+   {
+    "ID": "CVE-2020-7059",
+    "Package": "php7-xsl",
+    "InstalledVersion": "7.2.24-r0",
+    "FixedVersion": "7.2.27-r0",
+    "Severity": 4
+   },
+   {
+    "ID": "CVE-2020-7060",
+    "Package": "php7",
+    "InstalledVersion": "7.2.24-r0",
+    "FixedVersion": "7.2.27-r0",
+    "Severity": 4
+   },
+   {
+    "ID": "CVE-2020-7060",
+    "Package": "php7-common",
+    "InstalledVersion": "7.2.24-r0",
+    "FixedVersion": "7.2.27-r0",
+    "Severity": 4
+   },
+   {
+    "ID": "CVE-2020-7060",
+    "Package": "php7-dev",
+    "InstalledVersion": "7.2.24-r0",
+    "FixedVersion": "7.2.27-r0",
+    "Severity": 4
+   },
+   {
+    "ID": "CVE-2020-7060",
+    "Package": "php7-dom",
+    "InstalledVersion": "7.2.24-r0",
+    "FixedVersion": "7.2.27-r0",
+    "Severity": 4
+   },
+   {
+    "ID": "CVE-2020-7060",
+    "Package": "php7-fpm",
+    "InstalledVersion": "7.2.24-r0",
+    "FixedVersion": "7.2.27-r0",
+    "Severity": 4
+   },
+   {
+    "ID": "CVE-2020-7060",
+    "Package": "php7-json",
+    "InstalledVersion": "7.2.24-r0",
+    "FixedVersion": "7.2.27-r0",
+    "Severity": 4
+   },
+   {
+    "ID": "CVE-2020-7060",
+    "Package": "php7-mbstring",
+    "InstalledVersion": "7.2.24-r0",
+    "FixedVersion": "7.2.27-r0",
+    "Severity": 4
+   },
+   {
+    "ID": "CVE-2020-7060",
+    "Package": "php7-mysqli",
+    "InstalledVersion": "7.2.24-r0",
+    "FixedVersion": "7.2.27-r0",
+    "Severity": 4
+   },
+   {
+    "ID": "CVE-2020-7060",
+    "Package": "php7-mysqlnd",
+    "InstalledVersion": "7.2.24-r0",
+    "FixedVersion": "7.2.27-r0",
+    "Severity": 4
+   },
+   {
+    "ID": "CVE-2020-7060",
+    "Package": "php7-opcache",
+    "InstalledVersion": "7.2.24-r0",
+    "FixedVersion": "7.2.27-r0",
+    "Severity": 4
+   },
+   {
+    "ID": "CVE-2020-7060",
+    "Package": "php7-openssl",
+    "InstalledVersion": "7.2.24-r0",
+    "FixedVersion": "7.2.27-r0",
+    "Severity": 4
+   },
+   {
+    "ID": "CVE-2020-7060",
+    "Package": "php7-pcntl",
+    "InstalledVersion": "7.2.24-r0",
+    "FixedVersion": "7.2.27-r0",
+    "Severity": 4
+   },
+   {
+    "ID": "CVE-2020-7060",
+    "Package": "php7-pdo",
+    "InstalledVersion": "7.2.24-r0",
+    "FixedVersion": "7.2.27-r0",
+    "Severity": 4
+   },
+   {
+    "ID": "CVE-2020-7060",
+    "Package": "php7-pdo_mysql",
+    "InstalledVersion": "7.2.24-r0",
+    "FixedVersion": "7.2.27-r0",
+    "Severity": 4
+   },
+   {
+    "ID": "CVE-2020-7060",
+    "Package": "php7-pdo_sqlite",
+    "InstalledVersion": "7.2.24-r0",
+    "FixedVersion": "7.2.27-r0",
+    "Severity": 4
+   },
+   {
+    "ID": "CVE-2020-7060",
+    "Package": "php7-pear",
+    "InstalledVersion": "7.2.24-r0",
+    "FixedVersion": "7.2.27-r0",
+    "Severity": 4
+   },
+   {
+    "ID": "CVE-2020-7060",
+    "Package": "php7-sqlite3",
+    "InstalledVersion": "7.2.24-r0",
+    "FixedVersion": "7.2.27-r0",
+    "Severity": 4
+   },
+   {
+    "ID": "CVE-2020-7060",
+    "Package": "php7-xml",
+    "InstalledVersion": "7.2.24-r0",
+    "FixedVersion": "7.2.27-r0",
+    "Severity": 4
+   },
+   {
+    "ID": "CVE-2020-7060",
+    "Package": "php7-xmlreader",
+    "InstalledVersion": "7.2.24-r0",
+    "FixedVersion": "7.2.27-r0",
+    "Severity": 4
+   },
+   {
+    "ID": "CVE-2020-7060",
+    "Package": "php7-xmlrpc",
+    "InstalledVersion": "7.2.24-r0",
+    "FixedVersion": "7.2.27-r0",
+    "Severity": 4
+   },
+   {
+    "ID": "CVE-2020-7060",
+    "Package": "php7-xsl",
+    "InstalledVersion": "7.2.24-r0",
+    "FixedVersion": "7.2.27-r0",
+    "Severity": 4
+   },
+   {
+    "ID": "CVE-2020-7062",
+    "Package": "php7",
+    "InstalledVersion": "7.2.24-r0",
+    "FixedVersion": "7.2.31-r0",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2020-7062",
+    "Package": "php7-common",
+    "InstalledVersion": "7.2.24-r0",
+    "FixedVersion": "7.2.31-r0",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2020-7062",
+    "Package": "php7-dev",
+    "InstalledVersion": "7.2.24-r0",
+    "FixedVersion": "7.2.31-r0",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2020-7062",
+    "Package": "php7-dom",
+    "InstalledVersion": "7.2.24-r0",
+    "FixedVersion": "7.2.31-r0",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2020-7062",
+    "Package": "php7-fpm",
+    "InstalledVersion": "7.2.24-r0",
+    "FixedVersion": "7.2.31-r0",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2020-7062",
+    "Package": "php7-json",
+    "InstalledVersion": "7.2.24-r0",
+    "FixedVersion": "7.2.31-r0",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2020-7062",
+    "Package": "php7-mbstring",
+    "InstalledVersion": "7.2.24-r0",
+    "FixedVersion": "7.2.31-r0",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2020-7062",
+    "Package": "php7-mysqli",
+    "InstalledVersion": "7.2.24-r0",
+    "FixedVersion": "7.2.31-r0",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2020-7062",
+    "Package": "php7-mysqlnd",
+    "InstalledVersion": "7.2.24-r0",
+    "FixedVersion": "7.2.31-r0",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2020-7062",
+    "Package": "php7-opcache",
+    "InstalledVersion": "7.2.24-r0",
+    "FixedVersion": "7.2.31-r0",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2020-7062",
+    "Package": "php7-openssl",
+    "InstalledVersion": "7.2.24-r0",
+    "FixedVersion": "7.2.31-r0",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2020-7062",
+    "Package": "php7-pcntl",
+    "InstalledVersion": "7.2.24-r0",
+    "FixedVersion": "7.2.31-r0",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2020-7062",
+    "Package": "php7-pdo",
+    "InstalledVersion": "7.2.24-r0",
+    "FixedVersion": "7.2.31-r0",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2020-7062",
+    "Package": "php7-pdo_mysql",
+    "InstalledVersion": "7.2.24-r0",
+    "FixedVersion": "7.2.31-r0",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2020-7062",
+    "Package": "php7-pdo_sqlite",
+    "InstalledVersion": "7.2.24-r0",
+    "FixedVersion": "7.2.31-r0",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2020-7062",
+    "Package": "php7-pear",
+    "InstalledVersion": "7.2.24-r0",
+    "FixedVersion": "7.2.31-r0",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2020-7062",
+    "Package": "php7-sqlite3",
+    "InstalledVersion": "7.2.24-r0",
+    "FixedVersion": "7.2.31-r0",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2020-7062",
+    "Package": "php7-xml",
+    "InstalledVersion": "7.2.24-r0",
+    "FixedVersion": "7.2.31-r0",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2020-7062",
+    "Package": "php7-xmlreader",
+    "InstalledVersion": "7.2.24-r0",
+    "FixedVersion": "7.2.31-r0",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2020-7062",
+    "Package": "php7-xmlrpc",
+    "InstalledVersion": "7.2.24-r0",
+    "FixedVersion": "7.2.31-r0",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2020-7062",
+    "Package": "php7-xsl",
+    "InstalledVersion": "7.2.24-r0",
+    "FixedVersion": "7.2.31-r0",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2020-7063",
+    "Package": "php7",
+    "InstalledVersion": "7.2.24-r0",
+    "FixedVersion": "7.2.31-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2020-7063",
+    "Package": "php7-common",
+    "InstalledVersion": "7.2.24-r0",
+    "FixedVersion": "7.2.31-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2020-7063",
+    "Package": "php7-dev",
+    "InstalledVersion": "7.2.24-r0",
+    "FixedVersion": "7.2.31-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2020-7063",
+    "Package": "php7-dom",
+    "InstalledVersion": "7.2.24-r0",
+    "FixedVersion": "7.2.31-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2020-7063",
+    "Package": "php7-fpm",
+    "InstalledVersion": "7.2.24-r0",
+    "FixedVersion": "7.2.31-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2020-7063",
+    "Package": "php7-json",
+    "InstalledVersion": "7.2.24-r0",
+    "FixedVersion": "7.2.31-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2020-7063",
+    "Package": "php7-mbstring",
+    "InstalledVersion": "7.2.24-r0",
+    "FixedVersion": "7.2.31-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2020-7063",
+    "Package": "php7-mysqli",
+    "InstalledVersion": "7.2.24-r0",
+    "FixedVersion": "7.2.31-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2020-7063",
+    "Package": "php7-mysqlnd",
+    "InstalledVersion": "7.2.24-r0",
+    "FixedVersion": "7.2.31-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2020-7063",
+    "Package": "php7-opcache",
+    "InstalledVersion": "7.2.24-r0",
+    "FixedVersion": "7.2.31-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2020-7063",
+    "Package": "php7-openssl",
+    "InstalledVersion": "7.2.24-r0",
+    "FixedVersion": "7.2.31-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2020-7063",
+    "Package": "php7-pcntl",
+    "InstalledVersion": "7.2.24-r0",
+    "FixedVersion": "7.2.31-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2020-7063",
+    "Package": "php7-pdo",
+    "InstalledVersion": "7.2.24-r0",
+    "FixedVersion": "7.2.31-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2020-7063",
+    "Package": "php7-pdo_mysql",
+    "InstalledVersion": "7.2.24-r0",
+    "FixedVersion": "7.2.31-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2020-7063",
+    "Package": "php7-pdo_sqlite",
+    "InstalledVersion": "7.2.24-r0",
+    "FixedVersion": "7.2.31-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2020-7063",
+    "Package": "php7-pear",
+    "InstalledVersion": "7.2.24-r0",
+    "FixedVersion": "7.2.31-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2020-7063",
+    "Package": "php7-sqlite3",
+    "InstalledVersion": "7.2.24-r0",
+    "FixedVersion": "7.2.31-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2020-7063",
+    "Package": "php7-xml",
+    "InstalledVersion": "7.2.24-r0",
+    "FixedVersion": "7.2.31-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2020-7063",
+    "Package": "php7-xmlreader",
+    "InstalledVersion": "7.2.24-r0",
+    "FixedVersion": "7.2.31-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2020-7063",
+    "Package": "php7-xmlrpc",
+    "InstalledVersion": "7.2.24-r0",
+    "FixedVersion": "7.2.31-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2020-7063",
+    "Package": "php7-xsl",
+    "InstalledVersion": "7.2.24-r0",
+    "FixedVersion": "7.2.31-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2020-7064",
+    "Package": "php7",
+    "InstalledVersion": "7.2.24-r0",
+    "FixedVersion": "7.2.31-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2020-7064",
+    "Package": "php7-common",
+    "InstalledVersion": "7.2.24-r0",
+    "FixedVersion": "7.2.31-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2020-7064",
+    "Package": "php7-dev",
+    "InstalledVersion": "7.2.24-r0",
+    "FixedVersion": "7.2.31-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2020-7064",
+    "Package": "php7-dom",
+    "InstalledVersion": "7.2.24-r0",
+    "FixedVersion": "7.2.31-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2020-7064",
+    "Package": "php7-fpm",
+    "InstalledVersion": "7.2.24-r0",
+    "FixedVersion": "7.2.31-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2020-7064",
+    "Package": "php7-json",
+    "InstalledVersion": "7.2.24-r0",
+    "FixedVersion": "7.2.31-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2020-7064",
+    "Package": "php7-mbstring",
+    "InstalledVersion": "7.2.24-r0",
+    "FixedVersion": "7.2.31-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2020-7064",
+    "Package": "php7-mysqli",
+    "InstalledVersion": "7.2.24-r0",
+    "FixedVersion": "7.2.31-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2020-7064",
+    "Package": "php7-mysqlnd",
+    "InstalledVersion": "7.2.24-r0",
+    "FixedVersion": "7.2.31-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2020-7064",
+    "Package": "php7-opcache",
+    "InstalledVersion": "7.2.24-r0",
+    "FixedVersion": "7.2.31-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2020-7064",
+    "Package": "php7-openssl",
+    "InstalledVersion": "7.2.24-r0",
+    "FixedVersion": "7.2.31-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2020-7064",
+    "Package": "php7-pcntl",
+    "InstalledVersion": "7.2.24-r0",
+    "FixedVersion": "7.2.31-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2020-7064",
+    "Package": "php7-pdo",
+    "InstalledVersion": "7.2.24-r0",
+    "FixedVersion": "7.2.31-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2020-7064",
+    "Package": "php7-pdo_mysql",
+    "InstalledVersion": "7.2.24-r0",
+    "FixedVersion": "7.2.31-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2020-7064",
+    "Package": "php7-pdo_sqlite",
+    "InstalledVersion": "7.2.24-r0",
+    "FixedVersion": "7.2.31-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2020-7064",
+    "Package": "php7-pear",
+    "InstalledVersion": "7.2.24-r0",
+    "FixedVersion": "7.2.31-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2020-7064",
+    "Package": "php7-sqlite3",
+    "InstalledVersion": "7.2.24-r0",
+    "FixedVersion": "7.2.31-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2020-7064",
+    "Package": "php7-xml",
+    "InstalledVersion": "7.2.24-r0",
+    "FixedVersion": "7.2.31-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2020-7064",
+    "Package": "php7-xmlreader",
+    "InstalledVersion": "7.2.24-r0",
+    "FixedVersion": "7.2.31-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2020-7064",
+    "Package": "php7-xmlrpc",
+    "InstalledVersion": "7.2.24-r0",
+    "FixedVersion": "7.2.31-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2020-7064",
+    "Package": "php7-xsl",
+    "InstalledVersion": "7.2.24-r0",
+    "FixedVersion": "7.2.31-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2020-7066",
+    "Package": "php7",
+    "InstalledVersion": "7.2.24-r0",
+    "FixedVersion": "7.2.31-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2020-7066",
+    "Package": "php7-common",
+    "InstalledVersion": "7.2.24-r0",
+    "FixedVersion": "7.2.31-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2020-7066",
+    "Package": "php7-dev",
+    "InstalledVersion": "7.2.24-r0",
+    "FixedVersion": "7.2.31-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2020-7066",
+    "Package": "php7-dom",
+    "InstalledVersion": "7.2.24-r0",
+    "FixedVersion": "7.2.31-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2020-7066",
+    "Package": "php7-fpm",
+    "InstalledVersion": "7.2.24-r0",
+    "FixedVersion": "7.2.31-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2020-7066",
+    "Package": "php7-json",
+    "InstalledVersion": "7.2.24-r0",
+    "FixedVersion": "7.2.31-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2020-7066",
+    "Package": "php7-mbstring",
+    "InstalledVersion": "7.2.24-r0",
+    "FixedVersion": "7.2.31-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2020-7066",
+    "Package": "php7-mysqli",
+    "InstalledVersion": "7.2.24-r0",
+    "FixedVersion": "7.2.31-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2020-7066",
+    "Package": "php7-mysqlnd",
+    "InstalledVersion": "7.2.24-r0",
+    "FixedVersion": "7.2.31-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2020-7066",
+    "Package": "php7-opcache",
+    "InstalledVersion": "7.2.24-r0",
+    "FixedVersion": "7.2.31-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2020-7066",
+    "Package": "php7-openssl",
+    "InstalledVersion": "7.2.24-r0",
+    "FixedVersion": "7.2.31-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2020-7066",
+    "Package": "php7-pcntl",
+    "InstalledVersion": "7.2.24-r0",
+    "FixedVersion": "7.2.31-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2020-7066",
+    "Package": "php7-pdo",
+    "InstalledVersion": "7.2.24-r0",
+    "FixedVersion": "7.2.31-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2020-7066",
+    "Package": "php7-pdo_mysql",
+    "InstalledVersion": "7.2.24-r0",
+    "FixedVersion": "7.2.31-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2020-7066",
+    "Package": "php7-pdo_sqlite",
+    "InstalledVersion": "7.2.24-r0",
+    "FixedVersion": "7.2.31-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2020-7066",
+    "Package": "php7-pear",
+    "InstalledVersion": "7.2.24-r0",
+    "FixedVersion": "7.2.31-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2020-7066",
+    "Package": "php7-sqlite3",
+    "InstalledVersion": "7.2.24-r0",
+    "FixedVersion": "7.2.31-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2020-7066",
+    "Package": "php7-xml",
+    "InstalledVersion": "7.2.24-r0",
+    "FixedVersion": "7.2.31-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2020-7066",
+    "Package": "php7-xmlreader",
+    "InstalledVersion": "7.2.24-r0",
+    "FixedVersion": "7.2.31-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2020-7066",
+    "Package": "php7-xmlrpc",
+    "InstalledVersion": "7.2.24-r0",
+    "FixedVersion": "7.2.31-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2020-7066",
+    "Package": "php7-xsl",
+    "InstalledVersion": "7.2.24-r0",
+    "FixedVersion": "7.2.31-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2020-7068",
+    "Package": "php7",
+    "InstalledVersion": "7.2.24-r0",
+    "FixedVersion": "7.2.33-r0",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2020-7068",
+    "Package": "php7-common",
+    "InstalledVersion": "7.2.24-r0",
+    "FixedVersion": "7.2.33-r0",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2020-7068",
+    "Package": "php7-dev",
+    "InstalledVersion": "7.2.24-r0",
+    "FixedVersion": "7.2.33-r0",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2020-7068",
+    "Package": "php7-dom",
+    "InstalledVersion": "7.2.24-r0",
+    "FixedVersion": "7.2.33-r0",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2020-7068",
+    "Package": "php7-fpm",
+    "InstalledVersion": "7.2.24-r0",
+    "FixedVersion": "7.2.33-r0",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2020-7068",
+    "Package": "php7-json",
+    "InstalledVersion": "7.2.24-r0",
+    "FixedVersion": "7.2.33-r0",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2020-7068",
+    "Package": "php7-mbstring",
+    "InstalledVersion": "7.2.24-r0",
+    "FixedVersion": "7.2.33-r0",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2020-7068",
+    "Package": "php7-mysqli",
+    "InstalledVersion": "7.2.24-r0",
+    "FixedVersion": "7.2.33-r0",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2020-7068",
+    "Package": "php7-mysqlnd",
+    "InstalledVersion": "7.2.24-r0",
+    "FixedVersion": "7.2.33-r0",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2020-7068",
+    "Package": "php7-opcache",
+    "InstalledVersion": "7.2.24-r0",
+    "FixedVersion": "7.2.33-r0",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2020-7068",
+    "Package": "php7-openssl",
+    "InstalledVersion": "7.2.24-r0",
+    "FixedVersion": "7.2.33-r0",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2020-7068",
+    "Package": "php7-pcntl",
+    "InstalledVersion": "7.2.24-r0",
+    "FixedVersion": "7.2.33-r0",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2020-7068",
+    "Package": "php7-pdo",
+    "InstalledVersion": "7.2.24-r0",
+    "FixedVersion": "7.2.33-r0",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2020-7068",
+    "Package": "php7-pdo_mysql",
+    "InstalledVersion": "7.2.24-r0",
+    "FixedVersion": "7.2.33-r0",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2020-7068",
+    "Package": "php7-pdo_sqlite",
+    "InstalledVersion": "7.2.24-r0",
+    "FixedVersion": "7.2.33-r0",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2020-7068",
+    "Package": "php7-pear",
+    "InstalledVersion": "7.2.24-r0",
+    "FixedVersion": "7.2.33-r0",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2020-7068",
+    "Package": "php7-sqlite3",
+    "InstalledVersion": "7.2.24-r0",
+    "FixedVersion": "7.2.33-r0",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2020-7068",
+    "Package": "php7-xml",
+    "InstalledVersion": "7.2.24-r0",
+    "FixedVersion": "7.2.33-r0",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2020-7068",
+    "Package": "php7-xmlreader",
+    "InstalledVersion": "7.2.24-r0",
+    "FixedVersion": "7.2.33-r0",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2020-7068",
+    "Package": "php7-xmlrpc",
+    "InstalledVersion": "7.2.24-r0",
+    "FixedVersion": "7.2.33-r0",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2020-7068",
+    "Package": "php7-xsl",
+    "InstalledVersion": "7.2.24-r0",
+    "FixedVersion": "7.2.33-r0",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2021-23839",
+    "Package": "libcrypto1.1",
+    "InstalledVersion": "1.1.1b-r1",
+    "FixedVersion": "1.1.1j-r0",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2021-23839",
+    "Package": "libssl1.1",
+    "InstalledVersion": "1.1.1b-r1",
+    "FixedVersion": "1.1.1j-r0",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2021-23840",
+    "Package": "libcrypto1.1",
+    "InstalledVersion": "1.1.1b-r1",
+    "FixedVersion": "1.1.1j-r0",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2021-23840",
+    "Package": "libssl1.1",
+    "InstalledVersion": "1.1.1b-r1",
+    "FixedVersion": "1.1.1j-r0",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2021-23841",
+    "Package": "libcrypto1.1",
+    "InstalledVersion": "1.1.1b-r1",
+    "FixedVersion": "1.1.1j-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2021-23841",
+    "Package": "libssl1.1",
+    "InstalledVersion": "1.1.1b-r1",
+    "FixedVersion": "1.1.1j-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2021-3449",
+    "Package": "libcrypto1.1",
+    "InstalledVersion": "1.1.1b-r1",
+    "FixedVersion": "1.1.1k-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2021-3449",
+    "Package": "libssl1.1",
+    "InstalledVersion": "1.1.1b-r1",
+    "FixedVersion": "1.1.1k-r0",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2021-3450",
+    "Package": "libcrypto1.1",
+    "InstalledVersion": "1.1.1b-r1",
+    "FixedVersion": "1.1.1k-r0",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2021-3450",
+    "Package": "libssl1.1",
+    "InstalledVersion": "1.1.1b-r1",
+    "FixedVersion": "1.1.1k-r0",
+    "Severity": 3
+   }
+  ]
+ },
+ "OS": "alpine 3.9.4",
+ "EOSL": true,
+ "Packages": [
+  {
+   "name": "alpine-baselayout",
+   "version": "3.1.0-r3",
+   "source": "alpine-baselayout"
+  },
+  {
+   "name": "alpine-keys",
+   "version": "2.1-r1",
+   "source": "alpine-keys"
+  },
+  {
+   "name": "apk-tools",
+   "version": "2.10.3-r1",
+   "source": "apk-tools"
+  },
+  {
+   "name": "autoconf",
+   "version": "2.69-r2",
+   "source": "autoconf"
+  },
+  {
+   "name": "busybox",
+   "version": "1.29.3-r10",
+   "source": "busybox"
+  },
+  {
+   "name": "ca-certificates-cacert",
+   "version": "20190108-r0",
+   "source": "ca-certificates"
+  },
+  {
+   "name": "expat",
+   "version": "2.2.8-r0",
+   "source": "expat"
+  },
+  {
+   "name": "gdbm",
+   "version": "1.13-r1",
+   "source": "gdbm"
+  },
+  {
+   "name": "libbz2",
+   "version": "1.0.6-r7",
+   "source": "bzip2"
+  },
+  {
+   "name": "libc-utils",
+   "version": "0.7.1-r0",
+   "source": "libc-dev"
+  },
+  {
+   "name": "libcrypto1.1",
+   "version": "1.1.1b-r1",
+   "source": "openssl"
+  },
+  {
+   "name": "libedit",
+   "version": "20181209.3.1-r0",
+   "source": "libedit"
+  },
+  {
+   "name": "libffi",
+   "version": "3.2.1-r6",
+   "source": "libffi"
+  },
+  {
+   "name": "libgcc",
+   "version": "8.3.0-r0",
+   "source": "gcc"
+  },
+  {
+   "name": "libgcrypt",
+   "version": "1.8.5-r0",
+   "source": "libgcrypt"
+  },
+  {
+   "name": "libgpg-error",
+   "version": "1.33-r0",
+   "source": "libgpg-error"
+  },
+  {
+   "name": "libpcre16",
+   "version": "8.42-r1",
+   "source": "pcre"
+  },
+  {
+   "name": "libpcre32",
+   "version": "8.42-r1",
+   "source": "pcre"
+  },
+  {
+   "name": "libpcrecpp",
+   "version": "8.42-r1",
+   "source": "pcre"
+  },
+  {
+   "name": "libssl1.1",
+   "version": "1.1.1b-r1",
+   "source": "openssl"
+  },
+  {
+   "name": "libstdc++",
+   "version": "8.3.0-r0",
+   "source": "gcc"
+  },
+  {
+   "name": "libtls-standalone",
+   "version": "2.7.4-r6",
+   "source": "libtls-standalone"
+  },
+  {
+   "name": "libxml2",
+   "version": "2.9.9-r1",
+   "source": "libxml2"
+  },
+  {
+   "name": "libxslt",
+   "version": "1.1.33-r2",
+   "source": "libxslt"
+  },
+  {
+   "name": "m4",
+   "version": "1.4.18-r1",
+   "source": "m4"
+  },
+  {
+   "name": "musl",
+   "version": "1.1.20-r5",
+   "source": "musl"
+  },
+  {
+   "name": "musl-utils",
+   "version": "1.1.20-r5",
+   "source": "musl"
+  },
+  {
+   "name": "ncurses-libs",
+   "version": "6.1_p20190105-r0",
+   "source": "ncurses"
+  },
+  {
+   "name": "ncurses-terminfo",
+   "version": "6.1_p20190105-r0",
+   "source": "ncurses"
+  },
+  {
+   "name": "ncurses-terminfo-base",
+   "version": "6.1_p20190105-r0",
+   "source": "ncurses"
+  },
+  {
+   "name": "nginx",
+   "version": "1.14.2-r5",
+   "source": "nginx"
+  },
+  {
+   "name": "pcre",
+   "version": "8.42-r1",
+   "source": "pcre"
+  },
+  {
+   "name": "pcre-dev",
+   "version": "8.42-r1",
+   "source": "pcre"
+  },
+  {
+   "name": "perl",
+   "version": "5.26.3-r0",
+   "source": "perl"
+  },
+  {
+   "name": "php7",
+   "version": "7.2.24-r0",
+   "source": "php7"
+  },
+  {
+   "name": "php7-common",
+   "version": "7.2.24-r0",
+   "source": "php7"
+  },
+  {
+   "name": "php7-dev",
+   "version": "7.2.24-r0",
+   "source": "php7"
+  },
+  {
+   "name": "php7-dom",
+   "version": "7.2.24-r0",
+   "source": "php7"
+  },
+  {
+   "name": "php7-fpm",
+   "version": "7.2.24-r0",
+   "source": "php7"
+  },
+  {
+   "name": "php7-json",
+   "version": "7.2.24-r0",
+   "source": "php7"
+  },
+  {
+   "name": "php7-mbstring",
+   "version": "7.2.24-r0",
+   "source": "php7"
+  },
+  {
+   "name": "php7-mysqli",
+   "version": "7.2.24-r0",
+   "source": "php7"
+  },
+  {
+   "name": "php7-mysqlnd",
+   "version": "7.2.24-r0",
+   "source": "php7"
+  },
+  {
+   "name": "php7-opcache",
+   "version": "7.2.24-r0",
+   "source": "php7"
+  },
+  {
+   "name": "php7-openssl",
+   "version": "7.2.24-r0",
+   "source": "php7"
+  },
+  {
+   "name": "php7-pcntl",
+   "version": "7.2.24-r0",
+   "source": "php7"
+  },
+  {
+   "name": "php7-pdo",
+   "version": "7.2.24-r0",
+   "source": "php7"
+  },
+  {
+   "name": "php7-pdo_mysql",
+   "version": "7.2.24-r0",
+   "source": "php7"
+  },
+  {
+   "name": "php7-pdo_sqlite",
+   "version": "7.2.24-r0",
+   "source": "php7"
+  },
+  {
+   "name": "php7-pear",
+   "version": "7.2.24-r0",
+   "source": "php7"
+  },
+  {
+   "name": "php7-pecl-igbinary",
+   "version": "2.0.8-r1",
+   "source": "php7-pecl-igbinary"
+  },
+  {
+   "name": "php7-pecl-redis",
+   "version": "4.2.0-r1",
+   "source": "php7-pecl-redis"
+  },
+  {
+   "name": "php7-session",
+   "version": "7.2.33-r0",
+   "source": "php7"
+  },
+  {
+   "name": "php7-sqlite3",
+   "version": "7.2.24-r0",
+   "source": "php7"
+  },
+  {
+   "name": "php7-xml",
+   "version": "7.2.24-r0",
+   "source": "php7"
+  },
+  {
+   "name": "php7-xmlreader",
+   "version": "7.2.24-r0",
+   "source": "php7"
+  },
+  {
+   "name": "php7-xmlrpc",
+   "version": "7.2.24-r0",
+   "source": "php7"
+  },
+  {
+   "name": "php7-xsl",
+   "version": "7.2.24-r0",
+   "source": "php7"
+  },
+  {
+   "name": "pkgconf",
+   "version": "1.6.0-r0",
+   "source": "pkgconf"
+  },
+  {
+   "name": "py-meld3",
+   "version": "1.0.2-r1",
+   "source": "py-meld3"
+  },
+  {
+   "name": "py-setuptools",
+   "version": "40.6.3-r0",
+   "source": "py-setuptools"
+  },
+  {
+   "name": "python2",
+   "version": "2.7.18-r0",
+   "source": "python2"
+  },
+  {
+   "name": "readline",
+   "version": "7.0.003-r1",
+   "source": "readline"
+  },
+  {
+   "name": "scanelf",
+   "version": "1.2.3-r0",
+   "source": "pax-utils"
+  },
+  {
+   "name": "sqlite-libs",
+   "version": "3.28.0-r1",
+   "source": "sqlite"
+  },
+  {
+   "name": "ssl_client",
+   "version": "1.29.3-r10",
+   "source": "busybox"
+  },
+  {
+   "name": "supervisor",
+   "version": "3.3.4-r1",
+   "source": "supervisor"
+  },
+  {
+   "name": "zlib",
+   "version": "1.2.11-r1",
+   "source": "zlib"
+  }
+ ],
+ "PackagesListed": true
+}

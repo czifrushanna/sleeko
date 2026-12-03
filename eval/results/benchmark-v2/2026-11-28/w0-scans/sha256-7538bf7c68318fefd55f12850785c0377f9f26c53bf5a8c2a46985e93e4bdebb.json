@@ -1,0 +1,140 @@
+{
+ "Result": {
+  "Vulnerabilities": []
+ },
+ "OS": "alpine 3.13.12",
+ "EOSL": true,
+ "Packages": [
+  {
+   "name": "alpine-baselayout",
+   "version": "3.2.0-r8",
+   "source": "alpine-baselayout"
+  },
+  {
+   "name": "alpine-keys",
+   "version": "2.4-r0",
+   "source": "alpine-keys"
+  },
+  {
+   "name": "apk-tools",
+   "version": "2.12.7-r0",
+   "source": "apk-tools"
+  },
+  {
+   "name": "bash",
+   "version": "5.1.16-r0",
+   "source": "bash"
+  },
+  {
+   "name": "bc",
+   "version": "1.07.1-r1",
+   "source": "bc"
+  },
+  {
+   "name": "brotli-libs",
+   "version": "1.0.9-r3",
+   "source": "brotli"
+  },
+  {
+   "name": "busybox",
+   "version": "1.32.1-r9",
+   "source": "busybox"
+  },
+  {
+   "name": "ca-certificates",
+   "version": "20220614-r0",
+   "source": "ca-certificates"
+  },
+  {
+   "name": "ca-certificates-bundle",
+   "version": "20220614-r0",
+   "source": "ca-certificates"
+  },
+  {
+   "name": "curl",
+   "version": "7.79.1-r3",
+   "source": "curl"
+  },
+  {
+   "name": "jq",
+   "version": "1.6-r1",
+   "source": "jq"
+  },
+  {
+   "name": "libc-utils",
+   "version": "0.7.2-r3",
+   "source": "libc-dev"
+  },
+  {
+   "name": "libcrypto1.1",
+   "version": "1.1.1q-r0",
+   "source": "openssl"
+  },
+  {
+   "name": "libcurl",
+   "version": "7.79.1-r3",
+   "source": "curl"
+  },
+  {
+   "name": "libssl1.1",
+   "version": "1.1.1q-r0",
+   "source": "openssl"
+  },
+  {
+   "name": "libtls-standalone",
+   "version": "2.9.1-r1",
+   "source": "libtls-standalone"
+  },
+  {
+   "name": "musl",
+   "version": "1.2.2-r1",
+   "source": "musl"
+  },
+  {
+   "name": "musl-utils",
+   "version": "1.2.2-r1",
+   "source": "musl"
+  },
+  {
+   "name": "ncurses-libs",
+   "version": "6.2_p20210109-r1",
+   "source": "ncurses"
+  },
+  {
+   "name": "ncurses-terminfo-base",
+   "version": "6.2_p20210109-r1",
+   "source": "ncurses"
+  },
+  {
+   "name": "nghttp2-libs",
+   "version": "1.42.0-r1",
+   "source": "nghttp2"
+  },
+  {
+   "name": "oniguruma",
+   "version": "6.9.6-r0",
+   "source": "oniguruma"
+  },
+  {
+   "name": "readline",
+   "version": "8.1.0-r0",
+   "source": "readline"
+  },
+  {
+   "name": "scanelf",
+   "version": "1.2.8-r0",
+   "source": "pax-utils"
+  },
+  {
+   "name": "ssl_client",
+   "version": "1.32.1-r9",
+   "source": "busybox"
+  },
+  {
+   "name": "zlib",
+   "version": "1.2.12-r3",
+   "source": "zlib"
+  }
+ ],
+ "PackagesListed": true
+}

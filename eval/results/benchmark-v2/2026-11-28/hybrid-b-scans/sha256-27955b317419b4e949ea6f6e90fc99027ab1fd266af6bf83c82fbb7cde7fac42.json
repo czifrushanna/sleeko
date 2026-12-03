@@ -1,0 +1,5362 @@
+{
+ "Result": {
+  "Vulnerabilities": [
+   {
+    "ID": "CVE-2017-7475",
+    "Package": "libcairo-gobject2",
+    "InstalledVersion": "1.18.0-3build1",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2017-7475",
+    "Package": "libcairo2",
+    "InstalledVersion": "1.18.0-3build1",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2018-10126",
+    "Package": "libjpeg-turbo8",
+    "InstalledVersion": "2.1.5-2ubuntu2",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2018-18064",
+    "Package": "libcairo-gobject2",
+    "InstalledVersion": "1.18.0-3build1",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2018-18064",
+    "Package": "libcairo2",
+    "InstalledVersion": "1.18.0-3build1",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2023-37769",
+    "Package": "libpixman-1-0",
+    "InstalledVersion": "0.42.2-1build1",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2023-39328",
+    "Package": "libopenjp2-7",
+    "InstalledVersion": "2.5.0-2ubuntu0.5",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2023-39329",
+    "Package": "libopenjp2-7",
+    "InstalledVersion": "2.5.0-2ubuntu0.5",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2023-5574",
+    "Package": "xserver-common",
+    "InstalledVersion": "2:21.1.12-1ubuntu1.9",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2023-5574",
+    "Package": "xvfb",
+    "InstalledVersion": "2:21.1.12-1ubuntu1.9",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2023-6681",
+    "Package": "python3-jwcrypto",
+    "InstalledVersion": "1.5.4-1",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2024-21538",
+    "Package": "cross-spawn",
+    "InstalledVersion": "7.0.3",
+    "FixedVersion": "7.0.5, 6.0.6",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2024-35195",
+    "Package": "python3-pip",
+    "InstalledVersion": "24.0+dfsg-1ubuntu1.3",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2024-52615",
+    "Package": "libavahi-client3",
+    "InstalledVersion": "0.8-13ubuntu6.2",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2024-52615",
+    "Package": "libavahi-common-data",
+    "InstalledVersion": "0.8-13ubuntu6.2",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2024-52615",
+    "Package": "libavahi-common3",
+    "InstalledVersion": "0.8-13ubuntu6.2",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2024-52616",
+    "Package": "libavahi-client3",
+    "InstalledVersion": "0.8-13ubuntu6.2",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2024-52616",
+    "Package": "libavahi-common-data",
+    "InstalledVersion": "0.8-13ubuntu6.2",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2024-52616",
+    "Package": "libavahi-common3",
+    "InstalledVersion": "0.8-13ubuntu6.2",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2024-56433",
+    "Package": "login",
+    "InstalledVersion": "1:4.13+dfsg1-4ubuntu3.2",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2024-56433",
+    "Package": "passwd",
+    "InstalledVersion": "1:4.13+dfsg1-4ubuntu3.2",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2025-50422",
+    "Package": "libcairo-gobject2",
+    "InstalledVersion": "1.18.0-3build1",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2025-50422",
+    "Package": "libcairo2",
+    "InstalledVersion": "1.18.0-3build1",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2025-5222",
+    "Package": "libicu74",
+    "InstalledVersion": "74.2-1ubuntu3.1",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2025-5889",
+    "Package": "brace-expansion",
+    "InstalledVersion": "2.0.1",
+    "FixedVersion": "2.0.2, 1.1.12, 3.0.1, 4.0.1",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2025-59529",
+    "Package": "libavahi-client3",
+    "InstalledVersion": "0.8-13ubuntu6.2",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2025-59529",
+    "Package": "libavahi-common-data",
+    "InstalledVersion": "0.8-13ubuntu6.2",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2025-59529",
+    "Package": "libavahi-common3",
+    "InstalledVersion": "0.8-13ubuntu6.2",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2025-64756",
+    "Package": "glob",
+    "InstalledVersion": "10.4.2",
+    "FixedVersion": "11.1.0, 10.5.0",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2025-66382",
+    "Package": "libexpat1",
+    "InstalledVersion": "2.6.1-2ubuntu0.7",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2025-66418",
+    "Package": "python3-pip",
+    "InstalledVersion": "24.0+dfsg-1ubuntu1.3",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2025-66471",
+    "Package": "python3-pip",
+    "InstalledVersion": "24.0+dfsg-1ubuntu1.3",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-101911",
+    "Package": "ip-address",
+    "InstalledVersion": "9.0.5",
+    "FixedVersion": "10.7.1",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-101912",
+    "Package": "ip-address",
+    "InstalledVersion": "9.0.5",
+    "FixedVersion": "10.7.1",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-101913",
+    "Package": "ip-address",
+    "InstalledVersion": "9.0.5",
+    "FixedVersion": "10.5.1",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-102276",
+    "Package": "brace-expansion",
+    "InstalledVersion": "2.0.1",
+    "FixedVersion": "5.0.10, 3.0.7, 2.1.5, 1.1.19",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-102277",
+    "Package": "brace-expansion",
+    "InstalledVersion": "2.0.1",
+    "FixedVersion": "5.0.12, 3.0.9, 2.1.7, 1.1.21",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-102278",
+    "Package": "brace-expansion",
+    "InstalledVersion": "2.0.1",
+    "FixedVersion": "5.0.11, 3.0.8, 2.1.6, 1.1.20",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-102282",
+    "Package": "adm-zip",
+    "InstalledVersion": "0.5.18",
+    "FixedVersion": "0.6.1",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-102473",
+    "Package": "dash",
+    "InstalledVersion": "0.5.12-6ubuntu5",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-102474",
+    "Package": "dash",
+    "InstalledVersion": "0.5.12-6ubuntu5",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-104844",
+    "Package": "postcss-selector-parser",
+    "InstalledVersion": "6.1.0",
+    "FixedVersion": "7.1.6, 6.1.5",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-105712",
+    "Package": "dirmngr",
+    "InstalledVersion": "2.4.4-2ubuntu17.6",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2026-105712",
+    "Package": "gnupg",
+    "InstalledVersion": "2.4.4-2ubuntu17.6",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2026-105712",
+    "Package": "gnupg-utils",
+    "InstalledVersion": "2.4.4-2ubuntu17.6",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2026-105712",
+    "Package": "gpg",
+    "InstalledVersion": "2.4.4-2ubuntu17.6",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2026-105712",
+    "Package": "gpg-agent",
+    "InstalledVersion": "2.4.4-2ubuntu17.6",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2026-105712",
+    "Package": "gpgconf",
+    "InstalledVersion": "2.4.4-2ubuntu17.6",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2026-105712",
+    "Package": "gpgsm",
+    "InstalledVersion": "2.4.4-2ubuntu17.6",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2026-105712",
+    "Package": "gpgv",
+    "InstalledVersion": "2.4.4-2ubuntu17.6",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2026-105712",
+    "Package": "keyboxd",
+    "InstalledVersion": "2.4.4-2ubuntu17.6",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2026-107080",
+    "Package": "libopenjp2-7",
+    "InstalledVersion": "2.5.0-2ubuntu0.5",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-107161",
+    "Package": "libsasl2-2",
+    "InstalledVersion": "2.1.28+dfsg1-5ubuntu3.1",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-107161",
+    "Package": "libsasl2-modules-db",
+    "InstalledVersion": "2.1.28+dfsg1-5ubuntu3.1",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-109088",
+    "Package": "libxtst6",
+    "InstalledVersion": "2:1.2.3-1.1ubuntu0.1",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-111997",
+    "Package": "ip-address",
+    "InstalledVersion": "9.0.5",
+    "FixedVersion": "10.7.4",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-112060",
+    "Package": "librtmp1",
+    "InstalledVersion": "2.4+20151223.gitfa8646d.1-2build7",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-112061",
+    "Package": "librtmp1",
+    "InstalledVersion": "2.4+20151223.gitfa8646d.1-2build7",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-118764",
+    "Package": "minimatch",
+    "InstalledVersion": "10.2.6",
+    "FixedVersion": "11.0.1",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-118773",
+    "Package": "glob",
+    "InstalledVersion": "10.4.2",
+    "FixedVersion": "14.0.2",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-119371",
+    "Package": "libsqlite3-0",
+    "InstalledVersion": "3.45.1-1ubuntu2.11",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-119372",
+    "Package": "libsqlite3-0",
+    "InstalledVersion": "3.45.1-1ubuntu2.11",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-119373",
+    "Package": "libsqlite3-0",
+    "InstalledVersion": "3.45.1-1ubuntu2.11",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-119374",
+    "Package": "libsqlite3-0",
+    "InstalledVersion": "3.45.1-1ubuntu2.11",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-119375",
+    "Package": "libsqlite3-0",
+    "InstalledVersion": "3.45.1-1ubuntu2.11",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-119376",
+    "Package": "libsqlite3-0",
+    "InstalledVersion": "3.45.1-1ubuntu2.11",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-119377",
+    "Package": "libsqlite3-0",
+    "InstalledVersion": "3.45.1-1ubuntu2.11",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-119378",
+    "Package": "libsqlite3-0",
+    "InstalledVersion": "3.45.1-1ubuntu2.11",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-119379",
+    "Package": "libsqlite3-0",
+    "InstalledVersion": "3.45.1-1ubuntu2.11",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-119591",
+    "Package": "libsqlite3-0",
+    "InstalledVersion": "3.45.1-1ubuntu2.11",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-120749",
+    "Package": "dbus",
+    "InstalledVersion": "1.14.10-4ubuntu4.1",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-120749",
+    "Package": "dbus-bin",
+    "InstalledVersion": "1.14.10-4ubuntu4.1",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-120749",
+    "Package": "dbus-daemon",
+    "InstalledVersion": "1.14.10-4ubuntu4.1",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-120749",
+    "Package": "dbus-session-bus-common",
+    "InstalledVersion": "1.14.10-4ubuntu4.1",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-120749",
+    "Package": "dbus-system-bus-common",
+    "InstalledVersion": "1.14.10-4ubuntu4.1",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-120749",
+    "Package": "dbus-user-session",
+    "InstalledVersion": "1.14.10-4ubuntu4.1",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-120749",
+    "Package": "libdbus-1-3",
+    "InstalledVersion": "1.14.10-4ubuntu4.1",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-121876",
+    "Package": "libpam-systemd",
+    "InstalledVersion": "255.4-1ubuntu8.19",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-121876",
+    "Package": "libsystemd-shared",
+    "InstalledVersion": "255.4-1ubuntu8.19",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-121876",
+    "Package": "libsystemd0",
+    "InstalledVersion": "255.4-1ubuntu8.19",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-121876",
+    "Package": "libudev1",
+    "InstalledVersion": "255.4-1ubuntu8.19",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-121876",
+    "Package": "systemd",
+    "InstalledVersion": "255.4-1ubuntu8.19",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-121876",
+    "Package": "systemd-dev",
+    "InstalledVersion": "255.4-1ubuntu8.19",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-121876",
+    "Package": "systemd-sysv",
+    "InstalledVersion": "255.4-1ubuntu8.19",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-13149",
+    "Package": "brace-expansion",
+    "InstalledVersion": "2.0.1",
+    "FixedVersion": "5.0.7, 1.1.16, 2.1.2",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-136440",
+    "Package": "python3-pip",
+    "InstalledVersion": "24.0+dfsg-1ubuntu1.3",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-14257",
+    "Package": "brace-expansion",
+    "InstalledVersion": "2.0.1",
+    "FixedVersion": "5.0.8, 3.0.3, 2.1.3, 1.1.17",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-16768",
+    "Package": "libgdk-pixbuf-2.0-0",
+    "InstalledVersion": "2.42.10+dfsg-3ubuntu3.3",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-16768",
+    "Package": "libgdk-pixbuf2.0-common",
+    "InstalledVersion": "2.42.10+dfsg-3ubuntu3.3",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-1703",
+    "Package": "python3-pip",
+    "InstalledVersion": "24.0+dfsg-1ubuntu1.3",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2026-18090",
+    "Package": "libgdk-pixbuf-2.0-0",
+    "InstalledVersion": "2.42.10+dfsg-3ubuntu3.3",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-18090",
+    "Package": "libgdk-pixbuf2.0-common",
+    "InstalledVersion": "2.42.10+dfsg-3ubuntu3.3",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-18374",
+    "Package": "libc-bin",
+    "InstalledVersion": "2.39-0ubuntu8.9",
+    "FixedVersion": "2.39-0ubuntu8.12",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-18374",
+    "Package": "libc6",
+    "InstalledVersion": "2.39-0ubuntu8.9",
+    "FixedVersion": "2.39-0ubuntu8.12",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-18477",
+    "Package": "tar",
+    "InstalledVersion": "1.35+dfsg-3ubuntu0.4",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-18508",
+    "Package": "tar",
+    "InstalledVersion": "1.35+dfsg-3ubuntu0.4",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-19617",
+    "Package": "libdevmapper1.02.1",
+    "InstalledVersion": "2:1.02.185-3ubuntu3.2",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-21441",
+    "Package": "python3-pip",
+    "InstalledVersion": "24.0+dfsg-1ubuntu1.3",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-22693",
+    "Package": "libharfbuzz0b",
+    "InstalledVersion": "8.3.0-2build2",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2026-23745",
+    "Package": "tar",
+    "InstalledVersion": "6.2.1",
+    "FixedVersion": "7.5.3",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-23950",
+    "Package": "tar",
+    "InstalledVersion": "6.2.1",
+    "FixedVersion": "7.5.4",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-24001",
+    "Package": "diff",
+    "InstalledVersion": "5.2.0",
+    "FixedVersion": "8.0.3, 5.2.2, 4.0.4, 3.5.1",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2026-24049",
+    "Package": "python3-wheel",
+    "InstalledVersion": "0.42.0-2",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-24842",
+    "Package": "tar",
+    "InstalledVersion": "6.2.1",
+    "FixedVersion": "7.5.7",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-26960",
+    "Package": "tar",
+    "InstalledVersion": "6.2.1",
+    "FixedVersion": "7.5.8",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-26996",
+    "Package": "minimatch",
+    "InstalledVersion": "9.0.5",
+    "FixedVersion": "10.2.1, 9.0.6, 8.0.5, 7.4.7, 6.2.1, 5.1.7, 4.2.4, 3.1.3",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-27903",
+    "Package": "minimatch",
+    "InstalledVersion": "9.0.5",
+    "FixedVersion": "10.2.3, 9.0.7, 8.0.6, 7.4.8, 6.2.2, 5.1.8, 4.2.5, 3.1.3",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-27904",
+    "Package": "minimatch",
+    "InstalledVersion": "9.0.5",
+    "FixedVersion": "10.2.3, 9.0.7, 8.0.6, 7.4.8, 6.2.2, 5.1.8, 4.2.5, 3.1.4",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-29786",
+    "Package": "tar",
+    "InstalledVersion": "6.2.1",
+    "FixedVersion": "7.5.10",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-31802",
+    "Package": "tar",
+    "InstalledVersion": "6.2.1",
+    "FixedVersion": "7.5.11",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-33750",
+    "Package": "brace-expansion",
+    "InstalledVersion": "2.0.1",
+    "FixedVersion": "5.0.5, 3.0.2, 2.0.3, 1.1.13",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-39244",
+    "Package": "adm-zip",
+    "InstalledVersion": "0.5.18",
+    "FixedVersion": "0.6.0",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-40228",
+    "Package": "libpam-systemd",
+    "InstalledVersion": "255.4-1ubuntu8.19",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2026-40228",
+    "Package": "libsystemd-shared",
+    "InstalledVersion": "255.4-1ubuntu8.19",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2026-40228",
+    "Package": "libsystemd0",
+    "InstalledVersion": "255.4-1ubuntu8.19",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2026-40228",
+    "Package": "libudev1",
+    "InstalledVersion": "255.4-1ubuntu8.19",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2026-40228",
+    "Package": "systemd",
+    "InstalledVersion": "255.4-1ubuntu8.19",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2026-40228",
+    "Package": "systemd-dev",
+    "InstalledVersion": "255.4-1ubuntu8.19",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2026-40228",
+    "Package": "systemd-sysv",
+    "InstalledVersion": "255.4-1ubuntu8.19",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2026-42338",
+    "Package": "ip-address",
+    "InstalledVersion": "9.0.5",
+    "FixedVersion": "10.1.1",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-48758",
+    "Package": "@sigstore/core",
+    "InstalledVersion": "1.1.0",
+    "FixedVersion": "3.2.1",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-48815",
+    "Package": "sigstore",
+    "InstalledVersion": "2.3.1",
+    "FixedVersion": "4.1.1",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-53655",
+    "Package": "tar",
+    "InstalledVersion": "6.2.1",
+    "FixedVersion": "7.5.16",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-55480",
+    "Package": "libcups2t64",
+    "InstalledVersion": "2.4.7-1.2ubuntu7.14",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-57585",
+    "Package": "python3-msgpack",
+    "InstalledVersion": "1.0.3-3build2",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-59871",
+    "Package": "tar",
+    "InstalledVersion": "6.2.1",
+    "FixedVersion": "7.5.18",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-59873",
+    "Package": "tar",
+    "InstalledVersion": "6.2.1",
+    "FixedVersion": "7.5.19",
+    "Severity": 4
+   },
+   {
+    "ID": "CVE-2026-59874",
+    "Package": "tar",
+    "InstalledVersion": "6.2.1",
+    "FixedVersion": "7.5.18",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-59875",
+    "Package": "tar",
+    "InstalledVersion": "6.2.1",
+    "FixedVersion": "7.5.17",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-59890",
+    "Package": "python3-pkg-resources",
+    "InstalledVersion": "68.1.2-2ubuntu1.2",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-59890",
+    "Package": "python3-setuptools",
+    "InstalledVersion": "68.1.2-2ubuntu1.2",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-61702",
+    "Package": "libcups2t64",
+    "InstalledVersion": "2.4.7-1.2ubuntu7.14",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-67693",
+    "Package": "libgnutls30t64",
+    "InstalledVersion": "3.8.3-1.1ubuntu3.6",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-69152",
+    "Package": "brace-expansion",
+    "InstalledVersion": "2.0.1",
+    "FixedVersion": "1.1.18, 2.1.4, 3.0.6, 5.0.9",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-69192",
+    "Package": "ip-address",
+    "InstalledVersion": "9.0.5",
+    "FixedVersion": "10.3.1",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-7210",
+    "Package": "libpython3.12-minimal",
+    "InstalledVersion": "3.12.3-1ubuntu0.17",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-7210",
+    "Package": "libpython3.12-stdlib",
+    "InstalledVersion": "3.12.3-1ubuntu0.17",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-7210",
+    "Package": "python3.12",
+    "InstalledVersion": "3.12.3-1ubuntu0.17",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-7210",
+    "Package": "python3.12-minimal",
+    "InstalledVersion": "3.12.3-1ubuntu0.17",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-73566",
+    "Package": "tar",
+    "InstalledVersion": "6.2.1",
+    "FixedVersion": "7.5.21",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-76642",
+    "Package": "bsdutils",
+    "InstalledVersion": "1:2.39.3-9ubuntu6.6",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-76642",
+    "Package": "libblkid1",
+    "InstalledVersion": "2.39.3-9ubuntu6.6",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-76642",
+    "Package": "libfdisk1",
+    "InstalledVersion": "2.39.3-9ubuntu6.6",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-76642",
+    "Package": "libmount1",
+    "InstalledVersion": "2.39.3-9ubuntu6.6",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-76642",
+    "Package": "libsmartcols1",
+    "InstalledVersion": "2.39.3-9ubuntu6.6",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-76642",
+    "Package": "libuuid1",
+    "InstalledVersion": "2.39.3-9ubuntu6.6",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-76642",
+    "Package": "mount",
+    "InstalledVersion": "2.39.3-9ubuntu6.6",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-76642",
+    "Package": "util-linux",
+    "InstalledVersion": "2.39.3-9ubuntu6.6",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-76845",
+    "Package": "adm-zip",
+    "InstalledVersion": "0.5.18",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-77301",
+    "Package": "adm-zip",
+    "InstalledVersion": "0.5.18",
+    "FixedVersion": "0.6.1",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-81893",
+    "Package": "libgdk-pixbuf-2.0-0",
+    "InstalledVersion": "2.42.10+dfsg-3ubuntu3.3",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-81893",
+    "Package": "libgdk-pixbuf2.0-common",
+    "InstalledVersion": "2.42.10+dfsg-3ubuntu3.3",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-84243",
+    "Package": "libc-bin",
+    "InstalledVersion": "2.39-0ubuntu8.9",
+    "FixedVersion": "2.39-0ubuntu8.12",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-84243",
+    "Package": "libc6",
+    "InstalledVersion": "2.39-0ubuntu8.9",
+    "FixedVersion": "2.39-0ubuntu8.12",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-8643",
+    "Package": "python3-pip",
+    "InstalledVersion": "24.0+dfsg-1ubuntu1.3",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-86469",
+    "Package": "libglib2.0-0t64",
+    "InstalledVersion": "2.80.0-6ubuntu3.10",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-8674",
+    "Package": "libc-bin",
+    "InstalledVersion": "2.39-0ubuntu8.9",
+    "FixedVersion": "2.39-0ubuntu8.12",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-8674",
+    "Package": "libc6",
+    "InstalledVersion": "2.39-0ubuntu8.9",
+    "FixedVersion": "2.39-0ubuntu8.12",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-86805",
+    "Package": "libc-bin",
+    "InstalledVersion": "2.39-0ubuntu8.9",
+    "FixedVersion": "2.39-0ubuntu8.12",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-86805",
+    "Package": "libc6",
+    "InstalledVersion": "2.39-0ubuntu8.9",
+    "FixedVersion": "2.39-0ubuntu8.12",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-87875",
+    "Package": "libcups2t64",
+    "InstalledVersion": "2.4.7-1.2ubuntu7.14",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-88647",
+    "Package": "libgnutls30t64",
+    "InstalledVersion": "3.8.3-1.1ubuntu3.6",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-88648",
+    "Package": "libgnutls30t64",
+    "InstalledVersion": "3.8.3-1.1ubuntu3.6",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-93541",
+    "Package": "libxi6",
+    "InstalledVersion": "2:1.8.1-1ubuntu0.1",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-93544",
+    "Package": "libxi6",
+    "InstalledVersion": "2:1.8.1-1ubuntu0.1",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-93545",
+    "Package": "libxi6",
+    "InstalledVersion": "2:1.8.1-1ubuntu0.1",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-9358",
+    "Package": "postcss-selector-parser",
+    "InstalledVersion": "6.1.0",
+    "FixedVersion": "6.1.3, 7.1.3",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2026-94281",
+    "Package": "libxi6",
+    "InstalledVersion": "2:1.8.1-1ubuntu0.1",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-94282",
+    "Package": "libxi6",
+    "InstalledVersion": "2:1.8.1-1ubuntu0.1",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-9496",
+    "Package": "pacote",
+    "InstalledVersion": "18.0.6",
+    "FixedVersion": "21.5.1",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-95184",
+    "Package": "libgnutls30t64",
+    "InstalledVersion": "3.8.3-1.1ubuntu3.6",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-95210",
+    "Package": "libgnutls30t64",
+    "InstalledVersion": "3.8.3-1.1ubuntu3.6",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-95818",
+    "Package": "libc-bin",
+    "InstalledVersion": "2.39-0ubuntu8.9",
+    "FixedVersion": "2.39-0ubuntu8.12",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-95818",
+    "Package": "libc6",
+    "InstalledVersion": "2.39-0ubuntu8.9",
+    "FixedVersion": "2.39-0ubuntu8.12",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-97399",
+    "Package": "libc-bin",
+    "InstalledVersion": "2.39-0ubuntu8.9",
+    "FixedVersion": "2.39-0ubuntu8.12",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-97399",
+    "Package": "libc6",
+    "InstalledVersion": "2.39-0ubuntu8.9",
+    "FixedVersion": "2.39-0ubuntu8.12",
+    "Severity": 2
+   },
+   {
+    "ID": "GHSA-8238-w5pm-2374",
+    "Package": "adm-zip",
+    "InstalledVersion": "0.5.18",
+    "FixedVersion": "0.6.1",
+    "Severity": 3
+   },
+   {
+    "ID": "GHSA-c6fg-446q-cg94",
+    "Package": "adm-zip",
+    "InstalledVersion": "0.5.18",
+    "FixedVersion": "0.6.1",
+    "Severity": 2
+   },
+   {
+    "ID": "GHSA-p634-w6r4-rjp2",
+    "Package": "adm-zip",
+    "InstalledVersion": "0.5.18",
+    "FixedVersion": "0.6.1",
+    "Severity": 2
+   },
+   {
+    "ID": "GHSA-rcw4-f5rp-g42v",
+    "Package": "adm-zip",
+    "InstalledVersion": "0.5.18",
+    "FixedVersion": "0.6.1",
+    "Severity": 3
+   },
+   {
+    "ID": "GHSA-xffm-g5w8-qvg7",
+    "Package": "@eslint/plugin-kit",
+    "InstalledVersion": "0.2.8",
+    "FixedVersion": "0.3.4",
+    "Severity": 1
+   }
+  ]
+ },
+ "OS": "ubuntu 24.04",
+ "EOSL": false,
+ "Packages": [
+  {
+   "name": "adduser",
+   "version": "3.137ubuntu1",
+   "source": "adduser"
+  },
+  {
+   "name": "adwaita-icon-theme",
+   "version": "46.0-1",
+   "source": "adwaita-icon-theme"
+  },
+  {
+   "name": "apt",
+   "version": "2.8.4ubuntu0.1",
+   "source": "apt"
+  },
+  {
+   "name": "at-spi2-common",
+   "version": "2.52.0-1build1",
+   "source": "at-spi2-core"
+  },
+  {
+   "name": "base-files",
+   "version": "13ubuntu10.5",
+   "source": "base-files"
+  },
+  {
+   "name": "base-passwd",
+   "version": "3.6.3build1",
+   "source": "base-passwd"
+  },
+  {
+   "name": "bash",
+   "version": "5.2.21-2ubuntu4",
+   "source": "bash"
+  },
+  {
+   "name": "bsdutils",
+   "version": "1:2.39.3-9ubuntu6.6",
+   "source": "util-linux"
+  },
+  {
+   "name": "ca-certificates",
+   "version": "20260816ubuntu0.24.04.2",
+   "source": "ca-certificates"
+  },
+  {
+   "name": "coreutils",
+   "version": "9.4-3ubuntu6.3",
+   "source": "coreutils"
+  },
+  {
+   "name": "curl",
+   "version": "8.5.0-2ubuntu10.16",
+   "source": "curl"
+  },
+  {
+   "name": "dash",
+   "version": "0.5.12-6ubuntu5",
+   "source": "dash"
+  },
+  {
+   "name": "dbus",
+   "version": "1.14.10-4ubuntu4.1",
+   "source": "dbus"
+  },
+  {
+   "name": "dbus-bin",
+   "version": "1.14.10-4ubuntu4.1",
+   "source": "dbus"
+  },
+  {
+   "name": "dbus-daemon",
+   "version": "1.14.10-4ubuntu4.1",
+   "source": "dbus"
+  },
+  {
+   "name": "dbus-session-bus-common",
+   "version": "1.14.10-4ubuntu4.1",
+   "source": "dbus"
+  },
+  {
+   "name": "dbus-system-bus-common",
+   "version": "1.14.10-4ubuntu4.1",
+   "source": "dbus"
+  },
+  {
+   "name": "dbus-user-session",
+   "version": "1.14.10-4ubuntu4.1",
+   "source": "dbus"
+  },
+  {
+   "name": "dconf-gsettings-backend",
+   "version": "0.40.0-4ubuntu0.1",
+   "source": "dconf"
+  },
+  {
+   "name": "dconf-service",
+   "version": "0.40.0-4ubuntu0.1",
+   "source": "dconf"
+  },
+  {
+   "name": "debconf",
+   "version": "1.5.86ubuntu1",
+   "source": "debconf"
+  },
+  {
+   "name": "debianutils",
+   "version": "5.17build1",
+   "source": "debianutils"
+  },
+  {
+   "name": "diffutils",
+   "version": "1:3.10-1ubuntu0.1",
+   "source": "diffutils"
+  },
+  {
+   "name": "dirmngr",
+   "version": "2.4.4-2ubuntu17.6",
+   "source": "gnupg2"
+  },
+  {
+   "name": "docutils-common",
+   "version": "0.20.1+dfsg-3",
+   "source": "python-docutils"
+  },
+  {
+   "name": "dos2unix",
+   "version": "7.5.1-1",
+   "source": "dos2unix"
+  },
+  {
+   "name": "dpkg",
+   "version": "1.22.6ubuntu6.6",
+   "source": "dpkg"
+  },
+  {
+   "name": "e2fsprogs",
+   "version": "1.47.0-2.4~exp1ubuntu4.1",
+   "source": "e2fsprogs"
+  },
+  {
+   "name": "findutils",
+   "version": "4.9.0-5build1",
+   "source": "findutils"
+  },
+  {
+   "name": "fontconfig",
+   "version": "2.15.0-1.1ubuntu2",
+   "source": "fontconfig"
+  },
+  {
+   "name": "fontconfig-config",
+   "version": "2.15.0-1.1ubuntu2",
+   "source": "fontconfig"
+  },
+  {
+   "name": "fonts-dejavu-core",
+   "version": "2.37-8",
+   "source": "fonts-dejavu"
+  },
+  {
+   "name": "fonts-dejavu-mono",
+   "version": "2.37-8",
+   "source": "fonts-dejavu"
+  },
+  {
+   "name": "gcc-14-base",
+   "version": "14.2.0-4ubuntu2~24.04.1",
+   "source": "gcc-14"
+  },
+  {
+   "name": "gnupg",
+   "version": "2.4.4-2ubuntu17.6",
+   "source": "gnupg2"
+  },
+  {
+   "name": "gnupg-utils",
+   "version": "2.4.4-2ubuntu17.6",
+   "source": "gnupg2"
+  },
+  {
+   "name": "gpg",
+   "version": "2.4.4-2ubuntu17.6",
+   "source": "gnupg2"
+  },
+  {
+   "name": "gpg-agent",
+   "version": "2.4.4-2ubuntu17.6",
+   "source": "gnupg2"
+  },
+  {
+   "name": "gpgconf",
+   "version": "2.4.4-2ubuntu17.6",
+   "source": "gnupg2"
+  },
+  {
+   "name": "gpgsm",
+   "version": "2.4.4-2ubuntu17.6",
+   "source": "gnupg2"
+  },
+  {
+   "name": "gpgv",
+   "version": "2.4.4-2ubuntu17.6",
+   "source": "gnupg2"
+  },
+  {
+   "name": "grep",
+   "version": "3.11-4build1",
+   "source": "grep"
+  },
+  {
+   "name": "gtk-update-icon-cache",
+   "version": "3.24.41-4ubuntu1.3",
+   "source": "gtk+3.0"
+  },
+  {
+   "name": "gzip",
+   "version": "1.12-1ubuntu3.2",
+   "source": "gzip"
+  },
+  {
+   "name": "hicolor-icon-theme",
+   "version": "0.17-2",
+   "source": "hicolor-icon-theme"
+  },
+  {
+   "name": "hostname",
+   "version": "3.23+nmu2ubuntu2",
+   "source": "hostname"
+  },
+  {
+   "name": "humanity-icon-theme",
+   "version": "0.6.16",
+   "source": "humanity-icon-theme"
+  },
+  {
+   "name": "ieee-data",
+   "version": "20220827.1",
+   "source": "ieee-data"
+  },
+  {
+   "name": "init-system-helpers",
+   "version": "1.66ubuntu1",
+   "source": "init-system-helpers"
+  },
+  {
+   "name": "keyboxd",
+   "version": "2.4.4-2ubuntu17.6",
+   "source": "gnupg2"
+  },
+  {
+   "name": "libacl1",
+   "version": "2.3.2-1build1.1",
+   "source": "acl"
+  },
+  {
+   "name": "libapparmor1",
+   "version": "4.0.1really4.0.1-0ubuntu0.24.04.9",
+   "source": "apparmor"
+  },
+  {
+   "name": "libapt-pkg6.0t64",
+   "version": "2.8.4ubuntu0.1",
+   "source": "apt"
+  },
+  {
+   "name": "libargon2-1",
+   "version": "0~20190702+dfsg-4build1",
+   "source": "argon2"
+  },
+  {
+   "name": "libasound2-data",
+   "version": "1.2.11-1ubuntu0.5",
+   "source": "alsa-lib"
+  },
+  {
+   "name": "libasound2t64",
+   "version": "1.2.11-1ubuntu0.5",
+   "source": "alsa-lib"
+  },
+  {
+   "name": "libassuan0",
+   "version": "2.5.6-1build1",
+   "source": "libassuan"
+  },
+  {
+   "name": "libatk-bridge2.0-0t64",
+   "version": "2.52.0-1build1",
+   "source": "at-spi2-core"
+  },
+  {
+   "name": "libatk1.0-0t64",
+   "version": "2.52.0-1build1",
+   "source": "at-spi2-core"
+  },
+  {
+   "name": "libatspi2.0-0t64",
+   "version": "2.52.0-1build1",
+   "source": "at-spi2-core"
+  },
+  {
+   "name": "libattr1",
+   "version": "1:2.5.2-1ubuntu0.1",
+   "source": "attr"
+  },
+  {
+   "name": "libaudit-common",
+   "version": "1:3.1.2-2.1ubuntu0.1",
+   "source": "audit"
+  },
+  {
+   "name": "libaudit1",
+   "version": "1:3.1.2-2.1ubuntu0.1",
+   "source": "audit"
+  },
+  {
+   "name": "libavahi-client3",
+   "version": "0.8-13ubuntu6.2",
+   "source": "avahi"
+  },
+  {
+   "name": "libavahi-common-data",
+   "version": "0.8-13ubuntu6.2",
+   "source": "avahi"
+  },
+  {
+   "name": "libavahi-common3",
+   "version": "0.8-13ubuntu6.2",
+   "source": "avahi"
+  },
+  {
+   "name": "libblas3",
+   "version": "3.12.0-3build1.1",
+   "source": "lapack"
+  },
+  {
+   "name": "libblkid1",
+   "version": "2.39.3-9ubuntu6.6",
+   "source": "util-linux"
+  },
+  {
+   "name": "libbrotli1",
+   "version": "1.1.0-2ubuntu0.1",
+   "source": "brotli"
+  },
+  {
+   "name": "libbsd0",
+   "version": "0.12.1-1build1.1",
+   "source": "libbsd"
+  },
+  {
+   "name": "libbz2-1.0",
+   "version": "1.0.8-5.1ubuntu0.1",
+   "source": "bzip2"
+  },
+  {
+   "name": "libc-bin",
+   "version": "2.39-0ubuntu8.9",
+   "source": "glibc"
+  },
+  {
+   "name": "libc6",
+   "version": "2.39-0ubuntu8.9",
+   "source": "glibc"
+  },
+  {
+   "name": "libcairo-gobject2",
+   "version": "1.18.0-3build1",
+   "source": "cairo"
+  },
+  {
+   "name": "libcairo2",
+   "version": "1.18.0-3build1",
+   "source": "cairo"
+  },
+  {
+   "name": "libcap-ng0",
+   "version": "0.8.4-2build2",
+   "source": "libcap-ng"
+  },
+  {
+   "name": "libcap2",
+   "version": "1:2.66-5ubuntu2.4",
+   "source": "libcap2"
+  },
+  {
+   "name": "libcolord2",
+   "version": "1.4.7-1build2",
+   "source": "colord"
+  },
+  {
+   "name": "libcom-err2",
+   "version": "1.47.0-2.4~exp1ubuntu4.1",
+   "source": "e2fsprogs"
+  },
+  {
+   "name": "libcrypt1",
+   "version": "1:4.4.36-4build1",
+   "source": "libxcrypt"
+  },
+  {
+   "name": "libcryptsetup12",
+   "version": "2:2.7.0-1ubuntu4.2",
+   "source": "cryptsetup"
+  },
+  {
+   "name": "libcups2t64",
+   "version": "2.4.7-1.2ubuntu7.14",
+   "source": "cups"
+  },
+  {
+   "name": "libcurl4t64",
+   "version": "8.5.0-2ubuntu10.16",
+   "source": "curl"
+  },
+  {
+   "name": "libdatrie1",
+   "version": "0.2.13-3build1",
+   "source": "libdatrie"
+  },
+  {
+   "name": "libdb5.3t64",
+   "version": "5.3.28+dfsg2-7",
+   "source": "db5.3"
+  },
+  {
+   "name": "libdbus-1-3",
+   "version": "1.14.10-4ubuntu4.1",
+   "source": "dbus"
+  },
+  {
+   "name": "libdbus-glib-1-2",
+   "version": "0.112-3build2",
+   "source": "dbus-glib"
+  },
+  {
+   "name": "libdconf1",
+   "version": "0.40.0-4ubuntu0.1",
+   "source": "dconf"
+  },
+  {
+   "name": "libdebconfclient0",
+   "version": "0.271ubuntu3",
+   "source": "cdebconf"
+  },
+  {
+   "name": "libdeflate0",
+   "version": "1.19-1build1.1",
+   "source": "libdeflate"
+  },
+  {
+   "name": "libdevmapper1.02.1",
+   "version": "2:1.02.185-3ubuntu3.2",
+   "source": "lvm2"
+  },
+  {
+   "name": "libdrm-amdgpu1",
+   "version": "2.4.125-1ubuntu0.1~24.04.2",
+   "source": "libdrm"
+  },
+  {
+   "name": "libdrm-common",
+   "version": "2.4.125-1ubuntu0.1~24.04.2",
+   "source": "libdrm"
+  },
+  {
+   "name": "libdrm-intel1",
+   "version": "2.4.125-1ubuntu0.1~24.04.2",
+   "source": "libdrm"
+  },
+  {
+   "name": "libdrm2",
+   "version": "2.4.125-1ubuntu0.1~24.04.2",
+   "source": "libdrm"
+  },
+  {
+   "name": "libedit2",
+   "version": "3.1-20230828-1build1",
+   "source": "libedit"
+  },
+  {
+   "name": "libelf1t64",
+   "version": "0.190-1.1ubuntu0.2",
+   "source": "elfutils"
+  },
+  {
+   "name": "libepoxy0",
+   "version": "1.5.10-1build1",
+   "source": "libepoxy"
+  },
+  {
+   "name": "libexpat1",
+   "version": "2.6.1-2ubuntu0.7",
+   "source": "expat"
+  },
+  {
+   "name": "libext2fs2t64",
+   "version": "1.47.0-2.4~exp1ubuntu4.1",
+   "source": "e2fsprogs"
+  },
+  {
+   "name": "libfdisk1",
+   "version": "2.39.3-9ubuntu6.6",
+   "source": "util-linux"
+  },
+  {
+   "name": "libffi8",
+   "version": "3.4.6-1build1",
+   "source": "libffi"
+  },
+  {
+   "name": "libfontconfig1",
+   "version": "2.15.0-1.1ubuntu2",
+   "source": "fontconfig"
+  },
+  {
+   "name": "libfontenc1",
+   "version": "1:1.1.8-1build1",
+   "source": "libfontenc"
+  },
+  {
+   "name": "libfreetype6",
+   "version": "2.13.2+dfsg-1ubuntu0.2",
+   "source": "freetype"
+  },
+  {
+   "name": "libfribidi0",
+   "version": "1.0.13-3build1",
+   "source": "fribidi"
+  },
+  {
+   "name": "libgbm1",
+   "version": "25.2.8-0ubuntu0.24.04.5",
+   "source": "mesa"
+  },
+  {
+   "name": "libgcc-s1",
+   "version": "14.2.0-4ubuntu2~24.04.1",
+   "source": "gcc-14"
+  },
+  {
+   "name": "libgcrypt20",
+   "version": "1.10.3-2ubuntu0.2",
+   "source": "libgcrypt20"
+  },
+  {
+   "name": "libgdk-pixbuf-2.0-0",
+   "version": "2.42.10+dfsg-3ubuntu3.3",
+   "source": "gdk-pixbuf"
+  },
+  {
+   "name": "libgdk-pixbuf2.0-common",
+   "version": "2.42.10+dfsg-3ubuntu3.3",
+   "source": "gdk-pixbuf"
+  },
+  {
+   "name": "libgfortran5",
+   "version": "14.2.0-4ubuntu2~24.04.1",
+   "source": "gcc-14"
+  },
+  {
+   "name": "libgl1",
+   "version": "1.7.0-1build1",
+   "source": "libglvnd"
+  },
+  {
+   "name": "libgl1-mesa-dri",
+   "version": "25.2.8-0ubuntu0.24.04.5",
+   "source": "mesa"
+  },
+  {
+   "name": "libglib2.0-0t64",
+   "version": "2.80.0-6ubuntu3.10",
+   "source": "glib2.0"
+  },
+  {
+   "name": "libglvnd0",
+   "version": "1.7.0-1build1",
+   "source": "libglvnd"
+  },
+  {
+   "name": "libglx-mesa0",
+   "version": "25.2.8-0ubuntu0.24.04.5",
+   "source": "mesa"
+  },
+  {
+   "name": "libglx0",
+   "version": "1.7.0-1build1",
+   "source": "libglvnd"
+  },
+  {
+   "name": "libgmp10",
+   "version": "2:6.3.0+dfsg-2ubuntu6.1",
+   "source": "gmp"
+  },
+  {
+   "name": "libgnutls30t64",
+   "version": "3.8.3-1.1ubuntu3.6",
+   "source": "gnutls28"
+  },
+  {
+   "name": "libgomp1",
+   "version": "14.2.0-4ubuntu2~24.04.1",
+   "source": "gcc-14"
+  },
+  {
+   "name": "libgpg-error0",
+   "version": "1.47-3build2.1",
+   "source": "libgpg-error"
+  },
+  {
+   "name": "libgraphite2-3",
+   "version": "1.3.14-2ubuntu0.24.04.1",
+   "source": "graphite2"
+  },
+  {
+   "name": "libgssapi-krb5-2",
+   "version": "1.20.1-6ubuntu2.12",
+   "source": "krb5"
+  },
+  {
+   "name": "libgtk-3-0t64",
+   "version": "3.24.41-4ubuntu1.3",
+   "source": "gtk+3.0"
+  },
+  {
+   "name": "libgtk-3-common",
+   "version": "3.24.41-4ubuntu1.3",
+   "source": "gtk+3.0"
+  },
+  {
+   "name": "libharfbuzz0b",
+   "version": "8.3.0-2build2",
+   "source": "harfbuzz"
+  },
+  {
+   "name": "libhogweed6t64",
+   "version": "3.9.1-2.2build1.1",
+   "source": "nettle"
+  },
+  {
+   "name": "libice6",
+   "version": "2:1.0.10-1build3",
+   "source": "libice"
+  },
+  {
+   "name": "libicu74",
+   "version": "74.2-1ubuntu3.1",
+   "source": "icu"
+  },
+  {
+   "name": "libidn2-0",
+   "version": "2.3.7-2build1.1",
+   "source": "libidn2"
+  },
+  {
+   "name": "libimagequant0",
+   "version": "2.18.0-1build1",
+   "source": "libimagequant"
+  },
+  {
+   "name": "libjbig0",
+   "version": "2.1-6.1ubuntu2",
+   "source": "jbigkit"
+  },
+  {
+   "name": "libjpeg-turbo8",
+   "version": "2.1.5-2ubuntu2",
+   "source": "libjpeg-turbo"
+  },
+  {
+   "name": "libjpeg8",
+   "version": "8c-2ubuntu11",
+   "source": "libjpeg8-empty"
+  },
+  {
+   "name": "libjson-c5",
+   "version": "0.17-1build1",
+   "source": "json-c"
+  },
+  {
+   "name": "libk5crypto3",
+   "version": "1.20.1-6ubuntu2.12",
+   "source": "krb5"
+  },
+  {
+   "name": "libkeyutils1",
+   "version": "1.6.3-3build1",
+   "source": "keyutils"
+  },
+  {
+   "name": "libkmod2",
+   "version": "31+20240202-2ubuntu7.2",
+   "source": "kmod"
+  },
+  {
+   "name": "libkrb5-3",
+   "version": "1.20.1-6ubuntu2.12",
+   "source": "krb5"
+  },
+  {
+   "name": "libkrb5support0",
+   "version": "1.20.1-6ubuntu2.12",
+   "source": "krb5"
+  },
+  {
+   "name": "libksba8",
+   "version": "1.6.6-1build1",
+   "source": "libksba"
+  },
+  {
+   "name": "liblapack3",
+   "version": "3.12.0-3build1.1",
+   "source": "lapack"
+  },
+  {
+   "name": "liblcms2-2",
+   "version": "2.14-2ubuntu0.1",
+   "source": "lcms2"
+  },
+  {
+   "name": "libldap2",
+   "version": "2.6.10+dfsg-0ubuntu0.24.04.1",
+   "source": "openldap"
+  },
+  {
+   "name": "liblerc4",
+   "version": "4.0.0+ds-4ubuntu2",
+   "source": "lerc"
+  },
+  {
+   "name": "libllvm20",
+   "version": "1:20.1.2-0ubuntu1~24.04.3",
+   "source": "llvm-toolchain-20"
+  },
+  {
+   "name": "liblz4-1",
+   "version": "1.9.4-1build1.1",
+   "source": "lz4"
+  },
+  {
+   "name": "liblzma5",
+   "version": "5.6.1+really5.4.5-1ubuntu0.4",
+   "source": "xz-utils"
+  },
+  {
+   "name": "liblzo2-2",
+   "version": "2.10-2build4",
+   "source": "lzo2"
+  },
+  {
+   "name": "libmd0",
+   "version": "1.1.0-2build1.1",
+   "source": "libmd"
+  },
+  {
+   "name": "libmount1",
+   "version": "2.39.3-9ubuntu6.6",
+   "source": "util-linux"
+  },
+  {
+   "name": "libncursesw6",
+   "version": "6.4+20240113-1ubuntu2.2",
+   "source": "ncurses"
+  },
+  {
+   "name": "libnettle8t64",
+   "version": "3.9.1-2.2build1.1",
+   "source": "nettle"
+  },
+  {
+   "name": "libnghttp2-14",
+   "version": "1.59.0-1ubuntu0.4",
+   "source": "nghttp2"
+  },
+  {
+   "name": "libnpth0t64",
+   "version": "1.6-3.1build1",
+   "source": "npth"
+  },
+  {
+   "name": "libopenjp2-7",
+   "version": "2.5.0-2ubuntu0.5",
+   "source": "openjpeg2"
+  },
+  {
+   "name": "libp11-kit0",
+   "version": "0.25.3-4ubuntu2.2",
+   "source": "p11-kit"
+  },
+  {
+   "name": "libpam-modules",
+   "version": "1.5.3-5ubuntu5.7",
+   "source": "pam"
+  },
+  {
+   "name": "libpam-modules-bin",
+   "version": "1.5.3-5ubuntu5.7",
+   "source": "pam"
+  },
+  {
+   "name": "libpam-runtime",
+   "version": "1.5.3-5ubuntu5.7",
+   "source": "pam"
+  },
+  {
+   "name": "libpam-systemd",
+   "version": "255.4-1ubuntu8.19",
+   "source": "systemd"
+  },
+  {
+   "name": "libpam0g",
+   "version": "1.5.3-5ubuntu5.7",
+   "source": "pam"
+  },
+  {
+   "name": "libpango-1.0-0",
+   "version": "1.52.1+ds-1build1",
+   "source": "pango1.0"
+  },
+  {
+   "name": "libpangocairo-1.0-0",
+   "version": "1.52.1+ds-1build1",
+   "source": "pango1.0"
+  },
+  {
+   "name": "libpangoft2-1.0-0",
+   "version": "1.52.1+ds-1build1",
+   "source": "pango1.0"
+  },
+  {
+   "name": "libpciaccess0",
+   "version": "0.17-3ubuntu0.24.04.3",
+   "source": "libpciaccess"
+  },
+  {
+   "name": "libpcre2-8-0",
+   "version": "10.42-4ubuntu2.2",
+   "source": "pcre2"
+  },
+  {
+   "name": "libpixman-1-0",
+   "version": "0.42.2-1build1",
+   "source": "pixman"
+  },
+  {
+   "name": "libpng16-16t64",
+   "version": "1.6.43-5ubuntu0.7",
+   "source": "libpng1.6"
+  },
+  {
+   "name": "libproc2-0",
+   "version": "2:4.0.4-4ubuntu3.3",
+   "source": "procps"
+  },
+  {
+   "name": "libpsl5t64",
+   "version": "0.21.2-1.1build1",
+   "source": "libpsl"
+  },
+  {
+   "name": "libpython3-stdlib",
+   "version": "3.12.3-0ubuntu2.1",
+   "source": "python3-defaults"
+  },
+  {
+   "name": "libpython3.12-minimal",
+   "version": "3.12.3-1ubuntu0.17",
+   "source": "python3.12"
+  },
+  {
+   "name": "libpython3.12-stdlib",
+   "version": "3.12.3-1ubuntu0.17",
+   "source": "python3.12"
+  },
+  {
+   "name": "libraqm0",
+   "version": "0.10.1-1build1",
+   "source": "raqm"
+  },
+  {
+   "name": "libreadline8t64",
+   "version": "8.2-4build1",
+   "source": "readline"
+  },
+  {
+   "name": "librtmp1",
+   "version": "2.4+20151223.gitfa8646d.1-2build7",
+   "source": "rtmpdump"
+  },
+  {
+   "name": "libsasl2-2",
+   "version": "2.1.28+dfsg1-5ubuntu3.1",
+   "source": "cyrus-sasl2"
+  },
+  {
+   "name": "libsasl2-modules-db",
+   "version": "2.1.28+dfsg1-5ubuntu3.1",
+   "source": "cyrus-sasl2"
+  },
+  {
+   "name": "libseccomp2",
+   "version": "2.5.5-1ubuntu3.1",
+   "source": "libseccomp"
+  },
+  {
+   "name": "libselinux1",
+   "version": "3.5-2ubuntu2.1",
+   "source": "libselinux"
+  },
+  {
+   "name": "libsemanage-common",
+   "version": "3.5-1build5",
+   "source": "libsemanage"
+  },
+  {
+   "name": "libsemanage2",
+   "version": "3.5-1build5",
+   "source": "libsemanage"
+  },
+  {
+   "name": "libsensors-config",
+   "version": "1:3.6.0-9build1",
+   "source": "lm-sensors"
+  },
+  {
+   "name": "libsensors5",
+   "version": "1:3.6.0-9build1",
+   "source": "lm-sensors"
+  },
+  {
+   "name": "libsepol2",
+   "version": "3.5-2build1",
+   "source": "libsepol"
+  },
+  {
+   "name": "libsharpyuv0",
+   "version": "1.3.2-0.4build3",
+   "source": "libwebp"
+  },
+  {
+   "name": "libsm6",
+   "version": "2:1.2.3-1build3",
+   "source": "libsm"
+  },
+  {
+   "name": "libsmartcols1",
+   "version": "2.39.3-9ubuntu6.6",
+   "source": "util-linux"
+  },
+  {
+   "name": "libsqlite3-0",
+   "version": "3.45.1-1ubuntu2.11",
+   "source": "sqlite3"
+  },
+  {
+   "name": "libss2",
+   "version": "1.47.0-2.4~exp1ubuntu4.1",
+   "source": "e2fsprogs"
+  },
+  {
+   "name": "libssh-4",
+   "version": "0.10.6-2ubuntu0.6",
+   "source": "libssh"
+  },
+  {
+   "name": "libssl3t64",
+   "version": "3.0.13-0ubuntu3.16",
+   "source": "openssl"
+  },
+  {
+   "name": "libstdc++6",
+   "version": "14.2.0-4ubuntu2~24.04.1",
+   "source": "gcc-14"
+  },
+  {
+   "name": "libsystemd-shared",
+   "version": "255.4-1ubuntu8.19",
+   "source": "systemd"
+  },
+  {
+   "name": "libsystemd0",
+   "version": "255.4-1ubuntu8.19",
+   "source": "systemd"
+  },
+  {
+   "name": "libtasn1-6",
+   "version": "4.19.0-3ubuntu0.24.04.2",
+   "source": "libtasn1-6"
+  },
+  {
+   "name": "libtcl8.6",
+   "version": "8.6.14+dfsg-1build1",
+   "source": "tcl8.6"
+  },
+  {
+   "name": "libthai-data",
+   "version": "0.1.29-2build1",
+   "source": "libthai"
+  },
+  {
+   "name": "libthai0",
+   "version": "0.1.29-2build1",
+   "source": "libthai"
+  },
+  {
+   "name": "libtiff6",
+   "version": "4.5.1+git230720-4ubuntu2.6",
+   "source": "tiff"
+  },
+  {
+   "name": "libtinfo6",
+   "version": "6.4+20240113-1ubuntu2.2",
+   "source": "ncurses"
+  },
+  {
+   "name": "libtk8.6",
+   "version": "8.6.14-1build1",
+   "source": "tk8.6"
+  },
+  {
+   "name": "libudev1",
+   "version": "255.4-1ubuntu8.19",
+   "source": "systemd"
+  },
+  {
+   "name": "libunistring5",
+   "version": "1.1-2build1.1",
+   "source": "libunistring"
+  },
+  {
+   "name": "libunwind8",
+   "version": "1.6.2-3build1.1",
+   "source": "libunwind"
+  },
+  {
+   "name": "libuuid1",
+   "version": "2.39.3-9ubuntu6.6",
+   "source": "util-linux"
+  },
+  {
+   "name": "libvncclient1",
+   "version": "0.9.14+dfsg-1ubuntu0.2",
+   "source": "libvncserver"
+  },
+  {
+   "name": "libvncserver1",
+   "version": "0.9.14+dfsg-1ubuntu0.2",
+   "source": "libvncserver"
+  },
+  {
+   "name": "libvulkan1",
+   "version": "1.3.275.0-1build1",
+   "source": "vulkan-loader"
+  },
+  {
+   "name": "libwayland-client0",
+   "version": "1.22.0-2.1build1",
+   "source": "wayland"
+  },
+  {
+   "name": "libwayland-cursor0",
+   "version": "1.22.0-2.1build1",
+   "source": "wayland"
+  },
+  {
+   "name": "libwayland-egl1",
+   "version": "1.22.0-2.1build1",
+   "source": "wayland"
+  },
+  {
+   "name": "libwebp7",
+   "version": "1.3.2-0.4build3",
+   "source": "libwebp"
+  },
+  {
+   "name": "libwebpdemux2",
+   "version": "1.3.2-0.4build3",
+   "source": "libwebp"
+  },
+  {
+   "name": "libwebpmux3",
+   "version": "1.3.2-0.4build3",
+   "source": "libwebp"
+  },
+  {
+   "name": "libx11-6",
+   "version": "2:1.8.7-1ubuntu0.1",
+   "source": "libx11"
+  },
+  {
+   "name": "libx11-data",
+   "version": "2:1.8.7-1ubuntu0.1",
+   "source": "libx11"
+  },
+  {
+   "name": "libx11-xcb1",
+   "version": "2:1.8.7-1ubuntu0.1",
+   "source": "libx11"
+  },
+  {
+   "name": "libxau6",
+   "version": "1:1.0.9-1build6",
+   "source": "libxau"
+  },
+  {
+   "name": "libxaw7",
+   "version": "2:1.0.14-1build2",
+   "source": "libxaw"
+  },
+  {
+   "name": "libxcb-dri3-0",
+   "version": "1.15-1ubuntu2",
+   "source": "libxcb"
+  },
+  {
+   "name": "libxcb-glx0",
+   "version": "1.15-1ubuntu2",
+   "source": "libxcb"
+  },
+  {
+   "name": "libxcb-present0",
+   "version": "1.15-1ubuntu2",
+   "source": "libxcb"
+  },
+  {
+   "name": "libxcb-randr0",
+   "version": "1.15-1ubuntu2",
+   "source": "libxcb"
+  },
+  {
+   "name": "libxcb-render0",
+   "version": "1.15-1ubuntu2",
+   "source": "libxcb"
+  },
+  {
+   "name": "libxcb-shm0",
+   "version": "1.15-1ubuntu2",
+   "source": "libxcb"
+  },
+  {
+   "name": "libxcb-sync1",
+   "version": "1.15-1ubuntu2",
+   "source": "libxcb"
+  },
+  {
+   "name": "libxcb-xfixes0",
+   "version": "1.15-1ubuntu2",
+   "source": "libxcb"
+  },
+  {
+   "name": "libxcb1",
+   "version": "1.15-1ubuntu2",
+   "source": "libxcb"
+  },
+  {
+   "name": "libxcomposite1",
+   "version": "1:0.4.5-1build3",
+   "source": "libxcomposite"
+  },
+  {
+   "name": "libxcursor1",
+   "version": "1:1.2.1-1build1",
+   "source": "libxcursor"
+  },
+  {
+   "name": "libxdamage1",
+   "version": "1:1.1.6-1build1",
+   "source": "libxdamage"
+  },
+  {
+   "name": "libxdmcp6",
+   "version": "1:1.1.3-0ubuntu6",
+   "source": "libxdmcp"
+  },
+  {
+   "name": "libxext6",
+   "version": "2:1.3.4-1build2",
+   "source": "libxext"
+  },
+  {
+   "name": "libxfixes3",
+   "version": "1:6.0.0-2build1",
+   "source": "libxfixes"
+  },
+  {
+   "name": "libxfont2",
+   "version": "1:2.0.6-1+deb13u1build0.24.04.2",
+   "source": "libxfont"
+  },
+  {
+   "name": "libxft2",
+   "version": "2.3.6-1build1",
+   "source": "xft"
+  },
+  {
+   "name": "libxi6",
+   "version": "2:1.8.1-1ubuntu0.1",
+   "source": "libxi"
+  },
+  {
+   "name": "libxinerama1",
+   "version": "2:1.1.4-3build1",
+   "source": "libxinerama"
+  },
+  {
+   "name": "libxkbcommon0",
+   "version": "1.6.0-1build1",
+   "source": "libxkbcommon"
+  },
+  {
+   "name": "libxkbfile1",
+   "version": "1:1.1.0-1build4",
+   "source": "libxkbfile"
+  },
+  {
+   "name": "libxml2",
+   "version": "2.9.14+dfsg-1.3ubuntu3.10",
+   "source": "libxml2"
+  },
+  {
+   "name": "libxmu6",
+   "version": "2:1.1.3-3build2",
+   "source": "libxmu"
+  },
+  {
+   "name": "libxmuu1",
+   "version": "2:1.1.3-3build2",
+   "source": "libxmu"
+  },
+  {
+   "name": "libxpm4",
+   "version": "1:3.5.17-1ubuntu0.24.04.2",
+   "source": "libxpm"
+  },
+  {
+   "name": "libxrandr2",
+   "version": "2:1.5.2-2build1",
+   "source": "libxrandr"
+  },
+  {
+   "name": "libxrender1",
+   "version": "1:0.9.10-1.1ubuntu0.1",
+   "source": "libxrender"
+  },
+  {
+   "name": "libxshmfence1",
+   "version": "1.3-1build5",
+   "source": "libxshmfence"
+  },
+  {
+   "name": "libxss1",
+   "version": "1:1.2.3-1build3",
+   "source": "libxss"
+  },
+  {
+   "name": "libxt6t64",
+   "version": "1:1.2.1-1.2build1",
+   "source": "libxt"
+  },
+  {
+   "name": "libxtst6",
+   "version": "2:1.2.3-1.1ubuntu0.1",
+   "source": "libxtst"
+  },
+  {
+   "name": "libxxf86vm1",
+   "version": "1:1.1.4-1build4",
+   "source": "libxxf86vm"
+  },
+  {
+   "name": "libxxhash0",
+   "version": "0.8.2-2build1",
+   "source": "xxhash"
+  },
+  {
+   "name": "libyaml-0-2",
+   "version": "0.2.5-1build1",
+   "source": "libyaml"
+  },
+  {
+   "name": "libzstd1",
+   "version": "1.5.5+dfsg2-2build1.1",
+   "source": "libzstd"
+  },
+  {
+   "name": "login",
+   "version": "1:4.13+dfsg1-4ubuntu3.2",
+   "source": "shadow"
+  },
+  {
+   "name": "logsave",
+   "version": "1.47.0-2.4~exp1ubuntu4.1",
+   "source": "e2fsprogs"
+  },
+  {
+   "name": "mawk",
+   "version": "1.3.4.20240123-1build1",
+   "source": "mawk"
+  },
+  {
+   "name": "media-types",
+   "version": "10.1.0",
+   "source": "media-types"
+  },
+  {
+   "name": "mesa-libgallium",
+   "version": "25.2.8-0ubuntu0.24.04.5",
+   "source": "mesa"
+  },
+  {
+   "name": "mount",
+   "version": "2.39.3-9ubuntu6.6",
+   "source": "util-linux"
+  },
+  {
+   "name": "ncurses-base",
+   "version": "6.4+20240113-1ubuntu2.2",
+   "source": "ncurses"
+  },
+  {
+   "name": "ncurses-bin",
+   "version": "6.4+20240113-1ubuntu2.2",
+   "source": "ncurses"
+  },
+  {
+   "name": "net-tools",
+   "version": "2.10-0.1ubuntu4.4",
+   "source": "net-tools"
+  },
+  {
+   "name": "netbase",
+   "version": "6.4",
+   "source": "netbase"
+  },
+  {
+   "name": "nodejs",
+   "version": "20.20.2-1nodesource1",
+   "source": "nodejs"
+  },
+  {
+   "name": "novnc",
+   "version": "1:1.3.0-2",
+   "source": "novnc"
+  },
+  {
+   "name": "openssl",
+   "version": "3.0.13-0ubuntu3.16",
+   "source": "openssl"
+  },
+  {
+   "name": "passwd",
+   "version": "1:4.13+dfsg1-4ubuntu3.2",
+   "source": "shadow"
+  },
+  {
+   "name": "perl-base",
+   "version": "5.38.2-3.2ubuntu0.7",
+   "source": "perl"
+  },
+  {
+   "name": "pinentry-curses",
+   "version": "1.2.1-3ubuntu5",
+   "source": "pinentry"
+  },
+  {
+   "name": "procps",
+   "version": "2:4.0.4-4ubuntu3.3",
+   "source": "procps"
+  },
+  {
+   "name": "python-babel-localedata",
+   "version": "2.10.3-3build1",
+   "source": "python-babel"
+  },
+  {
+   "name": "python3",
+   "version": "3.12.3-0ubuntu2.1",
+   "source": "python3-defaults"
+  },
+  {
+   "name": "python3-babel",
+   "version": "2.10.3-3build1",
+   "source": "python-babel"
+  },
+  {
+   "name": "python3-certifi",
+   "version": "2023.11.17-1",
+   "source": "python-certifi"
+  },
+  {
+   "name": "python3-cffi-backend",
+   "version": "1.16.0-2build1",
+   "source": "python-cffi"
+  },
+  {
+   "name": "python3-chardet",
+   "version": "5.2.0+dfsg-1",
+   "source": "chardet"
+  },
+  {
+   "name": "python3-cryptography",
+   "version": "41.0.7-4ubuntu0.4",
+   "source": "python-cryptography"
+  },
+  {
+   "name": "python3-dateutil",
+   "version": "2.8.2-3ubuntu1",
+   "source": "python-dateutil"
+  },
+  {
+   "name": "python3-debtcollector",
+   "version": "2.5.0-3",
+   "source": "python-debtcollector"
+  },
+  {
+   "name": "python3-deprecated",
+   "version": "1.2.14-1",
+   "source": "python-deprecated"
+  },
+  {
+   "name": "python3-dnspython",
+   "version": "2.6.1-1ubuntu1",
+   "source": "dnspython"
+  },
+  {
+   "name": "python3-docutils",
+   "version": "0.20.1+dfsg-3",
+   "source": "python-docutils"
+  },
+  {
+   "name": "python3-eventlet",
+   "version": "0.35.2-0ubuntu1.1",
+   "source": "python-eventlet"
+  },
+  {
+   "name": "python3-greenlet",
+   "version": "3.0.3-0ubuntu5.1",
+   "source": "python-greenlet"
+  },
+  {
+   "name": "python3-idna",
+   "version": "3.6-2ubuntu0.2",
+   "source": "python-idna"
+  },
+  {
+   "name": "python3-importlib-metadata",
+   "version": "4.12.0-1",
+   "source": "python-importlib-metadata"
+  },
+  {
+   "name": "python3-iso8601",
+   "version": "1.0.2-1",
+   "source": "python-iso8601"
+  },
+  {
+   "name": "python3-jwcrypto",
+   "version": "1.5.4-1",
+   "source": "python-jwcrypto"
+  },
+  {
+   "name": "python3-minimal",
+   "version": "3.12.3-0ubuntu2.1",
+   "source": "python3-defaults"
+  },
+  {
+   "name": "python3-monotonic",
+   "version": "1.6-2",
+   "source": "python-monotonic"
+  },
+  {
+   "name": "python3-more-itertools",
+   "version": "10.2.0-1",
+   "source": "more-itertools"
+  },
+  {
+   "name": "python3-msgpack",
+   "version": "1.0.3-3build2",
+   "source": "python-msgpack"
+  },
+  {
+   "name": "python3-netaddr",
+   "version": "0.8.0-2ubuntu1",
+   "source": "python-netaddr"
+  },
+  {
+   "name": "python3-netifaces",
+   "version": "0.11.0-2build3",
+   "source": "netifaces"
+  },
+  {
+   "name": "python3-novnc",
+   "version": "1:1.3.0-2",
+   "source": "novnc"
+  },
+  {
+   "name": "python3-numpy",
+   "version": "1:1.26.4+ds-6ubuntu1",
+   "source": "numpy"
+  },
+  {
+   "name": "python3-oslo.config",
+   "version": "1:9.4.0-0ubuntu1",
+   "source": "python-oslo.config"
+  },
+  {
+   "name": "python3-oslo.context",
+   "version": "1:5.5.0-0ubuntu1",
+   "source": "python-oslo.context"
+  },
+  {
+   "name": "python3-oslo.i18n",
+   "version": "6.3.0-0ubuntu1",
+   "source": "python-oslo.i18n"
+  },
+  {
+   "name": "python3-oslo.log",
+   "version": "5.5.1-0ubuntu1",
+   "source": "python-oslo.log"
+  },
+  {
+   "name": "python3-oslo.serialization",
+   "version": "5.4.0-0ubuntu1",
+   "source": "python-oslo.serialization"
+  },
+  {
+   "name": "python3-oslo.utils",
+   "version": "7.1.0-0ubuntu1",
+   "source": "python-oslo.utils"
+  },
+  {
+   "name": "python3-packaging",
+   "version": "24.0-1",
+   "source": "python-packaging"
+  },
+  {
+   "name": "python3-pbr",
+   "version": "5.11.1-0ubuntu1",
+   "source": "python-pbr"
+  },
+  {
+   "name": "python3-pil",
+   "version": "10.2.0-1ubuntu1.5",
+   "source": "pillow"
+  },
+  {
+   "name": "python3-pip",
+   "version": "24.0+dfsg-1ubuntu1.3",
+   "source": "python-pip"
+  },
+  {
+   "name": "python3-pkg-resources",
+   "version": "68.1.2-2ubuntu1.2",
+   "source": "setuptools"
+  },
+  {
+   "name": "python3-pyasyncore",
+   "version": "1.0.2-2",
+   "source": "python-pyasyncore"
+  },
+  {
+   "name": "python3-pyinotify",
+   "version": "0.9.6-2ubuntu1",
+   "source": "pyinotify"
+  },
+  {
+   "name": "python3-pyparsing",
+   "version": "3.1.1-1",
+   "source": "pyparsing"
+  },
+  {
+   "name": "python3-requests",
+   "version": "2.31.0+dfsg-1ubuntu1.2",
+   "source": "requests"
+  },
+  {
+   "name": "python3-rfc3986",
+   "version": "2.0.0-2",
+   "source": "python-rfc3986"
+  },
+  {
+   "name": "python3-roman",
+   "version": "3.3-3",
+   "source": "python-roman"
+  },
+  {
+   "name": "python3-setuptools",
+   "version": "68.1.2-2ubuntu1.2",
+   "source": "setuptools"
+  },
+  {
+   "name": "python3-six",
+   "version": "1.16.0-4",
+   "source": "six"
+  },
+  {
+   "name": "python3-stevedore",
+   "version": "1:5.1.0-0ubuntu1",
+   "source": "stevedore"
+  },
+  {
+   "name": "python3-typing-extensions",
+   "version": "4.10.0-1",
+   "source": "python-typing-extensions"
+  },
+  {
+   "name": "python3-tz",
+   "version": "2024.1-2",
+   "source": "python-tz"
+  },
+  {
+   "name": "python3-urllib3",
+   "version": "2.0.7-1ubuntu0.8",
+   "source": "python-urllib3"
+  },
+  {
+   "name": "python3-websockify",
+   "version": "0.10.0+dfsg1-5build2",
+   "source": "websockify"
+  },
+  {
+   "name": "python3-wheel",
+   "version": "0.42.0-2",
+   "source": "wheel"
+  },
+  {
+   "name": "python3-wrapt",
+   "version": "1.15.0-2build3",
+   "source": "python-wrapt"
+  },
+  {
+   "name": "python3-yaml",
+   "version": "6.0.1-2build2",
+   "source": "pyyaml"
+  },
+  {
+   "name": "python3-zipp",
+   "version": "1.0.0-6ubuntu0.1",
+   "source": "python-zipp"
+  },
+  {
+   "name": "python3.12",
+   "version": "3.12.3-1ubuntu0.17",
+   "source": "python3.12"
+  },
+  {
+   "name": "python3.12-minimal",
+   "version": "3.12.3-1ubuntu0.17",
+   "source": "python3.12"
+  },
+  {
+   "name": "readline-common",
+   "version": "8.2-4build1",
+   "source": "readline"
+  },
+  {
+   "name": "sed",
+   "version": "4.9-2ubuntu0.24.04.1",
+   "source": "sed"
+  },
+  {
+   "name": "sensible-utils",
+   "version": "0.0.22",
+   "source": "sensible-utils"
+  },
+  {
+   "name": "sgml-base",
+   "version": "1.31",
+   "source": "sgml-base"
+  },
+  {
+   "name": "shared-mime-info",
+   "version": "2.4-4",
+   "source": "shared-mime-info"
+  },
+  {
+   "name": "systemd",
+   "version": "255.4-1ubuntu8.19",
+   "source": "systemd"
+  },
+  {
+   "name": "systemd-dev",
+   "version": "255.4-1ubuntu8.19",
+   "source": "systemd"
+  },
+  {
+   "name": "systemd-sysv",
+   "version": "255.4-1ubuntu8.19",
+   "source": "systemd"
+  },
+  {
+   "name": "sysvinit-utils",
+   "version": "3.08-6ubuntu3",
+   "source": "sysvinit"
+  },
+  {
+   "name": "tar",
+   "version": "1.35+dfsg-3ubuntu0.4",
+   "source": "tar"
+  },
+  {
+   "name": "tcl",
+   "version": "8.6.14build1",
+   "source": "tcltk-defaults"
+  },
+  {
+   "name": "tcl8.6",
+   "version": "8.6.14+dfsg-1build1",
+   "source": "tcl8.6"
+  },
+  {
+   "name": "tini",
+   "version": "0.19.0-1",
+   "source": "tini"
+  },
+  {
+   "name": "tk",
+   "version": "8.6.14build1",
+   "source": "tcltk-defaults"
+  },
+  {
+   "name": "tk8.6",
+   "version": "8.6.14-1build1",
+   "source": "tk8.6"
+  },
+  {
+   "name": "tzdata",
+   "version": "2026f-0ubuntu0.24.04.1",
+   "source": "tzdata"
+  },
+  {
+   "name": "ubuntu-keyring",
+   "version": "2023.11.28.1",
+   "source": "ubuntu-keyring"
+  },
+  {
+   "name": "ubuntu-mono",
+   "version": "24.04-0ubuntu1",
+   "source": "ubuntu-themes"
+  },
+  {
+   "name": "unminimize",
+   "version": "0.2.1",
+   "source": "unminimize"
+  },
+  {
+   "name": "util-linux",
+   "version": "2.39.3-9ubuntu6.6",
+   "source": "util-linux"
+  },
+  {
+   "name": "websockify",
+   "version": "0.10.0+dfsg1-5build2",
+   "source": "websockify"
+  },
+  {
+   "name": "x11-common",
+   "version": "1:7.7+23ubuntu3",
+   "source": "xorg"
+  },
+  {
+   "name": "x11-xkb-utils",
+   "version": "7.7+8build2",
+   "source": "x11-xkb-utils"
+  },
+  {
+   "name": "x11vnc",
+   "version": "0.9.16-10",
+   "source": "x11vnc"
+  },
+  {
+   "name": "xauth",
+   "version": "1:1.1.2-1build1",
+   "source": "xauth"
+  },
+  {
+   "name": "xkb-data",
+   "version": "2.41-2ubuntu1.1",
+   "source": "xkeyboard-config"
+  },
+  {
+   "name": "xml-core",
+   "version": "0.19",
+   "source": "xml-core"
+  },
+  {
+   "name": "xserver-common",
+   "version": "2:21.1.12-1ubuntu1.9",
+   "source": "xorg-server"
+  },
+  {
+   "name": "xvfb",
+   "version": "2:21.1.12-1ubuntu1.9",
+   "source": "xorg-server"
+  },
+  {
+   "name": "zlib1g",
+   "version": "1:1.3.dfsg-3.1ubuntu2.3",
+   "source": "zlib"
+  },
+  {
+   "name": "@aashutoshrathi/word-wrap",
+   "version": "1.2.6"
+  },
+  {
+   "name": "@eslint-community/eslint-utils",
+   "version": "4.4.0"
+  },
+  {
+   "name": "@eslint-community/regexpp",
+   "version": "4.12.1"
+  },
+  {
+   "name": "@eslint/config-array",
+   "version": "0.20.0"
+  },
+  {
+   "name": "@eslint/config-helpers",
+   "version": "0.2.2"
+  },
+  {
+   "name": "@eslint/core",
+   "version": "0.13.0"
+  },
+  {
+   "name": "@eslint/core",
+   "version": "0.15.2"
+  },
+  {
+   "name": "@eslint/eslintrc",
+   "version": "3.3.1"
+  },
+  {
+   "name": "@eslint/js",
+   "version": "9.26.0"
+  },
+  {
+   "name": "@eslint/object-schema",
+   "version": "2.1.6"
+  },
+  {
+   "name": "@eslint/plugin-kit",
+   "version": "0.2.8"
+  },
+  {
+   "name": "@eslint/plugin-kit",
+   "version": "0.3.4"
+  },
+  {
+   "name": "@gar/promise-retry",
+   "version": "1.0.3"
+  },
+  {
+   "name": "@hono/node-server",
+   "version": "2.1.11"
+  },
+  {
+   "name": "@humanfs/core",
+   "version": "0.19.2"
+  },
+  {
+   "name": "@humanfs/node",
+   "version": "0.16.8"
+  },
+  {
+   "name": "@humanfs/types",
+   "version": "0.15.0"
+  },
+  {
+   "name": "@humanwhocodes/module-importer",
+   "version": "1.0.1"
+  },
+  {
+   "name": "@humanwhocodes/retry",
+   "version": "0.4.3"
+  },
+  {
+   "name": "@isaacs/cliui",
+   "version": "8.0.2"
+  },
+  {
+   "name": "@isaacs/fs-minipass",
+   "version": "4.0.1"
+  },
+  {
+   "name": "@isaacs/nonrecursive-glob-match",
+   "version": "1.1.0"
+  },
+  {
+   "name": "@isaacs/string-locale-compare",
+   "version": "1.1.0"
+  },
+  {
+   "name": "@modelcontextprotocol/sdk",
+   "version": "1.32.0"
+  },
+  {
+   "name": "@npmcli/agent",
+   "version": "2.2.2"
+  },
+  {
+   "name": "@npmcli/agent",
+   "version": "4.0.2"
+  },
+  {
+   "name": "@npmcli/arborist",
+   "version": "7.5.4"
+  },
+  {
+   "name": "@npmcli/config",
+   "version": "8.3.4"
+  },
+  {
+   "name": "@npmcli/fs",
+   "version": "3.1.1"
+  },
+  {
+   "name": "@npmcli/fs",
+   "version": "5.0.0"
+  },
+  {
+   "name": "@npmcli/git",
+   "version": "5.0.8"
+  },
+  {
+   "name": "@npmcli/git",
+   "version": "7.0.2"
+  },
+  {
+   "name": "@npmcli/installed-package-contents",
+   "version": "2.1.0"
+  },
+  {
+   "name": "@npmcli/installed-package-contents",
+   "version": "4.0.0"
+  },
+  {
+   "name": "@npmcli/map-workspaces",
+   "version": "3.0.6"
+  },
+  {
+   "name": "@npmcli/metavuln-calculator",
+   "version": "7.1.1"
+  },
+  {
+   "name": "@npmcli/name-from-folder",
+   "version": "2.0.0"
+  },
+  {
+   "name": "@npmcli/node-gyp",
+   "version": "3.0.0"
+  },
+  {
+   "name": "@npmcli/node-gyp",
+   "version": "5.0.0"
+  },
+  {
+   "name": "@npmcli/package-json",
+   "version": "5.2.0"
+  },
+  {
+   "name": "@npmcli/package-json",
+   "version": "7.0.5"
+  },
+  {
+   "name": "@npmcli/promise-spawn",
+   "version": "7.0.2"
+  },
+  {
+   "name": "@npmcli/promise-spawn",
+   "version": "9.0.2"
+  },
+  {
+   "name": "@npmcli/query",
+   "version": "3.1.0"
+  },
+  {
+   "name": "@npmcli/redact",
+   "version": "2.0.1"
+  },
+  {
+   "name": "@npmcli/redact",
+   "version": "4.0.0"
+  },
+  {
+   "name": "@npmcli/run-script",
+   "version": "10.0.4"
+  },
+  {
+   "name": "@npmcli/run-script",
+   "version": "8.1.0"
+  },
+  {
+   "name": "@otplib/core",
+   "version": "12.0.1"
+  },
+  {
+   "name": "@otplib/plugin-crypto",
+   "version": "12.0.1"
+  },
+  {
+   "name": "@otplib/plugin-thirty-two",
+   "version": "12.0.1"
+  },
+  {
+   "name": "@otplib/preset-default",
+   "version": "12.0.1"
+  },
+  {
+   "name": "@otplib/preset-v11",
+   "version": "12.0.1"
+  },
+  {
+   "name": "@pkgjs/parseargs",
+   "version": "0.11.0"
+  },
+  {
+   "name": "@sigstore/bundle",
+   "version": "2.3.2"
+  },
+  {
+   "name": "@sigstore/bundle",
+   "version": "4.0.0"
+  },
+  {
+   "name": "@sigstore/core",
+   "version": "1.1.0"
+  },
+  {
+   "name": "@sigstore/core",
+   "version": "3.2.1"
+  },
+  {
+   "name": "@sigstore/protobuf-specs",
+   "version": "0.3.2"
+  },
+  {
+   "name": "@sigstore/protobuf-specs",
+   "version": "0.5.2"
+  },
+  {
+   "name": "@sigstore/sign",
+   "version": "2.3.2"
+  },
+  {
+   "name": "@sigstore/sign",
+   "version": "4.1.1"
+  },
+  {
+   "name": "@sigstore/tuf",
+   "version": "2.3.4"
+  },
+  {
+   "name": "@sigstore/tuf",
+   "version": "4.0.2"
+  },
+  {
+   "name": "@sigstore/verify",
+   "version": "1.2.1"
+  },
+  {
+   "name": "@sigstore/verify",
+   "version": "3.1.1"
+  },
+  {
+   "name": "@sindresorhus/is",
+   "version": "4.6.0"
+  },
+  {
+   "name": "@stylistic/eslint-plugin-js",
+   "version": "4.2.0"
+  },
+  {
+   "name": "@tufjs/canonical-json",
+   "version": "2.0.0"
+  },
+  {
+   "name": "@tufjs/canonical-json",
+   "version": "2.0.0"
+  },
+  {
+   "name": "@tufjs/models",
+   "version": "2.0.1"
+  },
+  {
+   "name": "@tufjs/models",
+   "version": "4.1.0"
+  },
+  {
+   "name": "@types/debug",
+   "version": "4.1.12"
+  },
+  {
+   "name": "@types/estree",
+   "version": "1.0.6"
+  },
+  {
+   "name": "@types/json-schema",
+   "version": "7.0.15"
+  },
+  {
+   "name": "@types/ms",
+   "version": "2.1.0"
+  },
+  {
+   "name": "abbrev",
+   "version": "2.0.0"
+  },
+  {
+   "name": "abbrev",
+   "version": "4.0.0"
+  },
+  {
+   "name": "accepts",
+   "version": "2.0.0"
+  },
+  {
+   "name": "acorn",
+   "version": "8.14.1"
+  },
+  {
+   "name": "acorn-jsx",
+   "version": "5.3.2"
+  },
+  {
+   "name": "adm-zip",
+   "version": "0.5.18"
+  },
+  {
+   "name": "adm-zip",
+   "version": "0.6.1"
+  },
+  {
+   "name": "agent-base",
+   "version": "7.1.1"
+  },
+  {
+   "name": "agent-base",
+   "version": "7.1.4"
+  },
+  {
+   "name": "aggregate-error",
+   "version": "3.1.0"
+  },
+  {
+   "name": "ajv",
+   "version": "6.15.0"
+  },
+  {
+   "name": "ajv",
+   "version": "6.15.0"
+  },
+  {
+   "name": "ajv",
+   "version": "8.18.0"
+  },
+  {
+   "name": "ajv-formats",
+   "version": "3.0.1"
+  },
+  {
+   "name": "ansi-colors",
+   "version": "4.1.3"
+  },
+  {
+   "name": "ansi-regex",
+   "version": "5.0.1"
+  },
+  {
+   "name": "ansi-regex",
+   "version": "5.0.1"
+  },
+  {
+   "name": "ansi-regex",
+   "version": "6.0.1"
+  },
+  {
+   "name": "ansi-regex",
+   "version": "6.0.1"
+  },
+  {
+   "name": "ansi-styles",
+   "version": "4.3.0"
+  },
+  {
+   "name": "ansi-styles",
+   "version": "4.3.0"
+  },
+  {
+   "name": "ansi-styles",
+   "version": "6.2.1"
+  },
+  {
+   "name": "aproba",
+   "version": "2.0.0"
+  },
+  {
+   "name": "archy",
+   "version": "1.0.0"
+  },
+  {
+   "name": "argparse",
+   "version": "2.0.1"
+  },
+  {
+   "name": "arr-union",
+   "version": "3.1.0"
+  },
+  {
+   "name": "balanced-match",
+   "version": "1.0.2"
+  },
+  {
+   "name": "balanced-match",
+   "version": "1.0.2"
+  },
+  {
+   "name": "balanced-match",
+   "version": "1.0.2"
+  },
+  {
+   "name": "balanced-match",
+   "version": "1.0.2"
+  },
+  {
+   "name": "balanced-match",
+   "version": "1.0.2"
+  },
+  {
+   "name": "balanced-match",
+   "version": "4.0.4"
+  },
+  {
+   "name": "baseline-browser-mapping",
+   "version": "2.11.40"
+  },
+  {
+   "name": "benchmark",
+   "version": "1.0.0"
+  },
+  {
+   "name": "bin-links",
+   "version": "4.0.4"
+  },
+  {
+   "name": "binary-extensions",
+   "version": "2.3.0"
+  },
+  {
+   "name": "body-parser",
+   "version": "2.4.0"
+  },
+  {
+   "name": "brace-expansion",
+   "version": "1.1.22"
+  },
+  {
+   "name": "brace-expansion",
+   "version": "1.1.22"
+  },
+  {
+   "name": "brace-expansion",
+   "version": "1.1.22"
+  },
+  {
+   "name": "brace-expansion",
+   "version": "1.1.22"
+  },
+  {
+   "name": "brace-expansion",
+   "version": "2.0.1"
+  },
+  {
+   "name": "brace-expansion",
+   "version": "5.0.12"
+  },
+  {
+   "name": "browserslist",
+   "version": "4.28.7"
+  },
+  {
+   "name": "bytes",
+   "version": "3.1.2"
+  },
+  {
+   "name": "cacache",
+   "version": "18.0.3"
+  },
+  {
+   "name": "cacache",
+   "version": "20.0.4"
+  },
+  {
+   "name": "call-bind-apply-helpers",
+   "version": "1.0.2"
+  },
+  {
+   "name": "call-bound",
+   "version": "1.0.4"
+  },
+  {
+   "name": "callsites",
+   "version": "3.1.0"
+  },
+  {
+   "name": "caniuse-lite",
+   "version": "1.0.30001829"
+  },
+  {
+   "name": "chalk",
+   "version": "4.1.2"
+  },
+  {
+   "name": "chalk",
+   "version": "5.3.0"
+  },
+  {
+   "name": "chalk",
+   "version": "5.4.1"
+  },
+  {
+   "name": "chownr",
+   "version": "2.0.0"
+  },
+  {
+   "name": "chownr",
+   "version": "3.0.0"
+  },
+  {
+   "name": "ci-info",
+   "version": "4.0.0"
+  },
+  {
+   "name": "cidr-regex",
+   "version": "4.1.1"
+  },
+  {
+   "name": "clean-stack",
+   "version": "2.2.0"
+  },
+  {
+   "name": "cli-columns",
+   "version": "4.0.0"
+  },
+  {
+   "name": "clone-deep",
+   "version": "0.2.4"
+  },
+  {
+   "name": "cmd-shim",
+   "version": "6.0.3"
+  },
+  {
+   "name": "color-convert",
+   "version": "2.0.1"
+  },
+  {
+   "name": "color-convert",
+   "version": "2.0.1"
+  },
+  {
+   "name": "color-name",
+   "version": "1.1.4"
+  },
+  {
+   "name": "color-name",
+   "version": "1.1.4"
+  },
+  {
+   "name": "common-ancestor-path",
+   "version": "1.0.1"
+  },
+  {
+   "name": "concat-map",
+   "version": "0.0.1"
+  },
+  {
+   "name": "content-disposition",
+   "version": "2.0.1"
+  },
+  {
+   "name": "content-type",
+   "version": "1.0.5"
+  },
+  {
+   "name": "content-type",
+   "version": "2.1.0"
+  },
+  {
+   "name": "content-type",
+   "version": "2.1.0"
+  },
+  {
+   "name": "content-type",
+   "version": "2.1.0"
+  },
+  {
+   "name": "content-type",
+   "version": "2.1.0"
+  },
+  {
+   "name": "cookie",
+   "version": "0.7.2"
+  },
+  {
+   "name": "cookie-signature",
+   "version": "1.2.2"
+  },
+  {
+   "name": "corepack",
+   "version": "0.34.6"
+  },
+  {
+   "name": "cors",
+   "version": "2.8.5"
+  },
+  {
+   "name": "cross-env",
+   "version": "7.0.3"
+  },
+  {
+   "name": "cross-spawn",
+   "version": "7.0.3"
+  },
+  {
+   "name": "cross-spawn",
+   "version": "7.0.5"
+  },
+  {
+   "name": "cross-spawn",
+   "version": "7.1.2"
+  },
+  {
+   "name": "cssesc",
+   "version": "3.0.0"
+  },
+  {
+   "name": "cssesc",
+   "version": "3.0.0"
+  },
+  {
+   "name": "debug",
+   "version": "4.3.5"
+  },
+  {
+   "name": "debug",
+   "version": "4.4.3"
+  },
+  {
+   "name": "deep-is",
+   "version": "0.1.4"
+  },
+  {
+   "name": "deepmerge",
+   "version": "4.3.1"
+  },
+  {
+   "name": "depd",
+   "version": "2.0.0"
+  },
+  {
+   "name": "diff",
+   "version": "5.2.0"
+  },
+  {
+   "name": "diff",
+   "version": "8.0.3"
+  },
+  {
+   "name": "dot-prop",
+   "version": "6.0.1"
+  },
+  {
+   "name": "dotenv",
+   "version": "16.5.0"
+  },
+  {
+   "name": "dunder-proto",
+   "version": "1.0.1"
+  },
+  {
+   "name": "eastasianwidth",
+   "version": "0.2.0"
+  },
+  {
+   "name": "ee-first",
+   "version": "1.1.1"
+  },
+  {
+   "name": "electron-to-chromium",
+   "version": "1.5.495"
+  },
+  {
+   "name": "emoji-regex",
+   "version": "8.0.0"
+  },
+  {
+   "name": "emoji-regex",
+   "version": "9.2.2"
+  },
+  {
+   "name": "emoji-regex",
+   "version": "9.2.2"
+  },
+  {
+   "name": "encodeurl",
+   "version": "2.0.3"
+  },
+  {
+   "name": "encoding",
+   "version": "0.1.13"
+  },
+  {
+   "name": "enquirer",
+   "version": "2.4.1"
+  },
+  {
+   "name": "env-paths",
+   "version": "2.2.1"
+  },
+  {
+   "name": "env-paths",
+   "version": "2.2.1"
+  },
+  {
+   "name": "err-code",
+   "version": "2.0.3"
+  },
+  {
+   "name": "es-define-property",
+   "version": "1.0.1"
+  },
+  {
+   "name": "es-errors",
+   "version": "1.3.0"
+  },
+  {
+   "name": "es-object-atoms",
+   "version": "1.1.2"
+  },
+  {
+   "name": "escalade",
+   "version": "3.2.0"
+  },
+  {
+   "name": "escape-html",
+   "version": "1.0.3"
+  },
+  {
+   "name": "escape-string-regexp",
+   "version": "4.0.0"
+  },
+  {
+   "name": "eslint",
+   "version": "9.26.0"
+  },
+  {
+   "name": "eslint-scope",
+   "version": "8.3.0"
+  },
+  {
+   "name": "eslint-visitor-keys",
+   "version": "3.4.3"
+  },
+  {
+   "name": "eslint-visitor-keys",
+   "version": "4.2.0"
+  },
+  {
+   "name": "eslint-visitor-keys",
+   "version": "4.2.0"
+  },
+  {
+   "name": "eslint-visitor-keys",
+   "version": "4.2.0"
+  },
+  {
+   "name": "espree",
+   "version": "10.3.0"
+  },
+  {
+   "name": "esquery",
+   "version": "1.5.0"
+  },
+  {
+   "name": "esrecurse",
+   "version": "4.3.0"
+  },
+  {
+   "name": "estraverse",
+   "version": "5.3.0"
+  },
+  {
+   "name": "esutils",
+   "version": "2.0.3"
+  },
+  {
+   "name": "etag",
+   "version": "1.8.1"
+  },
+  {
+   "name": "eventsource",
+   "version": "3.0.7"
+  },
+  {
+   "name": "eventsource-parser",
+   "version": "3.0.2"
+  },
+  {
+   "name": "exponential-backoff",
+   "version": "3.1.1"
+  },
+  {
+   "name": "exponential-backoff",
+   "version": "3.1.3"
+  },
+  {
+   "name": "express",
+   "version": "5.3.0"
+  },
+  {
+   "name": "express-rate-limit",
+   "version": "8.7.5"
+  },
+  {
+   "name": "fast-deep-equal",
+   "version": "3.1.3"
+  },
+  {
+   "name": "fast-json-stable-stringify",
+   "version": "2.1.0"
+  },
+  {
+   "name": "fast-levenshtein",
+   "version": "2.0.6"
+  },
+  {
+   "name": "fast-uri",
+   "version": "3.1.9"
+  },
+  {
+   "name": "fastest-levenshtein",
+   "version": "1.0.16"
+  },
+  {
+   "name": "fdir",
+   "version": "6.5.0"
+  },
+  {
+   "name": "file-entry-cache",
+   "version": "8.0.0"
+  },
+  {
+   "name": "finalhandler",
+   "version": "2.1.1"
+  },
+  {
+   "name": "find-up",
+   "version": "5.0.0"
+  },
+  {
+   "name": "fingerprint-generator",
+   "version": "2.1.66"
+  },
+  {
+   "name": "fingerprint-injector",
+   "version": "2.1.66"
+  },
+  {
+   "name": "flat-cache",
+   "version": "4.0.1"
+  },
+  {
+   "name": "flatted",
+   "version": "3.4.2"
+  },
+  {
+   "name": "for-in",
+   "version": "0.1.8"
+  },
+  {
+   "name": "for-in",
+   "version": "1.0.2"
+  },
+  {
+   "name": "for-own",
+   "version": "0.1.5"
+  },
+  {
+   "name": "foreground-child",
+   "version": "3.2.1"
+  },
+  {
+   "name": "forwarded",
+   "version": "0.2.0"
+  },
+  {
+   "name": "free-games-claimer",
+   "version": "1.4.0"
+  },
+  {
+   "name": "fresh",
+   "version": "2.0.0"
+  },
+  {
+   "name": "fs-extra",
+   "version": "10.1.0"
+  },
+  {
+   "name": "fs-minipass",
+   "version": "2.1.0"
+  },
+  {
+   "name": "fs-minipass",
+   "version": "3.0.3"
+  },
+  {
+   "name": "fs-minipass",
+   "version": "3.0.3"
+  },
+  {
+   "name": "fs.realpath",
+   "version": "1.0.0"
+  },
+  {
+   "name": "function-bind",
+   "version": "1.1.2"
+  },
+  {
+   "name": "generative-bayesian-network",
+   "version": "2.1.66"
+  },
+  {
+   "name": "get-intrinsic",
+   "version": "1.3.0"
+  },
+  {
+   "name": "get-proto",
+   "version": "1.0.1"
+  },
+  {
+   "name": "glob",
+   "version": "10.4.2"
+  },
+  {
+   "name": "glob",
+   "version": "13.0.7"
+  },
+  {
+   "name": "glob",
+   "version": "13.0.7"
+  },
+  {
+   "name": "glob",
+   "version": "14.0.2"
+  },
+  {
+   "name": "glob",
+   "version": "7.2.3"
+  },
+  {
+   "name": "glob-parent",
+   "version": "6.0.2"
+  },
+  {
+   "name": "globals",
+   "version": "14.0.0"
+  },
+  {
+   "name": "gopd",
+   "version": "1.2.0"
+  },
+  {
+   "name": "graceful-fs",
+   "version": "4.2.11"
+  },
+  {
+   "name": "graceful-fs",
+   "version": "4.2.11"
+  },
+  {
+   "name": "has-flag",
+   "version": "4.0.0"
+  },
+  {
+   "name": "has-symbols",
+   "version": "1.1.0"
+  },
+  {
+   "name": "hasown",
+   "version": "2.0.4"
+  },
+  {
+   "name": "header-generator",
+   "version": "2.1.66"
+  },
+  {
+   "name": "hono",
+   "version": "4.13.23"
+  },
+  {
+   "name": "hosted-git-info",
+   "version": "7.0.2"
+  },
+  {
+   "name": "hosted-git-info",
+   "version": "9.0.3"
+  },
+  {
+   "name": "http-cache-semantics",
+   "version": "4.1.1"
+  },
+  {
+   "name": "http-cache-semantics",
+   "version": "4.3.0"
+  },
+  {
+   "name": "http-errors",
+   "version": "2.0.1"
+  },
+  {
+   "name": "http-proxy-agent",
+   "version": "7.0.2"
+  },
+  {
+   "name": "http-proxy-agent",
+   "version": "7.0.2"
+  },
+  {
+   "name": "https-proxy-agent",
+   "version": "7.0.5"
+  },
+  {
+   "name": "https-proxy-agent",
+   "version": "7.0.6"
+  },
+  {
+   "name": "iconv-lite",
+   "version": "0.6.3"
+  },
+  {
+   "name": "iconv-lite",
+   "version": "0.7.3"
+  },
+  {
+   "name": "ignore",
+   "version": "5.3.2"
+  },
+  {
+   "name": "ignore-walk",
+   "version": "6.0.5"
+  },
+  {
+   "name": "ignore-walk",
+   "version": "8.0.0"
+  },
+  {
+   "name": "import-fresh",
+   "version": "3.3.1"
+  },
+  {
+   "name": "imurmurhash",
+   "version": "0.1.4"
+  },
+  {
+   "name": "imurmurhash",
+   "version": "0.1.4"
+  },
+  {
+   "name": "indent-string",
+   "version": "4.0.0"
+  },
+  {
+   "name": "inflight",
+   "version": "1.0.6"
+  },
+  {
+   "name": "inherits",
+   "version": "2.0.4"
+  },
+  {
+   "name": "ini",
+   "version": "4.1.3"
+  },
+  {
+   "name": "ini",
+   "version": "6.0.0"
+  },
+  {
+   "name": "init-package-json",
+   "version": "6.0.3"
+  },
+  {
+   "name": "ip-address",
+   "version": "10.7.4"
+  },
+  {
+   "name": "ip-address",
+   "version": "9.0.5"
+  },
+  {
+   "name": "ip-regex",
+   "version": "5.0.0"
+  },
+  {
+   "name": "ipaddr.js",
+   "version": "1.9.1"
+  },
+  {
+   "name": "is-buffer",
+   "version": "1.1.6"
+  },
+  {
+   "name": "is-cidr",
+   "version": "5.1.0"
+  },
+  {
+   "name": "is-extendable",
+   "version": "0.1.1"
+  },
+  {
+   "name": "is-extglob",
+   "version": "2.1.1"
+  },
+  {
+   "name": "is-fullwidth-code-point",
+   "version": "3.0.0"
+  },
+  {
+   "name": "is-glob",
+   "version": "4.0.3"
+  },
+  {
+   "name": "is-lambda",
+   "version": "1.0.1"
+  },
+  {
+   "name": "is-obj",
+   "version": "2.0.0"
+  },
+  {
+   "name": "is-plain-object",
+   "version": "2.0.4"
+  },
+  {
+   "name": "is-promise",
+   "version": "4.0.0"
+  },
+  {
+   "name": "isexe",
+   "version": "2.0.0"
+  },
+  {
+   "name": "isexe",
+   "version": "2.0.0"
+  },
+  {
+   "name": "isexe",
+   "version": "3.1.1"
+  },
+  {
+   "name": "isexe",
+   "version": "4.0.0"
+  },
+  {
+   "name": "isexe",
+   "version": "4.0.0"
+  },
+  {
+   "name": "isexe",
+   "version": "4.0.0"
+  },
+  {
+   "name": "isobject",
+   "version": "3.0.1"
+  },
+  {
+   "name": "jackspeak",
+   "version": "3.4.0"
+  },
+  {
+   "name": "jose",
+   "version": "6.2.18"
+  },
+  {
+   "name": "js-yaml",
+   "version": "4.3.2"
+  },
+  {
+   "name": "jsbn",
+   "version": "1.1.0"
+  },
+  {
+   "name": "json-buffer",
+   "version": "3.0.1"
+  },
+  {
+   "name": "json-parse-even-better-errors",
+   "version": "3.0.2"
+  },
+  {
+   "name": "json-parse-even-better-errors",
+   "version": "5.0.0"
+  },
+  {
+   "name": "json-schema-traverse",
+   "version": "0.4.1"
+  },
+  {
+   "name": "json-schema-traverse",
+   "version": "0.4.1"
+  },
+  {
+   "name": "json-schema-traverse",
+   "version": "1.0.0"
+  },
+  {
+   "name": "json-schema-typed",
+   "version": "8.0.2"
+  },
+  {
+   "name": "json-stable-stringify-without-jsonify",
+   "version": "1.0.1"
+  },
+  {
+   "name": "json-stringify-nice",
+   "version": "1.1.4"
+  },
+  {
+   "name": "jsonfile",
+   "version": "6.1.0"
+  },
+  {
+   "name": "jsonparse",
+   "version": "1.3.1"
+  },
+  {
+   "name": "jsonparse",
+   "version": "1.3.1"
+  },
+  {
+   "name": "just-diff",
+   "version": "6.0.2"
+  },
+  {
+   "name": "just-diff-apply",
+   "version": "5.5.0"
+  },
+  {
+   "name": "keyv",
+   "version": "4.5.4"
+  },
+  {
+   "name": "kind-of",
+   "version": "2.0.1"
+  },
+  {
+   "name": "kind-of",
+   "version": "3.2.2"
+  },
+  {
+   "name": "lazy-cache",
+   "version": "0.2.7"
+  },
+  {
+   "name": "lazy-cache",
+   "version": "1.0.4"
+  },
+  {
+   "name": "levn",
+   "version": "0.4.1"
+  },
+  {
+   "name": "libnpmaccess",
+   "version": "8.0.6"
+  },
+  {
+   "name": "libnpmdiff",
+   "version": "6.1.4"
+  },
+  {
+   "name": "libnpmexec",
+   "version": "8.1.3"
+  },
+  {
+   "name": "libnpmfund",
+   "version": "5.0.12"
+  },
+  {
+   "name": "libnpmhook",
+   "version": "10.0.5"
+  },
+  {
+   "name": "libnpmorg",
+   "version": "6.0.6"
+  },
+  {
+   "name": "libnpmpack",
+   "version": "7.0.4"
+  },
+  {
+   "name": "libnpmpublish",
+   "version": "9.0.9"
+  },
+  {
+   "name": "libnpmsearch",
+   "version": "7.0.6"
+  },
+  {
+   "name": "libnpmteam",
+   "version": "6.0.5"
+  },
+  {
+   "name": "libnpmversion",
+   "version": "6.0.3"
+  },
+  {
+   "name": "locate-path",
+   "version": "6.0.0"
+  },
+  {
+   "name": "lodash.isequal",
+   "version": "4.5.0"
+  },
+  {
+   "name": "lodash.merge",
+   "version": "4.6.2"
+  },
+  {
+   "name": "lowdb",
+   "version": "7.0.1"
+  },
+  {
+   "name": "lru-cache",
+   "version": "10.2.2"
+  },
+  {
+   "name": "lru-cache",
+   "version": "11.5.4"
+  },
+  {
+   "name": "make-fetch-happen",
+   "version": "13.0.1"
+  },
+  {
+   "name": "make-fetch-happen",
+   "version": "15.0.6"
+  },
+  {
+   "name": "math-intrinsics",
+   "version": "1.1.0"
+  },
+  {
+   "name": "media-typer",
+   "version": "1.1.1"
+  },
+  {
+   "name": "merge-deep",
+   "version": "3.0.3"
+  },
+  {
+   "name": "merge-descriptors",
+   "version": "2.0.0"
+  },
+  {
+   "name": "mime-db",
+   "version": "1.54.0"
+  },
+  {
+   "name": "mime-types",
+   "version": "3.0.2"
+  },
+  {
+   "name": "minimatch",
+   "version": "10.2.6"
+  },
+  {
+   "name": "minimatch",
+   "version": "10.2.6"
+  },
+  {
+   "name": "minimatch",
+   "version": "10.2.6"
+  },
+  {
+   "name": "minimatch",
+   "version": "10.2.6"
+  },
+  {
+   "name": "minimatch",
+   "version": "11.0.1"
+  },
+  {
+   "name": "minimatch",
+   "version": "3.1.5"
+  },
+  {
+   "name": "minimatch",
+   "version": "3.1.5"
+  },
+  {
+   "name": "minimatch",
+   "version": "3.1.5"
+  },
+  {
+   "name": "minimatch",
+   "version": "3.1.5"
+  },
+  {
+   "name": "minimatch",
+   "version": "9.0.5"
+  },
+  {
+   "name": "minipass",
+   "version": "3.3.6"
+  },
+  {
+   "name": "minipass",
+   "version": "3.3.6"
+  },
+  {
+   "name": "minipass",
+   "version": "3.3.6"
+  },
+  {
+   "name": "minipass",
+   "version": "3.3.6"
+  },
+  {
+   "name": "minipass",
+   "version": "3.3.6"
+  },
+  {
+   "name": "minipass",
+   "version": "3.3.6"
+  },
+  {
+   "name": "minipass",
+   "version": "3.3.6"
+  },
+  {
+   "name": "minipass",
+   "version": "5.0.0"
+  },
+  {
+   "name": "minipass",
+   "version": "7.1.2"
+  },
+  {
+   "name": "minipass",
+   "version": "7.1.3"
+  },
+  {
+   "name": "minipass-collect",
+   "version": "2.0.1"
+  },
+  {
+   "name": "minipass-collect",
+   "version": "2.0.1"
+  },
+  {
+   "name": "minipass-fetch",
+   "version": "3.0.5"
+  },
+  {
+   "name": "minipass-fetch",
+   "version": "5.0.2"
+  },
+  {
+   "name": "minipass-flush",
+   "version": "1.0.5"
+  },
+  {
+   "name": "minipass-flush",
+   "version": "1.0.7"
+  },
+  {
+   "name": "minipass-pipeline",
+   "version": "1.2.4"
+  },
+  {
+   "name": "minipass-pipeline",
+   "version": "1.2.4"
+  },
+  {
+   "name": "minipass-sized",
+   "version": "1.0.3"
+  },
+  {
+   "name": "minipass-sized",
+   "version": "2.0.0"
+  },
+  {
+   "name": "minizlib",
+   "version": "2.1.2"
+  },
+  {
+   "name": "minizlib",
+   "version": "3.1.0"
+  },
+  {
+   "name": "mixin-object",
+   "version": "2.0.1"
+  },
+  {
+   "name": "mkdirp",
+   "version": "1.0.4"
+  },
+  {
+   "name": "ms",
+   "version": "2.1.2"
+  },
+  {
+   "name": "ms",
+   "version": "2.1.3"
+  },
+  {
+   "name": "ms",
+   "version": "2.1.3"
+  },
+  {
+   "name": "mute-stream",
+   "version": "1.0.0"
+  },
+  {
+   "name": "natural-compare",
+   "version": "1.4.0"
+  },
+  {
+   "name": "negotiator",
+   "version": "0.6.3"
+  },
+  {
+   "name": "negotiator",
+   "version": "1.1.0"
+  },
+  {
+   "name": "node-gyp",
+   "version": "10.1.0"
+  },
+  {
+   "name": "node-gyp",
+   "version": "12.4.0"
+  },
+  {
+   "name": "node-releases",
+   "version": "2.0.66"
+  },
+  {
+   "name": "nopt",
+   "version": "7.2.1"
+  },
+  {
+   "name": "nopt",
+   "version": "9.0.0"
+  },
+  {
+   "name": "normalize-package-data",
+   "version": "6.0.2"
+  },
+  {
+   "name": "npm",
+   "version": "10.8.2"
+  },
+  {
+   "name": "npm-audit-report",
+   "version": "5.0.0"
+  },
+  {
+   "name": "npm-bundled",
+   "version": "3.0.1"
+  },
+  {
+   "name": "npm-bundled",
+   "version": "5.0.0"
+  },
+  {
+   "name": "npm-install-checks",
+   "version": "6.3.0"
+  },
+  {
+   "name": "npm-install-checks",
+   "version": "8.0.0"
+  },
+  {
+   "name": "npm-normalize-package-bin",
+   "version": "3.0.1"
+  },
+  {
+   "name": "npm-normalize-package-bin",
+   "version": "5.0.0"
+  },
+  {
+   "name": "npm-package-arg",
+   "version": "11.0.2"
+  },
+  {
+   "name": "npm-package-arg",
+   "version": "13.0.2"
+  },
+  {
+   "name": "npm-packlist",
+   "version": "10.0.4"
+  },
+  {
+   "name": "npm-packlist",
+   "version": "8.0.2"
+  },
+  {
+   "name": "npm-pick-manifest",
+   "version": "11.0.3"
+  },
+  {
+   "name": "npm-pick-manifest",
+   "version": "9.1.0"
+  },
+  {
+   "name": "npm-profile",
+   "version": "10.0.0"
+  },
+  {
+   "name": "npm-registry-fetch",
+   "version": "17.1.0"
+  },
+  {
+   "name": "npm-registry-fetch",
+   "version": "19.1.1"
+  },
+  {
+   "name": "npm-user-validate",
+   "version": "2.0.1"
+  },
+  {
+   "name": "object-assign",
+   "version": "4.1.1"
+  },
+  {
+   "name": "object-inspect",
+   "version": "1.14.0"
+  },
+  {
+   "name": "on-finished",
+   "version": "2.4.2"
+  },
+  {
+   "name": "once",
+   "version": "1.4.0"
+  },
+  {
+   "name": "optionator",
+   "version": "0.9.3"
+  },
+  {
+   "name": "otplib",
+   "version": "12.0.1"
+  },
+  {
+   "name": "ow",
+   "version": "0.28.2"
+  },
+  {
+   "name": "p-limit",
+   "version": "3.1.0"
+  },
+  {
+   "name": "p-locate",
+   "version": "5.0.0"
+  },
+  {
+   "name": "p-map",
+   "version": "4.0.0"
+  },
+  {
+   "name": "p-map",
+   "version": "7.1.1"
+  },
+  {
+   "name": "package-json-from-dist",
+   "version": "1.0.0"
+  },
+  {
+   "name": "pacote",
+   "version": "18.0.6"
+  },
+  {
+   "name": "pacote",
+   "version": "21.5.1"
+  },
+  {
+   "name": "parent-module",
+   "version": "1.0.1"
+  },
+  {
+   "name": "parse-conflict-json",
+   "version": "3.0.1"
+  },
+  {
+   "name": "parseurl",
+   "version": "1.3.3"
+  },
+  {
+   "name": "path-exists",
+   "version": "4.0.0"
+  },
+  {
+   "name": "path-is-absolute",
+   "version": "1.0.1"
+  },
+  {
+   "name": "path-key",
+   "version": "3.1.1"
+  },
+  {
+   "name": "path-key",
+   "version": "3.1.1"
+  },
+  {
+   "name": "path-scurry",
+   "version": "1.11.1"
+  },
+  {
+   "name": "path-scurry",
+   "version": "2.0.2"
+  },
+  {
+   "name": "path-scurry",
+   "version": "2.0.2"
+  },
+  {
+   "name": "path-scurry",
+   "version": "3.0.3"
+  },
+  {
+   "name": "path-to-regexp",
+   "version": "8.4.0"
+  },
+  {
+   "name": "picocolors",
+   "version": "1.1.1"
+  },
+  {
+   "name": "picomatch",
+   "version": "4.0.7"
+  },
+  {
+   "name": "pkce-challenge",
+   "version": "5.0.0"
+  },
+  {
+   "name": "playwright-core",
+   "version": "1.52.0"
+  },
+  {
+   "name": "playwright-firefox",
+   "version": "1.52.0"
+  },
+  {
+   "name": "postcss-selector-parser",
+   "version": "6.1.0"
+  },
+  {
+   "name": "postcss-selector-parser",
+   "version": "7.1.6"
+  },
+  {
+   "name": "prelude-ls",
+   "version": "1.2.1"
+  },
+  {
+   "name": "proc-log",
+   "version": "3.0.0"
+  },
+  {
+   "name": "proc-log",
+   "version": "4.2.0"
+  },
+  {
+   "name": "proc-log",
+   "version": "6.1.0"
+  },
+  {
+   "name": "proggy",
+   "version": "2.0.0"
+  },
+  {
+   "name": "promise-all-reject-late",
+   "version": "1.0.1"
+  },
+  {
+   "name": "promise-call-limit",
+   "version": "3.0.1"
+  },
+  {
+   "name": "promise-inflight",
+   "version": "1.0.1"
+  },
+  {
+   "name": "promise-retry",
+   "version": "2.0.1"
+  },
+  {
+   "name": "promzard",
+   "version": "1.0.2"
+  },
+  {
+   "name": "proxy-addr",
+   "version": "2.0.8"
+  },
+  {
+   "name": "punycode",
+   "version": "2.3.1"
+  },
+  {
+   "name": "puppeteer-extra-plugin",
+   "version": "3.2.3"
+  },
+  {
+   "name": "puppeteer-extra-plugin-stealth",
+   "version": "2.11.2"
+  },
+  {
+   "name": "puppeteer-extra-plugin-user-data-dir",
+   "version": "2.4.1"
+  },
+  {
+   "name": "puppeteer-extra-plugin-user-preferences",
+   "version": "2.4.1"
+  },
+  {
+   "name": "qrcode-terminal",
+   "version": "0.12.0"
+  },
+  {
+   "name": "qs",
+   "version": "6.16.1"
+  },
+  {
+   "name": "range-parser",
+   "version": "1.3.0"
+  },
+  {
+   "name": "raw-body",
+   "version": "3.0.2"
+  },
+  {
+   "name": "read",
+   "version": "3.0.1"
+  },
+  {
+   "name": "read-cmd-shim",
+   "version": "4.0.0"
+  },
+  {
+   "name": "read-package-json-fast",
+   "version": "3.0.2"
+  },
+  {
+   "name": "require-from-string",
+   "version": "2.0.2"
+  },
+  {
+   "name": "resolve-from",
+   "version": "4.0.0"
+  },
+  {
+   "name": "retry",
+   "version": "0.12.0"
+  },
+  {
+   "name": "rimraf",
+   "version": "3.0.2"
+  },
+  {
+   "name": "router",
+   "version": "2.3.0"
+  },
+  {
+   "name": "safer-buffer",
+   "version": "2.1.2"
+  },
+  {
+   "name": "safer-buffer",
+   "version": "2.1.2"
+  },
+  {
+   "name": "semver",
+   "version": "7.6.2"
+  },
+  {
+   "name": "semver",
+   "version": "7.8.6"
+  },
+  {
+   "name": "send",
+   "version": "1.2.1"
+  },
+  {
+   "name": "serve-static",
+   "version": "2.2.1"
+  },
+  {
+   "name": "setprototypeof",
+   "version": "1.2.0"
+  },
+  {
+   "name": "shallow-clone",
+   "version": "0.1.2"
+  },
+  {
+   "name": "shebang-command",
+   "version": "2.0.0"
+  },
+  {
+   "name": "shebang-command",
+   "version": "2.0.0"
+  },
+  {
+   "name": "shebang-regex",
+   "version": "3.0.0"
+  },
+  {
+   "name": "shebang-regex",
+   "version": "3.0.0"
+  },
+  {
+   "name": "side-channel",
+   "version": "1.1.1"
+  },
+  {
+   "name": "side-channel-list",
+   "version": "1.0.1"
+  },
+  {
+   "name": "side-channel-map",
+   "version": "1.0.1"
+  },
+  {
+   "name": "side-channel-weakmap",
+   "version": "1.0.2"
+  },
+  {
+   "name": "signal-exit",
+   "version": "4.1.0"
+  },
+  {
+   "name": "sigstore",
+   "version": "2.3.1"
+  },
+  {
+   "name": "sigstore",
+   "version": "4.1.1"
+  },
+  {
+   "name": "smart-buffer",
+   "version": "4.2.0"
+  },
+  {
+   "name": "smart-buffer",
+   "version": "4.2.0"
+  },
+  {
+   "name": "socks",
+   "version": "2.8.11"
+  },
+  {
+   "name": "socks",
+   "version": "2.8.3"
+  },
+  {
+   "name": "socks-proxy-agent",
+   "version": "8.0.4"
+  },
+  {
+   "name": "socks-proxy-agent",
+   "version": "8.0.5"
+  },
+  {
+   "name": "spdx-correct",
+   "version": "3.2.0"
+  },
+  {
+   "name": "spdx-exceptions",
+   "version": "2.5.0"
+  },
+  {
+   "name": "spdx-exceptions",
+   "version": "2.5.0"
+  },
+  {
+   "name": "spdx-expression-parse",
+   "version": "3.0.1"
+  },
+  {
+   "name": "spdx-expression-parse",
+   "version": "3.0.1"
+  },
+  {
+   "name": "spdx-expression-parse",
+   "version": "4.0.0"
+  },
+  {
+   "name": "spdx-expression-parse",
+   "version": "4.0.0"
+  },
+  {
+   "name": "spdx-license-ids",
+   "version": "3.0.18"
+  },
+  {
+   "name": "spdx-license-ids",
+   "version": "3.0.24"
+  },
+  {
+   "name": "sprintf-js",
+   "version": "1.1.3"
+  },
+  {
+   "name": "ssri",
+   "version": "10.0.6"
+  },
+  {
+   "name": "ssri",
+   "version": "13.0.1"
+  },
+  {
+   "name": "statuses",
+   "version": "2.0.2"
+  },
+  {
+   "name": "steno",
+   "version": "4.0.2"
+  },
+  {
+   "name": "string-width",
+   "version": "4.2.3"
+  },
+  {
+   "name": "string-width",
+   "version": "4.2.3"
+  },
+  {
+   "name": "string-width",
+   "version": "5.1.2"
+  },
+  {
+   "name": "string-width",
+   "version": "5.1.2"
+  },
+  {
+   "name": "strip-ansi",
+   "version": "6.0.1"
+  },
+  {
+   "name": "strip-ansi",
+   "version": "6.0.1"
+  },
+  {
+   "name": "strip-ansi",
+   "version": "6.0.1"
+  },
+  {
+   "name": "strip-ansi",
+   "version": "7.1.0"
+  },
+  {
+   "name": "strip-ansi",
+   "version": "7.1.0"
+  },
+  {
+   "name": "strip-json-comments",
+   "version": "3.1.1"
+  },
+  {
+   "name": "supports-color",
+   "version": "7.2.0"
+  },
+  {
+   "name": "supports-color",
+   "version": "9.4.0"
+  },
+  {
+   "name": "tar",
+   "version": "6.2.1"
+  },
+  {
+   "name": "tar",
+   "version": "7.5.24"
+  },
+  {
+   "name": "text-table",
+   "version": "0.2.0"
+  },
+  {
+   "name": "thirty-two",
+   "version": "1.0.2"
+  },
+  {
+   "name": "tiny-relative-date",
+   "version": "1.3.0"
+  },
+  {
+   "name": "tinyglobby",
+   "version": "0.2.17"
+  },
+  {
+   "name": "toidentifier",
+   "version": "1.0.1"
+  },
+  {
+   "name": "treeverse",
+   "version": "3.0.0"
+  },
+  {
+   "name": "tslib",
+   "version": "2.8.1"
+  },
+  {
+   "name": "tuf-js",
+   "version": "2.2.1"
+  },
+  {
+   "name": "tuf-js",
+   "version": "4.1.0"
+  },
+  {
+   "name": "type-check",
+   "version": "0.4.0"
+  },
+  {
+   "name": "type-is",
+   "version": "2.1.0"
+  },
+  {
+   "name": "undici",
+   "version": "6.29.1"
+  },
+  {
+   "name": "unique-filename",
+   "version": "3.0.0"
+  },
+  {
+   "name": "unique-slug",
+   "version": "4.0.0"
+  },
+  {
+   "name": "universalify",
+   "version": "2.0.1"
+  },
+  {
+   "name": "unpipe",
+   "version": "1.0.0"
+  },
+  {
+   "name": "update-browserslist-db",
+   "version": "1.4.0"
+  },
+  {
+   "name": "uri-js",
+   "version": "4.4.1"
+  },
+  {
+   "name": "util-deprecate",
+   "version": "1.0.2"
+  },
+  {
+   "name": "util-deprecate",
+   "version": "1.0.2"
+  },
+  {
+   "name": "vali-date",
+   "version": "1.0.0"
+  },
+  {
+   "name": "validate-npm-package-license",
+   "version": "3.0.4"
+  },
+  {
+   "name": "validate-npm-package-name",
+   "version": "5.0.1"
+  },
+  {
+   "name": "validate-npm-package-name",
+   "version": "7.0.2"
+  },
+  {
+   "name": "vary",
+   "version": "1.1.2"
+  },
+  {
+   "name": "walk-up-path",
+   "version": "3.0.1"
+  },
+  {
+   "name": "which",
+   "version": "2.0.2"
+  },
+  {
+   "name": "which",
+   "version": "2.0.2"
+  },
+  {
+   "name": "which",
+   "version": "4.0.0"
+  },
+  {
+   "name": "which",
+   "version": "6.0.1"
+  },
+  {
+   "name": "which",
+   "version": "6.0.1"
+  },
+  {
+   "name": "which",
+   "version": "6.0.1"
+  },
+  {
+   "name": "wrap-ansi",
+   "version": "7.0.0"
+  },
+  {
+   "name": "wrap-ansi",
+   "version": "8.1.0"
+  },
+  {
+   "name": "wrappy",
+   "version": "1.0.2"
+  },
+  {
+   "name": "write-file-atomic",
+   "version": "5.0.1"
+  },
+  {
+   "name": "yallist",
+   "version": "4.0.0"
+  },
+  {
+   "name": "yallist",
+   "version": "4.0.0"
+  },
+  {
+   "name": "yallist",
+   "version": "4.0.0"
+  },
+  {
+   "name": "yallist",
+   "version": "5.0.0"
+  },
+  {
+   "name": "yocto-queue",
+   "version": "0.1.0"
+  },
+  {
+   "name": "zod",
+   "version": "3.24.4"
+  },
+  {
+   "name": "zod",
+   "version": "4.6.7"
+  },
+  {
+   "name": "zod-to-json-schema",
+   "version": "3.25.2"
+  },
+  {
+   "name": "Markdown",
+   "version": "3.11.4"
+  },
+  {
+   "name": "apprise",
+   "version": "2.3.0"
+  },
+  {
+   "name": "click",
+   "version": "8.5.1"
+  },
+  {
+   "name": "oauthlib",
+   "version": "4.0.1"
+  },
+  {
+   "name": "requests-oauthlib",
+   "version": "2.0.0"
+  }
+ ],
+ "PackagesListed": true
+}

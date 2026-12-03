@@ -1,0 +1,473 @@
+{
+ "Result": {
+  "Vulnerabilities": [
+   {
+    "ID": "CVE-2010-4756",
+    "Package": "libc6",
+    "InstalledVersion": "2.41-12+deb13u5",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2018-20796",
+    "Package": "libc6",
+    "InstalledVersion": "2.41-12+deb13u5",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2019-1010022",
+    "Package": "libc6",
+    "InstalledVersion": "2.41-12+deb13u5",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2019-1010023",
+    "Package": "libc6",
+    "InstalledVersion": "2.41-12+deb13u5",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2019-1010024",
+    "Package": "libc6",
+    "InstalledVersion": "2.41-12+deb13u5",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2019-1010025",
+    "Package": "libc6",
+    "InstalledVersion": "2.41-12+deb13u5",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2019-9192",
+    "Package": "libc6",
+    "InstalledVersion": "2.41-12+deb13u5",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2026-100290",
+    "Package": "libc6",
+    "InstalledVersion": "2.41-12+deb13u5",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2026-102010",
+    "Package": "gcc-14-base",
+    "InstalledVersion": "14.2.0-19",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-102010",
+    "Package": "libgcc-s1",
+    "InstalledVersion": "14.2.0-19",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-102010",
+    "Package": "libgomp1",
+    "InstalledVersion": "14.2.0-19",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-102010",
+    "Package": "libstdc++6",
+    "InstalledVersion": "14.2.0-19",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-107493",
+    "Package": "libssl3t64",
+    "InstalledVersion": "3.5.9-1~deb13u1",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2026-107494",
+    "Package": "libssl3t64",
+    "InstalledVersion": "3.5.9-1~deb13u1",
+    "FixedVersion": "",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-107496",
+    "Package": "libssl3t64",
+    "InstalledVersion": "3.5.9-1~deb13u1",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-114690",
+    "Package": "gcc-14-base",
+    "InstalledVersion": "14.2.0-19",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-114690",
+    "Package": "libgcc-s1",
+    "InstalledVersion": "14.2.0-19",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-114690",
+    "Package": "libgomp1",
+    "InstalledVersion": "14.2.0-19",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-114690",
+    "Package": "libstdc++6",
+    "InstalledVersion": "14.2.0-19",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-114691",
+    "Package": "gcc-14-base",
+    "InstalledVersion": "14.2.0-19",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-114691",
+    "Package": "libgcc-s1",
+    "InstalledVersion": "14.2.0-19",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-114691",
+    "Package": "libgomp1",
+    "InstalledVersion": "14.2.0-19",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-114691",
+    "Package": "libstdc++6",
+    "InstalledVersion": "14.2.0-19",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-115455",
+    "Package": "gcc-14-base",
+    "InstalledVersion": "14.2.0-19",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-115455",
+    "Package": "libgcc-s1",
+    "InstalledVersion": "14.2.0-19",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-115455",
+    "Package": "libgomp1",
+    "InstalledVersion": "14.2.0-19",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-115455",
+    "Package": "libstdc++6",
+    "InstalledVersion": "14.2.0-19",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-115456",
+    "Package": "gcc-14-base",
+    "InstalledVersion": "14.2.0-19",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2026-115456",
+    "Package": "libgcc-s1",
+    "InstalledVersion": "14.2.0-19",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2026-115456",
+    "Package": "libgomp1",
+    "InstalledVersion": "14.2.0-19",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2026-115456",
+    "Package": "libstdc++6",
+    "InstalledVersion": "14.2.0-19",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2026-115819",
+    "Package": "libc6",
+    "InstalledVersion": "2.41-12+deb13u5",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-121481",
+    "Package": "libssl3t64",
+    "InstalledVersion": "3.5.9-1~deb13u1",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2026-121482",
+    "Package": "libssl3t64",
+    "InstalledVersion": "3.5.9-1~deb13u1",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-121757",
+    "Package": "libc6",
+    "InstalledVersion": "2.41-12+deb13u5",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-121758",
+    "Package": "libc6",
+    "InstalledVersion": "2.41-12+deb13u5",
+    "FixedVersion": "",
+    "Severity": 0
+   },
+   {
+    "ID": "CVE-2026-124024",
+    "Package": "libc6",
+    "InstalledVersion": "2.41-12+deb13u5",
+    "FixedVersion": "",
+    "Severity": 0
+   },
+   {
+    "ID": "CVE-2026-124709",
+    "Package": "libssl3t64",
+    "InstalledVersion": "3.5.9-1~deb13u1",
+    "FixedVersion": "",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-125709",
+    "Package": "gcc-14-base",
+    "InstalledVersion": "14.2.0-19",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-125709",
+    "Package": "libgcc-s1",
+    "InstalledVersion": "14.2.0-19",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-125709",
+    "Package": "libgomp1",
+    "InstalledVersion": "14.2.0-19",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-125709",
+    "Package": "libstdc++6",
+    "InstalledVersion": "14.2.0-19",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-126765",
+    "Package": "libc6",
+    "InstalledVersion": "2.41-12+deb13u5",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2026-35190",
+    "Package": "libssl3t64",
+    "InstalledVersion": "3.5.9-1~deb13u1",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-84243",
+    "Package": "libc6",
+    "InstalledVersion": "2.41-12+deb13u5",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-84785",
+    "Package": "libssl3t64",
+    "InstalledVersion": "3.5.9-1~deb13u1",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-84786",
+    "Package": "libssl3t64",
+    "InstalledVersion": "3.5.9-1~deb13u1",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-88822",
+    "Package": "libssl3t64",
+    "InstalledVersion": "3.5.9-1~deb13u1",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2026-88823",
+    "Package": "libssl3t64",
+    "InstalledVersion": "3.5.9-1~deb13u1",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2026-95619",
+    "Package": "gcc-14-base",
+    "InstalledVersion": "14.2.0-19",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-95619",
+    "Package": "libgcc-s1",
+    "InstalledVersion": "14.2.0-19",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-95619",
+    "Package": "libgomp1",
+    "InstalledVersion": "14.2.0-19",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-95619",
+    "Package": "libstdc++6",
+    "InstalledVersion": "14.2.0-19",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-95690",
+    "Package": "libssl3t64",
+    "InstalledVersion": "3.5.9-1~deb13u1",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-95691",
+    "Package": "libssl3t64",
+    "InstalledVersion": "3.5.9-1~deb13u1",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-95692",
+    "Package": "libssl3t64",
+    "InstalledVersion": "3.5.9-1~deb13u1",
+    "FixedVersion": "",
+    "Severity": 2
+   }
+  ]
+ },
+ "OS": "debian 13.8",
+ "EOSL": false,
+ "Packages": [
+  {
+   "name": "base-files",
+   "version": "13.8+deb13u8",
+   "source": "base-files"
+  },
+  {
+   "name": "ca-certificates",
+   "version": "20250419+deb13u1",
+   "source": "ca-certificates"
+  },
+  {
+   "name": "gcc-14-base",
+   "version": "14.2.0-19",
+   "source": "gcc-14"
+  },
+  {
+   "name": "libc6",
+   "version": "2.41-12+deb13u5",
+   "source": "glibc"
+  },
+  {
+   "name": "libgcc-s1",
+   "version": "14.2.0-19",
+   "source": "gcc-14"
+  },
+  {
+   "name": "libgomp1",
+   "version": "14.2.0-19",
+   "source": "gcc-14"
+  },
+  {
+   "name": "libssl3t64",
+   "version": "3.5.9-1~deb13u1",
+   "source": "openssl"
+  },
+  {
+   "name": "libstdc++6",
+   "version": "14.2.0-19",
+   "source": "gcc-14"
+  },
+  {
+   "name": "libzstd1",
+   "version": "1.5.7+dfsg-1+deb13u1",
+   "source": "libzstd"
+  },
+  {
+   "name": "media-types",
+   "version": "13.0.0",
+   "source": "media-types"
+  },
+  {
+   "name": "netbase",
+   "version": "6.5",
+   "source": "netbase"
+  },
+  {
+   "name": "tzdata",
+   "version": "2026f-0+deb13u1",
+   "source": "tzdata"
+  },
+  {
+   "name": "tzdata-legacy",
+   "version": "2026f-0+deb13u1",
+   "source": "tzdata"
+  },
+  {
+   "name": "zlib1g",
+   "version": "1:1.3.dfsg+really1.3.1-1+deb13u1",
+   "source": "zlib"
+  }
+ ],
+ "PackagesListed": true
+}

@@ -1,0 +1,33 @@
+{
+ "Result": {
+  "Vulnerabilities": [
+   {
+    "ID": "CVE-2025-71405",
+    "Package": "github.com/go-chi/chi/v5",
+    "InstalledVersion": "v5.0.7",
+    "FixedVersion": "5.2.2",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-114437",
+    "Package": "github.com/go-chi/chi/v5",
+    "InstalledVersion": "v5.0.7",
+    "FixedVersion": "5.4.0",
+    "Severity": 2
+   }
+  ]
+ },
+ "OS": "",
+ "EOSL": false,
+ "Packages": [
+  {
+   "name": "stdlib",
+   "version": "v1.26.11"
+  },
+  {
+   "name": "github.com/go-chi/chi/v5",
+   "version": "v5.0.7"
+  }
+ ],
+ "PackagesListed": true
+}

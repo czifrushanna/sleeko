@@ -1,0 +1,1025 @@
+{
+ "Result": {
+  "Vulnerabilities": []
+ },
+ "OS": "ubuntu 18.04",
+ "EOSL": true,
+ "Packages": [
+  {
+   "name": "adduser",
+   "version": "3.116ubuntu1",
+   "source": "adduser"
+  },
+  {
+   "name": "apache2",
+   "version": "2.4.29-1ubuntu4.27",
+   "source": "apache2"
+  },
+  {
+   "name": "apache2-bin",
+   "version": "2.4.29-1ubuntu4.27",
+   "source": "apache2"
+  },
+  {
+   "name": "apache2-data",
+   "version": "2.4.29-1ubuntu4.27",
+   "source": "apache2"
+  },
+  {
+   "name": "apache2-utils",
+   "version": "2.4.29-1ubuntu4.27",
+   "source": "apache2"
+  },
+  {
+   "name": "apt",
+   "version": "1.6.17",
+   "source": "apt"
+  },
+  {
+   "name": "base-files",
+   "version": "10.1ubuntu2.11",
+   "source": "base-files"
+  },
+  {
+   "name": "base-passwd",
+   "version": "3.5.44",
+   "source": "base-passwd"
+  },
+  {
+   "name": "bash",
+   "version": "4.4.18-2ubuntu1.3",
+   "source": "bash"
+  },
+  {
+   "name": "bsdutils",
+   "version": "1:2.31.1-0.4ubuntu3.7",
+   "source": "util-linux"
+  },
+  {
+   "name": "bzip2",
+   "version": "1.0.6-8.1ubuntu0.2",
+   "source": "bzip2"
+  },
+  {
+   "name": "ca-certificates",
+   "version": "20230311ubuntu0.18.04.1",
+   "source": "ca-certificates"
+  },
+  {
+   "name": "coreutils",
+   "version": "8.28-1ubuntu1",
+   "source": "coreutils"
+  },
+  {
+   "name": "dash",
+   "version": "0.5.8-2.10",
+   "source": "dash"
+  },
+  {
+   "name": "debconf",
+   "version": "1.5.66ubuntu1",
+   "source": "debconf"
+  },
+  {
+   "name": "debianutils",
+   "version": "4.8.4",
+   "source": "debianutils"
+  },
+  {
+   "name": "diffutils",
+   "version": "1:3.6-1",
+   "source": "diffutils"
+  },
+  {
+   "name": "dpkg",
+   "version": "1.19.0.5ubuntu2.4",
+   "source": "dpkg"
+  },
+  {
+   "name": "e2fsprogs",
+   "version": "1.44.1-1ubuntu1.4",
+   "source": "e2fsprogs"
+  },
+  {
+   "name": "fdisk",
+   "version": "2.31.1-0.4ubuntu3.7",
+   "source": "util-linux"
+  },
+  {
+   "name": "file",
+   "version": "1:5.32-2ubuntu0.4",
+   "source": "file"
+  },
+  {
+   "name": "findutils",
+   "version": "4.6.0+git+20170828-2",
+   "source": "findutils"
+  },
+  {
+   "name": "gcc-8-base",
+   "version": "8.4.0-1ubuntu1~18.04",
+   "source": "gcc-8"
+  },
+  {
+   "name": "git",
+   "version": "1:2.17.1-1ubuntu0.18",
+   "source": "git"
+  },
+  {
+   "name": "git-man",
+   "version": "1:2.17.1-1ubuntu0.18",
+   "source": "git"
+  },
+  {
+   "name": "gpgv",
+   "version": "2.2.4-1ubuntu1.6",
+   "source": "gnupg2"
+  },
+  {
+   "name": "grep",
+   "version": "3.1-2build1",
+   "source": "grep"
+  },
+  {
+   "name": "gzip",
+   "version": "1.6-5ubuntu1.2",
+   "source": "gzip"
+  },
+  {
+   "name": "hostname",
+   "version": "3.20",
+   "source": "hostname"
+  },
+  {
+   "name": "init-system-helpers",
+   "version": "1.51",
+   "source": "init-system-helpers"
+  },
+  {
+   "name": "krb5-locales",
+   "version": "1.16-2ubuntu0.4",
+   "source": "krb5"
+  },
+  {
+   "name": "less",
+   "version": "487-0.1",
+   "source": "less"
+  },
+  {
+   "name": "libacl1",
+   "version": "2.2.52-3build1",
+   "source": "acl"
+  },
+  {
+   "name": "libapr1",
+   "version": "1.6.3-2",
+   "source": "apr"
+  },
+  {
+   "name": "libaprutil1",
+   "version": "1.6.1-2ubuntu0.1",
+   "source": "apr-util"
+  },
+  {
+   "name": "libaprutil1-dbd-sqlite3",
+   "version": "1.6.1-2ubuntu0.1",
+   "source": "apr-util"
+  },
+  {
+   "name": "libaprutil1-ldap",
+   "version": "1.6.1-2ubuntu0.1",
+   "source": "apr-util"
+  },
+  {
+   "name": "libapt-pkg5.0",
+   "version": "1.6.17",
+   "source": "apt"
+  },
+  {
+   "name": "libasn1-8-heimdal",
+   "version": "7.5.0+dfsg-1ubuntu0.4",
+   "source": "heimdal"
+  },
+  {
+   "name": "libattr1",
+   "version": "1:2.4.47-2build1",
+   "source": "attr"
+  },
+  {
+   "name": "libaudit-common",
+   "version": "1:2.8.2-1ubuntu1.1",
+   "source": "audit"
+  },
+  {
+   "name": "libaudit1",
+   "version": "1:2.8.2-1ubuntu1.1",
+   "source": "audit"
+  },
+  {
+   "name": "libb-hooks-op-check-perl",
+   "version": "0.22-1",
+   "source": "libb-hooks-op-check-perl"
+  },
+  {
+   "name": "libblkid1",
+   "version": "2.31.1-0.4ubuntu3.7",
+   "source": "util-linux"
+  },
+  {
+   "name": "libbsd0",
+   "version": "0.8.7-1ubuntu0.1",
+   "source": "libbsd"
+  },
+  {
+   "name": "libbz2-1.0",
+   "version": "1.0.6-8.1ubuntu0.2",
+   "source": "bzip2"
+  },
+  {
+   "name": "libc-bin",
+   "version": "2.27-3ubuntu1.6",
+   "source": "glibc"
+  },
+  {
+   "name": "libc6",
+   "version": "2.27-3ubuntu1.6",
+   "source": "glibc"
+  },
+  {
+   "name": "libcap-ng0",
+   "version": "0.7.7-3.1",
+   "source": "libcap-ng"
+  },
+  {
+   "name": "libcgi-application-perl",
+   "version": "4.50-4",
+   "source": "libcgi-application-perl"
+  },
+  {
+   "name": "libcgi-fast-perl",
+   "version": "1:2.13-1",
+   "source": "libcgi-fast-perl"
+  },
+  {
+   "name": "libcgi-pm-perl",
+   "version": "4.38-1",
+   "source": "libcgi-pm-perl"
+  },
+  {
+   "name": "libcgi-session-perl",
+   "version": "4.48-3",
+   "source": "libcgi-session-perl"
+  },
+  {
+   "name": "libclass-isa-perl",
+   "version": "0.36-5",
+   "source": "libclass-isa-perl"
+  },
+  {
+   "name": "libcom-err2",
+   "version": "1.44.1-1ubuntu1.4",
+   "source": "e2fsprogs"
+  },
+  {
+   "name": "libcommon-sense-perl",
+   "version": "3.74-2build2",
+   "source": "libcommon-sense-perl"
+  },
+  {
+   "name": "libcurl3-gnutls",
+   "version": "7.58.0-2ubuntu3.24",
+   "source": "curl"
+  },
+  {
+   "name": "libdb5.3",
+   "version": "5.3.28-13.1ubuntu1.1",
+   "source": "db5.3"
+  },
+  {
+   "name": "libdbd-pg-perl",
+   "version": "3.7.0-1",
+   "source": "libdbd-pg-perl"
+  },
+  {
+   "name": "libdbi-perl",
+   "version": "1.640-1ubuntu0.3",
+   "source": "libdbi-perl"
+  },
+  {
+   "name": "libdebconfclient0",
+   "version": "0.213ubuntu1",
+   "source": "cdebconf"
+  },
+  {
+   "name": "libdevel-callchecker-perl",
+   "version": "0.007-2build1",
+   "source": "libdevel-callchecker-perl"
+  },
+  {
+   "name": "libdynaloader-functions-perl",
+   "version": "0.003-1",
+   "source": "libdynaloader-functions-perl"
+  },
+  {
+   "name": "libedit2",
+   "version": "3.1-20170329-1",
+   "source": "libedit"
+  },
+  {
+   "name": "libencode-locale-perl",
+   "version": "1.05-1",
+   "source": "libencode-locale-perl"
+  },
+  {
+   "name": "liberror-perl",
+   "version": "0.17025-1",
+   "source": "liberror-perl"
+  },
+  {
+   "name": "libexpat1",
+   "version": "2.2.5-3ubuntu0.9",
+   "source": "expat"
+  },
+  {
+   "name": "libext2fs2",
+   "version": "1.44.1-1ubuntu1.4",
+   "source": "e2fsprogs"
+  },
+  {
+   "name": "libfcgi-perl",
+   "version": "0.78-2build1",
+   "source": "libfcgi-perl"
+  },
+  {
+   "name": "libfdisk1",
+   "version": "2.31.1-0.4ubuntu3.7",
+   "source": "util-linux"
+  },
+  {
+   "name": "libffi6",
+   "version": "3.2.1-8",
+   "source": "libffi"
+  },
+  {
+   "name": "libfreezethaw-perl",
+   "version": "0.5001-1",
+   "source": "libfreezethaw-perl"
+  },
+  {
+   "name": "libgcc1",
+   "version": "1:8.4.0-1ubuntu1~18.04",
+   "source": "gcc-8"
+  },
+  {
+   "name": "libgcrypt20",
+   "version": "1.8.1-4ubuntu1.3",
+   "source": "libgcrypt20"
+  },
+  {
+   "name": "libgdbm-compat4",
+   "version": "1.14.1-6",
+   "source": "gdbm"
+  },
+  {
+   "name": "libgdbm5",
+   "version": "1.14.1-6",
+   "source": "gdbm"
+  },
+  {
+   "name": "libgmp10",
+   "version": "2:6.1.2+dfsg-2ubuntu0.1",
+   "source": "gmp"
+  },
+  {
+   "name": "libgnutls30",
+   "version": "3.5.18-1ubuntu1.6",
+   "source": "gnutls28"
+  },
+  {
+   "name": "libgpg-error0",
+   "version": "1.27-6",
+   "source": "libgpg-error"
+  },
+  {
+   "name": "libgssapi-krb5-2",
+   "version": "1.16-2ubuntu0.4",
+   "source": "krb5"
+  },
+  {
+   "name": "libgssapi3-heimdal",
+   "version": "7.5.0+dfsg-1ubuntu0.4",
+   "source": "heimdal"
+  },
+  {
+   "name": "libhcrypto4-heimdal",
+   "version": "7.5.0+dfsg-1ubuntu0.4",
+   "source": "heimdal"
+  },
+  {
+   "name": "libheimbase1-heimdal",
+   "version": "7.5.0+dfsg-1ubuntu0.4",
+   "source": "heimdal"
+  },
+  {
+   "name": "libheimntlm0-heimdal",
+   "version": "7.5.0+dfsg-1ubuntu0.4",
+   "source": "heimdal"
+  },
+  {
+   "name": "libhogweed4",
+   "version": "3.4.1-0ubuntu0.18.04.1",
+   "source": "nettle"
+  },
+  {
+   "name": "libhtml-parser-perl",
+   "version": "3.72-3build1",
+   "source": "libhtml-parser-perl"
+  },
+  {
+   "name": "libhtml-tagset-perl",
+   "version": "3.20-3",
+   "source": "libhtml-tagset-perl"
+  },
+  {
+   "name": "libhtml-template-perl",
+   "version": "2.97-1",
+   "source": "libhtml-template-perl"
+  },
+  {
+   "name": "libhttp-date-perl",
+   "version": "6.02-1",
+   "source": "libhttp-date-perl"
+  },
+  {
+   "name": "libhttp-message-perl",
+   "version": "6.14-1",
+   "source": "libhttp-message-perl"
+  },
+  {
+   "name": "libhx509-5-heimdal",
+   "version": "7.5.0+dfsg-1ubuntu0.4",
+   "source": "heimdal"
+  },
+  {
+   "name": "libicu60",
+   "version": "60.2-3ubuntu3.2",
+   "source": "icu"
+  },
+  {
+   "name": "libidn2-0",
+   "version": "2.0.4-1.1ubuntu0.2",
+   "source": "libidn2"
+  },
+  {
+   "name": "libio-html-perl",
+   "version": "1.001-1",
+   "source": "libio-html-perl"
+  },
+  {
+   "name": "libio-socket-timeout-perl",
+   "version": "0.32-1",
+   "source": "libio-socket-timeout-perl"
+  },
+  {
+   "name": "libjemalloc1",
+   "version": "3.6.0-11",
+   "source": "jemalloc"
+  },
+  {
+   "name": "libjson-perl",
+   "version": "2.97001-1",
+   "source": "libjson-perl"
+  },
+  {
+   "name": "libjson-xs-perl",
+   "version": "3.040-1",
+   "source": "libjson-xs-perl"
+  },
+  {
+   "name": "libk5crypto3",
+   "version": "1.16-2ubuntu0.4",
+   "source": "krb5"
+  },
+  {
+   "name": "libkeyutils1",
+   "version": "1.5.9-9.2ubuntu2.1",
+   "source": "keyutils"
+  },
+  {
+   "name": "libkrb5-26-heimdal",
+   "version": "7.5.0+dfsg-1ubuntu0.4",
+   "source": "heimdal"
+  },
+  {
+   "name": "libkrb5-3",
+   "version": "1.16-2ubuntu0.4",
+   "source": "krb5"
+  },
+  {
+   "name": "libkrb5support0",
+   "version": "1.16-2ubuntu0.4",
+   "source": "krb5"
+  },
+  {
+   "name": "libldap-2.4-2",
+   "version": "2.4.45+dfsg-1ubuntu1.11",
+   "source": "openldap"
+  },
+  {
+   "name": "libldap-common",
+   "version": "2.4.45+dfsg-1ubuntu1.11",
+   "source": "openldap"
+  },
+  {
+   "name": "liblua5.2-0",
+   "version": "5.2.4-1.1build1",
+   "source": "lua5.2"
+  },
+  {
+   "name": "liblwp-mediatypes-perl",
+   "version": "6.02-1",
+   "source": "liblwp-mediatypes-perl"
+  },
+  {
+   "name": "liblz4-1",
+   "version": "0.0~r131-2ubuntu3.1",
+   "source": "lz4"
+  },
+  {
+   "name": "liblzma5",
+   "version": "5.2.2-1.3ubuntu0.1",
+   "source": "xz-utils"
+  },
+  {
+   "name": "libmagic-mgc",
+   "version": "1:5.32-2ubuntu0.4",
+   "source": "file"
+  },
+  {
+   "name": "libmagic1",
+   "version": "1:5.32-2ubuntu0.4",
+   "source": "file"
+  },
+  {
+   "name": "libmath-base36-perl",
+   "version": "0.14-1",
+   "source": "libmath-base36-perl"
+  },
+  {
+   "name": "libmodule-implementation-perl",
+   "version": "0.09-1",
+   "source": "libmodule-implementation-perl"
+  },
+  {
+   "name": "libmodule-runtime-perl",
+   "version": "0.016-1",
+   "source": "libmodule-runtime-perl"
+  },
+  {
+   "name": "libmount1",
+   "version": "2.31.1-0.4ubuntu3.7",
+   "source": "util-linux"
+  },
+  {
+   "name": "libncurses5",
+   "version": "6.1-1ubuntu1.18.04.1",
+   "source": "ncurses"
+  },
+  {
+   "name": "libncursesw5",
+   "version": "6.1-1ubuntu1.18.04.1",
+   "source": "ncurses"
+  },
+  {
+   "name": "libnettle6",
+   "version": "3.4.1-0ubuntu0.18.04.1",
+   "source": "nettle"
+  },
+  {
+   "name": "libnghttp2-14",
+   "version": "1.30.0-1ubuntu1",
+   "source": "nghttp2"
+  },
+  {
+   "name": "libossp-uuid-perl",
+   "version": "1.6.2-1.5build4",
+   "source": "ossp-uuid"
+  },
+  {
+   "name": "libossp-uuid16",
+   "version": "1.6.2-1.5build4",
+   "source": "ossp-uuid"
+  },
+  {
+   "name": "libp11-kit0",
+   "version": "0.23.9-2ubuntu0.1",
+   "source": "p11-kit"
+  },
+  {
+   "name": "libpam-modules",
+   "version": "1.1.8-3.6ubuntu2.18.04.6",
+   "source": "pam"
+  },
+  {
+   "name": "libpam-modules-bin",
+   "version": "1.1.8-3.6ubuntu2.18.04.6",
+   "source": "pam"
+  },
+  {
+   "name": "libpam-runtime",
+   "version": "1.1.8-3.6ubuntu2.18.04.6",
+   "source": "pam"
+  },
+  {
+   "name": "libpam0g",
+   "version": "1.1.8-3.6ubuntu2.18.04.6",
+   "source": "pam"
+  },
+  {
+   "name": "libparams-classify-perl",
+   "version": "0.015-1",
+   "source": "libparams-classify-perl"
+  },
+  {
+   "name": "libparams-validate-perl",
+   "version": "1.29-1",
+   "source": "libparams-validate-perl"
+  },
+  {
+   "name": "libpcre3",
+   "version": "2:8.39-9ubuntu0.1",
+   "source": "pcre3"
+  },
+  {
+   "name": "libperl5.26",
+   "version": "5.26.1-6ubuntu0.7",
+   "source": "perl"
+  },
+  {
+   "name": "libperlio-via-timeout-perl",
+   "version": "0.32-1",
+   "source": "libperlio-via-timeout-perl"
+  },
+  {
+   "name": "libpq5",
+   "version": "10.23-0ubuntu0.18.04.2",
+   "source": "postgresql-10"
+  },
+  {
+   "name": "libprocps6",
+   "version": "2:3.3.12-3ubuntu1.2",
+   "source": "procps"
+  },
+  {
+   "name": "libpsl5",
+   "version": "0.19.1-5build1",
+   "source": "libpsl"
+  },
+  {
+   "name": "libredis-perl",
+   "version": "2:1.9910-1",
+   "source": "libredis-perl"
+  },
+  {
+   "name": "libroken18-heimdal",
+   "version": "7.5.0+dfsg-1ubuntu0.4",
+   "source": "heimdal"
+  },
+  {
+   "name": "librtmp1",
+   "version": "2.4+20151223.gitfa8646d.1-1",
+   "source": "rtmpdump"
+  },
+  {
+   "name": "libsasl2-2",
+   "version": "2.1.27~101-g0780600+dfsg-3ubuntu2.4",
+   "source": "cyrus-sasl2"
+  },
+  {
+   "name": "libsasl2-modules",
+   "version": "2.1.27~101-g0780600+dfsg-3ubuntu2.4",
+   "source": "cyrus-sasl2"
+  },
+  {
+   "name": "libsasl2-modules-db",
+   "version": "2.1.27~101-g0780600+dfsg-3ubuntu2.4",
+   "source": "cyrus-sasl2"
+  },
+  {
+   "name": "libseccomp2",
+   "version": "2.5.1-1ubuntu1~18.04.2",
+   "source": "libseccomp"
+  },
+  {
+   "name": "libselinux1",
+   "version": "2.7-2build2",
+   "source": "libselinux"
+  },
+  {
+   "name": "libsemanage-common",
+   "version": "2.7-2build2",
+   "source": "libsemanage"
+  },
+  {
+   "name": "libsemanage1",
+   "version": "2.7-2build2",
+   "source": "libsemanage"
+  },
+  {
+   "name": "libsepol1",
+   "version": "2.7-1ubuntu0.1",
+   "source": "libsepol"
+  },
+  {
+   "name": "libsmartcols1",
+   "version": "2.31.1-0.4ubuntu3.7",
+   "source": "util-linux"
+  },
+  {
+   "name": "libsqlite3-0",
+   "version": "3.22.0-1ubuntu0.7",
+   "source": "sqlite3"
+  },
+  {
+   "name": "libss2",
+   "version": "1.44.1-1ubuntu1.4",
+   "source": "e2fsprogs"
+  },
+  {
+   "name": "libssl1.0.0",
+   "version": "1.0.2n-1ubuntu5.13",
+   "source": "openssl1.0"
+  },
+  {
+   "name": "libssl1.1",
+   "version": "1.1.1-1ubuntu2.1~18.04.23",
+   "source": "openssl"
+  },
+  {
+   "name": "libstdc++6",
+   "version": "8.4.0-1ubuntu1~18.04",
+   "source": "gcc-8"
+  },
+  {
+   "name": "libsystemd0",
+   "version": "237-3ubuntu10.57",
+   "source": "systemd"
+  },
+  {
+   "name": "libtasn1-6",
+   "version": "4.13-2",
+   "source": "libtasn1-6"
+  },
+  {
+   "name": "libtext-markdown-perl",
+   "version": "1.000031-2",
+   "source": "libtext-markdown-perl"
+  },
+  {
+   "name": "libtext-multimarkdown-perl",
+   "version": "1.000035-1",
+   "source": "libtext-multimarkdown-perl"
+  },
+  {
+   "name": "libtimedate-perl",
+   "version": "2.3000-2",
+   "source": "libtimedate-perl"
+  },
+  {
+   "name": "libtinfo5",
+   "version": "6.1-1ubuntu1.18.04.1",
+   "source": "ncurses"
+  },
+  {
+   "name": "libtry-tiny-perl",
+   "version": "0.30-1",
+   "source": "libtry-tiny-perl"
+  },
+  {
+   "name": "libtypes-serialiser-perl",
+   "version": "1.0-1",
+   "source": "libtypes-serialiser-perl"
+  },
+  {
+   "name": "libudev1",
+   "version": "237-3ubuntu10.57",
+   "source": "systemd"
+  },
+  {
+   "name": "libunistring2",
+   "version": "0.9.9-0ubuntu2",
+   "source": "libunistring"
+  },
+  {
+   "name": "liburi-perl",
+   "version": "1.73-1",
+   "source": "liburi-perl"
+  },
+  {
+   "name": "libuuid1",
+   "version": "2.31.1-0.4ubuntu3.7",
+   "source": "util-linux"
+  },
+  {
+   "name": "libwind0-heimdal",
+   "version": "7.5.0+dfsg-1ubuntu0.4",
+   "source": "heimdal"
+  },
+  {
+   "name": "libx11-6",
+   "version": "2:1.6.4-3ubuntu0.4",
+   "source": "libx11"
+  },
+  {
+   "name": "libx11-data",
+   "version": "2:1.6.4-3ubuntu0.4",
+   "source": "libx11"
+  },
+  {
+   "name": "libxau6",
+   "version": "1:1.0.8-1ubuntu1",
+   "source": "libxau"
+  },
+  {
+   "name": "libxcb1",
+   "version": "1.13-2~ubuntu18.04",
+   "source": "libxcb"
+  },
+  {
+   "name": "libxdmcp6",
+   "version": "1:1.1.2-3",
+   "source": "libxdmcp"
+  },
+  {
+   "name": "libxext6",
+   "version": "2:1.3.3-1",
+   "source": "libxext"
+  },
+  {
+   "name": "libxml2",
+   "version": "2.9.4+dfsg1-6.1ubuntu1.9",
+   "source": "libxml2"
+  },
+  {
+   "name": "libxmuu1",
+   "version": "2:1.1.2-2",
+   "source": "libxmu"
+  },
+  {
+   "name": "libzstd1",
+   "version": "1.3.3+dfsg-2ubuntu1.2",
+   "source": "libzstd"
+  },
+  {
+   "name": "login",
+   "version": "1:4.5-1ubuntu2.5",
+   "source": "shadow"
+  },
+  {
+   "name": "lsb-base",
+   "version": "9.20170808ubuntu1",
+   "source": "lsb"
+  },
+  {
+   "name": "mawk",
+   "version": "1.3.3-17ubuntu3",
+   "source": "mawk"
+  },
+  {
+   "name": "mime-support",
+   "version": "3.60ubuntu1",
+   "source": "mime-support"
+  },
+  {
+   "name": "mount",
+   "version": "2.31.1-0.4ubuntu3.7",
+   "source": "util-linux"
+  },
+  {
+   "name": "multiarch-support",
+   "version": "2.27-3ubuntu1.6",
+   "source": "glibc"
+  },
+  {
+   "name": "ncurses-base",
+   "version": "6.1-1ubuntu1.18.04.1",
+   "source": "ncurses"
+  },
+  {
+   "name": "ncurses-bin",
+   "version": "6.1-1ubuntu1.18.04.1",
+   "source": "ncurses"
+  },
+  {
+   "name": "netbase",
+   "version": "5.4",
+   "source": "netbase"
+  },
+  {
+   "name": "openssh-client",
+   "version": "1:7.6p1-4ubuntu0.7",
+   "source": "openssh"
+  },
+  {
+   "name": "openssl",
+   "version": "1.1.1-1ubuntu2.1~18.04.23",
+   "source": "openssl"
+  },
+  {
+   "name": "passwd",
+   "version": "1:4.5-1ubuntu2.5",
+   "source": "shadow"
+  },
+  {
+   "name": "patch",
+   "version": "2.7.6-2ubuntu1.1",
+   "source": "patch"
+  },
+  {
+   "name": "perl",
+   "version": "5.26.1-6ubuntu0.7",
+   "source": "perl"
+  },
+  {
+   "name": "perl-base",
+   "version": "5.26.1-6ubuntu0.7",
+   "source": "perl"
+  },
+  {
+   "name": "perl-modules-5.26",
+   "version": "5.26.1-6ubuntu0.7",
+   "source": "perl"
+  },
+  {
+   "name": "procps",
+   "version": "2:3.3.12-3ubuntu1.2",
+   "source": "procps"
+  },
+  {
+   "name": "publicsuffix",
+   "version": "20180223.1310-1",
+   "source": "publicsuffix"
+  },
+  {
+   "name": "redis-server",
+   "version": "5:4.0.9-1ubuntu0.2",
+   "source": "redis"
+  },
+  {
+   "name": "redis-tools",
+   "version": "5:4.0.9-1ubuntu0.2",
+   "source": "redis"
+  },
+  {
+   "name": "sed",
+   "version": "4.4-2",
+   "source": "sed"
+  },
+  {
+   "name": "sensible-utils",
+   "version": "0.0.12",
+   "source": "sensible-utils"
+  },
+  {
+   "name": "ssl-cert",
+   "version": "1.0.39",
+   "source": "ssl-cert"
+  },
+  {
+   "name": "sysvinit-utils",
+   "version": "2.88dsf-59.10ubuntu1",
+   "source": "sysvinit"
+  },
+  {
+   "name": "tar",
+   "version": "1.29b-2ubuntu0.4",
+   "source": "tar"
+  },
+  {
+   "name": "ubuntu-keyring",
+   "version": "2018.09.18.1~18.04.2",
+   "source": "ubuntu-keyring"
+  },
+  {
+   "name": "util-linux",
+   "version": "2.31.1-0.4ubuntu3.7",
+   "source": "util-linux"
+  },
+  {
+   "name": "xauth",
+   "version": "1:1.0.10-1",
+   "source": "xauth"
+  },
+  {
+   "name": "xz-utils",
+   "version": "5.2.2-1.3ubuntu0.1",
+   "source": "xz-utils"
+  },
+  {
+   "name": "zlib1g",
+   "version": "1:1.2.11.dfsg-0ubuntu2.2",
+   "source": "zlib"
+  }
+ ],
+ "PackagesListed": true
+}

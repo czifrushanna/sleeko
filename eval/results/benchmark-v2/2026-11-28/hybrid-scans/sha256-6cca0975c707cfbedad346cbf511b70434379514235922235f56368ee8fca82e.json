@@ -1,0 +1,297 @@
+{
+ "Result": {
+  "Vulnerabilities": [
+   {
+    "ID": "CVE-2018-0734",
+    "Package": "openssl",
+    "InstalledVersion": "1.0.2o-3.ph2",
+    "FixedVersion": "1.0.2q-1.ph2",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2018-0735",
+    "Package": "openssl",
+    "InstalledVersion": "1.0.2o-3.ph2",
+    "FixedVersion": "1.0.2q-1.ph2",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2018-5407",
+    "Package": "openssl",
+    "InstalledVersion": "1.0.2o-3.ph2",
+    "FixedVersion": "1.0.2q-1.ph2",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2019-1547",
+    "Package": "openssl",
+    "InstalledVersion": "1.0.2o-3.ph2",
+    "FixedVersion": "1.0.2t-1.ph2",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2019-1551",
+    "Package": "openssl",
+    "InstalledVersion": "1.0.2o-3.ph2",
+    "FixedVersion": "1.0.2u-2.ph2",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2019-1563",
+    "Package": "openssl",
+    "InstalledVersion": "1.0.2o-3.ph2",
+    "FixedVersion": "1.0.2t-1.ph2",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2020-1968",
+    "Package": "openssl",
+    "InstalledVersion": "1.0.2o-3.ph2",
+    "FixedVersion": "1.0.2w-1.ph2",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2020-1971",
+    "Package": "openssl",
+    "InstalledVersion": "1.0.2o-3.ph2",
+    "FixedVersion": "1.0.2w-2.ph2",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2021-23839",
+    "Package": "openssl",
+    "InstalledVersion": "1.0.2o-3.ph2",
+    "FixedVersion": "1.0.2y-1.ph2",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2021-23840",
+    "Package": "openssl",
+    "InstalledVersion": "1.0.2o-3.ph2",
+    "FixedVersion": "1.0.2y-1.ph2",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2021-23841",
+    "Package": "openssl",
+    "InstalledVersion": "1.0.2o-3.ph2",
+    "FixedVersion": "1.0.2y-1.ph2",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2021-3712",
+    "Package": "openssl",
+    "InstalledVersion": "1.0.2o-3.ph2",
+    "FixedVersion": "1.0.2za-1.ph2",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2021-4160",
+    "Package": "openssl",
+    "InstalledVersion": "1.0.2o-3.ph2",
+    "FixedVersion": "1.0.2zc-1.ph2",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2022-0778",
+    "Package": "openssl",
+    "InstalledVersion": "1.0.2o-3.ph2",
+    "FixedVersion": "1.0.2za-2.ph2",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2022-1292",
+    "Package": "openssl",
+    "InstalledVersion": "1.0.2o-3.ph2",
+    "FixedVersion": "1.0.2ze-1.ph2",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2022-2068",
+    "Package": "openssl",
+    "InstalledVersion": "1.0.2o-3.ph2",
+    "FixedVersion": "1.0.2ze-2.ph2",
+    "Severity": 3
+   }
+  ]
+ },
+ "OS": "photon 2.0",
+ "EOSL": true,
+ "Packages": [
+  {
+   "name": "bash",
+   "version": "4.4.18-1.ph2",
+   "source": "bash"
+  },
+  {
+   "name": "bzip2-libs",
+   "version": "1.0.6-10.ph2",
+   "source": "bzip2"
+  },
+  {
+   "name": "ca-certificates",
+   "version": "20190521-1.ph2",
+   "source": "ca-certificates"
+  },
+  {
+   "name": "ca-certificates-pki",
+   "version": "20190521-1.ph2",
+   "source": "ca-certificates"
+  },
+  {
+   "name": "curl",
+   "version": "7.86.0-3.ph2",
+   "source": "curl"
+  },
+  {
+   "name": "curl-libs",
+   "version": "7.86.0-3.ph2",
+   "source": "curl"
+  },
+  {
+   "name": "e2fsprogs-libs",
+   "version": "1.43.4-5.ph2",
+   "source": "e2fsprogs"
+  },
+  {
+   "name": "elfutils-libelf",
+   "version": "0.176-1.ph2",
+   "source": "elfutils"
+  },
+  {
+   "name": "expat-libs",
+   "version": "2.2.9-10.ph2",
+   "source": "expat"
+  },
+  {
+   "name": "filesystem",
+   "version": "1.1-3.ph2",
+   "source": "filesystem"
+  },
+  {
+   "name": "glibc",
+   "version": "2.26-28.ph2",
+   "source": "glibc"
+  },
+  {
+   "name": "gpg-pubkey",
+   "version": "66fd4949-4803fe57"
+  },
+  {
+   "name": "hawkey",
+   "version": "2017.1-7.ph2",
+   "source": "hawkey"
+  },
+  {
+   "name": "krb5",
+   "version": "1.17-2.ph2",
+   "source": "krb5"
+  },
+  {
+   "name": "libcap",
+   "version": "2.25-7.ph2",
+   "source": "libcap"
+  },
+  {
+   "name": "libdb",
+   "version": "5.3.28-1.ph2",
+   "source": "libdb"
+  },
+  {
+   "name": "libgcc",
+   "version": "6.3.0-7.ph2",
+   "source": "gcc"
+  },
+  {
+   "name": "libsolv",
+   "version": "0.6.26-6.ph2",
+   "source": "libsolv"
+  },
+  {
+   "name": "libssh2",
+   "version": "1.9.0-2.ph2",
+   "source": "libssh2"
+  },
+  {
+   "name": "lua",
+   "version": "5.3.4-3.ph2",
+   "source": "lua"
+  },
+  {
+   "name": "ncurses-libs",
+   "version": "6.1-3.ph2",
+   "source": "ncurses"
+  },
+  {
+   "name": "nspr",
+   "version": "4.21-1.ph2",
+   "source": "nspr"
+  },
+  {
+   "name": "nss-libs",
+   "version": "3.44-6.ph2",
+   "source": "nss"
+  },
+  {
+   "name": "openssl",
+   "version": "1.0.2o-3.ph2",
+   "source": "openssl"
+  },
+  {
+   "name": "photon-release",
+   "version": "2.0-2.ph2",
+   "source": "photon-release"
+  },
+  {
+   "name": "photon-repos",
+   "version": "2.0-3.ph2",
+   "source": "photon-repos"
+  },
+  {
+   "name": "popt",
+   "version": "1.16-5.ph2",
+   "source": "popt"
+  },
+  {
+   "name": "readline",
+   "version": "7.0-2.ph2",
+   "source": "readline"
+  },
+  {
+   "name": "rpm-libs",
+   "version": "4.14.2-4.ph2",
+   "source": "rpm"
+  },
+  {
+   "name": "sqlite-libs",
+   "version": "3.32.1-3.ph2",
+   "source": "sqlite"
+  },
+  {
+   "name": "tdnf",
+   "version": "1.2.3-14.ph2",
+   "source": "tdnf"
+  },
+  {
+   "name": "tdnf-cli-libs",
+   "version": "1.2.3-14.ph2",
+   "source": "tdnf"
+  },
+  {
+   "name": "toybox",
+   "version": "0.7.3-7.ph2",
+   "source": "toybox"
+  },
+  {
+   "name": "xz-libs",
+   "version": "5.2.3-3.ph2",
+   "source": "xz"
+  },
+  {
+   "name": "zlib",
+   "version": "1.2.11-3.ph2",
+   "source": "zlib"
+  }
+ ],
+ "PackagesListed": true
+}

@@ -1,0 +1,631 @@
+{
+ "Result": {
+  "Vulnerabilities": [
+   {
+    "ID": "CVE-2016-7954",
+    "Package": "bundler",
+    "InstalledVersion": "1.17.2",
+    "FixedVersion": "\u003e= 2.0.0",
+    "Severity": 4
+   },
+   {
+    "ID": "CVE-2019-12900",
+    "Package": "bzip2",
+    "InstalledVersion": "1.0.6-r6",
+    "FixedVersion": "1.0.6-r7",
+    "Severity": 4
+   },
+   {
+    "ID": "CVE-2019-3881",
+    "Package": "bundler",
+    "InstalledVersion": "1.17.2",
+    "FixedVersion": "\u003e= 2.1.0",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2020-10663",
+    "Package": "json",
+    "InstalledVersion": "2.1.0",
+    "FixedVersion": "\u003e= 2.3.0",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2020-25613",
+    "Package": "webrick",
+    "InstalledVersion": "1.4.2",
+    "FixedVersion": "\u003e= 1.6.1",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2020-36327",
+    "Package": "bundler",
+    "InstalledVersion": "1.17.2",
+    "FixedVersion": "= 2.2.10, \u003e= 2.2.18",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2020-8130",
+    "Package": "rake",
+    "InstalledVersion": "12.3.2",
+    "FixedVersion": "\u003e= 12.3.3",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2021-28965",
+    "Package": "rexml",
+    "InstalledVersion": "3.1.9",
+    "FixedVersion": "~\u003e 3.1.9.1, ~\u003e 3.2.3.1, \u003e= 3.2.5",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2021-31799",
+    "Package": "rdoc",
+    "InstalledVersion": "6.1.0",
+    "FixedVersion": "~\u003e 6.1.2.1, ~\u003e 6.2.1.1, \u003e= 6.3.1",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2021-41817",
+    "Package": "date",
+    "InstalledVersion": "1.0.0",
+    "FixedVersion": "~\u003e 2.0.1, ~\u003e 3.0.2, ~\u003e 3.1.2, \u003e= 3.2.1",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2021-43809",
+    "Package": "bundler",
+    "InstalledVersion": "1.17.2",
+    "FixedVersion": "\u003e= 2.2.33",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2024-27280",
+    "Package": "stringio",
+    "InstalledVersion": "0.0.2",
+    "FixedVersion": "\u003e= 3.0.1.1",
+    "Severity": 4
+   },
+   {
+    "ID": "CVE-2024-27281",
+    "Package": "rdoc",
+    "InstalledVersion": "6.1.0",
+    "FixedVersion": "~\u003e 6.3.4, \u003e= 6.3.4.1, ~\u003e 6.4.1, \u003e= 6.4.1.1, \u003e= 6.5.1.1",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2024-35176",
+    "Package": "rexml",
+    "InstalledVersion": "3.1.9",
+    "FixedVersion": "\u003e= 3.2.7",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2024-39908",
+    "Package": "rexml",
+    "InstalledVersion": "3.1.9",
+    "FixedVersion": "\u003e= 3.3.2",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2024-41123",
+    "Package": "rexml",
+    "InstalledVersion": "3.1.9",
+    "FixedVersion": "\u003e= 3.3.3",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2024-41946",
+    "Package": "rexml",
+    "InstalledVersion": "3.1.9",
+    "FixedVersion": "\u003e= 3.3.3",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2024-43398",
+    "Package": "rexml",
+    "InstalledVersion": "3.1.9",
+    "FixedVersion": "\u003e= 3.3.6",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2024-49761",
+    "Package": "rexml",
+    "InstalledVersion": "3.1.9",
+    "FixedVersion": "\u003e= 3.3.9",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2025-6442",
+    "Package": "webrick",
+    "InstalledVersion": "1.4.2",
+    "FixedVersion": "\u003e= 1.8.2",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-27820",
+    "Package": "zlib",
+    "InstalledVersion": "1.0.0",
+    "FixedVersion": "~\u003e 3.0.1, ~\u003e 3.1.2, \u003e= 3.2.3",
+    "Severity": 4
+   }
+  ]
+ },
+ "OS": "alpine 3.8.2",
+ "EOSL": true,
+ "Packages": [
+  {
+   "name": ".ruby-rundeps",
+   "version": "0"
+  },
+  {
+   "name": "alpine-baselayout",
+   "version": "3.1.0-r0",
+   "source": "alpine-baselayout"
+  },
+  {
+   "name": "alpine-keys",
+   "version": "2.1-r1",
+   "source": "alpine-keys"
+  },
+  {
+   "name": "apk-tools",
+   "version": "2.10.1-r0",
+   "source": "apk-tools"
+  },
+  {
+   "name": "binutils",
+   "version": "2.30-r6",
+   "source": "binutils"
+  },
+  {
+   "name": "build-base",
+   "version": "0.5-r1",
+   "source": "build-base"
+  },
+  {
+   "name": "busybox",
+   "version": "1.28.4-r3",
+   "source": "busybox"
+  },
+  {
+   "name": "bzip2",
+   "version": "1.0.6-r6",
+   "source": "bzip2"
+  },
+  {
+   "name": "ca-certificates",
+   "version": "20171114-r3",
+   "source": "ca-certificates"
+  },
+  {
+   "name": "expat",
+   "version": "2.2.8-r0",
+   "source": "expat"
+  },
+  {
+   "name": "file",
+   "version": "5.32-r2",
+   "source": "file"
+  },
+  {
+   "name": "fortify-headers",
+   "version": "0.9-r0",
+   "source": "fortify-headers"
+  },
+  {
+   "name": "g++",
+   "version": "6.4.0-r9",
+   "source": "gcc"
+  },
+  {
+   "name": "gcc",
+   "version": "6.4.0-r9",
+   "source": "gcc"
+  },
+  {
+   "name": "gdbm",
+   "version": "1.13-r1",
+   "source": "gdbm"
+  },
+  {
+   "name": "git",
+   "version": "2.18.4-r0",
+   "source": "git"
+  },
+  {
+   "name": "gmp",
+   "version": "6.1.2-r1",
+   "source": "gmp"
+  },
+  {
+   "name": "isl",
+   "version": "0.18-r0",
+   "source": "isl"
+  },
+  {
+   "name": "libatomic",
+   "version": "6.4.0-r9",
+   "source": "gcc"
+  },
+  {
+   "name": "libc-dev",
+   "version": "0.7.1-r0",
+   "source": "libc-dev"
+  },
+  {
+   "name": "libc-utils",
+   "version": "0.7.1-r0",
+   "source": "libc-dev"
+  },
+  {
+   "name": "libcurl",
+   "version": "7.61.1-r3",
+   "source": "curl"
+  },
+  {
+   "name": "libffi",
+   "version": "3.2.1-r4",
+   "source": "libffi"
+  },
+  {
+   "name": "libffi-dev",
+   "version": "3.2.1-r4",
+   "source": "libffi"
+  },
+  {
+   "name": "libgcc",
+   "version": "6.4.0-r9",
+   "source": "gcc"
+  },
+  {
+   "name": "libgomp",
+   "version": "6.4.0-r9",
+   "source": "gcc"
+  },
+  {
+   "name": "libintl",
+   "version": "0.19.8.1-r2",
+   "source": "gettext"
+  },
+  {
+   "name": "libmagic",
+   "version": "5.32-r2",
+   "source": "file"
+  },
+  {
+   "name": "libproc",
+   "version": "3.3.15-r0",
+   "source": "procps"
+  },
+  {
+   "name": "libressl2.7-libcrypto",
+   "version": "2.7.4-r0",
+   "source": "libressl"
+  },
+  {
+   "name": "libressl2.7-libssl",
+   "version": "2.7.4-r0",
+   "source": "libressl"
+  },
+  {
+   "name": "libressl2.7-libtls",
+   "version": "2.7.4-r0",
+   "source": "libressl"
+  },
+  {
+   "name": "libssh2",
+   "version": "1.9.0-r1",
+   "source": "libssh2"
+  },
+  {
+   "name": "libstdc++",
+   "version": "6.4.0-r9",
+   "source": "gcc"
+  },
+  {
+   "name": "make",
+   "version": "4.2.1-r2",
+   "source": "make"
+  },
+  {
+   "name": "mpc1",
+   "version": "1.0.3-r1",
+   "source": "mpc1"
+  },
+  {
+   "name": "mpfr3",
+   "version": "3.1.5-r1",
+   "source": "mpfr3"
+  },
+  {
+   "name": "musl",
+   "version": "1.1.19-r11",
+   "source": "musl"
+  },
+  {
+   "name": "musl-dev",
+   "version": "1.1.19-r11",
+   "source": "musl"
+  },
+  {
+   "name": "musl-utils",
+   "version": "1.1.19-r11",
+   "source": "musl"
+  },
+  {
+   "name": "ncurses-libs",
+   "version": "6.1_p20180818-r1",
+   "source": "ncurses"
+  },
+  {
+   "name": "ncurses-terminfo",
+   "version": "6.1_p20180818-r1",
+   "source": "ncurses"
+  },
+  {
+   "name": "ncurses-terminfo-base",
+   "version": "6.1_p20180818-r1",
+   "source": "ncurses"
+  },
+  {
+   "name": "nghttp2-libs",
+   "version": "1.39.2-r0",
+   "source": "nghttp2"
+  },
+  {
+   "name": "pcre2",
+   "version": "10.31-r0",
+   "source": "pcre2"
+  },
+  {
+   "name": "pkgconf",
+   "version": "1.5.3-r0",
+   "source": "pkgconf"
+  },
+  {
+   "name": "procps",
+   "version": "3.3.15-r0",
+   "source": "procps"
+  },
+  {
+   "name": "readline",
+   "version": "7.0.003-r0",
+   "source": "readline"
+  },
+  {
+   "name": "scanelf",
+   "version": "1.2.3-r0",
+   "source": "pax-utils"
+  },
+  {
+   "name": "ssl_client",
+   "version": "1.28.4-r3",
+   "source": "busybox"
+  },
+  {
+   "name": "yaml",
+   "version": "0.1.7-r0",
+   "source": "yaml"
+  },
+  {
+   "name": "yaml-dev",
+   "version": "0.1.7-r0",
+   "source": "yaml"
+  },
+  {
+   "name": "zlib",
+   "version": "1.2.11-r1",
+   "source": "zlib"
+  },
+  {
+   "name": "zlib-dev",
+   "version": "1.2.11-r1",
+   "source": "zlib"
+  },
+  {
+   "name": "ast",
+   "version": "2.4.3"
+  },
+  {
+   "name": "bigdecimal",
+   "version": "1.4.1"
+  },
+  {
+   "name": "bundler",
+   "version": "1.17.2"
+  },
+  {
+   "name": "cmath",
+   "version": "1.0.0"
+  },
+  {
+   "name": "codeclimate-engine-rb",
+   "version": "0.4.2"
+  },
+  {
+   "name": "csv",
+   "version": "3.0.2"
+  },
+  {
+   "name": "date",
+   "version": "1.0.0"
+  },
+  {
+   "name": "dbm",
+   "version": "1.0.0"
+  },
+  {
+   "name": "did_you_mean",
+   "version": "1.3.0"
+  },
+  {
+   "name": "e2mmap",
+   "version": "0.1.0"
+  },
+  {
+   "name": "etc",
+   "version": "1.0.1"
+  },
+  {
+   "name": "fcntl",
+   "version": "1.0.0"
+  },
+  {
+   "name": "fiddle",
+   "version": "1.0.0"
+  },
+  {
+   "name": "fileutils",
+   "version": "1.1.0"
+  },
+  {
+   "name": "forwardable",
+   "version": "1.2.0"
+  },
+  {
+   "name": "gdbm",
+   "version": "2.0.0"
+  },
+  {
+   "name": "io-console",
+   "version": "0.4.7"
+  },
+  {
+   "name": "ipaddr",
+   "version": "1.2.2"
+  },
+  {
+   "name": "irb",
+   "version": "1.0.0"
+  },
+  {
+   "name": "json",
+   "version": "2.1.0"
+  },
+  {
+   "name": "kwalify",
+   "version": "0.7.2"
+  },
+  {
+   "name": "logger",
+   "version": "1.3.0"
+  },
+  {
+   "name": "matrix",
+   "version": "0.1.0"
+  },
+  {
+   "name": "minitest",
+   "version": "5.11.3"
+  },
+  {
+   "name": "mutex_m",
+   "version": "0.1.0"
+  },
+  {
+   "name": "net-telnet",
+   "version": "0.2.0"
+  },
+  {
+   "name": "openssl",
+   "version": "2.1.2"
+  },
+  {
+   "name": "ostruct",
+   "version": "0.1.0"
+  },
+  {
+   "name": "parser",
+   "version": "3.0.3.2"
+  },
+  {
+   "name": "power_assert",
+   "version": "1.1.3"
+  },
+  {
+   "name": "prime",
+   "version": "0.1.0"
+  },
+  {
+   "name": "psych",
+   "version": "3.1.0"
+  },
+  {
+   "name": "psych",
+   "version": "3.3.4"
+  },
+  {
+   "name": "rainbow",
+   "version": "3.1.1"
+  },
+  {
+   "name": "rake",
+   "version": "12.3.2"
+  },
+  {
+   "name": "rake",
+   "version": "13.4.2"
+  },
+  {
+   "name": "rdoc",
+   "version": "6.1.0"
+  },
+  {
+   "name": "rexml",
+   "version": "3.1.9"
+  },
+  {
+   "name": "rss",
+   "version": "0.2.7"
+  },
+  {
+   "name": "scanf",
+   "version": "1.0.0"
+  },
+  {
+   "name": "sdbm",
+   "version": "1.0.0"
+  },
+  {
+   "name": "shell",
+   "version": "0.7"
+  },
+  {
+   "name": "stringio",
+   "version": "0.0.2"
+  },
+  {
+   "name": "strscan",
+   "version": "1.0.0"
+  },
+  {
+   "name": "sync",
+   "version": "0.5.0"
+  },
+  {
+   "name": "test-unit",
+   "version": "3.2.9"
+  },
+  {
+   "name": "thwait",
+   "version": "0.1.0"
+  },
+  {
+   "name": "tracer",
+   "version": "0.1.0"
+  },
+  {
+   "name": "webrick",
+   "version": "1.4.2"
+  },
+  {
+   "name": "xmlrpc",
+   "version": "0.3.0"
+  },
+  {
+   "name": "zlib",
+   "version": "1.0.0"
+  }
+ ],
+ "PackagesListed": true
+}

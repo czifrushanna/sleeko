@@ -1,0 +1,7765 @@
+{
+ "Result": {
+  "Vulnerabilities": [
+   {
+    "ID": "CVE-2013-7445",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2015-8553",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.168-1+deb9u5",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2016-2779",
+    "Package": "bsdutils",
+    "InstalledVersion": "1:2.29.2-1+deb9u1",
+    "FixedVersion": "",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2016-2779",
+    "Package": "libblkid1",
+    "InstalledVersion": "2.29.2-1+deb9u1",
+    "FixedVersion": "",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2016-2779",
+    "Package": "libfdisk1",
+    "InstalledVersion": "2.29.2-1+deb9u1",
+    "FixedVersion": "",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2016-2779",
+    "Package": "libmount1",
+    "InstalledVersion": "2.29.2-1+deb9u1",
+    "FixedVersion": "",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2016-2779",
+    "Package": "libsmartcols1",
+    "InstalledVersion": "2.29.2-1+deb9u1",
+    "FixedVersion": "",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2016-2779",
+    "Package": "libuuid1",
+    "InstalledVersion": "2.29.2-1+deb9u1",
+    "FixedVersion": "",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2016-2779",
+    "Package": "mount",
+    "InstalledVersion": "2.29.2-1+deb9u1",
+    "FixedVersion": "",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2016-2779",
+    "Package": "util-linux",
+    "InstalledVersion": "2.29.2-1+deb9u1",
+    "FixedVersion": "",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2016-2781",
+    "Package": "coreutils",
+    "InstalledVersion": "8.26-3",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2016-9318",
+    "Package": "libxml2",
+    "InstalledVersion": "2.9.4+dfsg1-2.2+deb9u2",
+    "FixedVersion": "2.9.4+dfsg1-2.2+deb9u6",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2017-1000408",
+    "Package": "libc-bin",
+    "InstalledVersion": "2.24-11+deb9u3",
+    "FixedVersion": "2.24-11+deb9u4",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2017-1000408",
+    "Package": "libc-dev-bin",
+    "InstalledVersion": "2.24-11+deb9u3",
+    "FixedVersion": "2.24-11+deb9u4",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2017-1000408",
+    "Package": "libc6",
+    "InstalledVersion": "2.24-11+deb9u3",
+    "FixedVersion": "2.24-11+deb9u4",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2017-1000408",
+    "Package": "libc6-dev",
+    "InstalledVersion": "2.24-11+deb9u3",
+    "FixedVersion": "2.24-11+deb9u4",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2017-1000408",
+    "Package": "multiarch-support",
+    "InstalledVersion": "2.24-11+deb9u3",
+    "FixedVersion": "2.24-11+deb9u4",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2017-1000409",
+    "Package": "libc-bin",
+    "InstalledVersion": "2.24-11+deb9u3",
+    "FixedVersion": "2.24-11+deb9u4",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2017-1000409",
+    "Package": "libc-dev-bin",
+    "InstalledVersion": "2.24-11+deb9u3",
+    "FixedVersion": "2.24-11+deb9u4",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2017-1000409",
+    "Package": "libc6",
+    "InstalledVersion": "2.24-11+deb9u3",
+    "FixedVersion": "2.24-11+deb9u4",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2017-1000409",
+    "Package": "libc6-dev",
+    "InstalledVersion": "2.24-11+deb9u3",
+    "FixedVersion": "2.24-11+deb9u4",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2017-1000409",
+    "Package": "multiarch-support",
+    "InstalledVersion": "2.24-11+deb9u3",
+    "FixedVersion": "2.24-11+deb9u4",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2017-11462",
+    "Package": "libgssapi-krb5-2",
+    "InstalledVersion": "1.15-1+deb9u1",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2017-11462",
+    "Package": "libk5crypto3",
+    "InstalledVersion": "1.15-1+deb9u1",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2017-11462",
+    "Package": "libkrb5-3",
+    "InstalledVersion": "1.15-1+deb9u1",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2017-11462",
+    "Package": "libkrb5support0",
+    "InstalledVersion": "1.15-1+deb9u1",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2017-12424",
+    "Package": "login",
+    "InstalledVersion": "1:4.4-4.1",
+    "FixedVersion": "1:4.4-4.1+deb9u1",
+    "Severity": 4
+   },
+   {
+    "ID": "CVE-2017-12424",
+    "Package": "passwd",
+    "InstalledVersion": "1:4.4-4.1",
+    "FixedVersion": "1:4.4-4.1+deb9u1",
+    "Severity": 4
+   },
+   {
+    "ID": "CVE-2017-12448",
+    "Package": "binutils",
+    "InstalledVersion": "2.28-5",
+    "FixedVersion": "",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2017-12449",
+    "Package": "binutils",
+    "InstalledVersion": "2.28-5",
+    "FixedVersion": "",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2017-12450",
+    "Package": "binutils",
+    "InstalledVersion": "2.28-5",
+    "FixedVersion": "",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2017-12451",
+    "Package": "binutils",
+    "InstalledVersion": "2.28-5",
+    "FixedVersion": "",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2017-12452",
+    "Package": "binutils",
+    "InstalledVersion": "2.28-5",
+    "FixedVersion": "",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2017-12453",
+    "Package": "binutils",
+    "InstalledVersion": "2.28-5",
+    "FixedVersion": "",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2017-12454",
+    "Package": "binutils",
+    "InstalledVersion": "2.28-5",
+    "FixedVersion": "",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2017-12455",
+    "Package": "binutils",
+    "InstalledVersion": "2.28-5",
+    "FixedVersion": "",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2017-12456",
+    "Package": "binutils",
+    "InstalledVersion": "2.28-5",
+    "FixedVersion": "",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2017-12457",
+    "Package": "binutils",
+    "InstalledVersion": "2.28-5",
+    "FixedVersion": "",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2017-12458",
+    "Package": "binutils",
+    "InstalledVersion": "2.28-5",
+    "FixedVersion": "",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2017-12459",
+    "Package": "binutils",
+    "InstalledVersion": "2.28-5",
+    "FixedVersion": "",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2017-12799",
+    "Package": "binutils",
+    "InstalledVersion": "2.28-5",
+    "FixedVersion": "",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2017-12967",
+    "Package": "binutils",
+    "InstalledVersion": "2.28-5",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2017-13710",
+    "Package": "binutils",
+    "InstalledVersion": "2.28-5",
+    "FixedVersion": "",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2017-13757",
+    "Package": "binutils",
+    "InstalledVersion": "2.28-5",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2017-14062",
+    "Package": "libidn11",
+    "InstalledVersion": "1.33-1",
+    "FixedVersion": "1.33-1+deb9u1",
+    "Severity": 4
+   },
+   {
+    "ID": "CVE-2017-14128",
+    "Package": "binutils",
+    "InstalledVersion": "2.28-5",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2017-14129",
+    "Package": "binutils",
+    "InstalledVersion": "2.28-5",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2017-14130",
+    "Package": "binutils",
+    "InstalledVersion": "2.28-5",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2017-14333",
+    "Package": "binutils",
+    "InstalledVersion": "2.28-5",
+    "FixedVersion": "",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2017-14529",
+    "Package": "binutils",
+    "InstalledVersion": "2.28-5",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2017-14729",
+    "Package": "binutils",
+    "InstalledVersion": "2.28-5",
+    "FixedVersion": "",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2017-14745",
+    "Package": "binutils",
+    "InstalledVersion": "2.28-5",
+    "FixedVersion": "",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2017-14930",
+    "Package": "binutils",
+    "InstalledVersion": "2.28-5",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2017-14932",
+    "Package": "binutils",
+    "InstalledVersion": "2.28-5",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2017-14933",
+    "Package": "binutils",
+    "InstalledVersion": "2.28-5",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2017-14934",
+    "Package": "binutils",
+    "InstalledVersion": "2.28-5",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2017-14938",
+    "Package": "binutils",
+    "InstalledVersion": "2.28-5",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2017-14939",
+    "Package": "binutils",
+    "InstalledVersion": "2.28-5",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2017-14940",
+    "Package": "binutils",
+    "InstalledVersion": "2.28-5",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2017-14974",
+    "Package": "binutils",
+    "InstalledVersion": "2.28-5",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2017-15020",
+    "Package": "binutils",
+    "InstalledVersion": "2.28-5",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2017-15021",
+    "Package": "binutils",
+    "InstalledVersion": "2.28-5",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2017-15022",
+    "Package": "binutils",
+    "InstalledVersion": "2.28-5",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2017-15023",
+    "Package": "binutils",
+    "InstalledVersion": "2.28-5",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2017-15024",
+    "Package": "binutils",
+    "InstalledVersion": "2.28-5",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2017-15025",
+    "Package": "binutils",
+    "InstalledVersion": "2.28-5",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2017-15225",
+    "Package": "binutils",
+    "InstalledVersion": "2.28-5",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2017-15670",
+    "Package": "libc-bin",
+    "InstalledVersion": "2.24-11+deb9u3",
+    "FixedVersion": "2.24-11+deb9u4",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2017-15670",
+    "Package": "libc-dev-bin",
+    "InstalledVersion": "2.24-11+deb9u3",
+    "FixedVersion": "2.24-11+deb9u4",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2017-15670",
+    "Package": "libc6",
+    "InstalledVersion": "2.24-11+deb9u3",
+    "FixedVersion": "2.24-11+deb9u4",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2017-15670",
+    "Package": "libc6-dev",
+    "InstalledVersion": "2.24-11+deb9u3",
+    "FixedVersion": "2.24-11+deb9u4",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2017-15670",
+    "Package": "multiarch-support",
+    "InstalledVersion": "2.24-11+deb9u3",
+    "FixedVersion": "2.24-11+deb9u4",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2017-15671",
+    "Package": "libc-bin",
+    "InstalledVersion": "2.24-11+deb9u3",
+    "FixedVersion": "2.24-11+deb9u4",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2017-15671",
+    "Package": "libc-dev-bin",
+    "InstalledVersion": "2.24-11+deb9u3",
+    "FixedVersion": "2.24-11+deb9u4",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2017-15671",
+    "Package": "libc6",
+    "InstalledVersion": "2.24-11+deb9u3",
+    "FixedVersion": "2.24-11+deb9u4",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2017-15671",
+    "Package": "libc6-dev",
+    "InstalledVersion": "2.24-11+deb9u3",
+    "FixedVersion": "2.24-11+deb9u4",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2017-15671",
+    "Package": "multiarch-support",
+    "InstalledVersion": "2.24-11+deb9u3",
+    "FixedVersion": "2.24-11+deb9u4",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2017-15804",
+    "Package": "libc-bin",
+    "InstalledVersion": "2.24-11+deb9u3",
+    "FixedVersion": "2.24-11+deb9u4",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2017-15804",
+    "Package": "libc-dev-bin",
+    "InstalledVersion": "2.24-11+deb9u3",
+    "FixedVersion": "2.24-11+deb9u4",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2017-15804",
+    "Package": "libc6",
+    "InstalledVersion": "2.24-11+deb9u3",
+    "FixedVersion": "2.24-11+deb9u4",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2017-15804",
+    "Package": "libc6-dev",
+    "InstalledVersion": "2.24-11+deb9u3",
+    "FixedVersion": "2.24-11+deb9u4",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2017-15804",
+    "Package": "multiarch-support",
+    "InstalledVersion": "2.24-11+deb9u3",
+    "FixedVersion": "2.24-11+deb9u4",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2017-15938",
+    "Package": "binutils",
+    "InstalledVersion": "2.28-5",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2017-15996",
+    "Package": "binutils",
+    "InstalledVersion": "2.28-5",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2017-16826",
+    "Package": "binutils",
+    "InstalledVersion": "2.28-5",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2017-16827",
+    "Package": "binutils",
+    "InstalledVersion": "2.28-5",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2017-16828",
+    "Package": "binutils",
+    "InstalledVersion": "2.28-5",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2017-16829",
+    "Package": "binutils",
+    "InstalledVersion": "2.28-5",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2017-16830",
+    "Package": "binutils",
+    "InstalledVersion": "2.28-5",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2017-16831",
+    "Package": "binutils",
+    "InstalledVersion": "2.28-5",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2017-16832",
+    "Package": "binutils",
+    "InstalledVersion": "2.28-5",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2017-16932",
+    "Package": "libxml2",
+    "InstalledVersion": "2.9.4+dfsg1-2.2+deb9u2",
+    "FixedVersion": "2.9.4+dfsg1-2.2+deb9u6",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2017-16997",
+    "Package": "libc-bin",
+    "InstalledVersion": "2.24-11+deb9u3",
+    "FixedVersion": "2.24-11+deb9u4",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2017-16997",
+    "Package": "libc-dev-bin",
+    "InstalledVersion": "2.24-11+deb9u3",
+    "FixedVersion": "2.24-11+deb9u4",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2017-16997",
+    "Package": "libc6",
+    "InstalledVersion": "2.24-11+deb9u3",
+    "FixedVersion": "2.24-11+deb9u4",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2017-16997",
+    "Package": "libc6-dev",
+    "InstalledVersion": "2.24-11+deb9u3",
+    "FixedVersion": "2.24-11+deb9u4",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2017-16997",
+    "Package": "multiarch-support",
+    "InstalledVersion": "2.24-11+deb9u3",
+    "FixedVersion": "2.24-11+deb9u4",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2017-17080",
+    "Package": "binutils",
+    "InstalledVersion": "2.28-5",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2017-17121",
+    "Package": "binutils",
+    "InstalledVersion": "2.28-5",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2017-17122",
+    "Package": "binutils",
+    "InstalledVersion": "2.28-5",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2017-17123",
+    "Package": "binutils",
+    "InstalledVersion": "2.28-5",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2017-17124",
+    "Package": "binutils",
+    "InstalledVersion": "2.28-5",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2017-17125",
+    "Package": "binutils",
+    "InstalledVersion": "2.28-5",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2017-17126",
+    "Package": "binutils",
+    "InstalledVersion": "2.28-5",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2017-18232",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2017-18249",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.144-1",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2017-18258",
+    "Package": "libxml2",
+    "InstalledVersion": "2.9.4+dfsg1-2.2+deb9u2",
+    "FixedVersion": "2.9.4+dfsg1-2.2+deb9u3",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2017-18269",
+    "Package": "libc-bin",
+    "InstalledVersion": "2.24-11+deb9u3",
+    "FixedVersion": "2.24-11+deb9u4",
+    "Severity": 4
+   },
+   {
+    "ID": "CVE-2017-18269",
+    "Package": "libc-dev-bin",
+    "InstalledVersion": "2.24-11+deb9u3",
+    "FixedVersion": "2.24-11+deb9u4",
+    "Severity": 4
+   },
+   {
+    "ID": "CVE-2017-18269",
+    "Package": "libc6",
+    "InstalledVersion": "2.24-11+deb9u3",
+    "FixedVersion": "2.24-11+deb9u4",
+    "Severity": 4
+   },
+   {
+    "ID": "CVE-2017-18269",
+    "Package": "libc6-dev",
+    "InstalledVersion": "2.24-11+deb9u3",
+    "FixedVersion": "2.24-11+deb9u4",
+    "Severity": 4
+   },
+   {
+    "ID": "CVE-2017-18269",
+    "Package": "multiarch-support",
+    "InstalledVersion": "2.24-11+deb9u3",
+    "FixedVersion": "2.24-11+deb9u4",
+    "Severity": 4
+   },
+   {
+    "ID": "CVE-2017-18509",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.168-1+deb9u5",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2017-18551",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.168-1",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2017-20002",
+    "Package": "login",
+    "InstalledVersion": "1:4.4-4.1",
+    "FixedVersion": "1:4.4-4.1+deb9u1",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2017-20002",
+    "Package": "passwd",
+    "InstalledVersion": "1:4.4-4.1",
+    "FixedVersion": "1:4.4-4.1+deb9u1",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2017-5130",
+    "Package": "libxml2",
+    "InstalledVersion": "2.9.4+dfsg1-2.2+deb9u2",
+    "FixedVersion": "2.9.4+dfsg1-2.2+deb9u6",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2017-5969",
+    "Package": "libxml2",
+    "InstalledVersion": "2.9.4+dfsg1-2.2+deb9u2",
+    "FixedVersion": "2.9.4+dfsg1-2.2+deb9u6",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2017-8872",
+    "Package": "libxml2",
+    "InstalledVersion": "2.9.4+dfsg1-2.2+deb9u2",
+    "FixedVersion": "2.9.4+dfsg1-2.2+deb9u3",
+    "Severity": 4
+   },
+   {
+    "ID": "CVE-2017-9038",
+    "Package": "binutils",
+    "InstalledVersion": "2.28-5",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2017-9039",
+    "Package": "binutils",
+    "InstalledVersion": "2.28-5",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2017-9040",
+    "Package": "binutils",
+    "InstalledVersion": "2.28-5",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2017-9041",
+    "Package": "binutils",
+    "InstalledVersion": "2.28-5",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2017-9042",
+    "Package": "binutils",
+    "InstalledVersion": "2.28-5",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2017-9043",
+    "Package": "binutils",
+    "InstalledVersion": "2.28-5",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2017-9044",
+    "Package": "binutils",
+    "InstalledVersion": "2.28-5",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2017-9742",
+    "Package": "binutils",
+    "InstalledVersion": "2.28-5",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2017-9743",
+    "Package": "binutils",
+    "InstalledVersion": "2.28-5",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2017-9744",
+    "Package": "binutils",
+    "InstalledVersion": "2.28-5",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2017-9745",
+    "Package": "binutils",
+    "InstalledVersion": "2.28-5",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2017-9746",
+    "Package": "binutils",
+    "InstalledVersion": "2.28-5",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2017-9747",
+    "Package": "binutils",
+    "InstalledVersion": "2.28-5",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2017-9748",
+    "Package": "binutils",
+    "InstalledVersion": "2.28-5",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2017-9749",
+    "Package": "binutils",
+    "InstalledVersion": "2.28-5",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2017-9750",
+    "Package": "binutils",
+    "InstalledVersion": "2.28-5",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2017-9751",
+    "Package": "binutils",
+    "InstalledVersion": "2.28-5",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2017-9752",
+    "Package": "binutils",
+    "InstalledVersion": "2.28-5",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2017-9753",
+    "Package": "binutils",
+    "InstalledVersion": "2.28-5",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2017-9754",
+    "Package": "binutils",
+    "InstalledVersion": "2.28-5",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2017-9755",
+    "Package": "binutils",
+    "InstalledVersion": "2.28-5",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2017-9756",
+    "Package": "binutils",
+    "InstalledVersion": "2.28-5",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2017-9954",
+    "Package": "binutils",
+    "InstalledVersion": "2.28-5",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2017-9955",
+    "Package": "binutils",
+    "InstalledVersion": "2.28-5",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2018-1000026",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.161-1",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2018-1000168",
+    "Package": "libnghttp2-14",
+    "InstalledVersion": "1.18.1-1",
+    "FixedVersion": "1.18.1-1+deb9u2",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2018-1000858",
+    "Package": "gpgv",
+    "InstalledVersion": "2.1.18-8~deb9u3",
+    "FixedVersion": "",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2018-10372",
+    "Package": "binutils",
+    "InstalledVersion": "2.28-5",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2018-10373",
+    "Package": "binutils",
+    "InstalledVersion": "2.28-5",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2018-1049",
+    "Package": "libsystemd0",
+    "InstalledVersion": "232-25+deb9u8",
+    "FixedVersion": "232-25+deb9u10",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2018-1049",
+    "Package": "libudev1",
+    "InstalledVersion": "232-25+deb9u8",
+    "FixedVersion": "232-25+deb9u10",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2018-10534",
+    "Package": "binutils",
+    "InstalledVersion": "2.28-5",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2018-10535",
+    "Package": "binutils",
+    "InstalledVersion": "2.28-5",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2018-1108",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.320-2",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2018-11236",
+    "Package": "libc-bin",
+    "InstalledVersion": "2.24-11+deb9u3",
+    "FixedVersion": "2.24-11+deb9u4",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2018-11236",
+    "Package": "libc-dev-bin",
+    "InstalledVersion": "2.24-11+deb9u3",
+    "FixedVersion": "2.24-11+deb9u4",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2018-11236",
+    "Package": "libc6",
+    "InstalledVersion": "2.24-11+deb9u3",
+    "FixedVersion": "2.24-11+deb9u4",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2018-11236",
+    "Package": "libc6-dev",
+    "InstalledVersion": "2.24-11+deb9u3",
+    "FixedVersion": "2.24-11+deb9u4",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2018-11236",
+    "Package": "multiarch-support",
+    "InstalledVersion": "2.24-11+deb9u3",
+    "FixedVersion": "2.24-11+deb9u4",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2018-11237",
+    "Package": "libc-bin",
+    "InstalledVersion": "2.24-11+deb9u3",
+    "FixedVersion": "2.24-11+deb9u4",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2018-11237",
+    "Package": "libc-dev-bin",
+    "InstalledVersion": "2.24-11+deb9u3",
+    "FixedVersion": "2.24-11+deb9u4",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2018-11237",
+    "Package": "libc6",
+    "InstalledVersion": "2.24-11+deb9u3",
+    "FixedVersion": "2.24-11+deb9u4",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2018-11237",
+    "Package": "libc6-dev",
+    "InstalledVersion": "2.24-11+deb9u3",
+    "FixedVersion": "2.24-11+deb9u4",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2018-11237",
+    "Package": "multiarch-support",
+    "InstalledVersion": "2.24-11+deb9u3",
+    "FixedVersion": "2.24-11+deb9u4",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2018-1128",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.144-1",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2018-1129",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.144-1",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2018-12126",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.168-1+deb9u2",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2018-12127",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.168-1+deb9u2",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2018-12130",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.168-1+deb9u2",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2018-12207",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.189-3+deb9u2",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2018-12886",
+    "Package": "cpp-6",
+    "InstalledVersion": "6.3.0-18+deb9u1",
+    "FixedVersion": "",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2018-12886",
+    "Package": "g++-6",
+    "InstalledVersion": "6.3.0-18+deb9u1",
+    "FixedVersion": "",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2018-12886",
+    "Package": "gcc-6",
+    "InstalledVersion": "6.3.0-18+deb9u1",
+    "FixedVersion": "",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2018-12886",
+    "Package": "gcc-6-base",
+    "InstalledVersion": "6.3.0-18+deb9u1",
+    "FixedVersion": "",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2018-12886",
+    "Package": "libasan3",
+    "InstalledVersion": "6.3.0-18+deb9u1",
+    "FixedVersion": "",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2018-12886",
+    "Package": "libatomic1",
+    "InstalledVersion": "6.3.0-18+deb9u1",
+    "FixedVersion": "",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2018-12886",
+    "Package": "libcc1-0",
+    "InstalledVersion": "6.3.0-18+deb9u1",
+    "FixedVersion": "",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2018-12886",
+    "Package": "libcilkrts5",
+    "InstalledVersion": "6.3.0-18+deb9u1",
+    "FixedVersion": "",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2018-12886",
+    "Package": "libgcc-6-dev",
+    "InstalledVersion": "6.3.0-18+deb9u1",
+    "FixedVersion": "",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2018-12886",
+    "Package": "libgcc1",
+    "InstalledVersion": "1:6.3.0-18+deb9u1",
+    "FixedVersion": "",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2018-12886",
+    "Package": "libgomp1",
+    "InstalledVersion": "6.3.0-18+deb9u1",
+    "FixedVersion": "",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2018-12886",
+    "Package": "libitm1",
+    "InstalledVersion": "6.3.0-18+deb9u1",
+    "FixedVersion": "",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2018-12886",
+    "Package": "liblsan0",
+    "InstalledVersion": "6.3.0-18+deb9u1",
+    "FixedVersion": "",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2018-12886",
+    "Package": "libmpx2",
+    "InstalledVersion": "6.3.0-18+deb9u1",
+    "FixedVersion": "",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2018-12886",
+    "Package": "libquadmath0",
+    "InstalledVersion": "6.3.0-18+deb9u1",
+    "FixedVersion": "",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2018-12886",
+    "Package": "libstdc++-6-dev",
+    "InstalledVersion": "6.3.0-18+deb9u1",
+    "FixedVersion": "",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2018-12886",
+    "Package": "libstdc++6",
+    "InstalledVersion": "6.3.0-18+deb9u1",
+    "FixedVersion": "",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2018-12886",
+    "Package": "libtsan0",
+    "InstalledVersion": "6.3.0-18+deb9u1",
+    "FixedVersion": "",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2018-12886",
+    "Package": "libubsan0",
+    "InstalledVersion": "6.3.0-18+deb9u1",
+    "FixedVersion": "",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2018-12896",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.144-1",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2018-12928",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2018-13053",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.135-1",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2018-13093",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.210-1",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2018-13094",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.210-1",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2018-13096",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.144-1",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2018-13097",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.144-1",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2018-13100",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.144-1",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2018-14404",
+    "Package": "libxml2",
+    "InstalledVersion": "2.9.4+dfsg1-2.2+deb9u2",
+    "FixedVersion": "2.9.4+dfsg1-2.2+deb9u3",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2018-14567",
+    "Package": "libxml2",
+    "InstalledVersion": "2.9.4+dfsg1-2.2+deb9u2",
+    "FixedVersion": "2.9.4+dfsg1-2.2+deb9u3",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2018-14610",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.144-1",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2018-14611",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.144-1",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2018-14612",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.144-1",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2018-14613",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.144-1",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2018-14614",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.144-1",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2018-14616",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.144-1",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2018-14625",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.161-1",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2018-15686",
+    "Package": "libsystemd0",
+    "InstalledVersion": "232-25+deb9u8",
+    "FixedVersion": "232-25+deb9u10",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2018-15686",
+    "Package": "libudev1",
+    "InstalledVersion": "232-25+deb9u8",
+    "FixedVersion": "232-25+deb9u10",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2018-16428",
+    "Package": "libglib2.0-0",
+    "InstalledVersion": "2.50.3-2",
+    "FixedVersion": "2.50.3-2+deb9u1",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2018-16429",
+    "Package": "libglib2.0-0",
+    "InstalledVersion": "2.50.3-2",
+    "FixedVersion": "2.50.3-2+deb9u1",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2018-16862",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.144-1",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2018-16868",
+    "Package": "libgnutls30",
+    "InstalledVersion": "3.5.8-5+deb9u4",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2018-16869",
+    "Package": "libhogweed4",
+    "InstalledVersion": "3.3-1+b2",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2018-16869",
+    "Package": "libnettle6",
+    "InstalledVersion": "3.3-1+b2",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2018-16871",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.144-1",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2018-16884",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.161-1",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2018-16888",
+    "Package": "libsystemd0",
+    "InstalledVersion": "232-25+deb9u8",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2018-16888",
+    "Package": "libudev1",
+    "InstalledVersion": "232-25+deb9u8",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2018-16890",
+    "Package": "curl",
+    "InstalledVersion": "7.52.1-5+deb9u8",
+    "FixedVersion": "7.52.1-5+deb9u9",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2018-16890",
+    "Package": "libcurl3",
+    "InstalledVersion": "7.52.1-5+deb9u8",
+    "FixedVersion": "7.52.1-5+deb9u9",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2018-17972",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.135-1",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2018-18281",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.135-1",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2018-18690",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.144-1",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2018-18710",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.144-1",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2018-19211",
+    "Package": "libncurses5",
+    "InstalledVersion": "6.0+20161126-1+deb9u2",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2018-19211",
+    "Package": "libncursesw5",
+    "InstalledVersion": "6.0+20161126-1+deb9u2",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2018-19211",
+    "Package": "libtinfo5",
+    "InstalledVersion": "6.0+20161126-1+deb9u2",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2018-19211",
+    "Package": "ncurses-base",
+    "InstalledVersion": "6.0+20161126-1+deb9u2",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2018-19211",
+    "Package": "ncurses-bin",
+    "InstalledVersion": "6.0+20161126-1+deb9u2",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2018-19407",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.144-1",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2018-19824",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.161-1",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2018-19985",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.161-1",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2018-20169",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.161-1",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2018-20217",
+    "Package": "libgssapi-krb5-2",
+    "InstalledVersion": "1.15-1+deb9u1",
+    "FixedVersion": "1.15-1+deb9u3",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2018-20217",
+    "Package": "libk5crypto3",
+    "InstalledVersion": "1.15-1+deb9u1",
+    "FixedVersion": "1.15-1+deb9u3",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2018-20217",
+    "Package": "libkrb5-3",
+    "InstalledVersion": "1.15-1+deb9u1",
+    "FixedVersion": "1.15-1+deb9u3",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2018-20217",
+    "Package": "libkrb5support0",
+    "InstalledVersion": "1.15-1+deb9u1",
+    "FixedVersion": "1.15-1+deb9u3",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2018-20449",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2018-20482",
+    "Package": "tar",
+    "InstalledVersion": "1.29b-1.1",
+    "FixedVersion": "1.29b-1.1+deb9u1",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2018-20509",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.184-1",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2018-20510",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.184-1",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2018-20836",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.168-1+deb9u5",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2018-20856",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.168-1+deb9u5",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2018-20969",
+    "Package": "patch",
+    "InstalledVersion": "2.7.5-1+deb9u1",
+    "FixedVersion": "2.7.5-1+deb9u2",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2018-20976",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.210-1",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2018-21008",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.210-1",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2018-25032",
+    "Package": "zlib1g",
+    "InstalledVersion": "1:1.2.8.dfsg-5",
+    "FixedVersion": "1:1.2.8.dfsg-5+deb9u1",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2018-5710",
+    "Package": "libgssapi-krb5-2",
+    "InstalledVersion": "1.15-1+deb9u1",
+    "FixedVersion": "1.15-1+deb9u3",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2018-5710",
+    "Package": "libk5crypto3",
+    "InstalledVersion": "1.15-1+deb9u1",
+    "FixedVersion": "1.15-1+deb9u3",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2018-5710",
+    "Package": "libkrb5-3",
+    "InstalledVersion": "1.15-1+deb9u1",
+    "FixedVersion": "1.15-1+deb9u3",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2018-5710",
+    "Package": "libkrb5support0",
+    "InstalledVersion": "1.15-1+deb9u1",
+    "FixedVersion": "1.15-1+deb9u3",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2018-5729",
+    "Package": "libgssapi-krb5-2",
+    "InstalledVersion": "1.15-1+deb9u1",
+    "FixedVersion": "1.15-1+deb9u3",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2018-5729",
+    "Package": "libk5crypto3",
+    "InstalledVersion": "1.15-1+deb9u1",
+    "FixedVersion": "1.15-1+deb9u3",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2018-5729",
+    "Package": "libkrb5-3",
+    "InstalledVersion": "1.15-1+deb9u1",
+    "FixedVersion": "1.15-1+deb9u3",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2018-5729",
+    "Package": "libkrb5support0",
+    "InstalledVersion": "1.15-1+deb9u1",
+    "FixedVersion": "1.15-1+deb9u3",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2018-5730",
+    "Package": "libgssapi-krb5-2",
+    "InstalledVersion": "1.15-1+deb9u1",
+    "FixedVersion": "1.15-1+deb9u3",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2018-5730",
+    "Package": "libk5crypto3",
+    "InstalledVersion": "1.15-1+deb9u1",
+    "FixedVersion": "1.15-1+deb9u3",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2018-5730",
+    "Package": "libkrb5-3",
+    "InstalledVersion": "1.15-1+deb9u1",
+    "FixedVersion": "1.15-1+deb9u3",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2018-5730",
+    "Package": "libkrb5support0",
+    "InstalledVersion": "1.15-1+deb9u1",
+    "FixedVersion": "1.15-1+deb9u3",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2018-5848",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.144-1",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2018-5953",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.161-1",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2018-5995",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.168-1+deb9u5",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2018-6323",
+    "Package": "binutils",
+    "InstalledVersion": "2.28-5",
+    "FixedVersion": "",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2018-6543",
+    "Package": "binutils",
+    "InstalledVersion": "2.28-5",
+    "FixedVersion": "",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2018-6759",
+    "Package": "binutils",
+    "InstalledVersion": "2.28-5",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2018-6872",
+    "Package": "binutils",
+    "InstalledVersion": "2.28-5",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2018-6954",
+    "Package": "libsystemd0",
+    "InstalledVersion": "232-25+deb9u8",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2018-6954",
+    "Package": "libudev1",
+    "InstalledVersion": "232-25+deb9u8",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2018-7169",
+    "Package": "login",
+    "InstalledVersion": "1:4.4-4.1",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2018-7169",
+    "Package": "passwd",
+    "InstalledVersion": "1:4.4-4.1",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2018-7208",
+    "Package": "binutils",
+    "InstalledVersion": "2.28-5",
+    "FixedVersion": "",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2018-7273",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2018-7568",
+    "Package": "binutils",
+    "InstalledVersion": "2.28-5",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2018-7569",
+    "Package": "binutils",
+    "InstalledVersion": "2.28-5",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2018-7570",
+    "Package": "binutils",
+    "InstalledVersion": "2.28-5",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2018-7642",
+    "Package": "binutils",
+    "InstalledVersion": "2.28-5",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2018-7643",
+    "Package": "binutils",
+    "InstalledVersion": "2.28-5",
+    "FixedVersion": "",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2018-7754",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2018-8945",
+    "Package": "binutils",
+    "InstalledVersion": "2.28-5",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2018-9234",
+    "Package": "gpgv",
+    "InstalledVersion": "2.1.18-8~deb9u3",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2018-9465",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.144-1",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2018-9517",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.228-1",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2019-0136",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.210-1",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2019-0154",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.189-3+deb9u2",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2019-0155",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.189-3+deb9u2",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2019-10126",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.168-1+deb9u3",
+    "Severity": 4
+   },
+   {
+    "ID": "CVE-2019-10142",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.184-1",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2019-10207",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.168-1+deb9u5",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2019-10220",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.210-1",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2019-10638",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.168-1+deb9u5",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2019-10639",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.168-1+deb9u5",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2019-11091",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.168-1+deb9u2",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2019-11135",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.189-3+deb9u2",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2019-1125",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.168-1+deb9u5",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2019-11477",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.168-1+deb9u3",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2019-11478",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.168-1+deb9u3",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2019-11479",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.168-1+deb9u3",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2019-11486",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.168-1+deb9u3",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2019-11487",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.184-1",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2019-11599",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.168-1+deb9u3",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2019-11810",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.168-1",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2019-11815",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.168-1+deb9u3",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2019-11833",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.168-1+deb9u3",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2019-11884",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.168-1+deb9u3",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2019-12450",
+    "Package": "libglib2.0-0",
+    "InstalledVersion": "2.50.3-2",
+    "FixedVersion": "2.50.3-2+deb9u1",
+    "Severity": 4
+   },
+   {
+    "ID": "CVE-2019-12614",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.210-1",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2019-12818",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.168-1",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2019-12819",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.168-1",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2019-12900",
+    "Package": "bzip2",
+    "InstalledVersion": "1.0.6-8.1",
+    "FixedVersion": "",
+    "Severity": 4
+   },
+   {
+    "ID": "CVE-2019-12900",
+    "Package": "libbz2-1.0",
+    "InstalledVersion": "1.0.6-8.1",
+    "FixedVersion": "",
+    "Severity": 4
+   },
+   {
+    "ID": "CVE-2019-13012",
+    "Package": "libglib2.0-0",
+    "InstalledVersion": "2.50.3-2",
+    "FixedVersion": "2.50.3-2+deb9u1",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2019-13057",
+    "Package": "libldap-2.4-2",
+    "InstalledVersion": "2.4.44+dfsg-5+deb9u2",
+    "FixedVersion": "2.4.44+dfsg-5+deb9u3",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2019-13057",
+    "Package": "libldap-common",
+    "InstalledVersion": "2.4.44+dfsg-5+deb9u2",
+    "FixedVersion": "2.4.44+dfsg-5+deb9u3",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2019-13115",
+    "Package": "libssh2-1",
+    "InstalledVersion": "1.7.0-1",
+    "FixedVersion": "1.7.0-1+deb9u2",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2019-13272",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.168-1+deb9u4",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2019-13565",
+    "Package": "libldap-2.4-2",
+    "InstalledVersion": "2.4.44+dfsg-5+deb9u2",
+    "FixedVersion": "2.4.44+dfsg-5+deb9u3",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2019-13565",
+    "Package": "libldap-common",
+    "InstalledVersion": "2.4.44+dfsg-5+deb9u2",
+    "FixedVersion": "2.4.44+dfsg-5+deb9u3",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2019-13627",
+    "Package": "libgcrypt20",
+    "InstalledVersion": "1.7.6-2+deb9u3",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2019-13631",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.168-1+deb9u5",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2019-13636",
+    "Package": "patch",
+    "InstalledVersion": "2.7.5-1+deb9u1",
+    "FixedVersion": "2.7.5-1+deb9u2",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2019-13638",
+    "Package": "patch",
+    "InstalledVersion": "2.7.5-1+deb9u1",
+    "FixedVersion": "2.7.5-1+deb9u2",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2019-13648",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.168-1+deb9u5",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2019-14283",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.168-1+deb9u5",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2019-14284",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.168-1+deb9u5",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2019-14615",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.210-1",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2019-14814",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.210-1",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2019-14815",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.210-1",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2019-14816",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.210-1",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2019-14821",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.189-3+deb9u1",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2019-14835",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.189-3+deb9u1",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2019-14855",
+    "Package": "gpgv",
+    "InstalledVersion": "2.1.18-8~deb9u3",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2019-14895",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.210-1",
+    "Severity": 4
+   },
+   {
+    "ID": "CVE-2019-14896",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.210-1",
+    "Severity": 4
+   },
+   {
+    "ID": "CVE-2019-14897",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.210-1",
+    "Severity": 4
+   },
+   {
+    "ID": "CVE-2019-14901",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.210-1",
+    "Severity": 4
+   },
+   {
+    "ID": "CVE-2019-15030",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.210-1",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2019-15098",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.210-1",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2019-15117",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.189-3+deb9u1",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2019-15118",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.189-3+deb9u1",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2019-15211",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.189-1",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2019-15212",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.184-1",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2019-15214",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.184-1",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2019-15215",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.189-1",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2019-15216",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.184-1",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2019-15217",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.210-1",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2019-15218",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.184-1",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2019-15219",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.184-1",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2019-15220",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.189-1",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2019-15221",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.185-1",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2019-15239",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.168-1+deb9u5",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2019-15291",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.210-1",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2019-15292",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.184-1",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2019-1543",
+    "Package": "libssl1.1",
+    "InstalledVersion": "1.1.0j-1~deb9u1",
+    "FixedVersion": "1.1.0k-1~deb9u1",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2019-1543",
+    "Package": "openssl",
+    "InstalledVersion": "1.1.0j-1~deb9u1",
+    "FixedVersion": "1.1.0k-1~deb9u1",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2019-1547",
+    "Package": "libssl1.0.2",
+    "InstalledVersion": "1.0.2q-1~deb9u1",
+    "FixedVersion": "1.0.2t-1~deb9u1",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2019-1547",
+    "Package": "libssl1.1",
+    "InstalledVersion": "1.1.0j-1~deb9u1",
+    "FixedVersion": "1.1.0l-1~deb9u1",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2019-1547",
+    "Package": "openssl",
+    "InstalledVersion": "1.1.0j-1~deb9u1",
+    "FixedVersion": "1.1.0l-1~deb9u1",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2019-15505",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.210-1",
+    "Severity": 4
+   },
+   {
+    "ID": "CVE-2019-1551",
+    "Package": "libssl1.0.2",
+    "InstalledVersion": "1.0.2q-1~deb9u1",
+    "FixedVersion": "1.0.2u-1~deb9u1",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2019-1551",
+    "Package": "libssl1.1",
+    "InstalledVersion": "1.1.0j-1~deb9u1",
+    "FixedVersion": "1.1.0l-1~deb9u5",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2019-1551",
+    "Package": "openssl",
+    "InstalledVersion": "1.1.0j-1~deb9u1",
+    "FixedVersion": "1.1.0l-1~deb9u5",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2019-15538",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.189-2",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2019-1559",
+    "Package": "libssl1.0.2",
+    "InstalledVersion": "1.0.2q-1~deb9u1",
+    "FixedVersion": "1.0.2r-1~deb9u1",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2019-1563",
+    "Package": "libssl1.0.2",
+    "InstalledVersion": "1.0.2q-1~deb9u1",
+    "FixedVersion": "1.0.2t-1~deb9u1",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2019-1563",
+    "Package": "libssl1.1",
+    "InstalledVersion": "1.1.0j-1~deb9u1",
+    "FixedVersion": "1.1.0l-1~deb9u1",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2019-1563",
+    "Package": "openssl",
+    "InstalledVersion": "1.1.0j-1~deb9u1",
+    "FixedVersion": "1.1.0l-1~deb9u1",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2019-15666",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.184-1",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2019-15807",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.184-1",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2019-15902",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.189-3+deb9u1",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2019-15916",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.168-1",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2019-15917",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.210-1",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2019-15924",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.184-1",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2019-15926",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.189-1",
+    "Severity": 4
+   },
+   {
+    "ID": "CVE-2019-15927",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.161-1",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2019-16413",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.168-1",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2019-16746",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.210-1",
+    "Severity": 4
+   },
+   {
+    "ID": "CVE-2019-16995",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.168-1",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2019-17052",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.210-1",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2019-17053",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.210-1",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2019-17054",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.210-1",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2019-17055",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.210-1",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2019-17056",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.210-1",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2019-17075",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.210-1",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2019-17133",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.210-1",
+    "Severity": 4
+   },
+   {
+    "ID": "CVE-2019-17351",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.168-1+deb9u5",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2019-17498",
+    "Package": "libssh2-1",
+    "InstalledVersion": "1.7.0-1",
+    "FixedVersion": "1.7.0-1+deb9u2",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2019-17543",
+    "Package": "liblz4-1",
+    "InstalledVersion": "0.0~r131-2+b1",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2019-17594",
+    "Package": "libncurses5",
+    "InstalledVersion": "6.0+20161126-1+deb9u2",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2019-17594",
+    "Package": "libncursesw5",
+    "InstalledVersion": "6.0+20161126-1+deb9u2",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2019-17594",
+    "Package": "libtinfo5",
+    "InstalledVersion": "6.0+20161126-1+deb9u2",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2019-17594",
+    "Package": "ncurses-base",
+    "InstalledVersion": "6.0+20161126-1+deb9u2",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2019-17594",
+    "Package": "ncurses-bin",
+    "InstalledVersion": "6.0+20161126-1+deb9u2",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2019-17595",
+    "Package": "libncurses5",
+    "InstalledVersion": "6.0+20161126-1+deb9u2",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2019-17595",
+    "Package": "libncursesw5",
+    "InstalledVersion": "6.0+20161126-1+deb9u2",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2019-17595",
+    "Package": "libtinfo5",
+    "InstalledVersion": "6.0+20161126-1+deb9u2",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2019-17595",
+    "Package": "ncurses-base",
+    "InstalledVersion": "6.0+20161126-1+deb9u2",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2019-17595",
+    "Package": "ncurses-bin",
+    "InstalledVersion": "6.0+20161126-1+deb9u2",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2019-17666",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.210-1",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2019-18218",
+    "Package": "file",
+    "InstalledVersion": "1:5.30-1+deb9u2",
+    "FixedVersion": "1:5.30-1+deb9u3",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2019-18218",
+    "Package": "libmagic-mgc",
+    "InstalledVersion": "1:5.30-1+deb9u2",
+    "FixedVersion": "1:5.30-1+deb9u3",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2019-18218",
+    "Package": "libmagic1",
+    "InstalledVersion": "1:5.30-1+deb9u2",
+    "FixedVersion": "1:5.30-1+deb9u3",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2019-18282",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.210-1",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2019-18660",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.210-1",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2019-18683",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.210-1",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2019-18805",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.184-1",
+    "Severity": 4
+   },
+   {
+    "ID": "CVE-2019-18806",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.210-1",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2019-18809",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.210-1",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2019-19037",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.210-1",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2019-19049",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.210-1",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2019-19051",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.210-1",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2019-19052",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.210-1",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2019-19056",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.210-1",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2019-19057",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.210-1",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2019-19062",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.210-1",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2019-19063",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.210-1",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2019-19066",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.210-1",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2019-19068",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.210-1",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2019-19073",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.240-1",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2019-19074",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.240-1",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2019-19227",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.210-1",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2019-19318",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.258-1",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2019-19319",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.210-1+deb9u1",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2019-19332",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.210-1",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2019-19447",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.210-1",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2019-19448",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.240-1",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2019-19449",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2019-19462",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.210-1+deb9u1",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2019-19523",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.210-1",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2019-19524",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.210-1",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2019-19525",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.210-1",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2019-19527",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.210-1",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2019-19530",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.210-1",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2019-19531",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.210-1",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2019-19532",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.210-1",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2019-19533",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.210-1",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2019-19534",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.210-1",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2019-19535",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.210-1",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2019-19536",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.210-1",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2019-19537",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.210-1",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2019-19767",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.210-1",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2019-19768",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.210-1+deb9u1",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2019-19813",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.258-1",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2019-19814",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2019-19815",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.184-1",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2019-19816",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.258-1",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2019-19906",
+    "Package": "libsasl2-2",
+    "InstalledVersion": "2.1.27~101-g0780600+dfsg-3",
+    "FixedVersion": "2.1.27~101-g0780600+dfsg-3+deb9u1",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2019-19906",
+    "Package": "libsasl2-modules-db",
+    "InstalledVersion": "2.1.27~101-g0780600+dfsg-3",
+    "FixedVersion": "2.1.27~101-g0780600+dfsg-3+deb9u1",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2019-19947",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.210-1",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2019-19956",
+    "Package": "libxml2",
+    "InstalledVersion": "2.9.4+dfsg1-2.2+deb9u2",
+    "FixedVersion": "2.9.4+dfsg1-2.2+deb9u3",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2019-19965",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.210-1",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2019-19966",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.184-1",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2019-20054",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.184-1",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2019-20095",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.184-1",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2019-20096",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.210-1",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2019-2024",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.144-1",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2019-20367",
+    "Package": "libbsd0",
+    "InstalledVersion": "0.8.3-1",
+    "FixedVersion": "0.8.3-1+deb9u1",
+    "Severity": 4
+   },
+   {
+    "ID": "CVE-2019-20388",
+    "Package": "libxml2",
+    "InstalledVersion": "2.9.4+dfsg1-2.2+deb9u2",
+    "FixedVersion": "2.9.4+dfsg1-2.2+deb9u3",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2019-20636",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.210-1",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2019-20806",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.210-1+deb9u1",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2019-20810",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.228-1",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2019-20811",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.210-1+deb9u1",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2019-20812",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.210-1",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2019-20908",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2019-20934",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.189-1",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2019-2101",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.168-1",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2019-2182",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.210-1+deb9u1",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2019-2215",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.210-1",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2019-25045",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.210-1",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2019-3459",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.168-1",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2019-3460",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.168-1",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2019-3701",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.161-1",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2019-3819",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.161-1",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2019-3822",
+    "Package": "curl",
+    "InstalledVersion": "7.52.1-5+deb9u8",
+    "FixedVersion": "7.52.1-5+deb9u9",
+    "Severity": 4
+   },
+   {
+    "ID": "CVE-2019-3822",
+    "Package": "libcurl3",
+    "InstalledVersion": "7.52.1-5+deb9u8",
+    "FixedVersion": "7.52.1-5+deb9u9",
+    "Severity": 4
+   },
+   {
+    "ID": "CVE-2019-3823",
+    "Package": "curl",
+    "InstalledVersion": "7.52.1-5+deb9u8",
+    "FixedVersion": "7.52.1-5+deb9u9",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2019-3823",
+    "Package": "libcurl3",
+    "InstalledVersion": "7.52.1-5+deb9u8",
+    "FixedVersion": "7.52.1-5+deb9u9",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2019-3829",
+    "Package": "libgnutls30",
+    "InstalledVersion": "3.5.8-5+deb9u4",
+    "FixedVersion": "3.5.8-5+deb9u5",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2019-3842",
+    "Package": "libsystemd0",
+    "InstalledVersion": "232-25+deb9u8",
+    "FixedVersion": "232-25+deb9u11",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2019-3842",
+    "Package": "libudev1",
+    "InstalledVersion": "232-25+deb9u8",
+    "FixedVersion": "232-25+deb9u11",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2019-3843",
+    "Package": "libsystemd0",
+    "InstalledVersion": "232-25+deb9u8",
+    "FixedVersion": "",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2019-3843",
+    "Package": "libudev1",
+    "InstalledVersion": "232-25+deb9u8",
+    "FixedVersion": "",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2019-3844",
+    "Package": "libsystemd0",
+    "InstalledVersion": "232-25+deb9u8",
+    "FixedVersion": "",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2019-3844",
+    "Package": "libudev1",
+    "InstalledVersion": "232-25+deb9u8",
+    "FixedVersion": "",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2019-3846",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.168-1+deb9u3",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2019-3855",
+    "Package": "libssh2-1",
+    "InstalledVersion": "1.7.0-1",
+    "FixedVersion": "1.7.0-1+deb9u1",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2019-3856",
+    "Package": "libssh2-1",
+    "InstalledVersion": "1.7.0-1",
+    "FixedVersion": "1.7.0-1+deb9u1",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2019-3857",
+    "Package": "libssh2-1",
+    "InstalledVersion": "1.7.0-1",
+    "FixedVersion": "1.7.0-1+deb9u1",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2019-3858",
+    "Package": "libssh2-1",
+    "InstalledVersion": "1.7.0-1",
+    "FixedVersion": "1.7.0-1+deb9u1",
+    "Severity": 4
+   },
+   {
+    "ID": "CVE-2019-3859",
+    "Package": "libssh2-1",
+    "InstalledVersion": "1.7.0-1",
+    "FixedVersion": "1.7.0-1+deb9u1",
+    "Severity": 4
+   },
+   {
+    "ID": "CVE-2019-3860",
+    "Package": "libssh2-1",
+    "InstalledVersion": "1.7.0-1",
+    "FixedVersion": "1.7.0-1+deb9u1",
+    "Severity": 4
+   },
+   {
+    "ID": "CVE-2019-3861",
+    "Package": "libssh2-1",
+    "InstalledVersion": "1.7.0-1",
+    "FixedVersion": "1.7.0-1+deb9u1",
+    "Severity": 4
+   },
+   {
+    "ID": "CVE-2019-3862",
+    "Package": "libssh2-1",
+    "InstalledVersion": "1.7.0-1",
+    "FixedVersion": "1.7.0-1+deb9u1",
+    "Severity": 4
+   },
+   {
+    "ID": "CVE-2019-3863",
+    "Package": "libssh2-1",
+    "InstalledVersion": "1.7.0-1",
+    "FixedVersion": "1.7.0-1+deb9u1",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2019-3874",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2019-3882",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.168-1+deb9u5",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2019-3900",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.168-1+deb9u5",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2019-5094",
+    "Package": "e2fslibs",
+    "InstalledVersion": "1.43.4-2",
+    "FixedVersion": "1.43.4-2+deb9u1",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2019-5094",
+    "Package": "e2fsprogs",
+    "InstalledVersion": "1.43.4-2",
+    "FixedVersion": "1.43.4-2+deb9u1",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2019-5094",
+    "Package": "libcomerr2",
+    "InstalledVersion": "1.43.4-2",
+    "FixedVersion": "1.43.4-2+deb9u1",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2019-5094",
+    "Package": "libss2",
+    "InstalledVersion": "1.43.4-2",
+    "FixedVersion": "1.43.4-2+deb9u1",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2019-5108",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.210-1+deb9u1",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2019-5188",
+    "Package": "e2fslibs",
+    "InstalledVersion": "1.43.4-2",
+    "FixedVersion": "1.43.4-2+deb9u2",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2019-5188",
+    "Package": "e2fsprogs",
+    "InstalledVersion": "1.43.4-2",
+    "FixedVersion": "1.43.4-2+deb9u2",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2019-5188",
+    "Package": "libcomerr2",
+    "InstalledVersion": "1.43.4-2",
+    "FixedVersion": "1.43.4-2+deb9u2",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2019-5188",
+    "Package": "libss2",
+    "InstalledVersion": "1.43.4-2",
+    "FixedVersion": "1.43.4-2+deb9u2",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2019-5436",
+    "Package": "curl",
+    "InstalledVersion": "7.52.1-5+deb9u8",
+    "FixedVersion": "7.52.1-5+deb9u10",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2019-5436",
+    "Package": "libcurl3",
+    "InstalledVersion": "7.52.1-5+deb9u8",
+    "FixedVersion": "7.52.1-5+deb9u10",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2019-5481",
+    "Package": "curl",
+    "InstalledVersion": "7.52.1-5+deb9u8",
+    "FixedVersion": "7.52.1-5+deb9u10",
+    "Severity": 4
+   },
+   {
+    "ID": "CVE-2019-5481",
+    "Package": "libcurl3",
+    "InstalledVersion": "7.52.1-5+deb9u8",
+    "FixedVersion": "7.52.1-5+deb9u10",
+    "Severity": 4
+   },
+   {
+    "ID": "CVE-2019-5482",
+    "Package": "curl",
+    "InstalledVersion": "7.52.1-5+deb9u8",
+    "FixedVersion": "7.52.1-5+deb9u10",
+    "Severity": 4
+   },
+   {
+    "ID": "CVE-2019-5482",
+    "Package": "libcurl3",
+    "InstalledVersion": "7.52.1-5+deb9u8",
+    "FixedVersion": "7.52.1-5+deb9u10",
+    "Severity": 4
+   },
+   {
+    "ID": "CVE-2019-5489",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.168-1+deb9u3",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2019-6133",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.161-1",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2019-6454",
+    "Package": "libsystemd0",
+    "InstalledVersion": "232-25+deb9u8",
+    "FixedVersion": "232-25+deb9u9",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2019-6454",
+    "Package": "libudev1",
+    "InstalledVersion": "232-25+deb9u8",
+    "FixedVersion": "232-25+deb9u9",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2019-6974",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.161-1",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2019-7221",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.161-1",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2019-7222",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.161-1",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2019-8457",
+    "Package": "libdb5.3",
+    "InstalledVersion": "5.3.28-12+deb9u1",
+    "FixedVersion": "",
+    "Severity": 4
+   },
+   {
+    "ID": "CVE-2019-8905",
+    "Package": "file",
+    "InstalledVersion": "1:5.30-1+deb9u2",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2019-8905",
+    "Package": "libmagic-mgc",
+    "InstalledVersion": "1:5.30-1+deb9u2",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2019-8905",
+    "Package": "libmagic1",
+    "InstalledVersion": "1:5.30-1+deb9u2",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2019-8907",
+    "Package": "file",
+    "InstalledVersion": "1:5.30-1+deb9u2",
+    "FixedVersion": "",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2019-8907",
+    "Package": "libmagic-mgc",
+    "InstalledVersion": "1:5.30-1+deb9u2",
+    "FixedVersion": "",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2019-8907",
+    "Package": "libmagic1",
+    "InstalledVersion": "1:5.30-1+deb9u2",
+    "FixedVersion": "",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2019-8980",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.168-1",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2019-9213",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.168-1",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2019-9245",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2019-9444",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2019-9445",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.240-1",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2019-9453",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2019-9454",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.168-1",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2019-9455",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.168-1",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2019-9458",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.135-1",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2019-9500",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.168-1+deb9u3",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2019-9503",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.168-1+deb9u3",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2019-9506",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.185-1",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2019-9511",
+    "Package": "libnghttp2-14",
+    "InstalledVersion": "1.18.1-1",
+    "FixedVersion": "1.18.1-1+deb9u1",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2019-9513",
+    "Package": "libnghttp2-14",
+    "InstalledVersion": "1.18.1-1",
+    "FixedVersion": "1.18.1-1+deb9u1",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2020-0009",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.228-1",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2020-0067",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2020-0305",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.210-1",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2020-0404",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.228-1",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2020-0427",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.246-1",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2020-0429",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.228-1",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2020-0431",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.210-1",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2020-0432",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.228-1",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2020-0433",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.228-1",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2020-0444",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.228-1",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2020-0465",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.240-1",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2020-0466",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.240-1",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2020-0543",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.210-1+deb9u1",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2020-10531",
+    "Package": "libicu57",
+    "InstalledVersion": "57.1-6+deb9u2",
+    "FixedVersion": "57.1-6+deb9u4",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2020-10543",
+    "Package": "libperl5.24",
+    "InstalledVersion": "5.24.1-3+deb9u5",
+    "FixedVersion": "5.24.1-3+deb9u7",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2020-10543",
+    "Package": "perl",
+    "InstalledVersion": "5.24.1-3+deb9u5",
+    "FixedVersion": "5.24.1-3+deb9u7",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2020-10543",
+    "Package": "perl-base",
+    "InstalledVersion": "5.24.1-3+deb9u5",
+    "FixedVersion": "5.24.1-3+deb9u7",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2020-10543",
+    "Package": "perl-modules-5.24",
+    "InstalledVersion": "5.24.1-3+deb9u5",
+    "FixedVersion": "5.24.1-3+deb9u7",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2020-10690",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.228-1",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2020-10711",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.210-1+deb9u1",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2020-10720",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.184-1",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2020-10732",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.210-1+deb9u1",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2020-10751",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.210-1+deb9u1",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2020-10757",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.210-1+deb9u1",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2020-10766",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.228-1",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2020-10767",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.228-1",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2020-10768",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.228-1",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2020-10769",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.161-1",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2020-10773",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.210-1",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2020-10878",
+    "Package": "libperl5.24",
+    "InstalledVersion": "5.24.1-3+deb9u5",
+    "FixedVersion": "5.24.1-3+deb9u7",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2020-10878",
+    "Package": "perl",
+    "InstalledVersion": "5.24.1-3+deb9u5",
+    "FixedVersion": "5.24.1-3+deb9u7",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2020-10878",
+    "Package": "perl-base",
+    "InstalledVersion": "5.24.1-3+deb9u5",
+    "FixedVersion": "5.24.1-3+deb9u7",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2020-10878",
+    "Package": "perl-modules-5.24",
+    "InstalledVersion": "5.24.1-3+deb9u5",
+    "FixedVersion": "5.24.1-3+deb9u7",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2020-10942",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.210-1+deb9u1",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2020-11080",
+    "Package": "libnghttp2-14",
+    "InstalledVersion": "1.18.1-1",
+    "FixedVersion": "1.18.1-1+deb9u2",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2020-11494",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.210-1+deb9u1",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2020-11565",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.210-1+deb9u1",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2020-11608",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.210-1+deb9u1",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2020-11609",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.210-1+deb9u1",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2020-11668",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.210-1+deb9u1",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2020-12114",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.210-1+deb9u1",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2020-12243",
+    "Package": "libldap-2.4-2",
+    "InstalledVersion": "2.4.44+dfsg-5+deb9u2",
+    "FixedVersion": "2.4.44+dfsg-5+deb9u4",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2020-12243",
+    "Package": "libldap-common",
+    "InstalledVersion": "2.4.44+dfsg-5+deb9u2",
+    "FixedVersion": "2.4.44+dfsg-5+deb9u4",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2020-12351",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.240-1",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2020-12352",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.240-1",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2020-12464",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.210-1+deb9u1",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2020-12652",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.210-1+deb9u1",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2020-12653",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.210-1+deb9u1",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2020-12654",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.210-1+deb9u1",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2020-12655",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.240-1",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2020-12656",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.228-1",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2020-12723",
+    "Package": "libperl5.24",
+    "InstalledVersion": "5.24.1-3+deb9u5",
+    "FixedVersion": "5.24.1-3+deb9u7",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2020-12723",
+    "Package": "perl",
+    "InstalledVersion": "5.24.1-3+deb9u5",
+    "FixedVersion": "5.24.1-3+deb9u7",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2020-12723",
+    "Package": "perl-base",
+    "InstalledVersion": "5.24.1-3+deb9u5",
+    "FixedVersion": "5.24.1-3+deb9u7",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2020-12723",
+    "Package": "perl-modules-5.24",
+    "InstalledVersion": "5.24.1-3+deb9u5",
+    "FixedVersion": "5.24.1-3+deb9u7",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2020-12769",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.228-1",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2020-12770",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.210-1+deb9u1",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2020-12771",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.240-1",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2020-12826",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.228-1",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2020-12888",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.240-1",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2020-13143",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.210-1+deb9u1",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2020-13974",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.228-1",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2020-14155",
+    "Package": "libpcre3",
+    "InstalledVersion": "2:8.39-3",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2020-14305",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.240-1",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2020-14314",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.240-1",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2020-14331",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.240-1",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2020-14351",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.246-1",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2020-14356",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.240-1",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2020-14381",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.228-1",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2020-14386",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.240-1",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2020-14390",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.240-1",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2020-14416",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.210-1+deb9u1",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2020-15393",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.240-1",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2020-15436",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.240-1",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2020-15437",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.240-1",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2020-15780",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2020-16119",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.290-1",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2020-16156",
+    "Package": "libperl5.24",
+    "InstalledVersion": "5.24.1-3+deb9u5",
+    "FixedVersion": "",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2020-16156",
+    "Package": "perl",
+    "InstalledVersion": "5.24.1-3+deb9u5",
+    "FixedVersion": "",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2020-16156",
+    "Package": "perl-base",
+    "InstalledVersion": "5.24.1-3+deb9u5",
+    "FixedVersion": "",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2020-16156",
+    "Package": "perl-modules-5.24",
+    "InstalledVersion": "5.24.1-3+deb9u5",
+    "FixedVersion": "",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2020-16166",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.240-1",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2020-1712",
+    "Package": "libsystemd0",
+    "InstalledVersion": "232-25+deb9u8",
+    "FixedVersion": "232-25+deb9u14",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2020-1712",
+    "Package": "libudev1",
+    "InstalledVersion": "232-25+deb9u8",
+    "FixedVersion": "232-25+deb9u14",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2020-1749",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.228-1",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2020-1968",
+    "Package": "libssl1.0.2",
+    "InstalledVersion": "1.0.2q-1~deb9u1",
+    "FixedVersion": "1.0.2u-1~deb9u2",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2020-1971",
+    "Package": "libssl1.0.2",
+    "InstalledVersion": "1.0.2q-1~deb9u1",
+    "FixedVersion": "1.0.2u-1~deb9u3",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2020-1971",
+    "Package": "libssl1.1",
+    "InstalledVersion": "1.1.0j-1~deb9u1",
+    "FixedVersion": "1.1.0l-1~deb9u2",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2020-1971",
+    "Package": "openssl",
+    "InstalledVersion": "1.1.0j-1~deb9u1",
+    "FixedVersion": "1.1.0l-1~deb9u2",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2020-21913",
+    "Package": "libicu57",
+    "InstalledVersion": "57.1-6+deb9u2",
+    "FixedVersion": "57.1-6+deb9u5",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2020-24490",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.240-1",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2020-24586",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.272-1",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2020-24587",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.272-1",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2020-24588",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.272-1",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2020-24977",
+    "Package": "libxml2",
+    "InstalledVersion": "2.9.4+dfsg1-2.2+deb9u2",
+    "FixedVersion": "2.9.4+dfsg1-2.2+deb9u3",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2020-25211",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.240-1",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2020-25212",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.240-1",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2020-25220",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.240-1",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2020-25284",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.240-1",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2020-25285",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.240-1",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2020-25641",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.240-1",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2020-25643",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.240-1",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2020-25645",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.246-1",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2020-25656",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.246-1",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2020-25668",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.246-1",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2020-25669",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.246-1",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2020-25670",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.272-1",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2020-25671",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.272-1",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2020-25672",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.272-1",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2020-25673",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.272-1",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2020-25692",
+    "Package": "libldap-2.4-2",
+    "InstalledVersion": "2.4.44+dfsg-5+deb9u2",
+    "FixedVersion": "2.4.44+dfsg-5+deb9u5",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2020-25692",
+    "Package": "libldap-common",
+    "InstalledVersion": "2.4.44+dfsg-5+deb9u2",
+    "FixedVersion": "2.4.44+dfsg-5+deb9u5",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2020-25704",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.246-1",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2020-25705",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.246-1",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2020-25709",
+    "Package": "libldap-2.4-2",
+    "InstalledVersion": "2.4.44+dfsg-5+deb9u2",
+    "FixedVersion": "2.4.44+dfsg-5+deb9u6",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2020-25709",
+    "Package": "libldap-common",
+    "InstalledVersion": "2.4.44+dfsg-5+deb9u2",
+    "FixedVersion": "2.4.44+dfsg-5+deb9u6",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2020-25710",
+    "Package": "libldap-2.4-2",
+    "InstalledVersion": "2.4.44+dfsg-5+deb9u2",
+    "FixedVersion": "2.4.44+dfsg-5+deb9u6",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2020-25710",
+    "Package": "libldap-common",
+    "InstalledVersion": "2.4.44+dfsg-5+deb9u2",
+    "FixedVersion": "2.4.44+dfsg-5+deb9u6",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2020-26088",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.240-1",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2020-26139",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.272-1",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2020-26147",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.272-1",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2020-26558",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.272-1",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2020-27066",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.228-1",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2020-27067",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.228-1",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2020-27068",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.228-1",
+    "Severity": 4
+   },
+   {
+    "ID": "CVE-2020-2732",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.210-1+deb9u1",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2020-27350",
+    "Package": "apt",
+    "InstalledVersion": "1.4.9",
+    "FixedVersion": "1.4.11",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2020-27350",
+    "Package": "libapt-pkg5.0",
+    "InstalledVersion": "1.4.9",
+    "FixedVersion": "1.4.11",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2020-27673",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.246-1",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2020-27675",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.246-1",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2020-27777",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2020-27786",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.228-1",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2020-27815",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.258-1",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2020-27825",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.258-1",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2020-28097",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.240-1",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2020-28196",
+    "Package": "libgssapi-krb5-2",
+    "InstalledVersion": "1.15-1+deb9u1",
+    "FixedVersion": "1.15-1+deb9u2",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2020-28196",
+    "Package": "libk5crypto3",
+    "InstalledVersion": "1.15-1+deb9u1",
+    "FixedVersion": "1.15-1+deb9u2",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2020-28196",
+    "Package": "libkrb5-3",
+    "InstalledVersion": "1.15-1+deb9u1",
+    "FixedVersion": "1.15-1+deb9u2",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2020-28196",
+    "Package": "libkrb5support0",
+    "InstalledVersion": "1.15-1+deb9u1",
+    "FixedVersion": "1.15-1+deb9u2",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2020-28374",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.258-1",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2020-28915",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.240-1",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2020-28974",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.246-1",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2020-29361",
+    "Package": "libp11-kit0",
+    "InstalledVersion": "0.23.3-2",
+    "FixedVersion": "0.23.3-2+deb9u1",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2020-29362",
+    "Package": "libp11-kit0",
+    "InstalledVersion": "0.23.3-2",
+    "FixedVersion": "0.23.3-2+deb9u1",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2020-29368",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.228-1",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2020-29370",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.228-1",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2020-29371",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.240-1",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2020-29374",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.272-1",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2020-29568",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.258-1",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2020-29569",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.258-1",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2020-29660",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.258-1",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2020-29661",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.258-1",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2020-35508",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.246-1",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2020-35519",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.258-1",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2020-36158",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.258-1",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2020-36221",
+    "Package": "libldap-2.4-2",
+    "InstalledVersion": "2.4.44+dfsg-5+deb9u2",
+    "FixedVersion": "2.4.44+dfsg-5+deb9u7",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2020-36221",
+    "Package": "libldap-common",
+    "InstalledVersion": "2.4.44+dfsg-5+deb9u2",
+    "FixedVersion": "2.4.44+dfsg-5+deb9u7",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2020-36222",
+    "Package": "libldap-2.4-2",
+    "InstalledVersion": "2.4.44+dfsg-5+deb9u2",
+    "FixedVersion": "2.4.44+dfsg-5+deb9u7",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2020-36222",
+    "Package": "libldap-common",
+    "InstalledVersion": "2.4.44+dfsg-5+deb9u2",
+    "FixedVersion": "2.4.44+dfsg-5+deb9u7",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2020-36223",
+    "Package": "libldap-2.4-2",
+    "InstalledVersion": "2.4.44+dfsg-5+deb9u2",
+    "FixedVersion": "2.4.44+dfsg-5+deb9u7",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2020-36223",
+    "Package": "libldap-common",
+    "InstalledVersion": "2.4.44+dfsg-5+deb9u2",
+    "FixedVersion": "2.4.44+dfsg-5+deb9u7",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2020-36224",
+    "Package": "libldap-2.4-2",
+    "InstalledVersion": "2.4.44+dfsg-5+deb9u2",
+    "FixedVersion": "2.4.44+dfsg-5+deb9u7",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2020-36224",
+    "Package": "libldap-common",
+    "InstalledVersion": "2.4.44+dfsg-5+deb9u2",
+    "FixedVersion": "2.4.44+dfsg-5+deb9u7",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2020-36225",
+    "Package": "libldap-2.4-2",
+    "InstalledVersion": "2.4.44+dfsg-5+deb9u2",
+    "FixedVersion": "2.4.44+dfsg-5+deb9u7",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2020-36225",
+    "Package": "libldap-common",
+    "InstalledVersion": "2.4.44+dfsg-5+deb9u2",
+    "FixedVersion": "2.4.44+dfsg-5+deb9u7",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2020-36226",
+    "Package": "libldap-2.4-2",
+    "InstalledVersion": "2.4.44+dfsg-5+deb9u2",
+    "FixedVersion": "2.4.44+dfsg-5+deb9u7",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2020-36226",
+    "Package": "libldap-common",
+    "InstalledVersion": "2.4.44+dfsg-5+deb9u2",
+    "FixedVersion": "2.4.44+dfsg-5+deb9u7",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2020-36227",
+    "Package": "libldap-2.4-2",
+    "InstalledVersion": "2.4.44+dfsg-5+deb9u2",
+    "FixedVersion": "2.4.44+dfsg-5+deb9u7",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2020-36227",
+    "Package": "libldap-common",
+    "InstalledVersion": "2.4.44+dfsg-5+deb9u2",
+    "FixedVersion": "2.4.44+dfsg-5+deb9u7",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2020-36228",
+    "Package": "libldap-2.4-2",
+    "InstalledVersion": "2.4.44+dfsg-5+deb9u2",
+    "FixedVersion": "2.4.44+dfsg-5+deb9u7",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2020-36228",
+    "Package": "libldap-common",
+    "InstalledVersion": "2.4.44+dfsg-5+deb9u2",
+    "FixedVersion": "2.4.44+dfsg-5+deb9u7",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2020-36229",
+    "Package": "libldap-2.4-2",
+    "InstalledVersion": "2.4.44+dfsg-5+deb9u2",
+    "FixedVersion": "2.4.44+dfsg-5+deb9u7",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2020-36229",
+    "Package": "libldap-common",
+    "InstalledVersion": "2.4.44+dfsg-5+deb9u2",
+    "FixedVersion": "2.4.44+dfsg-5+deb9u7",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2020-36230",
+    "Package": "libldap-2.4-2",
+    "InstalledVersion": "2.4.44+dfsg-5+deb9u2",
+    "FixedVersion": "2.4.44+dfsg-5+deb9u7",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2020-36230",
+    "Package": "libldap-common",
+    "InstalledVersion": "2.4.44+dfsg-5+deb9u2",
+    "FixedVersion": "2.4.44+dfsg-5+deb9u7",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2020-36312",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.240-1",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2020-36322",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.272-1",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2020-36386",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.240-1",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2020-3702",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.290-1",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2020-3810",
+    "Package": "apt",
+    "InstalledVersion": "1.4.9",
+    "FixedVersion": "1.4.10",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2020-3810",
+    "Package": "libapt-pkg5.0",
+    "InstalledVersion": "1.4.9",
+    "FixedVersion": "1.4.10",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2020-4788",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2020-7595",
+    "Package": "libxml2",
+    "InstalledVersion": "2.9.4+dfsg1-2.2+deb9u2",
+    "FixedVersion": "2.9.4+dfsg1-2.2+deb9u3",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2020-8177",
+    "Package": "curl",
+    "InstalledVersion": "7.52.1-5+deb9u8",
+    "FixedVersion": "7.52.1-5+deb9u11",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2020-8177",
+    "Package": "libcurl3",
+    "InstalledVersion": "7.52.1-5+deb9u8",
+    "FixedVersion": "7.52.1-5+deb9u11",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2020-8231",
+    "Package": "curl",
+    "InstalledVersion": "7.52.1-5+deb9u8",
+    "FixedVersion": "7.52.1-5+deb9u12",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2020-8231",
+    "Package": "libcurl3",
+    "InstalledVersion": "7.52.1-5+deb9u8",
+    "FixedVersion": "7.52.1-5+deb9u12",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2020-8284",
+    "Package": "curl",
+    "InstalledVersion": "7.52.1-5+deb9u8",
+    "FixedVersion": "7.52.1-5+deb9u13",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2020-8284",
+    "Package": "libcurl3",
+    "InstalledVersion": "7.52.1-5+deb9u8",
+    "FixedVersion": "7.52.1-5+deb9u13",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2020-8285",
+    "Package": "curl",
+    "InstalledVersion": "7.52.1-5+deb9u8",
+    "FixedVersion": "7.52.1-5+deb9u13",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2020-8285",
+    "Package": "libcurl3",
+    "InstalledVersion": "7.52.1-5+deb9u8",
+    "FixedVersion": "7.52.1-5+deb9u13",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2020-8286",
+    "Package": "curl",
+    "InstalledVersion": "7.52.1-5+deb9u8",
+    "FixedVersion": "7.52.1-5+deb9u13",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2020-8286",
+    "Package": "libcurl3",
+    "InstalledVersion": "7.52.1-5+deb9u8",
+    "FixedVersion": "7.52.1-5+deb9u13",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2020-8428",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.210-1+deb9u1",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2020-8647",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.210-1+deb9u1",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2020-8648",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.210-1+deb9u1",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2020-8649",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.210-1+deb9u1",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2020-8694",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.246-1",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2020-9383",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.210-1+deb9u1",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2021-0129",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.272-1",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2021-0512",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.272-1",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2021-0605",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.240-1",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2021-0920",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.290-1",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2021-0935",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.258-1",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2021-0941",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.272-1",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2021-1048",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.240-1",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2021-20292",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.272-1",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2021-20305",
+    "Package": "libhogweed4",
+    "InstalledVersion": "3.3-1+b2",
+    "FixedVersion": "3.3-1+deb9u1",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2021-20305",
+    "Package": "libnettle6",
+    "InstalledVersion": "3.3-1+b2",
+    "FixedVersion": "3.3-1+deb9u1",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2021-20317",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.290-1",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2021-20320",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2021-20321",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.290-1",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2021-20322",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.290-1",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2021-21781",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.272-2",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2021-22543",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.290-1",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2021-22555",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.272-1",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2021-22876",
+    "Package": "curl",
+    "InstalledVersion": "7.52.1-5+deb9u8",
+    "FixedVersion": "7.52.1-5+deb9u14",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2021-22876",
+    "Package": "libcurl3",
+    "InstalledVersion": "7.52.1-5+deb9u8",
+    "FixedVersion": "7.52.1-5+deb9u14",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2021-22898",
+    "Package": "curl",
+    "InstalledVersion": "7.52.1-5+deb9u8",
+    "FixedVersion": "7.52.1-5+deb9u15",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2021-22898",
+    "Package": "libcurl3",
+    "InstalledVersion": "7.52.1-5+deb9u8",
+    "FixedVersion": "7.52.1-5+deb9u15",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2021-22924",
+    "Package": "curl",
+    "InstalledVersion": "7.52.1-5+deb9u8",
+    "FixedVersion": "7.52.1-5+deb9u15",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2021-22924",
+    "Package": "libcurl3",
+    "InstalledVersion": "7.52.1-5+deb9u8",
+    "FixedVersion": "7.52.1-5+deb9u15",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2021-22946",
+    "Package": "curl",
+    "InstalledVersion": "7.52.1-5+deb9u8",
+    "FixedVersion": "7.52.1-5+deb9u16",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2021-22946",
+    "Package": "libcurl3",
+    "InstalledVersion": "7.52.1-5+deb9u8",
+    "FixedVersion": "7.52.1-5+deb9u16",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2021-22947",
+    "Package": "curl",
+    "InstalledVersion": "7.52.1-5+deb9u8",
+    "FixedVersion": "7.52.1-5+deb9u16",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2021-22947",
+    "Package": "libcurl3",
+    "InstalledVersion": "7.52.1-5+deb9u8",
+    "FixedVersion": "7.52.1-5+deb9u16",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2021-23133",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.272-1",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2021-23134",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.272-1",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2021-23840",
+    "Package": "libssl1.0.2",
+    "InstalledVersion": "1.0.2q-1~deb9u1",
+    "FixedVersion": "1.0.2u-1~deb9u4",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2021-23840",
+    "Package": "libssl1.1",
+    "InstalledVersion": "1.1.0j-1~deb9u1",
+    "FixedVersion": "1.1.0l-1~deb9u3",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2021-23840",
+    "Package": "openssl",
+    "InstalledVersion": "1.1.0j-1~deb9u1",
+    "FixedVersion": "1.1.0l-1~deb9u3",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2021-23841",
+    "Package": "libssl1.0.2",
+    "InstalledVersion": "1.0.2q-1~deb9u1",
+    "FixedVersion": "1.0.2u-1~deb9u4",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2021-23841",
+    "Package": "libssl1.1",
+    "InstalledVersion": "1.1.0j-1~deb9u1",
+    "FixedVersion": "1.1.0l-1~deb9u3",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2021-23841",
+    "Package": "openssl",
+    "InstalledVersion": "1.1.0j-1~deb9u1",
+    "FixedVersion": "1.1.0l-1~deb9u3",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2021-26401",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.303-1",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2021-26930",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.258-1",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2021-26931",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.258-1",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2021-26932",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.258-1",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2021-27212",
+    "Package": "libldap-2.4-2",
+    "InstalledVersion": "2.4.44+dfsg-5+deb9u2",
+    "FixedVersion": "2.4.44+dfsg-5+deb9u8",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2021-27212",
+    "Package": "libldap-common",
+    "InstalledVersion": "2.4.44+dfsg-5+deb9u2",
+    "FixedVersion": "2.4.44+dfsg-5+deb9u8",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2021-27218",
+    "Package": "libglib2.0-0",
+    "InstalledVersion": "2.50.3-2",
+    "FixedVersion": "2.50.3-2+deb9u3",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2021-27219",
+    "Package": "libglib2.0-0",
+    "InstalledVersion": "2.50.3-2",
+    "FixedVersion": "2.50.3-2+deb9u3",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2021-27363",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.258-1",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2021-27364",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.258-1",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2021-27365",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.258-1",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2021-28038",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.258-1",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2021-28153",
+    "Package": "libglib2.0-0",
+    "InstalledVersion": "2.50.3-2",
+    "FixedVersion": "2.50.3-2+deb9u3",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2021-28660",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.272-1",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2021-28688",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.272-1",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2021-28711",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.303-1",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2021-28712",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.303-1",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2021-28713",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.303-1",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2021-28714",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.303-1",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2021-28715",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.303-1",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2021-28950",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.272-1",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2021-28964",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.272-1",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2021-28971",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.272-1",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2021-28972",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2021-29154",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.272-1",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2021-29264",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.303-1",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2021-29265",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.272-1",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2021-29647",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.272-1",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2021-29650",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.272-1",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2021-30002",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.272-1",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2021-3178",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.258-1",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2021-31916",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.272-1",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2021-32399",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.272-1",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2021-33033",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.303-1",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2021-33034",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.272-1",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2021-3347",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.258-1",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2021-33560",
+    "Package": "libgcrypt20",
+    "InstalledVersion": "1.7.6-2+deb9u3",
+    "FixedVersion": "",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2021-33624",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2021-33909",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.272-2",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2021-33910",
+    "Package": "libsystemd0",
+    "InstalledVersion": "232-25+deb9u8",
+    "FixedVersion": "232-25+deb9u13",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2021-33910",
+    "Package": "libudev1",
+    "InstalledVersion": "232-25+deb9u8",
+    "FixedVersion": "232-25+deb9u13",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2021-3428",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.272-1",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2021-34556",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2021-34693",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.272-2",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2021-3483",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.272-1",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2021-34981",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.272-1",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2021-3506",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2021-3516",
+    "Package": "libxml2",
+    "InstalledVersion": "2.9.4+dfsg1-2.2+deb9u2",
+    "FixedVersion": "2.9.4+dfsg1-2.2+deb9u4",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2021-3517",
+    "Package": "libxml2",
+    "InstalledVersion": "2.9.4+dfsg1-2.2+deb9u2",
+    "FixedVersion": "2.9.4+dfsg1-2.2+deb9u4",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2021-3518",
+    "Package": "libxml2",
+    "InstalledVersion": "2.9.4+dfsg1-2.2+deb9u2",
+    "FixedVersion": "2.9.4+dfsg1-2.2+deb9u4",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2021-3520",
+    "Package": "liblz4-1",
+    "InstalledVersion": "0.0~r131-2+b1",
+    "FixedVersion": "0.0~r131-2+deb9u1",
+    "Severity": 4
+   },
+   {
+    "ID": "CVE-2021-3537",
+    "Package": "libxml2",
+    "InstalledVersion": "2.9.4+dfsg1-2.2+deb9u2",
+    "FixedVersion": "2.9.4+dfsg1-2.2+deb9u4",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2021-3541",
+    "Package": "libxml2",
+    "InstalledVersion": "2.9.4+dfsg1-2.2+deb9u2",
+    "FixedVersion": "2.9.4+dfsg1-2.2+deb9u5",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2021-35477",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2021-3564",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.272-1",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2021-3573",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.272-1",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2021-3580",
+    "Package": "libhogweed4",
+    "InstalledVersion": "3.3-1+b2",
+    "FixedVersion": "3.3-1+deb9u1",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2021-3580",
+    "Package": "libnettle6",
+    "InstalledVersion": "3.3-1+b2",
+    "FixedVersion": "3.3-1+deb9u1",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2021-36084",
+    "Package": "libsepol1",
+    "InstalledVersion": "2.6-2",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2021-36085",
+    "Package": "libsepol1",
+    "InstalledVersion": "2.6-2",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2021-36086",
+    "Package": "libsepol1",
+    "InstalledVersion": "2.6-2",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2021-36087",
+    "Package": "libsepol1",
+    "InstalledVersion": "2.6-2",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2021-3609",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.272-2",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2021-3612",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.290-1",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2021-3640",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.303-1",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2021-3653",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.290-1",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2021-3655",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.290-1",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2021-3659",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.272-1",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2021-3679",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.290-1",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2021-3712",
+    "Package": "libssl1.0.2",
+    "InstalledVersion": "1.0.2q-1~deb9u1",
+    "FixedVersion": "1.0.2u-1~deb9u6",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2021-3712",
+    "Package": "libssl1.1",
+    "InstalledVersion": "1.1.0j-1~deb9u1",
+    "FixedVersion": "1.1.0l-1~deb9u4",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2021-3712",
+    "Package": "openssl",
+    "InstalledVersion": "1.1.0j-1~deb9u1",
+    "FixedVersion": "1.1.0l-1~deb9u4",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2021-3715",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.228-1",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2021-37159",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.290-1",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2021-3732",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.290-1",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2021-3752",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.303-1",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2021-3753",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.290-1",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2021-37576",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2021-3760",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.290-1",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2021-37600",
+    "Package": "bsdutils",
+    "InstalledVersion": "1:2.29.2-1+deb9u1",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2021-37600",
+    "Package": "libblkid1",
+    "InstalledVersion": "2.29.2-1+deb9u1",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2021-37600",
+    "Package": "libfdisk1",
+    "InstalledVersion": "2.29.2-1+deb9u1",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2021-37600",
+    "Package": "libmount1",
+    "InstalledVersion": "2.29.2-1+deb9u1",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2021-37600",
+    "Package": "libsmartcols1",
+    "InstalledVersion": "2.29.2-1+deb9u1",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2021-37600",
+    "Package": "libuuid1",
+    "InstalledVersion": "2.29.2-1+deb9u1",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2021-37600",
+    "Package": "mount",
+    "InstalledVersion": "2.29.2-1+deb9u1",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2021-37600",
+    "Package": "util-linux",
+    "InstalledVersion": "2.29.2-1+deb9u1",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2021-37750",
+    "Package": "libgssapi-krb5-2",
+    "InstalledVersion": "1.15-1+deb9u1",
+    "FixedVersion": "1.15-1+deb9u3",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2021-37750",
+    "Package": "libk5crypto3",
+    "InstalledVersion": "1.15-1+deb9u1",
+    "FixedVersion": "1.15-1+deb9u3",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2021-37750",
+    "Package": "libkrb5-3",
+    "InstalledVersion": "1.15-1+deb9u1",
+    "FixedVersion": "1.15-1+deb9u3",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2021-37750",
+    "Package": "libkrb5support0",
+    "InstalledVersion": "1.15-1+deb9u1",
+    "FixedVersion": "1.15-1+deb9u3",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2021-38160",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.290-1",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2021-38198",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.290-1",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2021-38199",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.290-1",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2021-38204",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.290-1",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2021-38205",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.290-1",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2021-38207",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2021-38208",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.272-1",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2021-38209",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.272-1",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2021-38300",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2021-39633",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.290-1",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2021-39634",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.240-1",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2021-39648",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.258-1",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2021-39656",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.272-1",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2021-39657",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.258-1",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2021-39685",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.303-1",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2021-39686",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.303-1",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2021-39698",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.303-1",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2021-39713",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.320-2",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2021-39714",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.303-1",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2021-3997",
+    "Package": "libsystemd0",
+    "InstalledVersion": "232-25+deb9u8",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2021-3997",
+    "Package": "libudev1",
+    "InstalledVersion": "232-25+deb9u8",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2021-4002",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.303-1",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2021-40490",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.290-1",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2021-40528",
+    "Package": "libgcrypt20",
+    "InstalledVersion": "1.7.6-2+deb9u3",
+    "FixedVersion": "1.7.6-2+deb9u4",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2021-4083",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.303-1",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2021-4149",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.320-2",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2021-4155",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.303-1",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2021-4157",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.272-1",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2021-4159",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2021-4160",
+    "Package": "libssl1.1",
+    "InstalledVersion": "1.1.0j-1~deb9u1",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2021-4160",
+    "Package": "openssl",
+    "InstalledVersion": "1.1.0j-1~deb9u1",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2021-41864",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.290-1",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2021-42008",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.290-1",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2021-4202",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.303-1",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2021-4203",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.290-1",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2021-4209",
+    "Package": "libgnutls30",
+    "InstalledVersion": "3.5.8-5+deb9u4",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2021-42739",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.290-1",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2021-43389",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.290-1",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2021-43618",
+    "Package": "libgmp10",
+    "InstalledVersion": "2:6.1.2+dfsg-1",
+    "FixedVersion": "2:6.1.2+dfsg-1+deb9u1",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2021-43976",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.303-1",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2021-44879",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2021-45095",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.303-1",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2021-45469",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2021-45485",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.290-1",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2021-45486",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.290-1",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2021-45868",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.303-1",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2022-0001",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.303-1",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2022-0002",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.303-1",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2022-0330",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.303-1",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2022-0435",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.303-1",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2022-0480",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2022-0487",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.303-1",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2022-0492",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.303-1",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2022-0494",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.320-2",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2022-0617",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.303-1",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2022-0778",
+    "Package": "libssl1.0.2",
+    "InstalledVersion": "1.0.2q-1~deb9u1",
+    "FixedVersion": "1.0.2u-1~deb9u7",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2022-0778",
+    "Package": "libssl1.1",
+    "InstalledVersion": "1.1.0j-1~deb9u1",
+    "FixedVersion": "1.1.0l-1~deb9u5",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2022-0778",
+    "Package": "openssl",
+    "InstalledVersion": "1.1.0j-1~deb9u1",
+    "FixedVersion": "1.1.0l-1~deb9u5",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2022-0812",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.320-2",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2022-0850",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.290-1",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2022-0854",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.320-2",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2022-1011",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.320-2",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2022-1012",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.320-2",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2022-1016",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.320-2",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2022-1195",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.303-1",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2022-1198",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.320-2",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2022-1199",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.320-2",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2022-1271",
+    "Package": "gzip",
+    "InstalledVersion": "1.6-5+b1",
+    "FixedVersion": "1.6-5+deb9u1",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2022-1271",
+    "Package": "liblzma5",
+    "InstalledVersion": "5.2.2-1.2+b1",
+    "FixedVersion": "5.2.2-1.2+deb9u1",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2022-1271",
+    "Package": "xz-utils",
+    "InstalledVersion": "5.2.2-1.2+b1",
+    "FixedVersion": "5.2.2-1.2+deb9u1",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2022-1292",
+    "Package": "libssl1.1",
+    "InstalledVersion": "1.1.0j-1~deb9u1",
+    "FixedVersion": "1.1.0l-1~deb9u6",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2022-1292",
+    "Package": "openssl",
+    "InstalledVersion": "1.1.0j-1~deb9u1",
+    "FixedVersion": "1.1.0l-1~deb9u6",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2022-1304",
+    "Package": "e2fslibs",
+    "InstalledVersion": "1.43.4-2",
+    "FixedVersion": "",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2022-1304",
+    "Package": "e2fsprogs",
+    "InstalledVersion": "1.43.4-2",
+    "FixedVersion": "",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2022-1304",
+    "Package": "libcomerr2",
+    "InstalledVersion": "1.43.4-2",
+    "FixedVersion": "",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2022-1304",
+    "Package": "libss2",
+    "InstalledVersion": "1.43.4-2",
+    "FixedVersion": "",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2022-1353",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.320-2",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2022-1516",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.320-2",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2022-1664",
+    "Package": "dpkg",
+    "InstalledVersion": "1.18.25",
+    "FixedVersion": "1.18.26",
+    "Severity": 4
+   },
+   {
+    "ID": "CVE-2022-1664",
+    "Package": "dpkg-dev",
+    "InstalledVersion": "1.18.25",
+    "FixedVersion": "1.18.26",
+    "Severity": 4
+   },
+   {
+    "ID": "CVE-2022-1664",
+    "Package": "libdpkg-perl",
+    "InstalledVersion": "1.18.25",
+    "FixedVersion": "1.18.26",
+    "Severity": 4
+   },
+   {
+    "ID": "CVE-2022-1729",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.320-2",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2022-1734",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.320-2",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2022-1974",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.320-2",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2022-1975",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.320-2",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2022-20132",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.303-1",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2022-20141",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.290-1",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2022-21123",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.320-2",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2022-21125",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.320-2",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2022-21166",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.320-2",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2022-2153",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.320-2",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2022-23036",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.320-2",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2022-23037",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.320-2",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2022-23038",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.320-2",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2022-23039",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.320-2",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2022-23040",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.320-2",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2022-23041",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.320-2",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2022-23042",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.320-2",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2022-23308",
+    "Package": "libxml2",
+    "InstalledVersion": "2.9.4+dfsg1-2.2+deb9u2",
+    "FixedVersion": "2.9.4+dfsg1-2.2+deb9u6",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2022-23960",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.320-2",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2022-24407",
+    "Package": "libsasl2-2",
+    "InstalledVersion": "2.1.27~101-g0780600+dfsg-3",
+    "FixedVersion": "2.1.27~101-g0780600+dfsg-3+deb9u2",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2022-24407",
+    "Package": "libsasl2-modules-db",
+    "InstalledVersion": "2.1.27~101-g0780600+dfsg-3",
+    "FixedVersion": "2.1.27~101-g0780600+dfsg-3+deb9u2",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2022-24448",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.303-1",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2022-24958",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.320-2",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2022-25258",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.303-1",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2022-25375",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.303-1",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2022-26490",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.320-2",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2022-26966",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.320-2",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2022-27223",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.320-2",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2022-28356",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.320-2",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2022-28390",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.320-2",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2022-29155",
+    "Package": "libldap-2.4-2",
+    "InstalledVersion": "2.4.44+dfsg-5+deb9u2",
+    "FixedVersion": "2.4.44+dfsg-5+deb9u9",
+    "Severity": 4
+   },
+   {
+    "ID": "CVE-2022-29155",
+    "Package": "libldap-common",
+    "InstalledVersion": "2.4.44+dfsg-5+deb9u2",
+    "FixedVersion": "2.4.44+dfsg-5+deb9u9",
+    "Severity": 4
+   },
+   {
+    "ID": "CVE-2022-29458",
+    "Package": "libncurses5",
+    "InstalledVersion": "6.0+20161126-1+deb9u2",
+    "FixedVersion": "",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2022-29458",
+    "Package": "libncursesw5",
+    "InstalledVersion": "6.0+20161126-1+deb9u2",
+    "FixedVersion": "",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2022-29458",
+    "Package": "libtinfo5",
+    "InstalledVersion": "6.0+20161126-1+deb9u2",
+    "FixedVersion": "",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2022-29458",
+    "Package": "ncurses-base",
+    "InstalledVersion": "6.0+20161126-1+deb9u2",
+    "FixedVersion": "",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2022-29458",
+    "Package": "ncurses-bin",
+    "InstalledVersion": "6.0+20161126-1+deb9u2",
+    "FixedVersion": "",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2022-29824",
+    "Package": "libxml2",
+    "InstalledVersion": "2.9.4+dfsg1-2.2+deb9u2",
+    "FixedVersion": "2.9.4+dfsg1-2.2+deb9u7",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2022-30594",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.320-2",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2022-32250",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.320-2",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2022-32296",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.320-2",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2022-32981",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2022-33981",
+    "Package": "linux-libc-dev",
+    "InstalledVersion": "4.9.130-2",
+    "FixedVersion": "4.9.320-2",
+    "Severity": 1
+   },
+   {
+    "ID": "DLA-2424-1",
+    "Package": "tzdata",
+    "InstalledVersion": "2018i-0+deb9u1",
+    "FixedVersion": "2020d-0+deb9u1",
+    "Severity": 0
+   },
+   {
+    "ID": "DLA-2509-1",
+    "Package": "tzdata",
+    "InstalledVersion": "2018i-0+deb9u1",
+    "FixedVersion": "2020e-0+deb9u1",
+    "Severity": 0
+   },
+   {
+    "ID": "DLA-2542-1",
+    "Package": "tzdata",
+    "InstalledVersion": "2018i-0+deb9u1",
+    "FixedVersion": "2021a-0+deb9u1",
+    "Severity": 0
+   },
+   {
+    "ID": "DLA-2593-1",
+    "Package": "ca-certificates",
+    "InstalledVersion": "20161130+nmu1+deb9u1",
+    "FixedVersion": "20200601~deb9u2",
+    "Severity": 0
+   },
+   {
+    "ID": "DLA-2759-1",
+    "Package": "libgnutls30",
+    "InstalledVersion": "3.5.8-5+deb9u4",
+    "FixedVersion": "3.5.8-5+deb9u6",
+    "Severity": 0
+   },
+   {
+    "ID": "DLA-2761-1",
+    "Package": "libssl1.0.2",
+    "InstalledVersion": "1.0.2q-1~deb9u1",
+    "FixedVersion": "1.0.2u-1~deb9u5",
+    "Severity": 0
+   },
+   {
+    "ID": "DLA-2797-1",
+    "Package": "tzdata",
+    "InstalledVersion": "2018i-0+deb9u1",
+    "FixedVersion": "2021a-0+deb9u2",
+    "Severity": 0
+   },
+   {
+    "ID": "DLA-2948-1",
+    "Package": "debian-archive-keyring",
+    "InstalledVersion": "2017.5",
+    "FixedVersion": "2017.5+deb9u2",
+    "Severity": 0
+   },
+   {
+    "ID": "DLA-2963-1",
+    "Package": "tzdata",
+    "InstalledVersion": "2018i-0+deb9u1",
+    "FixedVersion": "2021a-0+deb9u3",
+    "Severity": 0
+   },
+   {
+    "ID": "DLA-3051-1",
+    "Package": "tzdata",
+    "InstalledVersion": "2018i-0+deb9u1",
+    "FixedVersion": "2021a-0+deb9u4",
+    "Severity": 0
+   }
+  ]
+ },
+ "OS": "debian 9.6",
+ "EOSL": true,
+ "Packages": [
+  {
+   "name": "adduser",
+   "version": "3.115",
+   "source": "adduser"
+  },
+  {
+   "name": "apt",
+   "version": "1.4.9",
+   "source": "apt"
+  },
+  {
+   "name": "autoconf",
+   "version": "2.69-10",
+   "source": "autoconf"
+  },
+  {
+   "name": "base-files",
+   "version": "9.9+deb9u6",
+   "source": "base-files"
+  },
+  {
+   "name": "base-passwd",
+   "version": "3.5.43",
+   "source": "base-passwd"
+  },
+  {
+   "name": "bash",
+   "version": "4.4-5",
+   "source": "bash"
+  },
+  {
+   "name": "binutils",
+   "version": "2.28-5",
+   "source": "binutils"
+  },
+  {
+   "name": "bsdutils",
+   "version": "1:2.29.2-1+deb9u1",
+   "source": "util-linux"
+  },
+  {
+   "name": "bzip2",
+   "version": "1.0.6-8.1",
+   "source": "bzip2"
+  },
+  {
+   "name": "ca-certificates",
+   "version": "20161130+nmu1+deb9u1",
+   "source": "ca-certificates"
+  },
+  {
+   "name": "coreutils",
+   "version": "8.26-3",
+   "source": "coreutils"
+  },
+  {
+   "name": "cpp",
+   "version": "4:6.3.0-4",
+   "source": "gcc-defaults"
+  },
+  {
+   "name": "cpp-6",
+   "version": "6.3.0-18+deb9u1",
+   "source": "gcc-6"
+  },
+  {
+   "name": "curl",
+   "version": "7.52.1-5+deb9u8",
+   "source": "curl"
+  },
+  {
+   "name": "dash",
+   "version": "0.5.8-2.4",
+   "source": "dash"
+  },
+  {
+   "name": "debconf",
+   "version": "1.5.61",
+   "source": "debconf"
+  },
+  {
+   "name": "debian-archive-keyring",
+   "version": "2017.5",
+   "source": "debian-archive-keyring"
+  },
+  {
+   "name": "debianutils",
+   "version": "4.8.1.1",
+   "source": "debianutils"
+  },
+  {
+   "name": "diffutils",
+   "version": "1:3.5-3",
+   "source": "diffutils"
+  },
+  {
+   "name": "dpkg",
+   "version": "1.18.25",
+   "source": "dpkg"
+  },
+  {
+   "name": "dpkg-dev",
+   "version": "1.18.25",
+   "source": "dpkg"
+  },
+  {
+   "name": "e2fslibs",
+   "version": "1.43.4-2",
+   "source": "e2fsprogs"
+  },
+  {
+   "name": "e2fsprogs",
+   "version": "1.43.4-2",
+   "source": "e2fsprogs"
+  },
+  {
+   "name": "file",
+   "version": "1:5.30-1+deb9u2",
+   "source": "file"
+  },
+  {
+   "name": "findutils",
+   "version": "4.6.0+git+20161106-2",
+   "source": "findutils"
+  },
+  {
+   "name": "g++",
+   "version": "4:6.3.0-4",
+   "source": "gcc-defaults"
+  },
+  {
+   "name": "g++-6",
+   "version": "6.3.0-18+deb9u1",
+   "source": "gcc-6"
+  },
+  {
+   "name": "gcc",
+   "version": "4:6.3.0-4",
+   "source": "gcc-defaults"
+  },
+  {
+   "name": "gcc-6",
+   "version": "6.3.0-18+deb9u1",
+   "source": "gcc-6"
+  },
+  {
+   "name": "gcc-6-base",
+   "version": "6.3.0-18+deb9u1",
+   "source": "gcc-6"
+  },
+  {
+   "name": "gpgv",
+   "version": "2.1.18-8~deb9u3",
+   "source": "gnupg2"
+  },
+  {
+   "name": "grep",
+   "version": "2.27-2",
+   "source": "grep"
+  },
+  {
+   "name": "gzip",
+   "version": "1.6-5+b1",
+   "source": "gzip"
+  },
+  {
+   "name": "hostname",
+   "version": "3.18+b1",
+   "source": "hostname"
+  },
+  {
+   "name": "init-system-helpers",
+   "version": "1.48",
+   "source": "init-system-helpers"
+  },
+  {
+   "name": "libacl1",
+   "version": "2.2.52-3+b1",
+   "source": "acl"
+  },
+  {
+   "name": "libapt-pkg5.0",
+   "version": "1.4.9",
+   "source": "apt"
+  },
+  {
+   "name": "libasan3",
+   "version": "6.3.0-18+deb9u1",
+   "source": "gcc-6"
+  },
+  {
+   "name": "libatomic1",
+   "version": "6.3.0-18+deb9u1",
+   "source": "gcc-6"
+  },
+  {
+   "name": "libattr1",
+   "version": "1:2.4.47-2+b2",
+   "source": "attr"
+  },
+  {
+   "name": "libaudit-common",
+   "version": "1:2.6.7-2",
+   "source": "audit"
+  },
+  {
+   "name": "libaudit1",
+   "version": "1:2.6.7-2",
+   "source": "audit"
+  },
+  {
+   "name": "libblkid1",
+   "version": "2.29.2-1+deb9u1",
+   "source": "util-linux"
+  },
+  {
+   "name": "libbsd0",
+   "version": "0.8.3-1",
+   "source": "libbsd"
+  },
+  {
+   "name": "libbz2-1.0",
+   "version": "1.0.6-8.1",
+   "source": "bzip2"
+  },
+  {
+   "name": "libc-bin",
+   "version": "2.24-11+deb9u3",
+   "source": "glibc"
+  },
+  {
+   "name": "libc-dev-bin",
+   "version": "2.24-11+deb9u3",
+   "source": "glibc"
+  },
+  {
+   "name": "libc6",
+   "version": "2.24-11+deb9u3",
+   "source": "glibc"
+  },
+  {
+   "name": "libc6-dev",
+   "version": "2.24-11+deb9u3",
+   "source": "glibc"
+  },
+  {
+   "name": "libcap-ng0",
+   "version": "0.7.7-3+b1",
+   "source": "libcap-ng"
+  },
+  {
+   "name": "libcc1-0",
+   "version": "6.3.0-18+deb9u1",
+   "source": "gcc-6"
+  },
+  {
+   "name": "libcilkrts5",
+   "version": "6.3.0-18+deb9u1",
+   "source": "gcc-6"
+  },
+  {
+   "name": "libcomerr2",
+   "version": "1.43.4-2",
+   "source": "e2fsprogs"
+  },
+  {
+   "name": "libcurl3",
+   "version": "7.52.1-5+deb9u8",
+   "source": "curl"
+  },
+  {
+   "name": "libdb5.3",
+   "version": "5.3.28-12+deb9u1",
+   "source": "db5.3"
+  },
+  {
+   "name": "libdebconfclient0",
+   "version": "0.227",
+   "source": "cdebconf"
+  },
+  {
+   "name": "libdpkg-perl",
+   "version": "1.18.25",
+   "source": "dpkg"
+  },
+  {
+   "name": "libedit2",
+   "version": "3.1-20160903-3",
+   "source": "libedit"
+  },
+  {
+   "name": "libfdisk1",
+   "version": "2.29.2-1+deb9u1",
+   "source": "util-linux"
+  },
+  {
+   "name": "libffi6",
+   "version": "3.2.1-6",
+   "source": "libffi"
+  },
+  {
+   "name": "libgcc-6-dev",
+   "version": "6.3.0-18+deb9u1",
+   "source": "gcc-6"
+  },
+  {
+   "name": "libgcc1",
+   "version": "1:6.3.0-18+deb9u1",
+   "source": "gcc-6"
+  },
+  {
+   "name": "libgcrypt20",
+   "version": "1.7.6-2+deb9u3",
+   "source": "libgcrypt20"
+  },
+  {
+   "name": "libgdbm3",
+   "version": "1.8.3-14",
+   "source": "gdbm"
+  },
+  {
+   "name": "libglib2.0-0",
+   "version": "2.50.3-2",
+   "source": "glib2.0"
+  },
+  {
+   "name": "libgmp10",
+   "version": "2:6.1.2+dfsg-1",
+   "source": "gmp"
+  },
+  {
+   "name": "libgnutls30",
+   "version": "3.5.8-5+deb9u4",
+   "source": "gnutls28"
+  },
+  {
+   "name": "libgomp1",
+   "version": "6.3.0-18+deb9u1",
+   "source": "gcc-6"
+  },
+  {
+   "name": "libgpg-error0",
+   "version": "1.26-2",
+   "source": "libgpg-error"
+  },
+  {
+   "name": "libgssapi-krb5-2",
+   "version": "1.15-1+deb9u1",
+   "source": "krb5"
+  },
+  {
+   "name": "libhogweed4",
+   "version": "3.3-1+b2",
+   "source": "nettle"
+  },
+  {
+   "name": "libicu57",
+   "version": "57.1-6+deb9u2",
+   "source": "icu"
+  },
+  {
+   "name": "libidn11",
+   "version": "1.33-1",
+   "source": "libidn"
+  },
+  {
+   "name": "libidn2-0",
+   "version": "0.16-1+deb9u1",
+   "source": "libidn2-0"
+  },
+  {
+   "name": "libisl15",
+   "version": "0.18-1",
+   "source": "isl"
+  },
+  {
+   "name": "libitm1",
+   "version": "6.3.0-18+deb9u1",
+   "source": "gcc-6"
+  },
+  {
+   "name": "libk5crypto3",
+   "version": "1.15-1+deb9u1",
+   "source": "krb5"
+  },
+  {
+   "name": "libkeyutils1",
+   "version": "1.5.9-9",
+   "source": "keyutils"
+  },
+  {
+   "name": "libkrb5-3",
+   "version": "1.15-1+deb9u1",
+   "source": "krb5"
+  },
+  {
+   "name": "libkrb5support0",
+   "version": "1.15-1+deb9u1",
+   "source": "krb5"
+  },
+  {
+   "name": "libldap-2.4-2",
+   "version": "2.4.44+dfsg-5+deb9u2",
+   "source": "openldap"
+  },
+  {
+   "name": "libldap-common",
+   "version": "2.4.44+dfsg-5+deb9u2",
+   "source": "openldap"
+  },
+  {
+   "name": "liblsan0",
+   "version": "6.3.0-18+deb9u1",
+   "source": "gcc-6"
+  },
+  {
+   "name": "liblz4-1",
+   "version": "0.0~r131-2+b1",
+   "source": "lz4"
+  },
+  {
+   "name": "liblzma5",
+   "version": "5.2.2-1.2+b1",
+   "source": "xz-utils"
+  },
+  {
+   "name": "libmagic-mgc",
+   "version": "1:5.30-1+deb9u2",
+   "source": "file"
+  },
+  {
+   "name": "libmagic1",
+   "version": "1:5.30-1+deb9u2",
+   "source": "file"
+  },
+  {
+   "name": "libmount1",
+   "version": "2.29.2-1+deb9u1",
+   "source": "util-linux"
+  },
+  {
+   "name": "libmpc3",
+   "version": "1.0.3-1+b2",
+   "source": "mpclib3"
+  },
+  {
+   "name": "libmpfr4",
+   "version": "3.1.5-1",
+   "source": "mpfr4"
+  },
+  {
+   "name": "libmpx2",
+   "version": "6.3.0-18+deb9u1",
+   "source": "gcc-6"
+  },
+  {
+   "name": "libncurses5",
+   "version": "6.0+20161126-1+deb9u2",
+   "source": "ncurses"
+  },
+  {
+   "name": "libncursesw5",
+   "version": "6.0+20161126-1+deb9u2",
+   "source": "ncurses"
+  },
+  {
+   "name": "libnettle6",
+   "version": "3.3-1+b2",
+   "source": "nettle"
+  },
+  {
+   "name": "libnghttp2-14",
+   "version": "1.18.1-1",
+   "source": "nghttp2"
+  },
+  {
+   "name": "libp11-kit0",
+   "version": "0.23.3-2",
+   "source": "p11-kit"
+  },
+  {
+   "name": "libpam-modules",
+   "version": "1.1.8-3.6",
+   "source": "pam"
+  },
+  {
+   "name": "libpam-modules-bin",
+   "version": "1.1.8-3.6",
+   "source": "pam"
+  },
+  {
+   "name": "libpam-runtime",
+   "version": "1.1.8-3.6",
+   "source": "pam"
+  },
+  {
+   "name": "libpam0g",
+   "version": "1.1.8-3.6",
+   "source": "pam"
+  },
+  {
+   "name": "libpcre3",
+   "version": "2:8.39-3",
+   "source": "pcre3"
+  },
+  {
+   "name": "libperl5.24",
+   "version": "5.24.1-3+deb9u5",
+   "source": "perl"
+  },
+  {
+   "name": "libpsl5",
+   "version": "0.17.0-3",
+   "source": "libpsl"
+  },
+  {
+   "name": "libquadmath0",
+   "version": "6.3.0-18+deb9u1",
+   "source": "gcc-6"
+  },
+  {
+   "name": "librtmp1",
+   "version": "2.4+20151223.gitfa8646d.1-1+b1",
+   "source": "rtmpdump"
+  },
+  {
+   "name": "libsasl2-2",
+   "version": "2.1.27~101-g0780600+dfsg-3",
+   "source": "cyrus-sasl2"
+  },
+  {
+   "name": "libsasl2-modules-db",
+   "version": "2.1.27~101-g0780600+dfsg-3",
+   "source": "cyrus-sasl2"
+  },
+  {
+   "name": "libselinux1",
+   "version": "2.6-3+b3",
+   "source": "libselinux"
+  },
+  {
+   "name": "libsemanage-common",
+   "version": "2.6-2",
+   "source": "libsemanage"
+  },
+  {
+   "name": "libsemanage1",
+   "version": "2.6-2",
+   "source": "libsemanage"
+  },
+  {
+   "name": "libsepol1",
+   "version": "2.6-2",
+   "source": "libsepol"
+  },
+  {
+   "name": "libsigsegv2",
+   "version": "2.10-5",
+   "source": "libsigsegv"
+  },
+  {
+   "name": "libsmartcols1",
+   "version": "2.29.2-1+deb9u1",
+   "source": "util-linux"
+  },
+  {
+   "name": "libss2",
+   "version": "1.43.4-2",
+   "source": "e2fsprogs"
+  },
+  {
+   "name": "libssh2-1",
+   "version": "1.7.0-1",
+   "source": "libssh2"
+  },
+  {
+   "name": "libssl1.0.2",
+   "version": "1.0.2q-1~deb9u1",
+   "source": "openssl1.0"
+  },
+  {
+   "name": "libssl1.1",
+   "version": "1.1.0j-1~deb9u1",
+   "source": "openssl"
+  },
+  {
+   "name": "libstdc++-6-dev",
+   "version": "6.3.0-18+deb9u1",
+   "source": "gcc-6"
+  },
+  {
+   "name": "libstdc++6",
+   "version": "6.3.0-18+deb9u1",
+   "source": "gcc-6"
+  },
+  {
+   "name": "libsystemd0",
+   "version": "232-25+deb9u8",
+   "source": "systemd"
+  },
+  {
+   "name": "libtasn1-6",
+   "version": "4.10-1.1+deb9u1",
+   "source": "libtasn1-6"
+  },
+  {
+   "name": "libtinfo5",
+   "version": "6.0+20161126-1+deb9u2",
+   "source": "ncurses"
+  },
+  {
+   "name": "libtsan0",
+   "version": "6.3.0-18+deb9u1",
+   "source": "gcc-6"
+  },
+  {
+   "name": "libubsan0",
+   "version": "6.3.0-18+deb9u1",
+   "source": "gcc-6"
+  },
+  {
+   "name": "libudev1",
+   "version": "232-25+deb9u8",
+   "source": "systemd"
+  },
+  {
+   "name": "libunistring0",
+   "version": "0.9.6+really0.9.3-0.1",
+   "source": "libunistring"
+  },
+  {
+   "name": "libustr-1.0-1",
+   "version": "1.0.4-6",
+   "source": "ustr"
+  },
+  {
+   "name": "libuuid1",
+   "version": "2.29.2-1+deb9u1",
+   "source": "util-linux"
+  },
+  {
+   "name": "libxml2",
+   "version": "2.9.4+dfsg1-2.2+deb9u2",
+   "source": "libxml2"
+  },
+  {
+   "name": "linux-libc-dev",
+   "version": "4.9.130-2",
+   "source": "linux"
+  },
+  {
+   "name": "login",
+   "version": "1:4.4-4.1",
+   "source": "shadow"
+  },
+  {
+   "name": "lsb-base",
+   "version": "9.20161125",
+   "source": "lsb"
+  },
+  {
+   "name": "m4",
+   "version": "1.4.18-1",
+   "source": "m4"
+  },
+  {
+   "name": "make",
+   "version": "4.1-9.1",
+   "source": "make-dfsg"
+  },
+  {
+   "name": "mawk",
+   "version": "1.3.3-17+b3",
+   "source": "mawk"
+  },
+  {
+   "name": "mount",
+   "version": "2.29.2-1+deb9u1",
+   "source": "util-linux"
+  },
+  {
+   "name": "multiarch-support",
+   "version": "2.24-11+deb9u3",
+   "source": "glibc"
+  },
+  {
+   "name": "ncurses-base",
+   "version": "6.0+20161126-1+deb9u2",
+   "source": "ncurses"
+  },
+  {
+   "name": "ncurses-bin",
+   "version": "6.0+20161126-1+deb9u2",
+   "source": "ncurses"
+  },
+  {
+   "name": "openssl",
+   "version": "1.1.0j-1~deb9u1",
+   "source": "openssl"
+  },
+  {
+   "name": "passwd",
+   "version": "1:4.4-4.1",
+   "source": "shadow"
+  },
+  {
+   "name": "patch",
+   "version": "2.7.5-1+deb9u1",
+   "source": "patch"
+  },
+  {
+   "name": "perl",
+   "version": "5.24.1-3+deb9u5",
+   "source": "perl"
+  },
+  {
+   "name": "perl-base",
+   "version": "5.24.1-3+deb9u5",
+   "source": "perl"
+  },
+  {
+   "name": "perl-modules-5.24",
+   "version": "5.24.1-3+deb9u5",
+   "source": "perl"
+  },
+  {
+   "name": "pkg-config",
+   "version": "0.29-4+b1",
+   "source": "pkg-config"
+  },
+  {
+   "name": "re2c",
+   "version": "0.16-2",
+   "source": "re2c"
+  },
+  {
+   "name": "sed",
+   "version": "4.4-1",
+   "source": "sed"
+  },
+  {
+   "name": "sensible-utils",
+   "version": "0.0.9+deb9u1",
+   "source": "sensible-utils"
+  },
+  {
+   "name": "sysvinit-utils",
+   "version": "2.88dsf-59.9",
+   "source": "sysvinit"
+  },
+  {
+   "name": "tar",
+   "version": "1.29b-1.1",
+   "source": "tar"
+  },
+  {
+   "name": "tzdata",
+   "version": "2018i-0+deb9u1",
+   "source": "tzdata"
+  },
+  {
+   "name": "util-linux",
+   "version": "2.29.2-1+deb9u1",
+   "source": "util-linux"
+  },
+  {
+   "name": "xz-utils",
+   "version": "5.2.2-1.2+b1",
+   "source": "xz-utils"
+  },
+  {
+   "name": "zlib1g",
+   "version": "1:1.2.8.dfsg-5",
+   "source": "zlib"
+  }
+ ],
+ "PackagesListed": true
+}

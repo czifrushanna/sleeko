@@ -1,0 +1,340 @@
+{
+ "Result": {
+  "Vulnerabilities": []
+ },
+ "OS": "alpine 3.6.5",
+ "EOSL": true,
+ "Packages": [
+  {
+   "name": "alpine-baselayout",
+   "version": "3.0.4-r0",
+   "source": "alpine-baselayout"
+  },
+  {
+   "name": "alpine-keys",
+   "version": "2.1-r1",
+   "source": "alpine-keys"
+  },
+  {
+   "name": "apk-tools",
+   "version": "2.7.6-r0",
+   "source": "apk-tools"
+  },
+  {
+   "name": "busybox",
+   "version": "1.26.2-r11",
+   "source": "busybox"
+  },
+  {
+   "name": "ca-certificates",
+   "version": "20161130-r3",
+   "source": "ca-certificates"
+  },
+  {
+   "name": "expat",
+   "version": "2.2.0-r1",
+   "source": "expat"
+  },
+  {
+   "name": "freetype",
+   "version": "2.7.1-r2",
+   "source": "freetype"
+  },
+  {
+   "name": "gdbm",
+   "version": "1.12-r0",
+   "source": "gdbm"
+  },
+  {
+   "name": "libbsd",
+   "version": "0.8.3-r3",
+   "source": "libbsd"
+  },
+  {
+   "name": "libbz2",
+   "version": "1.0.6-r5",
+   "source": "bzip2"
+  },
+  {
+   "name": "libc-utils",
+   "version": "0.7.1-r0",
+   "source": "libc-dev"
+  },
+  {
+   "name": "libcurl",
+   "version": "7.61.1-r2",
+   "source": "curl"
+  },
+  {
+   "name": "libedit",
+   "version": "20170329.3.1-r2",
+   "source": "libedit"
+  },
+  {
+   "name": "libffi",
+   "version": "3.2.1-r3",
+   "source": "libffi"
+  },
+  {
+   "name": "libice",
+   "version": "1.0.9-r1",
+   "source": "libice"
+  },
+  {
+   "name": "libjpeg-turbo",
+   "version": "1.5.3-r2",
+   "source": "libjpeg-turbo"
+  },
+  {
+   "name": "libmcrypt",
+   "version": "2.5.8-r7",
+   "source": "libmcrypt"
+  },
+  {
+   "name": "libpng",
+   "version": "1.6.37-r0",
+   "source": "libpng"
+  },
+  {
+   "name": "libressl2.5-libcrypto",
+   "version": "2.5.5-r2",
+   "source": "libressl"
+  },
+  {
+   "name": "libressl2.5-libssl",
+   "version": "2.5.5-r2",
+   "source": "libressl"
+  },
+  {
+   "name": "libressl2.5-libtls",
+   "version": "2.5.5-r2",
+   "source": "libressl"
+  },
+  {
+   "name": "libsm",
+   "version": "1.2.2-r0",
+   "source": "libsm"
+  },
+  {
+   "name": "libssh2",
+   "version": "1.8.2-r0",
+   "source": "libssh2"
+  },
+  {
+   "name": "libuuid",
+   "version": "2.28.2-r2",
+   "source": "util-linux"
+  },
+  {
+   "name": "libwebp",
+   "version": "0.6.0-r0",
+   "source": "libwebp"
+  },
+  {
+   "name": "libx11",
+   "version": "1.6.6-r0",
+   "source": "libx11"
+  },
+  {
+   "name": "libxau",
+   "version": "1.0.8-r1",
+   "source": "libxau"
+  },
+  {
+   "name": "libxcb",
+   "version": "1.12-r0",
+   "source": "libxcb"
+  },
+  {
+   "name": "libxdmcp",
+   "version": "1.1.2-r3",
+   "source": "libxdmcp"
+  },
+  {
+   "name": "libxext",
+   "version": "1.3.3-r1",
+   "source": "libxext"
+  },
+  {
+   "name": "libxml2",
+   "version": "2.9.8-r1",
+   "source": "libxml2"
+  },
+  {
+   "name": "libxpm",
+   "version": "3.5.12-r0",
+   "source": "libxpm"
+  },
+  {
+   "name": "libxt",
+   "version": "1.1.5-r0",
+   "source": "libxt"
+  },
+  {
+   "name": "musl",
+   "version": "1.1.16-r15",
+   "source": "musl"
+  },
+  {
+   "name": "musl-utils",
+   "version": "1.1.16-r15",
+   "source": "musl"
+  },
+  {
+   "name": "ncurses-libs",
+   "version": "6.0_p20171125-r1",
+   "source": "ncurses"
+  },
+  {
+   "name": "ncurses-terminfo",
+   "version": "6.0_p20171125-r1",
+   "source": "ncurses"
+  },
+  {
+   "name": "ncurses-terminfo-base",
+   "version": "6.0_p20171125-r1",
+   "source": "ncurses"
+  },
+  {
+   "name": "nginx",
+   "version": "1.12.2-r2",
+   "source": "nginx"
+  },
+  {
+   "name": "pcre",
+   "version": "8.41-r0",
+   "source": "pcre"
+  },
+  {
+   "name": "php7",
+   "version": "7.1.17-r0",
+   "source": "php7"
+  },
+  {
+   "name": "php7-common",
+   "version": "7.1.17-r0",
+   "source": "php7"
+  },
+  {
+   "name": "php7-ctype",
+   "version": "7.1.17-r0",
+   "source": "php7"
+  },
+  {
+   "name": "php7-curl",
+   "version": "7.1.17-r0",
+   "source": "php7"
+  },
+  {
+   "name": "php7-fpm",
+   "version": "7.1.17-r0",
+   "source": "php7"
+  },
+  {
+   "name": "php7-gd",
+   "version": "7.1.17-r0",
+   "source": "php7"
+  },
+  {
+   "name": "php7-iconv",
+   "version": "7.1.17-r0",
+   "source": "php7"
+  },
+  {
+   "name": "php7-json",
+   "version": "7.1.17-r0",
+   "source": "php7"
+  },
+  {
+   "name": "php7-mcrypt",
+   "version": "7.1.17-r0",
+   "source": "php7"
+  },
+  {
+   "name": "php7-mysqli",
+   "version": "7.1.17-r0",
+   "source": "php7"
+  },
+  {
+   "name": "php7-mysqlnd",
+   "version": "7.1.17-r0",
+   "source": "php7"
+  },
+  {
+   "name": "php7-openssl",
+   "version": "7.1.17-r0",
+   "source": "php7"
+  },
+  {
+   "name": "php7-pdo",
+   "version": "7.1.17-r0",
+   "source": "php7"
+  },
+  {
+   "name": "php7-pdo_mysql",
+   "version": "7.1.17-r0",
+   "source": "php7"
+  },
+  {
+   "name": "php7-phar",
+   "version": "7.1.17-r0",
+   "source": "php7"
+  },
+  {
+   "name": "php7-session",
+   "version": "7.1.17-r0",
+   "source": "php7"
+  },
+  {
+   "name": "php7-xml",
+   "version": "7.1.17-r0",
+   "source": "php7"
+  },
+  {
+   "name": "php7-zlib",
+   "version": "7.1.17-r0",
+   "source": "php7"
+  },
+  {
+   "name": "python2",
+   "version": "2.7.15-r0",
+   "source": "python2"
+  },
+  {
+   "name": "readline",
+   "version": "6.3.008-r5",
+   "source": "readline"
+  },
+  {
+   "name": "scanelf",
+   "version": "1.2.2-r0",
+   "source": "pax-utils"
+  },
+  {
+   "name": "sqlite-libs",
+   "version": "3.25.3-r0",
+   "source": "sqlite"
+  },
+  {
+   "name": "ssl_client",
+   "version": "1.26.2-r11",
+   "source": "busybox"
+  },
+  {
+   "name": "tzdata",
+   "version": "2019a-r0",
+   "source": "tzdata"
+  },
+  {
+   "name": "unzip",
+   "version": "6.0-r3",
+   "source": "unzip"
+  },
+  {
+   "name": "zlib",
+   "version": "1.2.11-r0",
+   "source": "zlib"
+  }
+ ],
+ "PackagesListed": true
+}

@@ -1,0 +1,1004 @@
+{
+ "Result": {
+  "Vulnerabilities": [
+   {
+    "ID": "CVE-2020-27216",
+    "Package": "org.eclipse.jetty:jetty-webapp",
+    "InstalledVersion": "9.4.30.v20200611",
+    "FixedVersion": "9.4.33.v20201020, 10.0.0.beta3, 11.0.0.beta3",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2020-27218",
+    "Package": "org.eclipse.jetty:jetty-server",
+    "InstalledVersion": "9.4.30.v20200611",
+    "FixedVersion": "9.4.35.v20201120",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2020-27223",
+    "Package": "org.eclipse.jetty:jetty-server",
+    "InstalledVersion": "9.4.30.v20200611",
+    "FixedVersion": "9.4.37, 10.0.1, 11.0.1",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2021-28165",
+    "Package": "org.eclipse.jetty:jetty-server",
+    "InstalledVersion": "9.4.30.v20200611",
+    "FixedVersion": "9.4.39, 10.0.2, 11.0.2",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2021-34428",
+    "Package": "org.eclipse.jetty:jetty-server",
+    "InstalledVersion": "9.4.30.v20200611",
+    "FixedVersion": "9.4.41, 10.0.3, 11.0.3",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2022-2047",
+    "Package": "org.eclipse.jetty:jetty-http",
+    "InstalledVersion": "9.4.30.v20200611",
+    "FixedVersion": "9.4.47, 10.0.10, 11.0.10",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2023-26048",
+    "Package": "org.eclipse.jetty:jetty-server",
+    "InstalledVersion": "9.4.30.v20200611",
+    "FixedVersion": "9.4.51.v20230217, 10.0.14, 11.0.14",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2023-26049",
+    "Package": "org.eclipse.jetty:jetty-server",
+    "InstalledVersion": "9.4.30.v20200611",
+    "FixedVersion": "9.4.51.v20230217, 10.0.14, 11.0.14, 12.0.0.beta0",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2023-40167",
+    "Package": "org.eclipse.jetty:jetty-http",
+    "InstalledVersion": "9.4.30.v20200611",
+    "FixedVersion": "9.4.52, 10.0.16, 11.0.16, 12.0.1",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2024-13009",
+    "Package": "org.eclipse.jetty:jetty-server",
+    "InstalledVersion": "9.4.30.v20200611",
+    "FixedVersion": "9.4.57.v20241219",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2024-6763",
+    "Package": "org.eclipse.jetty:jetty-http",
+    "InstalledVersion": "9.4.30.v20200611",
+    "FixedVersion": "12.0.12",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2024-8184",
+    "Package": "org.eclipse.jetty:jetty-server",
+    "InstalledVersion": "9.4.30.v20200611",
+    "FixedVersion": "12.0.9, 10.0.24, 11.0.24, 9.4.56",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2025-11143",
+    "Package": "org.eclipse.jetty:jetty-http",
+    "InstalledVersion": "9.4.30.v20200611",
+    "FixedVersion": "12.0.31, 12.1.5",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2025-29088",
+    "Package": "libsqlite3-0",
+    "InstalledVersion": "3.31.1-4ubuntu0.6",
+    "FixedVersion": "3.31.1-4ubuntu0.7",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2025-3576",
+    "Package": "libgssapi-krb5-2",
+    "InstalledVersion": "1.17-6ubuntu4.9",
+    "FixedVersion": "1.17-6ubuntu4.11",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2025-3576",
+    "Package": "libk5crypto3",
+    "InstalledVersion": "1.17-6ubuntu4.9",
+    "FixedVersion": "1.17-6ubuntu4.11",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2025-3576",
+    "Package": "libkrb5-3",
+    "InstalledVersion": "1.17-6ubuntu4.9",
+    "FixedVersion": "1.17-6ubuntu4.11",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2025-3576",
+    "Package": "libkrb5support0",
+    "InstalledVersion": "1.17-6ubuntu4.9",
+    "FixedVersion": "1.17-6ubuntu4.11",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2025-4802",
+    "Package": "libc-bin",
+    "InstalledVersion": "2.31-0ubuntu9.17",
+    "FixedVersion": "2.31-0ubuntu9.18",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2025-4802",
+    "Package": "libc6",
+    "InstalledVersion": "2.31-0ubuntu9.17",
+    "FixedVersion": "2.31-0ubuntu9.18",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2025-4802",
+    "Package": "locales",
+    "InstalledVersion": "2.31-0ubuntu9.17",
+    "FixedVersion": "2.31-0ubuntu9.18",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2026-10050",
+    "Package": "org.eclipse.jetty:jetty-security",
+    "InstalledVersion": "9.4.30.v20200611",
+    "FixedVersion": "9.4.63, 10.0.31, 11.0.31, 12.0.36, 12.1.10",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-2332",
+    "Package": "org.eclipse.jetty:jetty-http",
+    "InstalledVersion": "9.4.30.v20200611",
+    "FixedVersion": "12.1.7, 12.0.33, 11.0.29, 10.0.28, 9.4.60",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2026-6790",
+    "Package": "org.eclipse.jetty:jetty-server",
+    "InstalledVersion": "9.4.30.v20200611",
+    "FixedVersion": "12.0.35, 12.1.9",
+    "Severity": 2
+   },
+   {
+    "ID": "GHSA-58qw-p7qm-5rvh",
+    "Package": "org.eclipse.jetty:jetty-xml",
+    "InstalledVersion": "9.4.30.v20200611",
+    "FixedVersion": "10.0.16, 11.0.16, 12.0.0, 9.4.52.v20230823",
+    "Severity": 1
+   }
+  ]
+ },
+ "OS": "ubuntu 20.04",
+ "EOSL": true,
+ "Packages": [
+  {
+   "name": "adduser",
+   "version": "3.118ubuntu2",
+   "source": "adduser"
+  },
+  {
+   "name": "apt",
+   "version": "2.0.10",
+   "source": "apt"
+  },
+  {
+   "name": "base-files",
+   "version": "11ubuntu5.8",
+   "source": "base-files"
+  },
+  {
+   "name": "base-passwd",
+   "version": "3.5.47",
+   "source": "base-passwd"
+  },
+  {
+   "name": "bash",
+   "version": "5.0-6ubuntu1.2",
+   "source": "bash"
+  },
+  {
+   "name": "bsdutils",
+   "version": "1:2.34-0.1ubuntu9.6",
+   "source": "util-linux"
+  },
+  {
+   "name": "bzip2",
+   "version": "1.0.8-2",
+   "source": "bzip2"
+  },
+  {
+   "name": "ca-certificates",
+   "version": "20240203~20.04.1",
+   "source": "ca-certificates"
+  },
+  {
+   "name": "coreutils",
+   "version": "8.30-3ubuntu2",
+   "source": "coreutils"
+  },
+  {
+   "name": "curl",
+   "version": "7.68.0-1ubuntu2.25",
+   "source": "curl"
+  },
+  {
+   "name": "dash",
+   "version": "0.5.10.2-6",
+   "source": "dash"
+  },
+  {
+   "name": "debconf",
+   "version": "1.5.73",
+   "source": "debconf"
+  },
+  {
+   "name": "debianutils",
+   "version": "4.9.1",
+   "source": "debianutils"
+  },
+  {
+   "name": "diffutils",
+   "version": "1:3.7-3",
+   "source": "diffutils"
+  },
+  {
+   "name": "dirmngr",
+   "version": "2.2.19-3ubuntu2.4",
+   "source": "gnupg2"
+  },
+  {
+   "name": "dpkg",
+   "version": "1.19.7ubuntu3.2",
+   "source": "dpkg"
+  },
+  {
+   "name": "e2fsprogs",
+   "version": "1.45.5-2ubuntu1.2",
+   "source": "e2fsprogs"
+  },
+  {
+   "name": "fdisk",
+   "version": "2.34-0.1ubuntu9.6",
+   "source": "util-linux"
+  },
+  {
+   "name": "findutils",
+   "version": "4.7.0-1ubuntu1",
+   "source": "findutils"
+  },
+  {
+   "name": "fontconfig",
+   "version": "2.13.1-2ubuntu3",
+   "source": "fontconfig"
+  },
+  {
+   "name": "fontconfig-config",
+   "version": "2.13.1-2ubuntu3",
+   "source": "fontconfig"
+  },
+  {
+   "name": "fonts-dejavu-core",
+   "version": "2.37-1",
+   "source": "fonts-dejavu"
+  },
+  {
+   "name": "gcc-10-base",
+   "version": "10.5.0-1ubuntu1~20.04",
+   "source": "gcc-10"
+  },
+  {
+   "name": "gnupg",
+   "version": "2.2.19-3ubuntu2.4",
+   "source": "gnupg2"
+  },
+  {
+   "name": "gnupg-l10n",
+   "version": "2.2.19-3ubuntu2.4",
+   "source": "gnupg2"
+  },
+  {
+   "name": "gnupg-utils",
+   "version": "2.2.19-3ubuntu2.4",
+   "source": "gnupg2"
+  },
+  {
+   "name": "gpg",
+   "version": "2.2.19-3ubuntu2.4",
+   "source": "gnupg2"
+  },
+  {
+   "name": "gpg-agent",
+   "version": "2.2.19-3ubuntu2.4",
+   "source": "gnupg2"
+  },
+  {
+   "name": "gpg-wks-client",
+   "version": "2.2.19-3ubuntu2.4",
+   "source": "gnupg2"
+  },
+  {
+   "name": "gpg-wks-server",
+   "version": "2.2.19-3ubuntu2.4",
+   "source": "gnupg2"
+  },
+  {
+   "name": "gpgconf",
+   "version": "2.2.19-3ubuntu2.4",
+   "source": "gnupg2"
+  },
+  {
+   "name": "gpgsm",
+   "version": "2.2.19-3ubuntu2.4",
+   "source": "gnupg2"
+  },
+  {
+   "name": "gpgv",
+   "version": "2.2.19-3ubuntu2.4",
+   "source": "gnupg2"
+  },
+  {
+   "name": "grep",
+   "version": "3.4-1",
+   "source": "grep"
+  },
+  {
+   "name": "gzip",
+   "version": "1.10-0ubuntu4.1",
+   "source": "gzip"
+  },
+  {
+   "name": "hostname",
+   "version": "3.23",
+   "source": "hostname"
+  },
+  {
+   "name": "init-system-helpers",
+   "version": "1.57",
+   "source": "init-system-helpers"
+  },
+  {
+   "name": "libacl1",
+   "version": "2.2.53-6",
+   "source": "acl"
+  },
+  {
+   "name": "libapt-pkg6.0",
+   "version": "2.0.10",
+   "source": "apt"
+  },
+  {
+   "name": "libasn1-8-heimdal",
+   "version": "7.7.0+dfsg-1ubuntu1.4",
+   "source": "heimdal"
+  },
+  {
+   "name": "libassuan0",
+   "version": "2.5.3-7ubuntu2",
+   "source": "libassuan"
+  },
+  {
+   "name": "libattr1",
+   "version": "1:2.4.48-5",
+   "source": "attr"
+  },
+  {
+   "name": "libaudit-common",
+   "version": "1:2.8.5-2ubuntu6",
+   "source": "audit"
+  },
+  {
+   "name": "libaudit1",
+   "version": "1:2.8.5-2ubuntu6",
+   "source": "audit"
+  },
+  {
+   "name": "libblkid1",
+   "version": "2.34-0.1ubuntu9.6",
+   "source": "util-linux"
+  },
+  {
+   "name": "libbrotli1",
+   "version": "1.0.7-6ubuntu0.1",
+   "source": "brotli"
+  },
+  {
+   "name": "libbz2-1.0",
+   "version": "1.0.8-2",
+   "source": "bzip2"
+  },
+  {
+   "name": "libc-bin",
+   "version": "2.31-0ubuntu9.17",
+   "source": "glibc"
+  },
+  {
+   "name": "libc6",
+   "version": "2.31-0ubuntu9.17",
+   "source": "glibc"
+  },
+  {
+   "name": "libcap-ng0",
+   "version": "0.7.9-2.1build1",
+   "source": "libcap-ng"
+  },
+  {
+   "name": "libcom-err2",
+   "version": "1.45.5-2ubuntu1.2",
+   "source": "e2fsprogs"
+  },
+  {
+   "name": "libcrypt1",
+   "version": "1:4.4.10-10ubuntu4",
+   "source": "libxcrypt"
+  },
+  {
+   "name": "libcurl4",
+   "version": "7.68.0-1ubuntu2.25",
+   "source": "curl"
+  },
+  {
+   "name": "libdb5.3",
+   "version": "5.3.28+dfsg1-0.6ubuntu2",
+   "source": "db5.3"
+  },
+  {
+   "name": "libdebconfclient0",
+   "version": "0.251ubuntu1",
+   "source": "cdebconf"
+  },
+  {
+   "name": "libexpat1",
+   "version": "2.2.9-1ubuntu0.8",
+   "source": "expat"
+  },
+  {
+   "name": "libext2fs2",
+   "version": "1.45.5-2ubuntu1.2",
+   "source": "e2fsprogs"
+  },
+  {
+   "name": "libfdisk1",
+   "version": "2.34-0.1ubuntu9.6",
+   "source": "util-linux"
+  },
+  {
+   "name": "libffi7",
+   "version": "3.3-4",
+   "source": "libffi"
+  },
+  {
+   "name": "libfontconfig1",
+   "version": "2.13.1-2ubuntu3",
+   "source": "fontconfig"
+  },
+  {
+   "name": "libfreetype6",
+   "version": "2.10.1-2ubuntu0.4",
+   "source": "freetype"
+  },
+  {
+   "name": "libgcc-s1",
+   "version": "10.5.0-1ubuntu1~20.04",
+   "source": "gcc-10"
+  },
+  {
+   "name": "libgcrypt20",
+   "version": "1.8.5-5ubuntu1.1",
+   "source": "libgcrypt20"
+  },
+  {
+   "name": "libgmp10",
+   "version": "2:6.2.0+dfsg-4ubuntu0.1",
+   "source": "gmp"
+  },
+  {
+   "name": "libgnutls30",
+   "version": "3.6.13-2ubuntu1.12",
+   "source": "gnutls28"
+  },
+  {
+   "name": "libgpg-error0",
+   "version": "1.37-1",
+   "source": "libgpg-error"
+  },
+  {
+   "name": "libgssapi-krb5-2",
+   "version": "1.17-6ubuntu4.9",
+   "source": "krb5"
+  },
+  {
+   "name": "libgssapi3-heimdal",
+   "version": "7.7.0+dfsg-1ubuntu1.4",
+   "source": "heimdal"
+  },
+  {
+   "name": "libhcrypto4-heimdal",
+   "version": "7.7.0+dfsg-1ubuntu1.4",
+   "source": "heimdal"
+  },
+  {
+   "name": "libheimbase1-heimdal",
+   "version": "7.7.0+dfsg-1ubuntu1.4",
+   "source": "heimdal"
+  },
+  {
+   "name": "libheimntlm0-heimdal",
+   "version": "7.7.0+dfsg-1ubuntu1.4",
+   "source": "heimdal"
+  },
+  {
+   "name": "libhogweed5",
+   "version": "3.5.1+really3.5.1-2ubuntu0.2",
+   "source": "nettle"
+  },
+  {
+   "name": "libhx509-5-heimdal",
+   "version": "7.7.0+dfsg-1ubuntu1.4",
+   "source": "heimdal"
+  },
+  {
+   "name": "libidn2-0",
+   "version": "2.2.0-2",
+   "source": "libidn2"
+  },
+  {
+   "name": "libk5crypto3",
+   "version": "1.17-6ubuntu4.9",
+   "source": "krb5"
+  },
+  {
+   "name": "libkeyutils1",
+   "version": "1.6-6ubuntu1.1",
+   "source": "keyutils"
+  },
+  {
+   "name": "libkrb5-26-heimdal",
+   "version": "7.7.0+dfsg-1ubuntu1.4",
+   "source": "heimdal"
+  },
+  {
+   "name": "libkrb5-3",
+   "version": "1.17-6ubuntu4.9",
+   "source": "krb5"
+  },
+  {
+   "name": "libkrb5support0",
+   "version": "1.17-6ubuntu4.9",
+   "source": "krb5"
+  },
+  {
+   "name": "libksba8",
+   "version": "1.3.5-2ubuntu0.20.04.2",
+   "source": "libksba"
+  },
+  {
+   "name": "libldap-2.4-2",
+   "version": "2.4.49+dfsg-2ubuntu1.10",
+   "source": "openldap"
+  },
+  {
+   "name": "libldap-common",
+   "version": "2.4.49+dfsg-2ubuntu1.10",
+   "source": "openldap"
+  },
+  {
+   "name": "liblz4-1",
+   "version": "1.9.2-2ubuntu0.20.04.1",
+   "source": "lz4"
+  },
+  {
+   "name": "liblzma5",
+   "version": "5.2.4-1ubuntu1.1",
+   "source": "xz-utils"
+  },
+  {
+   "name": "libmount1",
+   "version": "2.34-0.1ubuntu9.6",
+   "source": "util-linux"
+  },
+  {
+   "name": "libncurses6",
+   "version": "6.2-0ubuntu2.1",
+   "source": "ncurses"
+  },
+  {
+   "name": "libncursesw6",
+   "version": "6.2-0ubuntu2.1",
+   "source": "ncurses"
+  },
+  {
+   "name": "libnettle7",
+   "version": "3.5.1+really3.5.1-2ubuntu0.2",
+   "source": "nettle"
+  },
+  {
+   "name": "libnghttp2-14",
+   "version": "1.40.0-1ubuntu0.3",
+   "source": "nghttp2"
+  },
+  {
+   "name": "libnpth0",
+   "version": "1.6-1",
+   "source": "npth"
+  },
+  {
+   "name": "libp11-kit0",
+   "version": "0.23.20-1ubuntu0.1",
+   "source": "p11-kit"
+  },
+  {
+   "name": "libpam-modules",
+   "version": "1.3.1-5ubuntu4.7",
+   "source": "pam"
+  },
+  {
+   "name": "libpam-modules-bin",
+   "version": "1.3.1-5ubuntu4.7",
+   "source": "pam"
+  },
+  {
+   "name": "libpam-runtime",
+   "version": "1.3.1-5ubuntu4.7",
+   "source": "pam"
+  },
+  {
+   "name": "libpam0g",
+   "version": "1.3.1-5ubuntu4.7",
+   "source": "pam"
+  },
+  {
+   "name": "libpcre2-8-0",
+   "version": "10.34-7ubuntu0.1",
+   "source": "pcre2"
+  },
+  {
+   "name": "libpcre3",
+   "version": "2:8.39-12ubuntu0.1",
+   "source": "pcre3"
+  },
+  {
+   "name": "libpng16-16",
+   "version": "1.6.37-2",
+   "source": "libpng1.6"
+  },
+  {
+   "name": "libprocps8",
+   "version": "2:3.3.16-1ubuntu2.4",
+   "source": "procps"
+  },
+  {
+   "name": "libpsl5",
+   "version": "0.21.0-1ubuntu1",
+   "source": "libpsl"
+  },
+  {
+   "name": "libreadline8",
+   "version": "8.0-4",
+   "source": "readline"
+  },
+  {
+   "name": "libroken18-heimdal",
+   "version": "7.7.0+dfsg-1ubuntu1.4",
+   "source": "heimdal"
+  },
+  {
+   "name": "librtmp1",
+   "version": "2.4+20151223.gitfa8646d.1-2build1",
+   "source": "rtmpdump"
+  },
+  {
+   "name": "libsasl2-2",
+   "version": "2.1.27+dfsg-2ubuntu0.1",
+   "source": "cyrus-sasl2"
+  },
+  {
+   "name": "libsasl2-modules-db",
+   "version": "2.1.27+dfsg-2ubuntu0.1",
+   "source": "cyrus-sasl2"
+  },
+  {
+   "name": "libseccomp2",
+   "version": "2.5.1-1ubuntu1~20.04.2",
+   "source": "libseccomp"
+  },
+  {
+   "name": "libselinux1",
+   "version": "3.0-1build2",
+   "source": "libselinux"
+  },
+  {
+   "name": "libsemanage-common",
+   "version": "3.0-1build2",
+   "source": "libsemanage"
+  },
+  {
+   "name": "libsemanage1",
+   "version": "3.0-1build2",
+   "source": "libsemanage"
+  },
+  {
+   "name": "libsepol1",
+   "version": "3.0-1ubuntu0.1",
+   "source": "libsepol"
+  },
+  {
+   "name": "libsmartcols1",
+   "version": "2.34-0.1ubuntu9.6",
+   "source": "util-linux"
+  },
+  {
+   "name": "libsqlite3-0",
+   "version": "3.31.1-4ubuntu0.6",
+   "source": "sqlite3"
+  },
+  {
+   "name": "libss2",
+   "version": "1.45.5-2ubuntu1.2",
+   "source": "e2fsprogs"
+  },
+  {
+   "name": "libssh-4",
+   "version": "0.9.3-2ubuntu2.5",
+   "source": "libssh"
+  },
+  {
+   "name": "libssl1.1",
+   "version": "1.1.1f-1ubuntu2.24",
+   "source": "openssl"
+  },
+  {
+   "name": "libstdc++6",
+   "version": "10.5.0-1ubuntu1~20.04",
+   "source": "gcc-10"
+  },
+  {
+   "name": "libsystemd0",
+   "version": "245.4-4ubuntu3.24",
+   "source": "systemd"
+  },
+  {
+   "name": "libtasn1-6",
+   "version": "4.16.0-2ubuntu0.1",
+   "source": "libtasn1-6"
+  },
+  {
+   "name": "libtinfo6",
+   "version": "6.2-0ubuntu2.1",
+   "source": "ncurses"
+  },
+  {
+   "name": "libudev1",
+   "version": "245.4-4ubuntu3.24",
+   "source": "systemd"
+  },
+  {
+   "name": "libunistring2",
+   "version": "0.9.10-2",
+   "source": "libunistring"
+  },
+  {
+   "name": "libuuid1",
+   "version": "2.34-0.1ubuntu9.6",
+   "source": "util-linux"
+  },
+  {
+   "name": "libwind0-heimdal",
+   "version": "7.7.0+dfsg-1ubuntu1.4",
+   "source": "heimdal"
+  },
+  {
+   "name": "libzstd1",
+   "version": "1.4.4+dfsg-3ubuntu0.1",
+   "source": "libzstd"
+  },
+  {
+   "name": "locales",
+   "version": "2.31-0ubuntu9.17",
+   "source": "glibc"
+  },
+  {
+   "name": "login",
+   "version": "1:4.8.1-1ubuntu5.20.04.5",
+   "source": "shadow"
+  },
+  {
+   "name": "logsave",
+   "version": "1.45.5-2ubuntu1.2",
+   "source": "e2fsprogs"
+  },
+  {
+   "name": "lsb-base",
+   "version": "11.1.0ubuntu2",
+   "source": "lsb"
+  },
+  {
+   "name": "mawk",
+   "version": "1.3.4.20200120-2",
+   "source": "mawk"
+  },
+  {
+   "name": "mount",
+   "version": "2.34-0.1ubuntu9.6",
+   "source": "util-linux"
+  },
+  {
+   "name": "ncurses-base",
+   "version": "6.2-0ubuntu2.1",
+   "source": "ncurses"
+  },
+  {
+   "name": "ncurses-bin",
+   "version": "6.2-0ubuntu2.1",
+   "source": "ncurses"
+  },
+  {
+   "name": "openssl",
+   "version": "1.1.1f-1ubuntu2.24",
+   "source": "openssl"
+  },
+  {
+   "name": "p11-kit",
+   "version": "0.23.20-1ubuntu0.1",
+   "source": "p11-kit"
+  },
+  {
+   "name": "p11-kit-modules",
+   "version": "0.23.20-1ubuntu0.1",
+   "source": "p11-kit"
+  },
+  {
+   "name": "passwd",
+   "version": "1:4.8.1-1ubuntu5.20.04.5",
+   "source": "shadow"
+  },
+  {
+   "name": "perl-base",
+   "version": "5.30.0-9ubuntu0.5",
+   "source": "perl"
+  },
+  {
+   "name": "pinentry-curses",
+   "version": "1.1.0-3build1",
+   "source": "pinentry"
+  },
+  {
+   "name": "procps",
+   "version": "2:3.3.16-1ubuntu2.4",
+   "source": "procps"
+  },
+  {
+   "name": "readline-common",
+   "version": "8.0-4",
+   "source": "readline"
+  },
+  {
+   "name": "sed",
+   "version": "4.7-1",
+   "source": "sed"
+  },
+  {
+   "name": "sensible-utils",
+   "version": "0.0.12+nmu1",
+   "source": "sensible-utils"
+  },
+  {
+   "name": "sysvinit-utils",
+   "version": "2.96-2.1ubuntu1",
+   "source": "sysvinit"
+  },
+  {
+   "name": "tar",
+   "version": "1.30+dfsg-7ubuntu0.20.04.4",
+   "source": "tar"
+  },
+  {
+   "name": "tzdata",
+   "version": "2025b-0ubuntu0.20.04",
+   "source": "tzdata"
+  },
+  {
+   "name": "ubuntu-keyring",
+   "version": "2020.02.11.4",
+   "source": "ubuntu-keyring"
+  },
+  {
+   "name": "ucf",
+   "version": "3.0038+nmu1",
+   "source": "ucf"
+  },
+  {
+   "name": "util-linux",
+   "version": "2.34-0.1ubuntu9.6",
+   "source": "util-linux"
+  },
+  {
+   "name": "wget",
+   "version": "1.20.3-1ubuntu2.1",
+   "source": "wget"
+  },
+  {
+   "name": "zlib1g",
+   "version": "1:1.2.11.dfsg-2ubuntu1.5",
+   "source": "zlib"
+  },
+  {
+   "name": "com.sparkjava:spark-core",
+   "version": "2.9.2"
+  },
+  {
+   "name": "javax.servlet:javax.servlet-api",
+   "version": "3.1.0"
+  },
+  {
+   "name": "org.eclipse.jetty.websocket:websocket-api",
+   "version": "9.4.30.v20200611"
+  },
+  {
+   "name": "org.eclipse.jetty.websocket:websocket-client",
+   "version": "9.4.30.v20200611"
+  },
+  {
+   "name": "org.eclipse.jetty.websocket:websocket-common",
+   "version": "9.4.30.v20200611"
+  },
+  {
+   "name": "org.eclipse.jetty.websocket:websocket-server",
+   "version": "9.4.30.v20200611"
+  },
+  {
+   "name": "org.eclipse.jetty.websocket:websocket-servlet",
+   "version": "9.4.30.v20200611"
+  },
+  {
+   "name": "org.eclipse.jetty:jetty-client",
+   "version": "9.4.30.v20200611"
+  },
+  {
+   "name": "org.eclipse.jetty:jetty-http",
+   "version": "9.4.30.v20200611"
+  },
+  {
+   "name": "org.eclipse.jetty:jetty-io",
+   "version": "9.4.30.v20200611"
+  },
+  {
+   "name": "org.eclipse.jetty:jetty-security",
+   "version": "9.4.30.v20200611"
+  },
+  {
+   "name": "org.eclipse.jetty:jetty-server",
+   "version": "9.4.30.v20200611"
+  },
+  {
+   "name": "org.eclipse.jetty:jetty-servlet",
+   "version": "9.4.30.v20200611"
+  },
+  {
+   "name": "org.eclipse.jetty:jetty-util",
+   "version": "9.4.30.v20200611"
+  },
+  {
+   "name": "org.eclipse.jetty:jetty-webapp",
+   "version": "9.4.30.v20200611"
+  },
+  {
+   "name": "org.eclipse.jetty:jetty-xml",
+   "version": "9.4.30.v20200611"
+  },
+  {
+   "name": "org.slf4j:slf4j-api",
+   "version": "1.7.25"
+  }
+ ],
+ "PackagesListed": true
+}

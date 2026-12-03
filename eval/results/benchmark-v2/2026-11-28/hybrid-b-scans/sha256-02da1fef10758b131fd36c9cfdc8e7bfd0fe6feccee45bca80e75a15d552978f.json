@@ -1,0 +1,3997 @@
+{
+ "Result": {
+  "Vulnerabilities": [
+   {
+    "ID": "CVE-2016-2781",
+    "Package": "coreutils",
+    "InstalledVersion": "8.30-3",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2017-7475",
+    "Package": "libcairo2",
+    "InstalledVersion": "1.16.0-4+deb10u1",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2018-12886",
+    "Package": "gcc-8-base",
+    "InstalledVersion": "8.3.0-6",
+    "FixedVersion": "",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2018-12886",
+    "Package": "libgcc1",
+    "InstalledVersion": "1:8.3.0-6",
+    "FixedVersion": "",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2018-12886",
+    "Package": "libstdc++6",
+    "InstalledVersion": "8.3.0-6",
+    "FixedVersion": "",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2018-7169",
+    "Package": "login",
+    "InstalledVersion": "1:4.5-1.1",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2018-7169",
+    "Package": "passwd",
+    "InstalledVersion": "1:4.5-1.1",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2019-12290",
+    "Package": "libidn2-0",
+    "InstalledVersion": "2.0.5-1+deb10u1",
+    "FixedVersion": "",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2019-13627",
+    "Package": "libgcrypt20",
+    "InstalledVersion": "1.8.4-5+deb10u1",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2019-14855",
+    "Package": "dirmngr",
+    "InstalledVersion": "2.2.12-1+deb10u2",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2019-14855",
+    "Package": "gnupg",
+    "InstalledVersion": "2.2.12-1+deb10u2",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2019-14855",
+    "Package": "gnupg-l10n",
+    "InstalledVersion": "2.2.12-1+deb10u2",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2019-14855",
+    "Package": "gnupg-utils",
+    "InstalledVersion": "2.2.12-1+deb10u2",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2019-14855",
+    "Package": "gpg",
+    "InstalledVersion": "2.2.12-1+deb10u2",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2019-14855",
+    "Package": "gpg-agent",
+    "InstalledVersion": "2.2.12-1+deb10u2",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2019-14855",
+    "Package": "gpg-wks-client",
+    "InstalledVersion": "2.2.12-1+deb10u2",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2019-14855",
+    "Package": "gpg-wks-server",
+    "InstalledVersion": "2.2.12-1+deb10u2",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2019-14855",
+    "Package": "gpgconf",
+    "InstalledVersion": "2.2.12-1+deb10u2",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2019-14855",
+    "Package": "gpgsm",
+    "InstalledVersion": "2.2.12-1+deb10u2",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2019-14855",
+    "Package": "gpgv",
+    "InstalledVersion": "2.2.12-1+deb10u2",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2019-15847",
+    "Package": "gcc-8-base",
+    "InstalledVersion": "8.3.0-6",
+    "FixedVersion": "",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2019-15847",
+    "Package": "libgcc1",
+    "InstalledVersion": "1:8.3.0-6",
+    "FixedVersion": "",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2019-15847",
+    "Package": "libstdc++6",
+    "InstalledVersion": "8.3.0-6",
+    "FixedVersion": "",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2019-17543",
+    "Package": "liblz4-1",
+    "InstalledVersion": "1.8.3-1+deb10u1",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2019-19603",
+    "Package": "libsqlite3-0",
+    "InstalledVersion": "3.27.2-3+deb10u2",
+    "FixedVersion": "",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2019-19645",
+    "Package": "libsqlite3-0",
+    "InstalledVersion": "3.27.2-3+deb10u2",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2019-19924",
+    "Package": "libsqlite3-0",
+    "InstalledVersion": "3.27.2-3+deb10u2",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2019-20795",
+    "Package": "iproute2",
+    "InstalledVersion": "4.20.0-2+deb10u1",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2019-3843",
+    "Package": "libsystemd0",
+    "InstalledVersion": "241-7~deb10u10",
+    "FixedVersion": "",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2019-3843",
+    "Package": "libudev1",
+    "InstalledVersion": "241-7~deb10u10",
+    "FixedVersion": "",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2019-3844",
+    "Package": "libsystemd0",
+    "InstalledVersion": "241-7~deb10u10",
+    "FixedVersion": "",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2019-3844",
+    "Package": "libudev1",
+    "InstalledVersion": "241-7~deb10u10",
+    "FixedVersion": "",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2019-6461",
+    "Package": "libcairo2",
+    "InstalledVersion": "1.16.0-4+deb10u1",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2019-6462",
+    "Package": "libcairo2",
+    "InstalledVersion": "1.16.0-4+deb10u1",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2019-8457",
+    "Package": "libdb5.3",
+    "InstalledVersion": "5.3.28+dfsg1-0.5",
+    "FixedVersion": "",
+    "Severity": 4
+   },
+   {
+    "ID": "CVE-2020-1045",
+    "Package": "Microsoft.AspNetCore.App.Runtime.linux-x64",
+    "InstalledVersion": "3.1.3",
+    "FixedVersion": "3.1.8",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2020-10735",
+    "Package": "libpython2.7-minimal",
+    "InstalledVersion": "2.7.16-2+deb10u4",
+    "FixedVersion": "",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2020-10735",
+    "Package": "libpython2.7-stdlib",
+    "InstalledVersion": "2.7.16-2+deb10u4",
+    "FixedVersion": "",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2020-10735",
+    "Package": "python2.7",
+    "InstalledVersion": "2.7.16-2+deb10u4",
+    "FixedVersion": "",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2020-10735",
+    "Package": "python2.7-minimal",
+    "InstalledVersion": "2.7.16-2+deb10u4",
+    "FixedVersion": "",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2020-1161",
+    "Package": "Microsoft.AspNetCore.App.Runtime.linux-x64",
+    "InstalledVersion": "3.1.3",
+    "FixedVersion": "3.1.4",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2020-13631",
+    "Package": "libsqlite3-0",
+    "InstalledVersion": "3.27.2-3+deb10u2",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2020-14155",
+    "Package": "libpcre3",
+    "InstalledVersion": "2:8.39-12",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2020-1597",
+    "Package": "Microsoft.AspNetCore.App.Runtime.linux-x64",
+    "InstalledVersion": "3.1.3",
+    "FixedVersion": "3.1.7",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2020-16156",
+    "Package": "libperl5.28",
+    "InstalledVersion": "5.28.1-6+deb10u1",
+    "FixedVersion": "",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2020-16156",
+    "Package": "perl",
+    "InstalledVersion": "5.28.1-6+deb10u1",
+    "FixedVersion": "",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2020-16156",
+    "Package": "perl-base",
+    "InstalledVersion": "5.28.1-6+deb10u1",
+    "FixedVersion": "",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2020-16156",
+    "Package": "perl-modules-5.28",
+    "InstalledVersion": "5.28.1-6+deb10u1",
+    "FixedVersion": "",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2020-1751",
+    "Package": "libc-bin",
+    "InstalledVersion": "2.28-10+deb10u4",
+    "FixedVersion": "",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2020-1751",
+    "Package": "libc-l10n",
+    "InstalledVersion": "2.28-10+deb10u4",
+    "FixedVersion": "",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2020-1751",
+    "Package": "libc6",
+    "InstalledVersion": "2.28-10+deb10u4",
+    "FixedVersion": "",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2020-1751",
+    "Package": "locales",
+    "InstalledVersion": "2.28-10+deb10u4",
+    "FixedVersion": "",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2020-35538",
+    "Package": "libjpeg62-turbo",
+    "InstalledVersion": "1:1.5.2-2+deb10u1",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2021-1723",
+    "Package": "Microsoft.AspNetCore.App.Runtime.linux-x64",
+    "InstalledVersion": "3.1.3",
+    "FixedVersion": "3.1.11, 5.0.2",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2021-24112",
+    "Package": "System.Drawing.Common",
+    "InstalledVersion": "4.7.0",
+    "FixedVersion": "4.7.2, 5.0.3",
+    "Severity": 4
+   },
+   {
+    "ID": "CVE-2021-31879",
+    "Package": "wget",
+    "InstalledVersion": "1.20.1-1.1",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2021-33560",
+    "Package": "libgcrypt20",
+    "InstalledVersion": "1.8.4-5+deb10u1",
+    "FixedVersion": "",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2021-36084",
+    "Package": "libsepol1",
+    "InstalledVersion": "2.8-1",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2021-36085",
+    "Package": "libsepol1",
+    "InstalledVersion": "2.8-1",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2021-36086",
+    "Package": "libsepol1",
+    "InstalledVersion": "2.8-1",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2021-36087",
+    "Package": "libsepol1",
+    "InstalledVersion": "2.8-1",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2021-3997",
+    "Package": "libsystemd0",
+    "InstalledVersion": "241-7~deb10u10",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2021-3997",
+    "Package": "libudev1",
+    "InstalledVersion": "241-7~deb10u10",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2021-41355",
+    "Package": "System.DirectoryServices.Protocols",
+    "InstalledVersion": "4.7.0",
+    "FixedVersion": "5.0.1",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2021-46822",
+    "Package": "libjpeg62-turbo",
+    "InstalledVersion": "1:1.5.2-2+deb10u1",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2022-1210",
+    "Package": "libtiff5",
+    "InstalledVersion": "4.1.0+git191117-2~deb10u9",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2022-1304",
+    "Package": "e2fsprogs",
+    "InstalledVersion": "1.44.5-1+deb10u3",
+    "FixedVersion": "",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2022-1304",
+    "Package": "libcom-err2",
+    "InstalledVersion": "1.44.5-1+deb10u3",
+    "FixedVersion": "",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2022-1304",
+    "Package": "libext2fs2",
+    "InstalledVersion": "1.44.5-1+deb10u3",
+    "FixedVersion": "",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2022-1304",
+    "Package": "libss2",
+    "InstalledVersion": "1.44.5-1+deb10u3",
+    "FixedVersion": "",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2022-23267",
+    "Package": "Microsoft.AspNetCore.App.Runtime.linux-x64",
+    "InstalledVersion": "3.1.3",
+    "FixedVersion": "3.1.25, 5.0.17, 6.0.5",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2022-24464",
+    "Package": "Microsoft.AspNetCore.App.Runtime.linux-x64",
+    "InstalledVersion": "3.1.3",
+    "FixedVersion": "3.1.23, 5.0.15, 6.0.3",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2022-26788",
+    "Package": "Microsoft.PowerShell.SDK",
+    "InstalledVersion": "7.0.0-rc.3",
+    "FixedVersion": "7.0.10, 7.1.7, 7.2.3",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2022-29117",
+    "Package": "Microsoft.AspNetCore.App.Runtime.linux-x64",
+    "InstalledVersion": "3.1.3",
+    "FixedVersion": "3.1.25, 5.0.17, 6.0.5",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2022-29145",
+    "Package": "Microsoft.AspNetCore.App.Runtime.linux-x64",
+    "InstalledVersion": "3.1.3",
+    "FixedVersion": "3.1.25, 5.0.17, 6.0.5",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2022-30184",
+    "Package": "NuGet.CommandLine.XPlat",
+    "InstalledVersion": "5.5.0-rtm.6473",
+    "FixedVersion": "4.9.5, 5.2.1, 5.7.2, 5.9.2, 5.11.2, 6.0.2, 6.2.1",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2022-30184",
+    "Package": "NuGet.Commands",
+    "InstalledVersion": "5.5.0-rtm.6473",
+    "FixedVersion": "4.9.5, 5.2.1, 5.7.2, 5.9.2, 5.11.2, 6.0.2, 6.2.1",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2022-34716",
+    "Package": "Microsoft.AspNetCore.App.Runtime.linux-x64",
+    "InstalledVersion": "3.1.3",
+    "FixedVersion": "3.1.28, 6.0.8",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2022-34716",
+    "Package": "System.Security.Cryptography.Xml",
+    "InstalledVersion": "4.7.0",
+    "FixedVersion": "4.7.1, 6.0.1",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2022-38013",
+    "Package": "Microsoft.AspNetCore.App.Runtime.linux-x64",
+    "InstalledVersion": "3.1.3",
+    "FixedVersion": "3.1.29, 6.0.9",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2022-40090",
+    "Package": "libtiff5",
+    "InstalledVersion": "4.1.0+git191117-2~deb10u9",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2022-41032",
+    "Package": "NuGet.Commands",
+    "InstalledVersion": "5.5.0-rtm.6473",
+    "FixedVersion": "4.9.6, 5.7.3, 5.9.3, 5.11.3, 6.0.3, 6.2.2, 6.3.1",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2022-41032",
+    "Package": "NuGet.Protocol",
+    "InstalledVersion": "5.5.0-rtm.6473",
+    "FixedVersion": "4.9.6, 5.7.3, 5.9.3, 5.11.3, 6.0.3, 6.2.2, 6.3.1",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2022-41064",
+    "Package": "System.Data.SqlClient",
+    "InstalledVersion": "4.8.1",
+    "FixedVersion": "4.8.5",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2022-4415",
+    "Package": "libsystemd0",
+    "InstalledVersion": "241-7~deb10u10",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2022-4415",
+    "Package": "libudev1",
+    "InstalledVersion": "241-7~deb10u10",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2023-27043",
+    "Package": "libpython2.7-minimal",
+    "InstalledVersion": "2.7.16-2+deb10u4",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2023-27043",
+    "Package": "libpython2.7-stdlib",
+    "InstalledVersion": "2.7.16-2+deb10u4",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2023-27043",
+    "Package": "python2.7",
+    "InstalledVersion": "2.7.16-2+deb10u4",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2023-27043",
+    "Package": "python2.7-minimal",
+    "InstalledVersion": "2.7.16-2+deb10u4",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2023-29337",
+    "Package": "NuGet.Commands",
+    "InstalledVersion": "5.5.0-rtm.6473",
+    "FixedVersion": "6.0.5, 6.2.4, 6.3.3, 6.4.2, 6.5.1, 6.6.1, 5.11.5",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2023-29337",
+    "Package": "NuGet.Common",
+    "InstalledVersion": "5.5.0-rtm.6473",
+    "FixedVersion": "6.0.5, 6.2.4, 6.3.3, 6.4.2, 6.5.1, 6.6.1, 5.11.5",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2023-29337",
+    "Package": "NuGet.Protocol",
+    "InstalledVersion": "5.5.0-rtm.6473",
+    "FixedVersion": "6.0.5, 6.2.4, 6.3.3, 6.4.2, 6.5.1, 6.6.1, 5.11.5",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2023-29383",
+    "Package": "login",
+    "InstalledVersion": "1:4.5-1.1",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2023-29383",
+    "Package": "passwd",
+    "InstalledVersion": "1:4.5-1.1",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2023-2953",
+    "Package": "libldap-2.4-2",
+    "InstalledVersion": "2.4.47+dfsg-3+deb10u7",
+    "FixedVersion": "",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2023-2953",
+    "Package": "libldap-common",
+    "InstalledVersion": "2.4.47+dfsg-3+deb10u7",
+    "FixedVersion": "",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2023-31484",
+    "Package": "libperl5.28",
+    "InstalledVersion": "5.28.1-6+deb10u1",
+    "FixedVersion": "",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2023-31484",
+    "Package": "perl",
+    "InstalledVersion": "5.28.1-6+deb10u1",
+    "FixedVersion": "",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2023-31484",
+    "Package": "perl-base",
+    "InstalledVersion": "5.28.1-6+deb10u1",
+    "FixedVersion": "",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2023-31484",
+    "Package": "perl-modules-5.28",
+    "InstalledVersion": "5.28.1-6+deb10u1",
+    "FixedVersion": "",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2023-33170",
+    "Package": "Microsoft.AspNetCore.App.Runtime.linux-x64",
+    "InstalledVersion": "3.1.3",
+    "FixedVersion": "6.0.20, 7.0.9",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2023-4016",
+    "Package": "libprocps7",
+    "InstalledVersion": "2:3.3.15-2",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2023-4016",
+    "Package": "procps",
+    "InstalledVersion": "2:3.3.15-2",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2023-45853",
+    "Package": "zlib1g",
+    "InstalledVersion": "1:1.2.11.dfsg-1+deb10u2",
+    "FixedVersion": "",
+    "Severity": 4
+   },
+   {
+    "ID": "CVE-2023-4641",
+    "Package": "login",
+    "InstalledVersion": "1:4.5-1.1",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2023-4641",
+    "Package": "passwd",
+    "InstalledVersion": "1:4.5-1.1",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2023-4806",
+    "Package": "libc-bin",
+    "InstalledVersion": "2.28-10+deb10u4",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2023-4806",
+    "Package": "libc-l10n",
+    "InstalledVersion": "2.28-10+deb10u4",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2023-4806",
+    "Package": "libc6",
+    "InstalledVersion": "2.28-10+deb10u4",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2023-4806",
+    "Package": "locales",
+    "InstalledVersion": "2.28-10+deb10u4",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2023-4813",
+    "Package": "libc-bin",
+    "InstalledVersion": "2.28-10+deb10u4",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2023-4813",
+    "Package": "libc-l10n",
+    "InstalledVersion": "2.28-10+deb10u4",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2023-4813",
+    "Package": "libc6",
+    "InstalledVersion": "2.28-10+deb10u4",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2023-4813",
+    "Package": "locales",
+    "InstalledVersion": "2.28-10+deb10u4",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2023-50387",
+    "Package": "libsystemd0",
+    "InstalledVersion": "241-7~deb10u10",
+    "FixedVersion": "",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2023-50387",
+    "Package": "libudev1",
+    "InstalledVersion": "241-7~deb10u10",
+    "FixedVersion": "",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2023-50495",
+    "Package": "libncurses6",
+    "InstalledVersion": "6.1+20181013-2+deb10u5",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2023-50495",
+    "Package": "libncursesw6",
+    "InstalledVersion": "6.1+20181013-2+deb10u5",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2023-50495",
+    "Package": "libtinfo6",
+    "InstalledVersion": "6.1+20181013-2+deb10u5",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2023-50495",
+    "Package": "ncurses-base",
+    "InstalledVersion": "6.1+20181013-2+deb10u5",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2023-50495",
+    "Package": "ncurses-bin",
+    "InstalledVersion": "6.1+20181013-2+deb10u5",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2023-50868",
+    "Package": "libsystemd0",
+    "InstalledVersion": "241-7~deb10u10",
+    "FixedVersion": "",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2023-50868",
+    "Package": "libudev1",
+    "InstalledVersion": "241-7~deb10u10",
+    "FixedVersion": "",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2023-52355",
+    "Package": "libtiff5",
+    "InstalledVersion": "4.1.0+git191117-2~deb10u9",
+    "FixedVersion": "",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2023-5678",
+    "Package": "libssl1.1",
+    "InstalledVersion": "1.1.1n-0+deb10u6",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2023-5678",
+    "Package": "openssl",
+    "InstalledVersion": "1.1.1n-0+deb10u6",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2023-6277",
+    "Package": "libtiff5",
+    "InstalledVersion": "4.1.0+git191117-2~deb10u9",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2023-7008",
+    "Package": "libsystemd0",
+    "InstalledVersion": "241-7~deb10u10",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2023-7008",
+    "Package": "libudev1",
+    "InstalledVersion": "241-7~deb10u10",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2023-7104",
+    "Package": "libsqlite3-0",
+    "InstalledVersion": "3.27.2-3+deb10u2",
+    "FixedVersion": "",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2024-0056",
+    "Package": "System.Data.SqlClient",
+    "InstalledVersion": "4.8.1",
+    "FixedVersion": "4.8.6",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2024-0057",
+    "Package": "NuGet.Packaging",
+    "InstalledVersion": "5.5.0-rtm.6473",
+    "FixedVersion": "5.11.6, 6.0.6, 6.3.4, 6.4.3, 6.6.2, 6.7.1, 6.8.1",
+    "Severity": 4
+   },
+   {
+    "ID": "CVE-2024-0727",
+    "Package": "libssl1.1",
+    "InstalledVersion": "1.1.1n-0+deb10u6",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2024-0727",
+    "Package": "openssl",
+    "InstalledVersion": "1.1.1n-0+deb10u6",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2024-21386",
+    "Package": "Microsoft.AspNetCore.App.Runtime.linux-x64",
+    "InstalledVersion": "3.1.3",
+    "FixedVersion": "6.0.27, 7.0.16, 8.0.2",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2024-21907",
+    "Package": "Newtonsoft.Json",
+    "InstalledVersion": "12.0.2",
+    "FixedVersion": "13.0.1",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2024-22365",
+    "Package": "libpam-modules",
+    "InstalledVersion": "1.3.1-5",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2024-22365",
+    "Package": "libpam-modules-bin",
+    "InstalledVersion": "1.3.1-5",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2024-22365",
+    "Package": "libpam-runtime",
+    "InstalledVersion": "1.3.1-5",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2024-22365",
+    "Package": "libpam0g",
+    "InstalledVersion": "1.3.1-5",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2024-2398",
+    "Package": "curl",
+    "InstalledVersion": "7.64.0-4+deb10u9",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2024-2398",
+    "Package": "libcurl3-gnutls",
+    "InstalledVersion": "7.64.0-4+deb10u9",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2024-2398",
+    "Package": "libcurl4",
+    "InstalledVersion": "7.64.0-4+deb10u9",
+    "FixedVersion": "",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2024-2511",
+    "Package": "libssl1.1",
+    "InstalledVersion": "1.1.1n-0+deb10u6",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2024-2511",
+    "Package": "openssl",
+    "InstalledVersion": "1.1.1n-0+deb10u6",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2024-38428",
+    "Package": "wget",
+    "InstalledVersion": "1.20.1-1.1",
+    "FixedVersion": "",
+    "Severity": 4
+   },
+   {
+    "ID": "CVE-2024-4741",
+    "Package": "libssl1.1",
+    "InstalledVersion": "1.1.1n-0+deb10u6",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2024-4741",
+    "Package": "openssl",
+    "InstalledVersion": "1.1.1n-0+deb10u6",
+    "FixedVersion": "",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2025-26646",
+    "Package": "Microsoft.Build.Tasks.Core",
+    "InstalledVersion": "16.5.0",
+    "FixedVersion": "15.9.30, 16.11.6, 17.8.29, 17.10.29, 17.12.36, 17.13.26, 17.14.8",
+    "Severity": 3
+   }
+  ]
+ },
+ "OS": "debian 10.13",
+ "EOSL": true,
+ "Packages": [
+  {
+   "name": "adduser",
+   "version": "3.118",
+   "source": "adduser"
+  },
+  {
+   "name": "apt",
+   "version": "1.8.2.3",
+   "source": "apt"
+  },
+  {
+   "name": "apt-transport-https",
+   "version": "1.8.2.3",
+   "source": "apt"
+  },
+  {
+   "name": "base-files",
+   "version": "10.3+deb10u13",
+   "source": "base-files"
+  },
+  {
+   "name": "base-passwd",
+   "version": "3.5.46",
+   "source": "base-passwd"
+  },
+  {
+   "name": "bash",
+   "version": "5.0-4",
+   "source": "bash"
+  },
+  {
+   "name": "binutils",
+   "version": "2.31.1-16",
+   "source": "binutils"
+  },
+  {
+   "name": "binutils-common",
+   "version": "2.31.1-16",
+   "source": "binutils"
+  },
+  {
+   "name": "binutils-x86-64-linux-gnu",
+   "version": "2.31.1-16",
+   "source": "binutils"
+  },
+  {
+   "name": "bsdutils",
+   "version": "1:2.33.1-0.1+deb10u1",
+   "source": "util-linux"
+  },
+  {
+   "name": "ca-certificates",
+   "version": "20200601~deb10u2",
+   "source": "ca-certificates"
+  },
+  {
+   "name": "ca-certificates-mono",
+   "version": "6.8.0.105-0xamarin3+debian10b1",
+   "source": "mono"
+  },
+  {
+   "name": "coreutils",
+   "version": "8.30-3",
+   "source": "coreutils"
+  },
+  {
+   "name": "curl",
+   "version": "7.64.0-4+deb10u9",
+   "source": "curl"
+  },
+  {
+   "name": "dash",
+   "version": "0.5.10.2-5",
+   "source": "dash"
+  },
+  {
+   "name": "debconf",
+   "version": "1.5.71+deb10u1",
+   "source": "debconf"
+  },
+  {
+   "name": "debian-archive-keyring",
+   "version": "2019.1+deb10u2",
+   "source": "debian-archive-keyring"
+  },
+  {
+   "name": "debianutils",
+   "version": "4.8.6.1",
+   "source": "debianutils"
+  },
+  {
+   "name": "diffutils",
+   "version": "1:3.7-3",
+   "source": "diffutils"
+  },
+  {
+   "name": "dirmngr",
+   "version": "2.2.12-1+deb10u2",
+   "source": "gnupg2"
+  },
+  {
+   "name": "dpkg",
+   "version": "1.19.8",
+   "source": "dpkg"
+  },
+  {
+   "name": "e2fsprogs",
+   "version": "1.44.5-1+deb10u3",
+   "source": "e2fsprogs"
+  },
+  {
+   "name": "fdisk",
+   "version": "2.33.1-0.1+deb10u1",
+   "source": "util-linux"
+  },
+  {
+   "name": "findutils",
+   "version": "4.6.0+git+20190209-2",
+   "source": "findutils"
+  },
+  {
+   "name": "fontconfig-config",
+   "version": "2.13.1-2",
+   "source": "fontconfig"
+  },
+  {
+   "name": "fonts-dejavu-core",
+   "version": "2.37-1",
+   "source": "fonts-dejavu"
+  },
+  {
+   "name": "gcc-8-base",
+   "version": "8.3.0-6",
+   "source": "gcc-8"
+  },
+  {
+   "name": "git",
+   "version": "1:2.20.1-2+deb10u9",
+   "source": "git"
+  },
+  {
+   "name": "git-man",
+   "version": "1:2.20.1-2+deb10u9",
+   "source": "git"
+  },
+  {
+   "name": "gnupg",
+   "version": "2.2.12-1+deb10u2",
+   "source": "gnupg2"
+  },
+  {
+   "name": "gnupg-l10n",
+   "version": "2.2.12-1+deb10u2",
+   "source": "gnupg2"
+  },
+  {
+   "name": "gnupg-utils",
+   "version": "2.2.12-1+deb10u2",
+   "source": "gnupg2"
+  },
+  {
+   "name": "gpg",
+   "version": "2.2.12-1+deb10u2",
+   "source": "gnupg2"
+  },
+  {
+   "name": "gpg-agent",
+   "version": "2.2.12-1+deb10u2",
+   "source": "gnupg2"
+  },
+  {
+   "name": "gpg-wks-client",
+   "version": "2.2.12-1+deb10u2",
+   "source": "gnupg2"
+  },
+  {
+   "name": "gpg-wks-server",
+   "version": "2.2.12-1+deb10u2",
+   "source": "gnupg2"
+  },
+  {
+   "name": "gpgconf",
+   "version": "2.2.12-1+deb10u2",
+   "source": "gnupg2"
+  },
+  {
+   "name": "gpgsm",
+   "version": "2.2.12-1+deb10u2",
+   "source": "gnupg2"
+  },
+  {
+   "name": "gpgv",
+   "version": "2.2.12-1+deb10u2",
+   "source": "gnupg2"
+  },
+  {
+   "name": "grep",
+   "version": "3.3-1",
+   "source": "grep"
+  },
+  {
+   "name": "gzip",
+   "version": "1.9-3+deb10u1",
+   "source": "gzip"
+  },
+  {
+   "name": "hostname",
+   "version": "3.21",
+   "source": "hostname"
+  },
+  {
+   "name": "init-system-helpers",
+   "version": "1.56+nmu1",
+   "source": "init-system-helpers"
+  },
+  {
+   "name": "iproute2",
+   "version": "4.20.0-2+deb10u1",
+   "source": "iproute2"
+  },
+  {
+   "name": "iputils-ping",
+   "version": "3:20180629-2+deb10u2",
+   "source": "iputils"
+  },
+  {
+   "name": "libacl1",
+   "version": "2.2.53-4",
+   "source": "acl"
+  },
+  {
+   "name": "libapr1",
+   "version": "1.6.5-1+b1",
+   "source": "apr"
+  },
+  {
+   "name": "libaprutil1",
+   "version": "1.6.1-4+deb10u1",
+   "source": "apr-util"
+  },
+  {
+   "name": "libapt-pkg5.0",
+   "version": "1.8.2.3",
+   "source": "apt"
+  },
+  {
+   "name": "libassuan0",
+   "version": "2.5.2-1",
+   "source": "libassuan"
+  },
+  {
+   "name": "libattr1",
+   "version": "1:2.4.48-4",
+   "source": "attr"
+  },
+  {
+   "name": "libaudit-common",
+   "version": "1:2.8.4-3",
+   "source": "audit"
+  },
+  {
+   "name": "libaudit1",
+   "version": "1:2.8.4-3",
+   "source": "audit"
+  },
+  {
+   "name": "libbinutils",
+   "version": "2.31.1-16",
+   "source": "binutils"
+  },
+  {
+   "name": "libblkid1",
+   "version": "2.33.1-0.1+deb10u1",
+   "source": "util-linux"
+  },
+  {
+   "name": "libbsd0",
+   "version": "0.9.1-2+deb10u1",
+   "source": "libbsd"
+  },
+  {
+   "name": "libbz2-1.0",
+   "version": "1.0.6-9.2~deb10u2",
+   "source": "bzip2"
+  },
+  {
+   "name": "libc-bin",
+   "version": "2.28-10+deb10u4",
+   "source": "glibc"
+  },
+  {
+   "name": "libc-l10n",
+   "version": "2.28-10+deb10u4",
+   "source": "glibc"
+  },
+  {
+   "name": "libc6",
+   "version": "2.28-10+deb10u4",
+   "source": "glibc"
+  },
+  {
+   "name": "libcairo2",
+   "version": "1.16.0-4+deb10u1",
+   "source": "cairo"
+  },
+  {
+   "name": "libcap-ng0",
+   "version": "0.7.9-2",
+   "source": "libcap-ng"
+  },
+  {
+   "name": "libcap2",
+   "version": "1:2.25-2",
+   "source": "libcap2"
+  },
+  {
+   "name": "libcap2-bin",
+   "version": "1:2.25-2",
+   "source": "libcap2"
+  },
+  {
+   "name": "libcom-err2",
+   "version": "1.44.5-1+deb10u3",
+   "source": "e2fsprogs"
+  },
+  {
+   "name": "libcurl3-gnutls",
+   "version": "7.64.0-4+deb10u9",
+   "source": "curl"
+  },
+  {
+   "name": "libcurl4",
+   "version": "7.64.0-4+deb10u9",
+   "source": "curl"
+  },
+  {
+   "name": "libdb5.3",
+   "version": "5.3.28+dfsg1-0.5",
+   "source": "db5.3"
+  },
+  {
+   "name": "libdebconfclient0",
+   "version": "0.249",
+   "source": "cdebconf"
+  },
+  {
+   "name": "libdpkg-perl",
+   "version": "1.19.8",
+   "source": "dpkg"
+  },
+  {
+   "name": "libedit2",
+   "version": "3.1-20181209-1",
+   "source": "libedit"
+  },
+  {
+   "name": "libelf1",
+   "version": "0.176-1.1+deb10u1",
+   "source": "elfutils"
+  },
+  {
+   "name": "liberror-perl",
+   "version": "0.17027-2",
+   "source": "liberror-perl"
+  },
+  {
+   "name": "libexif12",
+   "version": "0.6.21-5.1+deb10u5",
+   "source": "libexif"
+  },
+  {
+   "name": "libexpat1",
+   "version": "2.2.6-2+deb10u7",
+   "source": "expat"
+  },
+  {
+   "name": "libext2fs2",
+   "version": "1.44.5-1+deb10u3",
+   "source": "e2fsprogs"
+  },
+  {
+   "name": "libfdisk1",
+   "version": "2.33.1-0.1+deb10u1",
+   "source": "util-linux"
+  },
+  {
+   "name": "libffi6",
+   "version": "3.2.1-9",
+   "source": "libffi"
+  },
+  {
+   "name": "libfontconfig1",
+   "version": "2.13.1-2",
+   "source": "fontconfig"
+  },
+  {
+   "name": "libfreetype6",
+   "version": "2.9.1-3+deb10u3",
+   "source": "freetype"
+  },
+  {
+   "name": "libgcc1",
+   "version": "1:8.3.0-6",
+   "source": "gcc-8"
+  },
+  {
+   "name": "libgcrypt20",
+   "version": "1.8.4-5+deb10u1",
+   "source": "libgcrypt20"
+  },
+  {
+   "name": "libgdbm-compat4",
+   "version": "1.18.1-4",
+   "source": "gdbm"
+  },
+  {
+   "name": "libgdbm6",
+   "version": "1.18.1-4",
+   "source": "gdbm"
+  },
+  {
+   "name": "libgdiplus",
+   "version": "6.0.4-0xamarin1+debian10b1",
+   "source": "libgdiplus"
+  },
+  {
+   "name": "libgif7",
+   "version": "5.1.4-3+deb10u1",
+   "source": "giflib"
+  },
+  {
+   "name": "libglib2.0-0",
+   "version": "2.58.3-2+deb10u6",
+   "source": "glib2.0"
+  },
+  {
+   "name": "libgmp10",
+   "version": "2:6.1.2+dfsg-4+deb10u1",
+   "source": "gmp"
+  },
+  {
+   "name": "libgnutls30",
+   "version": "3.6.7-4+deb10u12",
+   "source": "gnutls28"
+  },
+  {
+   "name": "libgpg-error0",
+   "version": "1.35-1",
+   "source": "libgpg-error"
+  },
+  {
+   "name": "libgssapi-krb5-2",
+   "version": "1.17-3+deb10u6",
+   "source": "krb5"
+  },
+  {
+   "name": "libhogweed4",
+   "version": "3.4.1-1+deb10u1",
+   "source": "nettle"
+  },
+  {
+   "name": "libicu63",
+   "version": "63.1-6+deb10u3",
+   "source": "icu"
+  },
+  {
+   "name": "libidn2-0",
+   "version": "2.0.5-1+deb10u1",
+   "source": "libidn2"
+  },
+  {
+   "name": "libjbig0",
+   "version": "2.1-3.1+b2",
+   "source": "jbigkit"
+  },
+  {
+   "name": "libjpeg62-turbo",
+   "version": "1:1.5.2-2+deb10u1",
+   "source": "libjpeg-turbo"
+  },
+  {
+   "name": "libk5crypto3",
+   "version": "1.17-3+deb10u6",
+   "source": "krb5"
+  },
+  {
+   "name": "libkeyutils1",
+   "version": "1.6-6",
+   "source": "keyutils"
+  },
+  {
+   "name": "libkrb5-3",
+   "version": "1.17-3+deb10u6",
+   "source": "krb5"
+  },
+  {
+   "name": "libkrb5support0",
+   "version": "1.17-3+deb10u6",
+   "source": "krb5"
+  },
+  {
+   "name": "libksba8",
+   "version": "1.3.5-2+deb10u2",
+   "source": "libksba"
+  },
+  {
+   "name": "libldap-2.4-2",
+   "version": "2.4.47+dfsg-3+deb10u7",
+   "source": "openldap"
+  },
+  {
+   "name": "libldap-common",
+   "version": "2.4.47+dfsg-3+deb10u7",
+   "source": "openldap"
+  },
+  {
+   "name": "liblz4-1",
+   "version": "1.8.3-1+deb10u1",
+   "source": "lz4"
+  },
+  {
+   "name": "liblzma5",
+   "version": "5.2.4-1+deb10u1",
+   "source": "xz-utils"
+  },
+  {
+   "name": "libmnl0",
+   "version": "1.0.4-2",
+   "source": "libmnl"
+  },
+  {
+   "name": "libmono-2.0-dev",
+   "version": "6.8.0.105-0xamarin3+debian10b1",
+   "source": "mono"
+  },
+  {
+   "name": "libmono-accessibility4.0-cil",
+   "version": "6.8.0.105-0xamarin3+debian10b1",
+   "source": "mono"
+  },
+  {
+   "name": "libmono-cairo4.0-cil",
+   "version": "6.8.0.105-0xamarin3+debian10b1",
+   "source": "mono"
+  },
+  {
+   "name": "libmono-cecil-private-cil",
+   "version": "6.8.0.105-0xamarin3+debian10b1",
+   "source": "mono"
+  },
+  {
+   "name": "libmono-cil-dev",
+   "version": "6.8.0.105-0xamarin3+debian10b1",
+   "source": "mono"
+  },
+  {
+   "name": "libmono-codecontracts4.0-cil",
+   "version": "6.8.0.105-0xamarin3+debian10b1",
+   "source": "mono"
+  },
+  {
+   "name": "libmono-compilerservices-symbolwriter4.0-cil",
+   "version": "6.8.0.105-0xamarin3+debian10b1",
+   "source": "mono"
+  },
+  {
+   "name": "libmono-corlib4.5-cil",
+   "version": "6.8.0.105-0xamarin3+debian10b1",
+   "source": "mono"
+  },
+  {
+   "name": "libmono-cscompmgd0.0-cil",
+   "version": "6.8.0.105-0xamarin3+debian10b1",
+   "source": "mono"
+  },
+  {
+   "name": "libmono-csharp4.0c-cil",
+   "version": "6.8.0.105-0xamarin3+debian10b1",
+   "source": "mono"
+  },
+  {
+   "name": "libmono-custommarshalers4.0-cil",
+   "version": "6.8.0.105-0xamarin3+debian10b1",
+   "source": "mono"
+  },
+  {
+   "name": "libmono-data-tds4.0-cil",
+   "version": "6.8.0.105-0xamarin3+debian10b1",
+   "source": "mono"
+  },
+  {
+   "name": "libmono-db2-1.0-cil",
+   "version": "6.8.0.105-0xamarin3+debian10b1",
+   "source": "mono"
+  },
+  {
+   "name": "libmono-debugger-soft4.0a-cil",
+   "version": "6.8.0.105-0xamarin3+debian10b1",
+   "source": "mono"
+  },
+  {
+   "name": "libmono-http4.0-cil",
+   "version": "6.8.0.105-0xamarin3+debian10b1",
+   "source": "mono"
+  },
+  {
+   "name": "libmono-i18n-cjk4.0-cil",
+   "version": "6.8.0.105-0xamarin3+debian10b1",
+   "source": "mono"
+  },
+  {
+   "name": "libmono-i18n-mideast4.0-cil",
+   "version": "6.8.0.105-0xamarin3+debian10b1",
+   "source": "mono"
+  },
+  {
+   "name": "libmono-i18n-other4.0-cil",
+   "version": "6.8.0.105-0xamarin3+debian10b1",
+   "source": "mono"
+  },
+  {
+   "name": "libmono-i18n-rare4.0-cil",
+   "version": "6.8.0.105-0xamarin3+debian10b1",
+   "source": "mono"
+  },
+  {
+   "name": "libmono-i18n-west4.0-cil",
+   "version": "6.8.0.105-0xamarin3+debian10b1",
+   "source": "mono"
+  },
+  {
+   "name": "libmono-i18n4.0-all",
+   "version": "6.8.0.105-0xamarin3+debian10b1",
+   "source": "mono"
+  },
+  {
+   "name": "libmono-i18n4.0-cil",
+   "version": "6.8.0.105-0xamarin3+debian10b1",
+   "source": "mono"
+  },
+  {
+   "name": "libmono-ldap4.0-cil",
+   "version": "6.8.0.105-0xamarin3+debian10b1",
+   "source": "mono"
+  },
+  {
+   "name": "libmono-management4.0-cil",
+   "version": "6.8.0.105-0xamarin3+debian10b1",
+   "source": "mono"
+  },
+  {
+   "name": "libmono-messaging-rabbitmq4.0-cil",
+   "version": "6.8.0.105-0xamarin3+debian10b1",
+   "source": "mono"
+  },
+  {
+   "name": "libmono-messaging4.0-cil",
+   "version": "6.8.0.105-0xamarin3+debian10b1",
+   "source": "mono"
+  },
+  {
+   "name": "libmono-microsoft-build-engine4.0-cil",
+   "version": "6.8.0.105-0xamarin3+debian10b1",
+   "source": "mono"
+  },
+  {
+   "name": "libmono-microsoft-build-framework4.0-cil",
+   "version": "6.8.0.105-0xamarin3+debian10b1",
+   "source": "mono"
+  },
+  {
+   "name": "libmono-microsoft-build-tasks-v4.0-4.0-cil",
+   "version": "6.8.0.105-0xamarin3+debian10b1",
+   "source": "mono"
+  },
+  {
+   "name": "libmono-microsoft-build-utilities-v4.0-4.0-cil",
+   "version": "6.8.0.105-0xamarin3+debian10b1",
+   "source": "mono"
+  },
+  {
+   "name": "libmono-microsoft-build4.0-cil",
+   "version": "6.8.0.105-0xamarin3+debian10b1",
+   "source": "mono"
+  },
+  {
+   "name": "libmono-microsoft-csharp4.0-cil",
+   "version": "6.8.0.105-0xamarin3+debian10b1",
+   "source": "mono"
+  },
+  {
+   "name": "libmono-microsoft-visualc10.0-cil",
+   "version": "6.8.0.105-0xamarin3+debian10b1",
+   "source": "mono"
+  },
+  {
+   "name": "libmono-microsoft-web-infrastructure1.0-cil",
+   "version": "6.8.0.105-0xamarin3+debian10b1",
+   "source": "mono"
+  },
+  {
+   "name": "libmono-oracle4.0-cil",
+   "version": "6.8.0.105-0xamarin3+debian10b1",
+   "source": "mono"
+  },
+  {
+   "name": "libmono-parallel4.0-cil",
+   "version": "6.8.0.105-0xamarin3+debian10b1",
+   "source": "mono"
+  },
+  {
+   "name": "libmono-peapi4.0a-cil",
+   "version": "6.8.0.105-0xamarin3+debian10b1",
+   "source": "mono"
+  },
+  {
+   "name": "libmono-posix4.0-cil",
+   "version": "6.8.0.105-0xamarin3+debian10b1",
+   "source": "mono"
+  },
+  {
+   "name": "libmono-rabbitmq4.0-cil",
+   "version": "6.8.0.105-0xamarin3+debian10b1",
+   "source": "mono"
+  },
+  {
+   "name": "libmono-relaxng4.0-cil",
+   "version": "6.8.0.105-0xamarin3+debian10b1",
+   "source": "mono"
+  },
+  {
+   "name": "libmono-security4.0-cil",
+   "version": "6.8.0.105-0xamarin3+debian10b1",
+   "source": "mono"
+  },
+  {
+   "name": "libmono-sharpzip4.84-cil",
+   "version": "6.8.0.105-0xamarin3+debian10b1",
+   "source": "mono"
+  },
+  {
+   "name": "libmono-simd4.0-cil",
+   "version": "6.8.0.105-0xamarin3+debian10b1",
+   "source": "mono"
+  },
+  {
+   "name": "libmono-smdiagnostics0.0-cil",
+   "version": "6.8.0.105-0xamarin3+debian10b1",
+   "source": "mono"
+  },
+  {
+   "name": "libmono-sqlite4.0-cil",
+   "version": "6.8.0.105-0xamarin3+debian10b1",
+   "source": "mono"
+  },
+  {
+   "name": "libmono-system-componentmodel-composition4.0-cil",
+   "version": "6.8.0.105-0xamarin3+debian10b1",
+   "source": "mono"
+  },
+  {
+   "name": "libmono-system-componentmodel-dataannotations4.0-cil",
+   "version": "6.8.0.105-0xamarin3+debian10b1",
+   "source": "mono"
+  },
+  {
+   "name": "libmono-system-configuration-install4.0-cil",
+   "version": "6.8.0.105-0xamarin3+debian10b1",
+   "source": "mono"
+  },
+  {
+   "name": "libmono-system-configuration4.0-cil",
+   "version": "6.8.0.105-0xamarin3+debian10b1",
+   "source": "mono"
+  },
+  {
+   "name": "libmono-system-core4.0-cil",
+   "version": "6.8.0.105-0xamarin3+debian10b1",
+   "source": "mono"
+  },
+  {
+   "name": "libmono-system-data-datasetextensions4.0-cil",
+   "version": "6.8.0.105-0xamarin3+debian10b1",
+   "source": "mono"
+  },
+  {
+   "name": "libmono-system-data-entity4.0-cil",
+   "version": "6.8.0.105-0xamarin3+debian10b1",
+   "source": "mono"
+  },
+  {
+   "name": "libmono-system-data-linq4.0-cil",
+   "version": "6.8.0.105-0xamarin3+debian10b1",
+   "source": "mono"
+  },
+  {
+   "name": "libmono-system-data-services-client4.0-cil",
+   "version": "6.8.0.105-0xamarin3+debian10b1",
+   "source": "mono"
+  },
+  {
+   "name": "libmono-system-data-services4.0-cil",
+   "version": "6.8.0.105-0xamarin3+debian10b1",
+   "source": "mono"
+  },
+  {
+   "name": "libmono-system-data4.0-cil",
+   "version": "6.8.0.105-0xamarin3+debian10b1",
+   "source": "mono"
+  },
+  {
+   "name": "libmono-system-deployment4.0-cil",
+   "version": "6.8.0.105-0xamarin3+debian10b1",
+   "source": "mono"
+  },
+  {
+   "name": "libmono-system-design4.0-cil",
+   "version": "6.8.0.105-0xamarin3+debian10b1",
+   "source": "mono"
+  },
+  {
+   "name": "libmono-system-drawing-design4.0-cil",
+   "version": "6.8.0.105-0xamarin3+debian10b1",
+   "source": "mono"
+  },
+  {
+   "name": "libmono-system-drawing4.0-cil",
+   "version": "6.8.0.105-0xamarin3+debian10b1",
+   "source": "mono"
+  },
+  {
+   "name": "libmono-system-dynamic4.0-cil",
+   "version": "6.8.0.105-0xamarin3+debian10b1",
+   "source": "mono"
+  },
+  {
+   "name": "libmono-system-enterpriseservices4.0-cil",
+   "version": "6.8.0.105-0xamarin3+debian10b1",
+   "source": "mono"
+  },
+  {
+   "name": "libmono-system-identitymodel-selectors4.0-cil",
+   "version": "6.8.0.105-0xamarin3+debian10b1",
+   "source": "mono"
+  },
+  {
+   "name": "libmono-system-identitymodel4.0-cil",
+   "version": "6.8.0.105-0xamarin3+debian10b1",
+   "source": "mono"
+  },
+  {
+   "name": "libmono-system-io-compression-filesystem4.0-cil",
+   "version": "6.8.0.105-0xamarin3+debian10b1",
+   "source": "mono"
+  },
+  {
+   "name": "libmono-system-io-compression4.0-cil",
+   "version": "6.8.0.105-0xamarin3+debian10b1",
+   "source": "mono"
+  },
+  {
+   "name": "libmono-system-json-microsoft4.0-cil",
+   "version": "6.8.0.105-0xamarin3+debian10b1",
+   "source": "mono"
+  },
+  {
+   "name": "libmono-system-json4.0-cil",
+   "version": "6.8.0.105-0xamarin3+debian10b1",
+   "source": "mono"
+  },
+  {
+   "name": "libmono-system-ldap-protocols4.0-cil",
+   "version": "6.8.0.105-0xamarin3+debian10b1",
+   "source": "mono"
+  },
+  {
+   "name": "libmono-system-ldap4.0-cil",
+   "version": "6.8.0.105-0xamarin3+debian10b1",
+   "source": "mono"
+  },
+  {
+   "name": "libmono-system-management4.0-cil",
+   "version": "6.8.0.105-0xamarin3+debian10b1",
+   "source": "mono"
+  },
+  {
+   "name": "libmono-system-messaging4.0-cil",
+   "version": "6.8.0.105-0xamarin3+debian10b1",
+   "source": "mono"
+  },
+  {
+   "name": "libmono-system-net-http-formatting4.0-cil",
+   "version": "6.8.0.105-0xamarin3+debian10b1",
+   "source": "mono"
+  },
+  {
+   "name": "libmono-system-net-http-webrequest4.0-cil",
+   "version": "6.8.0.105-0xamarin3+debian10b1",
+   "source": "mono"
+  },
+  {
+   "name": "libmono-system-net-http4.0-cil",
+   "version": "6.8.0.105-0xamarin3+debian10b1",
+   "source": "mono"
+  },
+  {
+   "name": "libmono-system-net4.0-cil",
+   "version": "6.8.0.105-0xamarin3+debian10b1",
+   "source": "mono"
+  },
+  {
+   "name": "libmono-system-numerics-vectors4.0-cil",
+   "version": "6.8.0.105-0xamarin3+debian10b1",
+   "source": "mono"
+  },
+  {
+   "name": "libmono-system-numerics4.0-cil",
+   "version": "6.8.0.105-0xamarin3+debian10b1",
+   "source": "mono"
+  },
+  {
+   "name": "libmono-system-reactive-core2.2-cil",
+   "version": "6.8.0.105-0xamarin3+debian10b1",
+   "source": "mono"
+  },
+  {
+   "name": "libmono-system-reactive-debugger2.2-cil",
+   "version": "6.8.0.105-0xamarin3+debian10b1",
+   "source": "mono"
+  },
+  {
+   "name": "libmono-system-reactive-experimental2.2-cil",
+   "version": "6.8.0.105-0xamarin3+debian10b1",
+   "source": "mono"
+  },
+  {
+   "name": "libmono-system-reactive-interfaces2.2-cil",
+   "version": "6.8.0.105-0xamarin3+debian10b1",
+   "source": "mono"
+  },
+  {
+   "name": "libmono-system-reactive-linq2.2-cil",
+   "version": "6.8.0.105-0xamarin3+debian10b1",
+   "source": "mono"
+  },
+  {
+   "name": "libmono-system-reactive-observable-aliases0.0-cil",
+   "version": "6.8.0.105-0xamarin3+debian10b1",
+   "source": "mono"
+  },
+  {
+   "name": "libmono-system-reactive-platformservices2.2-cil",
+   "version": "6.8.0.105-0xamarin3+debian10b1",
+   "source": "mono"
+  },
+  {
+   "name": "libmono-system-reactive-providers2.2-cil",
+   "version": "6.8.0.105-0xamarin3+debian10b1",
+   "source": "mono"
+  },
+  {
+   "name": "libmono-system-reactive-runtime-remoting2.2-cil",
+   "version": "6.8.0.105-0xamarin3+debian10b1",
+   "source": "mono"
+  },
+  {
+   "name": "libmono-system-reactive-windows-forms2.2-cil",
+   "version": "6.8.0.105-0xamarin3+debian10b1",
+   "source": "mono"
+  },
+  {
+   "name": "libmono-system-reactive-windows-threading2.2-cil",
+   "version": "6.8.0.105-0xamarin3+debian10b1",
+   "source": "mono"
+  },
+  {
+   "name": "libmono-system-reflection-context4.0-cil",
+   "version": "6.8.0.105-0xamarin3+debian10b1",
+   "source": "mono"
+  },
+  {
+   "name": "libmono-system-runtime-caching4.0-cil",
+   "version": "6.8.0.105-0xamarin3+debian10b1",
+   "source": "mono"
+  },
+  {
+   "name": "libmono-system-runtime-durableinstancing4.0-cil",
+   "version": "6.8.0.105-0xamarin3+debian10b1",
+   "source": "mono"
+  },
+  {
+   "name": "libmono-system-runtime-serialization-formatters-soap4.0-cil",
+   "version": "6.8.0.105-0xamarin3+debian10b1",
+   "source": "mono"
+  },
+  {
+   "name": "libmono-system-runtime-serialization4.0-cil",
+   "version": "6.8.0.105-0xamarin3+debian10b1",
+   "source": "mono"
+  },
+  {
+   "name": "libmono-system-runtime4.0-cil",
+   "version": "6.8.0.105-0xamarin3+debian10b1",
+   "source": "mono"
+  },
+  {
+   "name": "libmono-system-security4.0-cil",
+   "version": "6.8.0.105-0xamarin3+debian10b1",
+   "source": "mono"
+  },
+  {
+   "name": "libmono-system-servicemodel-activation4.0-cil",
+   "version": "6.8.0.105-0xamarin3+debian10b1",
+   "source": "mono"
+  },
+  {
+   "name": "libmono-system-servicemodel-discovery4.0-cil",
+   "version": "6.8.0.105-0xamarin3+debian10b1",
+   "source": "mono"
+  },
+  {
+   "name": "libmono-system-servicemodel-internals0.0-cil",
+   "version": "6.8.0.105-0xamarin3+debian10b1",
+   "source": "mono"
+  },
+  {
+   "name": "libmono-system-servicemodel-routing4.0-cil",
+   "version": "6.8.0.105-0xamarin3+debian10b1",
+   "source": "mono"
+  },
+  {
+   "name": "libmono-system-servicemodel-web4.0-cil",
+   "version": "6.8.0.105-0xamarin3+debian10b1",
+   "source": "mono"
+  },
+  {
+   "name": "libmono-system-servicemodel4.0a-cil",
+   "version": "6.8.0.105-0xamarin3+debian10b1",
+   "source": "mono"
+  },
+  {
+   "name": "libmono-system-serviceprocess4.0-cil",
+   "version": "6.8.0.105-0xamarin3+debian10b1",
+   "source": "mono"
+  },
+  {
+   "name": "libmono-system-threading-tasks-dataflow4.0-cil",
+   "version": "6.8.0.105-0xamarin3+debian10b1",
+   "source": "mono"
+  },
+  {
+   "name": "libmono-system-transactions4.0-cil",
+   "version": "6.8.0.105-0xamarin3+debian10b1",
+   "source": "mono"
+  },
+  {
+   "name": "libmono-system-web-abstractions4.0-cil",
+   "version": "6.8.0.105-0xamarin3+debian10b1",
+   "source": "mono"
+  },
+  {
+   "name": "libmono-system-web-applicationservices4.0-cil",
+   "version": "6.8.0.105-0xamarin3+debian10b1",
+   "source": "mono"
+  },
+  {
+   "name": "libmono-system-web-dynamicdata4.0-cil",
+   "version": "6.8.0.105-0xamarin3+debian10b1",
+   "source": "mono"
+  },
+  {
+   "name": "libmono-system-web-extensions-design4.0-cil",
+   "version": "6.8.0.105-0xamarin3+debian10b1",
+   "source": "mono"
+  },
+  {
+   "name": "libmono-system-web-extensions4.0-cil",
+   "version": "6.8.0.105-0xamarin3+debian10b1",
+   "source": "mono"
+  },
+  {
+   "name": "libmono-system-web-http-selfhost4.0-cil",
+   "version": "6.8.0.105-0xamarin3+debian10b1",
+   "source": "mono"
+  },
+  {
+   "name": "libmono-system-web-http-webhost4.0-cil",
+   "version": "6.8.0.105-0xamarin3+debian10b1",
+   "source": "mono"
+  },
+  {
+   "name": "libmono-system-web-http4.0-cil",
+   "version": "6.8.0.105-0xamarin3+debian10b1",
+   "source": "mono"
+  },
+  {
+   "name": "libmono-system-web-mobile4.0-cil",
+   "version": "6.8.0.105-0xamarin3+debian10b1",
+   "source": "mono"
+  },
+  {
+   "name": "libmono-system-web-mvc3.0-cil",
+   "version": "6.8.0.105-0xamarin3+debian10b1",
+   "source": "mono"
+  },
+  {
+   "name": "libmono-system-web-razor2.0-cil",
+   "version": "6.8.0.105-0xamarin3+debian10b1",
+   "source": "mono"
+  },
+  {
+   "name": "libmono-system-web-regularexpressions4.0-cil",
+   "version": "6.8.0.105-0xamarin3+debian10b1",
+   "source": "mono"
+  },
+  {
+   "name": "libmono-system-web-routing4.0-cil",
+   "version": "6.8.0.105-0xamarin3+debian10b1",
+   "source": "mono"
+  },
+  {
+   "name": "libmono-system-web-services4.0-cil",
+   "version": "6.8.0.105-0xamarin3+debian10b1",
+   "source": "mono"
+  },
+  {
+   "name": "libmono-system-web-webpages-deployment2.0-cil",
+   "version": "6.8.0.105-0xamarin3+debian10b1",
+   "source": "mono"
+  },
+  {
+   "name": "libmono-system-web-webpages-razor2.0-cil",
+   "version": "6.8.0.105-0xamarin3+debian10b1",
+   "source": "mono"
+  },
+  {
+   "name": "libmono-system-web-webpages2.0-cil",
+   "version": "6.8.0.105-0xamarin3+debian10b1",
+   "source": "mono"
+  },
+  {
+   "name": "libmono-system-web4.0-cil",
+   "version": "6.8.0.105-0xamarin3+debian10b1",
+   "source": "mono"
+  },
+  {
+   "name": "libmono-system-windows-forms-datavisualization4.0a-cil",
+   "version": "6.8.0.105-0xamarin3+debian10b1",
+   "source": "mono"
+  },
+  {
+   "name": "libmono-system-windows-forms4.0-cil",
+   "version": "6.8.0.105-0xamarin3+debian10b1",
+   "source": "mono"
+  },
+  {
+   "name": "libmono-system-windows4.0-cil",
+   "version": "6.8.0.105-0xamarin3+debian10b1",
+   "source": "mono"
+  },
+  {
+   "name": "libmono-system-workflow-activities4.0-cil",
+   "version": "6.8.0.105-0xamarin3+debian10b1",
+   "source": "mono"
+  },
+  {
+   "name": "libmono-system-workflow-componentmodel4.0-cil",
+   "version": "6.8.0.105-0xamarin3+debian10b1",
+   "source": "mono"
+  },
+  {
+   "name": "libmono-system-workflow-runtime4.0-cil",
+   "version": "6.8.0.105-0xamarin3+debian10b1",
+   "source": "mono"
+  },
+  {
+   "name": "libmono-system-xaml4.0-cil",
+   "version": "6.8.0.105-0xamarin3+debian10b1",
+   "source": "mono"
+  },
+  {
+   "name": "libmono-system-xml-linq4.0-cil",
+   "version": "6.8.0.105-0xamarin3+debian10b1",
+   "source": "mono"
+  },
+  {
+   "name": "libmono-system-xml-serialization4.0-cil",
+   "version": "6.8.0.105-0xamarin3+debian10b1",
+   "source": "mono"
+  },
+  {
+   "name": "libmono-system-xml4.0-cil",
+   "version": "6.8.0.105-0xamarin3+debian10b1",
+   "source": "mono"
+  },
+  {
+   "name": "libmono-system4.0-cil",
+   "version": "6.8.0.105-0xamarin3+debian10b1",
+   "source": "mono"
+  },
+  {
+   "name": "libmono-tasklets4.0-cil",
+   "version": "6.8.0.105-0xamarin3+debian10b1",
+   "source": "mono"
+  },
+  {
+   "name": "libmono-webbrowser4.0-cil",
+   "version": "6.8.0.105-0xamarin3+debian10b1",
+   "source": "mono"
+  },
+  {
+   "name": "libmono-webmatrix-data4.0-cil",
+   "version": "6.8.0.105-0xamarin3+debian10b1",
+   "source": "mono"
+  },
+  {
+   "name": "libmono-windowsbase4.0-cil",
+   "version": "6.8.0.105-0xamarin3+debian10b1",
+   "source": "mono"
+  },
+  {
+   "name": "libmono-xbuild-tasks4.0-cil",
+   "version": "6.8.0.105-0xamarin3+debian10b1",
+   "source": "mono"
+  },
+  {
+   "name": "libmonosgen-2.0-1",
+   "version": "6.8.0.105-0xamarin3+debian10b1",
+   "source": "mono"
+  },
+  {
+   "name": "libmonosgen-2.0-dev",
+   "version": "6.8.0.105-0xamarin3+debian10b1",
+   "source": "mono"
+  },
+  {
+   "name": "libmount1",
+   "version": "2.33.1-0.1+deb10u1",
+   "source": "util-linux"
+  },
+  {
+   "name": "libncurses6",
+   "version": "6.1+20181013-2+deb10u5",
+   "source": "ncurses"
+  },
+  {
+   "name": "libncursesw6",
+   "version": "6.1+20181013-2+deb10u5",
+   "source": "ncurses"
+  },
+  {
+   "name": "libnettle6",
+   "version": "3.4.1-1+deb10u1",
+   "source": "nettle"
+  },
+  {
+   "name": "libnghttp2-14",
+   "version": "1.36.0-2+deb10u3",
+   "source": "nghttp2"
+  },
+  {
+   "name": "libnpth0",
+   "version": "1.6-1",
+   "source": "npth"
+  },
+  {
+   "name": "libp11-kit0",
+   "version": "0.23.15-2+deb10u1",
+   "source": "p11-kit"
+  },
+  {
+   "name": "libpam-modules",
+   "version": "1.3.1-5",
+   "source": "pam"
+  },
+  {
+   "name": "libpam-modules-bin",
+   "version": "1.3.1-5",
+   "source": "pam"
+  },
+  {
+   "name": "libpam-runtime",
+   "version": "1.3.1-5",
+   "source": "pam"
+  },
+  {
+   "name": "libpam0g",
+   "version": "1.3.1-5",
+   "source": "pam"
+  },
+  {
+   "name": "libpcre2-8-0",
+   "version": "10.32-5+deb10u1",
+   "source": "pcre2"
+  },
+  {
+   "name": "libpcre3",
+   "version": "2:8.39-12",
+   "source": "pcre3"
+  },
+  {
+   "name": "libperl5.28",
+   "version": "5.28.1-6+deb10u1",
+   "source": "perl"
+  },
+  {
+   "name": "libpixman-1-0",
+   "version": "0.36.0-1+deb10u1",
+   "source": "pixman"
+  },
+  {
+   "name": "libpng16-16",
+   "version": "1.6.36-6",
+   "source": "libpng1.6"
+  },
+  {
+   "name": "libprocps7",
+   "version": "2:3.3.15-2",
+   "source": "procps"
+  },
+  {
+   "name": "libpsl5",
+   "version": "0.20.2-2",
+   "source": "libpsl"
+  },
+  {
+   "name": "libpython-stdlib",
+   "version": "2.7.16-1",
+   "source": "python-defaults"
+  },
+  {
+   "name": "libpython2-stdlib",
+   "version": "2.7.16-1",
+   "source": "python-defaults"
+  },
+  {
+   "name": "libpython2.7-minimal",
+   "version": "2.7.16-2+deb10u4",
+   "source": "python2.7"
+  },
+  {
+   "name": "libpython2.7-stdlib",
+   "version": "2.7.16-2+deb10u4",
+   "source": "python2.7"
+  },
+  {
+   "name": "libreadline7",
+   "version": "7.0-5",
+   "source": "readline"
+  },
+  {
+   "name": "librtmp1",
+   "version": "2.4+20151223.gitfa8646d.1-2",
+   "source": "rtmpdump"
+  },
+  {
+   "name": "libsasl2-2",
+   "version": "2.1.27+dfsg-1+deb10u2",
+   "source": "cyrus-sasl2"
+  },
+  {
+   "name": "libsasl2-modules-db",
+   "version": "2.1.27+dfsg-1+deb10u2",
+   "source": "cyrus-sasl2"
+  },
+  {
+   "name": "libseccomp2",
+   "version": "2.3.3-4",
+   "source": "libseccomp"
+  },
+  {
+   "name": "libselinux1",
+   "version": "2.8-1+b1",
+   "source": "libselinux"
+  },
+  {
+   "name": "libsemanage-common",
+   "version": "2.8-2",
+   "source": "libsemanage"
+  },
+  {
+   "name": "libsemanage1",
+   "version": "2.8-2",
+   "source": "libsemanage"
+  },
+  {
+   "name": "libsepol1",
+   "version": "2.8-1",
+   "source": "libsepol"
+  },
+  {
+   "name": "libserf-1-1",
+   "version": "1.3.9-7+b10",
+   "source": "serf"
+  },
+  {
+   "name": "libsmartcols1",
+   "version": "2.33.1-0.1+deb10u1",
+   "source": "util-linux"
+  },
+  {
+   "name": "libsqlite3-0",
+   "version": "3.27.2-3+deb10u2",
+   "source": "sqlite3"
+  },
+  {
+   "name": "libss2",
+   "version": "1.44.5-1+deb10u3",
+   "source": "e2fsprogs"
+  },
+  {
+   "name": "libssh2-1",
+   "version": "1.8.0-2.1+deb10u1",
+   "source": "libssh2"
+  },
+  {
+   "name": "libssl1.1",
+   "version": "1.1.1n-0+deb10u6",
+   "source": "openssl"
+  },
+  {
+   "name": "libstdc++6",
+   "version": "8.3.0-6",
+   "source": "gcc-8"
+  },
+  {
+   "name": "libsvn1",
+   "version": "1.10.4-1+deb10u3",
+   "source": "subversion"
+  },
+  {
+   "name": "libsystemd0",
+   "version": "241-7~deb10u10",
+   "source": "systemd"
+  },
+  {
+   "name": "libtasn1-6",
+   "version": "4.13-3+deb10u1",
+   "source": "libtasn1-6"
+  },
+  {
+   "name": "libtiff5",
+   "version": "4.1.0+git191117-2~deb10u9",
+   "source": "tiff"
+  },
+  {
+   "name": "libtinfo6",
+   "version": "6.1+20181013-2+deb10u5",
+   "source": "ncurses"
+  },
+  {
+   "name": "libudev1",
+   "version": "241-7~deb10u10",
+   "source": "systemd"
+  },
+  {
+   "name": "libunistring2",
+   "version": "0.9.10-1",
+   "source": "libunistring"
+  },
+  {
+   "name": "libutf8proc2",
+   "version": "2.3.0-1",
+   "source": "utf8proc"
+  },
+  {
+   "name": "libuuid1",
+   "version": "2.33.1-0.1+deb10u1",
+   "source": "util-linux"
+  },
+  {
+   "name": "libwebp6",
+   "version": "0.6.1-2+deb10u3",
+   "source": "libwebp"
+  },
+  {
+   "name": "libx11-6",
+   "version": "2:1.6.7-1+deb10u4",
+   "source": "libx11"
+  },
+  {
+   "name": "libx11-data",
+   "version": "2:1.6.7-1+deb10u4",
+   "source": "libx11"
+  },
+  {
+   "name": "libxau6",
+   "version": "1:1.0.8-1+b2",
+   "source": "libxau"
+  },
+  {
+   "name": "libxcb-render0",
+   "version": "1.13.1-2",
+   "source": "libxcb"
+  },
+  {
+   "name": "libxcb-shm0",
+   "version": "1.13.1-2",
+   "source": "libxcb"
+  },
+  {
+   "name": "libxcb1",
+   "version": "1.13.1-2",
+   "source": "libxcb"
+  },
+  {
+   "name": "libxdmcp6",
+   "version": "1:1.1.2-3",
+   "source": "libxdmcp"
+  },
+  {
+   "name": "libxext6",
+   "version": "2:1.3.3-1+b2",
+   "source": "libxext"
+  },
+  {
+   "name": "libxrender1",
+   "version": "1:0.9.10-1",
+   "source": "libxrender"
+  },
+  {
+   "name": "libxtables12",
+   "version": "1.8.2-4",
+   "source": "iptables"
+  },
+  {
+   "name": "libzstd1",
+   "version": "1.3.8+dfsg-3+deb10u2",
+   "source": "libzstd"
+  },
+  {
+   "name": "locales",
+   "version": "2.28-10+deb10u4",
+   "source": "glibc"
+  },
+  {
+   "name": "login",
+   "version": "1:4.5-1.1",
+   "source": "shadow"
+  },
+  {
+   "name": "lsb-base",
+   "version": "10.2019051400",
+   "source": "lsb"
+  },
+  {
+   "name": "mawk",
+   "version": "1.3.3-17+b3",
+   "source": "mawk"
+  },
+  {
+   "name": "mercurial",
+   "version": "4.8.2-1+deb10u1",
+   "source": "mercurial"
+  },
+  {
+   "name": "mercurial-common",
+   "version": "4.8.2-1+deb10u1",
+   "source": "mercurial"
+  },
+  {
+   "name": "mime-support",
+   "version": "3.62",
+   "source": "mime-support"
+  },
+  {
+   "name": "mono-4.0-gac",
+   "version": "6.8.0.105-0xamarin3+debian10b1",
+   "source": "mono"
+  },
+  {
+   "name": "mono-devel",
+   "version": "6.8.0.105-0xamarin3+debian10b1",
+   "source": "mono"
+  },
+  {
+   "name": "mono-gac",
+   "version": "6.8.0.105-0xamarin3+debian10b1",
+   "source": "mono"
+  },
+  {
+   "name": "mono-mcs",
+   "version": "6.8.0.105-0xamarin3+debian10b1",
+   "source": "mono"
+  },
+  {
+   "name": "mono-roslyn",
+   "version": "6.8.0.105-0xamarin3+debian10b1",
+   "source": "mono"
+  },
+  {
+   "name": "mono-runtime",
+   "version": "6.8.0.105-0xamarin3+debian10b1",
+   "source": "mono"
+  },
+  {
+   "name": "mono-runtime-common",
+   "version": "6.8.0.105-0xamarin3+debian10b1",
+   "source": "mono"
+  },
+  {
+   "name": "mono-runtime-sgen",
+   "version": "6.8.0.105-0xamarin3+debian10b1",
+   "source": "mono"
+  },
+  {
+   "name": "mono-xbuild",
+   "version": "6.8.0.105-0xamarin3+debian10b1",
+   "source": "mono"
+  },
+  {
+   "name": "mount",
+   "version": "2.33.1-0.1+deb10u1",
+   "source": "util-linux"
+  },
+  {
+   "name": "ncurses-base",
+   "version": "6.1+20181013-2+deb10u5",
+   "source": "ncurses"
+  },
+  {
+   "name": "ncurses-bin",
+   "version": "6.1+20181013-2+deb10u5",
+   "source": "ncurses"
+  },
+  {
+   "name": "netbase",
+   "version": "5.6",
+   "source": "netbase"
+  },
+  {
+   "name": "openssh-client",
+   "version": "1:7.9p1-10+deb10u4",
+   "source": "openssh"
+  },
+  {
+   "name": "openssl",
+   "version": "1.1.1n-0+deb10u6",
+   "source": "openssl"
+  },
+  {
+   "name": "passwd",
+   "version": "1:4.5-1.1",
+   "source": "shadow"
+  },
+  {
+   "name": "perl",
+   "version": "5.28.1-6+deb10u1",
+   "source": "perl"
+  },
+  {
+   "name": "perl-base",
+   "version": "5.28.1-6+deb10u1",
+   "source": "perl"
+  },
+  {
+   "name": "perl-modules-5.28",
+   "version": "5.28.1-6+deb10u1",
+   "source": "perl"
+  },
+  {
+   "name": "pinentry-curses",
+   "version": "1.1.0-2",
+   "source": "pinentry"
+  },
+  {
+   "name": "pkg-config",
+   "version": "0.29-6",
+   "source": "pkg-config"
+  },
+  {
+   "name": "procps",
+   "version": "2:3.3.15-2",
+   "source": "procps"
+  },
+  {
+   "name": "python",
+   "version": "2.7.16-1",
+   "source": "python-defaults"
+  },
+  {
+   "name": "python-minimal",
+   "version": "2.7.16-1",
+   "source": "python-defaults"
+  },
+  {
+   "name": "python2",
+   "version": "2.7.16-1",
+   "source": "python-defaults"
+  },
+  {
+   "name": "python2-minimal",
+   "version": "2.7.16-1",
+   "source": "python-defaults"
+  },
+  {
+   "name": "python2.7",
+   "version": "2.7.16-2+deb10u4",
+   "source": "python2.7"
+  },
+  {
+   "name": "python2.7-minimal",
+   "version": "2.7.16-2+deb10u4",
+   "source": "python2.7"
+  },
+  {
+   "name": "readline-common",
+   "version": "7.0-5",
+   "source": "readline"
+  },
+  {
+   "name": "sed",
+   "version": "4.7-1",
+   "source": "sed"
+  },
+  {
+   "name": "sensible-utils",
+   "version": "0.0.12",
+   "source": "sensible-utils"
+  },
+  {
+   "name": "subversion",
+   "version": "1.10.4-1+deb10u3",
+   "source": "subversion"
+  },
+  {
+   "name": "sysvinit-utils",
+   "version": "2.93-8",
+   "source": "sysvinit"
+  },
+  {
+   "name": "tar",
+   "version": "1.30+dfsg-6+deb10u1",
+   "source": "tar"
+  },
+  {
+   "name": "tzdata",
+   "version": "2024a-0+deb10u1",
+   "source": "tzdata"
+  },
+  {
+   "name": "ucf",
+   "version": "3.0038+nmu1",
+   "source": "ucf"
+  },
+  {
+   "name": "util-linux",
+   "version": "2.33.1-0.1+deb10u1",
+   "source": "util-linux"
+  },
+  {
+   "name": "wget",
+   "version": "1.20.1-1.1",
+   "source": "wget"
+  },
+  {
+   "name": "zlib1g",
+   "version": "1:1.2.11.dfsg-1+deb10u2",
+   "source": "zlib"
+  },
+  {
+   "name": "dotnet-dev-certs",
+   "version": "3.1.3-servicing.20128.12"
+  },
+  {
+   "name": "dotnet-user-secrets",
+   "version": "3.1.3-servicing.20128.12"
+  },
+  {
+   "name": "Microsoft.Extensions.Configuration.UserSecrets",
+   "version": "3.1.3"
+  },
+  {
+   "name": "Newtonsoft.Json",
+   "version": "12.0.2"
+  },
+  {
+   "name": "Microsoft.Extensions.Configuration",
+   "version": "3.1.3"
+  },
+  {
+   "name": "Microsoft.Extensions.Configuration.Abstractions",
+   "version": "3.1.3"
+  },
+  {
+   "name": "Microsoft.Extensions.Configuration.FileExtensions",
+   "version": "3.1.3"
+  },
+  {
+   "name": "Microsoft.Extensions.Configuration.Json",
+   "version": "3.1.3"
+  },
+  {
+   "name": "Microsoft.Extensions.FileProviders.Abstractions",
+   "version": "3.1.3"
+  },
+  {
+   "name": "Microsoft.Extensions.FileProviders.Physical",
+   "version": "3.1.3"
+  },
+  {
+   "name": "Microsoft.Extensions.FileSystemGlobbing",
+   "version": "3.1.3"
+  },
+  {
+   "name": "Microsoft.Extensions.Primitives",
+   "version": "3.1.3"
+  },
+  {
+   "name": "dotnet-watch",
+   "version": "3.1.3-servicing.20128.12"
+  },
+  {
+   "name": "tool_fsc",
+   "version": "3.1.201-servicing.20167.5"
+  },
+  {
+   "name": "Microsoft.FSharp.Compiler",
+   "version": "10.8.0-beta.20113.9"
+  },
+  {
+   "name": "tool_fsc",
+   "version": "3.1.201-servicing.20167.5"
+  },
+  {
+   "name": "Microsoft.FSharp.Compiler",
+   "version": "10.8.0-beta.20113.9"
+  },
+  {
+   "name": "MSBuild.deps.json",
+   "version": "3.1.201-servicing.20167.5"
+  },
+  {
+   "name": "tool_cli",
+   "version": "3.1.201-servicing.20167.5"
+  },
+  {
+   "name": "tool_msbuild",
+   "version": "3.1.201-servicing.20167.5"
+  },
+  {
+   "name": "tool_nuget",
+   "version": "3.1.201-servicing.20167.5"
+  },
+  {
+   "name": "Microsoft.Build.NuGetSdkResolver",
+   "version": "5.5.0-rtm.6473"
+  },
+  {
+   "name": "Microsoft.TestPlatform.Build",
+   "version": "16.5.0"
+  },
+  {
+   "name": "NuGet.Build.Tasks",
+   "version": "5.5.0-rtm.6473"
+  },
+  {
+   "name": "NuGet.ProjectModel",
+   "version": "5.5.0-rtm.6473"
+  },
+  {
+   "name": "System.CodeDom",
+   "version": "4.7.0"
+  },
+  {
+   "name": "System.Security.Cryptography.ProtectedData",
+   "version": "4.7.0"
+  },
+  {
+   "name": "Microsoft.ApplicationInsights",
+   "version": "2.0.0"
+  },
+  {
+   "name": "Microsoft.AspNetCore.DeveloperCertificates.XPlat",
+   "version": "3.1.3-servicing.20163.14"
+  },
+  {
+   "name": "Microsoft.Build",
+   "version": "16.5.0"
+  },
+  {
+   "name": "Microsoft.Build.Framework",
+   "version": "16.5.0"
+  },
+  {
+   "name": "Microsoft.Build.Tasks.Core",
+   "version": "16.5.0"
+  },
+  {
+   "name": "Microsoft.Build.Utilities.Core",
+   "version": "16.5.0"
+  },
+  {
+   "name": "Microsoft.DotNet.Cli",
+   "version": "3.1.201-servicing.20167.3"
+  },
+  {
+   "name": "Microsoft.DotNet.Cli.CommandLine",
+   "version": "1.0.0-preview.19208.1"
+  },
+  {
+   "name": "Microsoft.DotNet.Cli.Sln.Internal",
+   "version": "3.1.201-servicing.20167.3"
+  },
+  {
+   "name": "Microsoft.DotNet.Cli.Utils",
+   "version": "3.1.201-servicing.20167.3"
+  },
+  {
+   "name": "Microsoft.DotNet.Configurer",
+   "version": "3.1.201-servicing.20167.3"
+  },
+  {
+   "name": "Microsoft.DotNet.InternalAbstractions",
+   "version": "3.1.201-servicing.20167.3"
+  },
+  {
+   "name": "Microsoft.DotNet.PlatformAbstractions",
+   "version": "3.1.3"
+  },
+  {
+   "name": "Microsoft.Extensions.CommandLineUtils",
+   "version": "1.0.1"
+  },
+  {
+   "name": "Microsoft.Extensions.DependencyModel",
+   "version": "3.1.3"
+  },
+  {
+   "name": "Microsoft.NET.HostModel",
+   "version": "3.1.3"
+  },
+  {
+   "name": "Microsoft.TemplateEngine.Abstractions",
+   "version": "3.1.3-servicing.20113.4"
+  },
+  {
+   "name": "Microsoft.TemplateEngine.Cli",
+   "version": "3.1.3-servicing.20113.4"
+  },
+  {
+   "name": "Microsoft.TemplateEngine.Core",
+   "version": "3.1.3-servicing.20113.4"
+  },
+  {
+   "name": "Microsoft.TemplateEngine.Core.Contracts",
+   "version": "3.1.3-servicing.20113.4"
+  },
+  {
+   "name": "Microsoft.TemplateEngine.Edge",
+   "version": "3.1.3-servicing.20113.4"
+  },
+  {
+   "name": "Microsoft.TemplateEngine.Orchestrator.RunnableProjects",
+   "version": "3.1.3-servicing.20113.4"
+  },
+  {
+   "name": "Microsoft.TemplateEngine.Utils",
+   "version": "3.1.3-servicing.20113.4"
+  },
+  {
+   "name": "Microsoft.TemplateSearch.Common",
+   "version": "3.1.3-servicing.20113.4"
+  },
+  {
+   "name": "Newtonsoft.Json",
+   "version": "11.0.1"
+  },
+  {
+   "name": "NuGet.CommandLine.XPlat",
+   "version": "5.5.0-rtm.6473"
+  },
+  {
+   "name": "NuGet.Commands",
+   "version": "5.5.0-rtm.6473"
+  },
+  {
+   "name": "NuGet.Common",
+   "version": "5.5.0-rtm.6473"
+  },
+  {
+   "name": "NuGet.Configuration",
+   "version": "5.5.0-rtm.6473"
+  },
+  {
+   "name": "NuGet.Credentials",
+   "version": "5.5.0-rtm.6473"
+  },
+  {
+   "name": "NuGet.DependencyResolver.Core",
+   "version": "5.5.0-rtm.6473"
+  },
+  {
+   "name": "NuGet.Frameworks",
+   "version": "5.5.0-rtm.6473"
+  },
+  {
+   "name": "NuGet.LibraryModel",
+   "version": "5.5.0-rtm.6473"
+  },
+  {
+   "name": "NuGet.Packaging",
+   "version": "5.5.0-rtm.6473"
+  },
+  {
+   "name": "NuGet.Packaging.Core",
+   "version": "5.5.0-rtm.6473"
+  },
+  {
+   "name": "NuGet.Protocol",
+   "version": "5.5.0-rtm.6473"
+  },
+  {
+   "name": "NuGet.Versioning",
+   "version": "5.5.0-rtm.6473"
+  },
+  {
+   "name": "System.Resources.Extensions",
+   "version": "4.7.0"
+  },
+  {
+   "name": "System.Text.Json",
+   "version": "4.7.1"
+  },
+  {
+   "name": "Microsoft.TestPlatform.PlatformAbstractions",
+   "version": "16.5.0"
+  },
+  {
+   "name": "NuGet.CommandLine.XPlat.deps.json",
+   "version": "3.1.201-servicing.20167.5"
+  },
+  {
+   "name": "tool_cli",
+   "version": "3.1.201-servicing.20167.5"
+  },
+  {
+   "name": "tool_msbuild",
+   "version": "3.1.201-servicing.20167.5"
+  },
+  {
+   "name": "tool_nuget",
+   "version": "3.1.201-servicing.20167.5"
+  },
+  {
+   "name": "Microsoft.Build.NuGetSdkResolver",
+   "version": "5.5.0-rtm.6473"
+  },
+  {
+   "name": "Microsoft.TestPlatform.Build",
+   "version": "16.5.0"
+  },
+  {
+   "name": "NuGet.Build.Tasks",
+   "version": "5.5.0-rtm.6473"
+  },
+  {
+   "name": "NuGet.ProjectModel",
+   "version": "5.5.0-rtm.6473"
+  },
+  {
+   "name": "System.CodeDom",
+   "version": "4.7.0"
+  },
+  {
+   "name": "System.Security.Cryptography.ProtectedData",
+   "version": "4.7.0"
+  },
+  {
+   "name": "Microsoft.ApplicationInsights",
+   "version": "2.0.0"
+  },
+  {
+   "name": "Microsoft.AspNetCore.DeveloperCertificates.XPlat",
+   "version": "3.1.3-servicing.20163.14"
+  },
+  {
+   "name": "Microsoft.Build",
+   "version": "16.5.0"
+  },
+  {
+   "name": "Microsoft.Build.Framework",
+   "version": "16.5.0"
+  },
+  {
+   "name": "Microsoft.Build.Tasks.Core",
+   "version": "16.5.0"
+  },
+  {
+   "name": "Microsoft.Build.Utilities.Core",
+   "version": "16.5.0"
+  },
+  {
+   "name": "Microsoft.DotNet.Cli",
+   "version": "3.1.201-servicing.20167.3"
+  },
+  {
+   "name": "Microsoft.DotNet.Cli.CommandLine",
+   "version": "1.0.0-preview.19208.1"
+  },
+  {
+   "name": "Microsoft.DotNet.Cli.Sln.Internal",
+   "version": "3.1.201-servicing.20167.3"
+  },
+  {
+   "name": "Microsoft.DotNet.Cli.Utils",
+   "version": "3.1.201-servicing.20167.3"
+  },
+  {
+   "name": "Microsoft.DotNet.Configurer",
+   "version": "3.1.201-servicing.20167.3"
+  },
+  {
+   "name": "Microsoft.DotNet.InternalAbstractions",
+   "version": "3.1.201-servicing.20167.3"
+  },
+  {
+   "name": "Microsoft.DotNet.PlatformAbstractions",
+   "version": "3.1.3"
+  },
+  {
+   "name": "Microsoft.Extensions.CommandLineUtils",
+   "version": "1.0.1"
+  },
+  {
+   "name": "Microsoft.Extensions.DependencyModel",
+   "version": "3.1.3"
+  },
+  {
+   "name": "Microsoft.NET.HostModel",
+   "version": "3.1.3"
+  },
+  {
+   "name": "Microsoft.TemplateEngine.Abstractions",
+   "version": "3.1.3-servicing.20113.4"
+  },
+  {
+   "name": "Microsoft.TemplateEngine.Cli",
+   "version": "3.1.3-servicing.20113.4"
+  },
+  {
+   "name": "Microsoft.TemplateEngine.Core",
+   "version": "3.1.3-servicing.20113.4"
+  },
+  {
+   "name": "Microsoft.TemplateEngine.Core.Contracts",
+   "version": "3.1.3-servicing.20113.4"
+  },
+  {
+   "name": "Microsoft.TemplateEngine.Edge",
+   "version": "3.1.3-servicing.20113.4"
+  },
+  {
+   "name": "Microsoft.TemplateEngine.Orchestrator.RunnableProjects",
+   "version": "3.1.3-servicing.20113.4"
+  },
+  {
+   "name": "Microsoft.TemplateEngine.Utils",
+   "version": "3.1.3-servicing.20113.4"
+  },
+  {
+   "name": "Microsoft.TemplateSearch.Common",
+   "version": "3.1.3-servicing.20113.4"
+  },
+  {
+   "name": "Newtonsoft.Json",
+   "version": "11.0.1"
+  },
+  {
+   "name": "NuGet.CommandLine.XPlat",
+   "version": "5.5.0-rtm.6473"
+  },
+  {
+   "name": "NuGet.Commands",
+   "version": "5.5.0-rtm.6473"
+  },
+  {
+   "name": "NuGet.Common",
+   "version": "5.5.0-rtm.6473"
+  },
+  {
+   "name": "NuGet.Configuration",
+   "version": "5.5.0-rtm.6473"
+  },
+  {
+   "name": "NuGet.Credentials",
+   "version": "5.5.0-rtm.6473"
+  },
+  {
+   "name": "NuGet.DependencyResolver.Core",
+   "version": "5.5.0-rtm.6473"
+  },
+  {
+   "name": "NuGet.Frameworks",
+   "version": "5.5.0-rtm.6473"
+  },
+  {
+   "name": "NuGet.LibraryModel",
+   "version": "5.5.0-rtm.6473"
+  },
+  {
+   "name": "NuGet.Packaging",
+   "version": "5.5.0-rtm.6473"
+  },
+  {
+   "name": "NuGet.Packaging.Core",
+   "version": "5.5.0-rtm.6473"
+  },
+  {
+   "name": "NuGet.Protocol",
+   "version": "5.5.0-rtm.6473"
+  },
+  {
+   "name": "NuGet.Versioning",
+   "version": "5.5.0-rtm.6473"
+  },
+  {
+   "name": "System.Resources.Extensions",
+   "version": "4.7.0"
+  },
+  {
+   "name": "System.Text.Json",
+   "version": "4.7.1"
+  },
+  {
+   "name": "VBCSCompiler",
+   "version": "3.5.0-beta4-20153-05"
+  },
+  {
+   "name": "Microsoft.CodeAnalysis.CSharp",
+   "version": "3.5.0-beta4-20153-05"
+  },
+  {
+   "name": "Microsoft.CodeAnalysis.Common",
+   "version": "3.5.0-beta4-20153-05"
+  },
+  {
+   "name": "Microsoft.CodeAnalysis.VisualBasic",
+   "version": "3.5.0-beta4-20153-05"
+  },
+  {
+   "name": "csc",
+   "version": "3.5.0-beta4-20153-05"
+  },
+  {
+   "name": "Microsoft.CodeAnalysis.CSharp",
+   "version": "3.5.0-beta4-20153-05"
+  },
+  {
+   "name": "Microsoft.CodeAnalysis.Common",
+   "version": "3.5.0-beta4-20153-05"
+  },
+  {
+   "name": "vbc",
+   "version": "3.5.0-beta4-20153-05"
+  },
+  {
+   "name": "Microsoft.CodeAnalysis.Common",
+   "version": "3.5.0-beta4-20153-05"
+  },
+  {
+   "name": "Microsoft.CodeAnalysis.VisualBasic",
+   "version": "3.5.0-beta4-20153-05"
+  },
+  {
+   "name": "ILLink.Tasks",
+   "version": "0.1.6-prerelease.19380.1"
+  },
+  {
+   "name": "Mono.Cecil",
+   "version": "0.1.6-prerelease.19380.1"
+  },
+  {
+   "name": "Mono.Cecil.Mdb",
+   "version": "0.1.6-prerelease.19380.1"
+  },
+  {
+   "name": "Mono.Cecil.Pdb",
+   "version": "0.1.6-prerelease.19380.1"
+  },
+  {
+   "name": "illink",
+   "version": "0.1.6-prerelease.19380.1"
+  },
+  {
+   "name": "illink",
+   "version": "0.1.6-prerelease.19380.1"
+  },
+  {
+   "name": "Mono.Cecil",
+   "version": "0.1.6-prerelease.19380.1"
+  },
+  {
+   "name": "Mono.Cecil.Mdb",
+   "version": "0.1.6-prerelease.19380.1"
+  },
+  {
+   "name": "Mono.Cecil.Pdb",
+   "version": "0.1.6-prerelease.19380.1"
+  },
+  {
+   "name": "rzc",
+   "version": "3.1.3-servicing.20128.8"
+  },
+  {
+   "name": "Microsoft.AspNetCore.Razor.Language",
+   "version": "3.1.3"
+  },
+  {
+   "name": "Microsoft.CodeAnalysis.Razor",
+   "version": "3.1.3"
+  },
+  {
+   "name": "Newtonsoft.Json",
+   "version": "9.0.1"
+  },
+  {
+   "name": "Microsoft.CodeAnalysis.CSharp",
+   "version": "3.3.0"
+  },
+  {
+   "name": "Microsoft.CodeAnalysis.Common",
+   "version": "3.3.0"
+  },
+  {
+   "name": "datacollector",
+   "version": "16.5.0"
+  },
+  {
+   "name": "Microsoft.TestPlatform.CommunicationUtilities",
+   "version": "16.5.0"
+  },
+  {
+   "name": "Microsoft.TestPlatform.CoreUtilities",
+   "version": "16.5.0"
+  },
+  {
+   "name": "Microsoft.TestPlatform.CrossPlatEngine",
+   "version": "16.5.0"
+  },
+  {
+   "name": "Microsoft.TestPlatform.ObjectModel",
+   "version": "16.5.0"
+  },
+  {
+   "name": "Microsoft.TestPlatform.PlatformAbstractions",
+   "version": "16.5.0"
+  },
+  {
+   "name": "Microsoft.TestPlatform.Utilities",
+   "version": "16.5.0"
+  },
+  {
+   "name": "Microsoft.VisualStudio.TestPlatform.Common",
+   "version": "16.5.0"
+  },
+  {
+   "name": "Newtonsoft.Json",
+   "version": "9.0.1"
+  },
+  {
+   "name": "NuGet.Frameworks",
+   "version": "5.0.0"
+  },
+  {
+   "name": "dotnet.deps.json",
+   "version": "3.1.201-servicing.20167.5"
+  },
+  {
+   "name": "tool_cli",
+   "version": "3.1.201-servicing.20167.5"
+  },
+  {
+   "name": "tool_msbuild",
+   "version": "3.1.201-servicing.20167.5"
+  },
+  {
+   "name": "tool_nuget",
+   "version": "3.1.201-servicing.20167.5"
+  },
+  {
+   "name": "Microsoft.Build.NuGetSdkResolver",
+   "version": "5.5.0-rtm.6473"
+  },
+  {
+   "name": "Microsoft.TestPlatform.Build",
+   "version": "16.5.0"
+  },
+  {
+   "name": "NuGet.Build.Tasks",
+   "version": "5.5.0-rtm.6473"
+  },
+  {
+   "name": "NuGet.ProjectModel",
+   "version": "5.5.0-rtm.6473"
+  },
+  {
+   "name": "System.CodeDom",
+   "version": "4.7.0"
+  },
+  {
+   "name": "System.Security.Cryptography.ProtectedData",
+   "version": "4.7.0"
+  },
+  {
+   "name": "Microsoft.ApplicationInsights",
+   "version": "2.0.0"
+  },
+  {
+   "name": "Microsoft.AspNetCore.DeveloperCertificates.XPlat",
+   "version": "3.1.3-servicing.20163.14"
+  },
+  {
+   "name": "Microsoft.Build",
+   "version": "16.5.0"
+  },
+  {
+   "name": "Microsoft.Build.Framework",
+   "version": "16.5.0"
+  },
+  {
+   "name": "Microsoft.Build.Tasks.Core",
+   "version": "16.5.0"
+  },
+  {
+   "name": "Microsoft.Build.Utilities.Core",
+   "version": "16.5.0"
+  },
+  {
+   "name": "Microsoft.DotNet.Cli",
+   "version": "3.1.201-servicing.20167.3"
+  },
+  {
+   "name": "Microsoft.DotNet.Cli.CommandLine",
+   "version": "1.0.0-preview.19208.1"
+  },
+  {
+   "name": "Microsoft.DotNet.Cli.Sln.Internal",
+   "version": "3.1.201-servicing.20167.3"
+  },
+  {
+   "name": "Microsoft.DotNet.Cli.Utils",
+   "version": "3.1.201-servicing.20167.3"
+  },
+  {
+   "name": "Microsoft.DotNet.Configurer",
+   "version": "3.1.201-servicing.20167.3"
+  },
+  {
+   "name": "Microsoft.DotNet.InternalAbstractions",
+   "version": "3.1.201-servicing.20167.3"
+  },
+  {
+   "name": "Microsoft.DotNet.PlatformAbstractions",
+   "version": "3.1.3"
+  },
+  {
+   "name": "Microsoft.Extensions.CommandLineUtils",
+   "version": "1.0.1"
+  },
+  {
+   "name": "Microsoft.Extensions.DependencyModel",
+   "version": "3.1.3"
+  },
+  {
+   "name": "Microsoft.NET.HostModel",
+   "version": "3.1.3"
+  },
+  {
+   "name": "Microsoft.TemplateEngine.Abstractions",
+   "version": "3.1.3-servicing.20113.4"
+  },
+  {
+   "name": "Microsoft.TemplateEngine.Cli",
+   "version": "3.1.3-servicing.20113.4"
+  },
+  {
+   "name": "Microsoft.TemplateEngine.Core",
+   "version": "3.1.3-servicing.20113.4"
+  },
+  {
+   "name": "Microsoft.TemplateEngine.Core.Contracts",
+   "version": "3.1.3-servicing.20113.4"
+  },
+  {
+   "name": "Microsoft.TemplateEngine.Edge",
+   "version": "3.1.3-servicing.20113.4"
+  },
+  {
+   "name": "Microsoft.TemplateEngine.Orchestrator.RunnableProjects",
+   "version": "3.1.3-servicing.20113.4"
+  },
+  {
+   "name": "Microsoft.TemplateEngine.Utils",
+   "version": "3.1.3-servicing.20113.4"
+  },
+  {
+   "name": "Microsoft.TemplateSearch.Common",
+   "version": "3.1.3-servicing.20113.4"
+  },
+  {
+   "name": "Newtonsoft.Json",
+   "version": "11.0.1"
+  },
+  {
+   "name": "NuGet.CommandLine.XPlat",
+   "version": "5.5.0-rtm.6473"
+  },
+  {
+   "name": "NuGet.Commands",
+   "version": "5.5.0-rtm.6473"
+  },
+  {
+   "name": "NuGet.Common",
+   "version": "5.5.0-rtm.6473"
+  },
+  {
+   "name": "NuGet.Configuration",
+   "version": "5.5.0-rtm.6473"
+  },
+  {
+   "name": "NuGet.Credentials",
+   "version": "5.5.0-rtm.6473"
+  },
+  {
+   "name": "NuGet.DependencyResolver.Core",
+   "version": "5.5.0-rtm.6473"
+  },
+  {
+   "name": "NuGet.Frameworks",
+   "version": "5.5.0-rtm.6473"
+  },
+  {
+   "name": "NuGet.LibraryModel",
+   "version": "5.5.0-rtm.6473"
+  },
+  {
+   "name": "NuGet.Packaging",
+   "version": "5.5.0-rtm.6473"
+  },
+  {
+   "name": "NuGet.Packaging.Core",
+   "version": "5.5.0-rtm.6473"
+  },
+  {
+   "name": "NuGet.Protocol",
+   "version": "5.5.0-rtm.6473"
+  },
+  {
+   "name": "NuGet.Versioning",
+   "version": "5.5.0-rtm.6473"
+  },
+  {
+   "name": "System.Resources.Extensions",
+   "version": "4.7.0"
+  },
+  {
+   "name": "System.Text.Json",
+   "version": "4.7.1"
+  },
+  {
+   "name": "package",
+   "version": "16.5.0"
+  },
+  {
+   "name": "Microsoft.TestPlatform.CommunicationUtilities",
+   "version": "16.5.0"
+  },
+  {
+   "name": "Microsoft.TestPlatform.CoreUtilities",
+   "version": "16.5.0"
+  },
+  {
+   "name": "Microsoft.TestPlatform.CrossPlatEngine",
+   "version": "16.5.0"
+  },
+  {
+   "name": "Microsoft.TestPlatform.ObjectModel",
+   "version": "16.5.0"
+  },
+  {
+   "name": "Microsoft.TestPlatform.PlatformAbstractions",
+   "version": "16.5.0"
+  },
+  {
+   "name": "Microsoft.TestPlatform.TestHostRuntimeProvider",
+   "version": "16.5.0"
+  },
+  {
+   "name": "Microsoft.TestPlatform.Utilities",
+   "version": "16.5.0"
+  },
+  {
+   "name": "Microsoft.TestPlatform.VsTestConsole.TranslationLayer",
+   "version": "16.5.0"
+  },
+  {
+   "name": "Microsoft.VisualStudio.TestPlatform.Client",
+   "version": "16.5.0"
+  },
+  {
+   "name": "Microsoft.VisualStudio.TestPlatform.Common",
+   "version": "16.5.0"
+  },
+  {
+   "name": "Microsoft.VisualStudio.TestPlatform.Extensions.Html.TestLogger",
+   "version": "16.5.0"
+  },
+  {
+   "name": "Microsoft.VisualStudio.TestPlatform.Extensions.Trx.TestLogger",
+   "version": "16.5.0"
+  },
+  {
+   "name": "vstest.console",
+   "version": "16.5.0"
+  },
+  {
+   "name": "Microsoft.Extensions.DependencyModel",
+   "version": "3.0.0-preview4-27615-11"
+  },
+  {
+   "name": "Microsoft.Extensions.FileSystemGlobbing",
+   "version": "1.1.1"
+  },
+  {
+   "name": "Newtonsoft.Json",
+   "version": "9.0.1"
+  },
+  {
+   "name": "NuGet.Frameworks",
+   "version": "5.0.0"
+  },
+  {
+   "name": "System.Runtime.CompilerServices.Unsafe",
+   "version": "4.5.2"
+  },
+  {
+   "name": "vstest.console",
+   "version": "16.5.0"
+  },
+  {
+   "name": "Microsoft.TestPlatform.CommunicationUtilities",
+   "version": "16.5.0"
+  },
+  {
+   "name": "Microsoft.TestPlatform.CoreUtilities",
+   "version": "16.5.0"
+  },
+  {
+   "name": "Microsoft.TestPlatform.CrossPlatEngine",
+   "version": "16.5.0"
+  },
+  {
+   "name": "Microsoft.TestPlatform.ObjectModel",
+   "version": "16.5.0"
+  },
+  {
+   "name": "Microsoft.TestPlatform.PlatformAbstractions",
+   "version": "16.5.0"
+  },
+  {
+   "name": "Microsoft.TestPlatform.Utilities",
+   "version": "16.5.0"
+  },
+  {
+   "name": "Microsoft.VisualStudio.TestPlatform.Client",
+   "version": "16.5.0"
+  },
+  {
+   "name": "Microsoft.VisualStudio.TestPlatform.Common",
+   "version": "16.5.0"
+  },
+  {
+   "name": "Microsoft.Extensions.FileSystemGlobbing",
+   "version": "1.1.1"
+  },
+  {
+   "name": "Newtonsoft.Json",
+   "version": "9.0.1"
+  },
+  {
+   "name": "NuGet.Frameworks",
+   "version": "5.0.0"
+  },
+  {
+   "name": "Microsoft.AspNetCore.App.Runtime.linux-x64",
+   "version": "3.1.3"
+  },
+  {
+   "name": "runtime.linux-x64.Microsoft.NETCore.App",
+   "version": "3.1.3-servicing.20128.1"
+  },
+  {
+   "name": "runtime.linux-x64.Microsoft.NETCore.DotNetHostPolicy",
+   "version": "3.1.3"
+  },
+  {
+   "name": "pwsh",
+   "version": "7.0.0"
+  },
+  {
+   "name": "Microsoft.PowerShell.Commands.Management",
+   "version": "7.0.0-rc.3"
+  },
+  {
+   "name": "Microsoft.PowerShell.Commands.Utility",
+   "version": "7.0.0-rc.3"
+  },
+  {
+   "name": "Microsoft.PowerShell.ConsoleHost",
+   "version": "7.0.0-rc.3"
+  },
+  {
+   "name": "Microsoft.PowerShell.MarkdownRender",
+   "version": "7.0.0-rc.3"
+  },
+  {
+   "name": "Microsoft.PowerShell.SDK",
+   "version": "7.0.0-rc.3"
+  },
+  {
+   "name": "Microsoft.PowerShell.Security",
+   "version": "7.0.0-rc.3"
+  },
+  {
+   "name": "System.Management.Automation",
+   "version": "7.0.0-rc.3"
+  },
+  {
+   "name": "Markdig.Signed",
+   "version": "0.18.1"
+  },
+  {
+   "name": "Microsoft.ApplicationInsights",
+   "version": "2.13.1"
+  },
+  {
+   "name": "Microsoft.CodeAnalysis.CSharp",
+   "version": "3.4.0"
+  },
+  {
+   "name": "Microsoft.CodeAnalysis.Common",
+   "version": "3.4.0"
+  },
+  {
+   "name": "Microsoft.Management.Infrastructure.Runtime.Unix",
+   "version": "2.0.0"
+  },
+  {
+   "name": "Microsoft.Management.Infrastructure.Runtime.Win",
+   "version": "2.0.0"
+  },
+  {
+   "name": "Microsoft.PowerShell.Native",
+   "version": "7.0.0"
+  },
+  {
+   "name": "Microsoft.Win32.Registry.AccessControl",
+   "version": "4.7.0"
+  },
+  {
+   "name": "Microsoft.Win32.SystemEvents",
+   "version": "4.7.0"
+  },
+  {
+   "name": "NJsonSchema",
+   "version": "10.1.5"
+  },
+  {
+   "name": "Namotion.Reflection",
+   "version": "1.0.8"
+  },
+  {
+   "name": "Newtonsoft.Json",
+   "version": "12.0.3"
+  },
+  {
+   "name": "System.CodeDom",
+   "version": "4.7.0"
+  },
+  {
+   "name": "System.ComponentModel.Composition",
+   "version": "4.7.0"
+  },
+  {
+   "name": "System.ComponentModel.Composition.Registration",
+   "version": "4.7.0"
+  },
+  {
+   "name": "System.Configuration.ConfigurationManager",
+   "version": "4.7.0"
+  },
+  {
+   "name": "System.Data.Odbc",
+   "version": "4.7.0"
+  },
+  {
+   "name": "System.Data.OleDb",
+   "version": "4.7.0"
+  },
+  {
+   "name": "System.Data.SqlClient",
+   "version": "4.8.1"
+  },
+  {
+   "name": "System.Diagnostics.EventLog",
+   "version": "4.7.0"
+  },
+  {
+   "name": "System.Diagnostics.PerformanceCounter",
+   "version": "4.7.0"
+  },
+  {
+   "name": "System.DirectoryServices",
+   "version": "4.7.0"
+  },
+  {
+   "name": "System.DirectoryServices.AccountManagement",
+   "version": "4.7.0"
+  },
+  {
+   "name": "System.DirectoryServices.Protocols",
+   "version": "4.7.0"
+  },
+  {
+   "name": "System.Drawing.Common",
+   "version": "4.7.0"
+  },
+  {
+   "name": "System.IO.Packaging",
+   "version": "4.7.0"
+  },
+  {
+   "name": "System.IO.Ports",
+   "version": "4.7.0"
+  },
+  {
+   "name": "System.Management",
+   "version": "4.7.0"
+  },
+  {
+   "name": "System.Net.Http.WinHttpHandler",
+   "version": "4.7.0"
+  },
+  {
+   "name": "System.Private.ServiceModel",
+   "version": "4.7.0"
+  },
+  {
+   "name": "System.Reflection.Context",
+   "version": "4.7.0"
+  },
+  {
+   "name": "System.Runtime.Caching",
+   "version": "4.7.0"
+  },
+  {
+   "name": "System.Security.Cryptography.Pkcs",
+   "version": "4.7.0"
+  },
+  {
+   "name": "System.Security.Cryptography.ProtectedData",
+   "version": "4.7.0"
+  },
+  {
+   "name": "System.Security.Cryptography.Xml",
+   "version": "4.7.0"
+  },
+  {
+   "name": "System.Security.Permissions",
+   "version": "4.7.0"
+  },
+  {
+   "name": "System.ServiceModel.Duplex",
+   "version": "4.7.0"
+  },
+  {
+   "name": "System.ServiceModel.Http",
+   "version": "4.7.0"
+  },
+  {
+   "name": "System.ServiceModel.NetTcp",
+   "version": "4.7.0"
+  },
+  {
+   "name": "System.ServiceModel.Primitives",
+   "version": "4.7.0"
+  },
+  {
+   "name": "System.ServiceModel.Security",
+   "version": "4.7.0"
+  },
+  {
+   "name": "System.ServiceModel.Syndication",
+   "version": "4.7.0"
+  },
+  {
+   "name": "System.ServiceProcess.ServiceController",
+   "version": "4.7.0"
+  },
+  {
+   "name": "System.Threading.AccessControl",
+   "version": "4.7.0"
+  },
+  {
+   "name": "System.Windows.Extensions",
+   "version": "4.7.0"
+  },
+  {
+   "name": "runtime.linux-arm.runtime.native.System.IO.Ports",
+   "version": "4.7.0"
+  },
+  {
+   "name": "runtime.linux-arm64.runtime.native.System.IO.Ports",
+   "version": "4.7.0"
+  },
+  {
+   "name": "runtime.linux-x64.runtime.native.System.IO.Ports",
+   "version": "4.7.0"
+  },
+  {
+   "name": "runtime.osx-x64.runtime.native.System.IO.Ports",
+   "version": "4.7.0"
+  },
+  {
+   "name": "runtime.win-arm64.runtime.native.System.Data.SqlClient.sni",
+   "version": "4.4.0"
+  },
+  {
+   "name": "runtime.win-x64.runtime.native.System.Data.SqlClient.sni",
+   "version": "4.4.0"
+  },
+  {
+   "name": "runtime.win-x86.runtime.native.System.Data.SqlClient.sni",
+   "version": "4.4.0"
+  }
+ ],
+ "PackagesListed": true
+}

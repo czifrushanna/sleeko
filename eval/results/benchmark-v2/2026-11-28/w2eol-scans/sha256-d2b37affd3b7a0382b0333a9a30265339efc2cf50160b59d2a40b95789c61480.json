@@ -1,0 +1,809 @@
+{
+ "Result": {
+  "Vulnerabilities": [
+   {
+    "ID": "CVE-2015-6584",
+    "Package": "DataTables",
+    "InstalledVersion": "1.10.4",
+    "FixedVersion": "\u003e1.10.8",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2016-5004",
+    "Package": "org.apache.xmlrpc:xmlrpc-common",
+    "InstalledVersion": "3.1",
+    "FixedVersion": "",
+    "Severity": 2
+   }
+  ]
+ },
+ "OS": "ubuntu 18.04",
+ "EOSL": true,
+ "Packages": [
+  {
+   "name": "adduser",
+   "version": "3.116ubuntu1",
+   "source": "adduser"
+  },
+  {
+   "name": "apache2",
+   "version": "2.4.29-1ubuntu4.27",
+   "source": "apache2"
+  },
+  {
+   "name": "apache2-bin",
+   "version": "2.4.29-1ubuntu4.27",
+   "source": "apache2"
+  },
+  {
+   "name": "apache2-data",
+   "version": "2.4.29-1ubuntu4.27",
+   "source": "apache2"
+  },
+  {
+   "name": "apache2-utils",
+   "version": "2.4.29-1ubuntu4.27",
+   "source": "apache2"
+  },
+  {
+   "name": "apt",
+   "version": "1.6.17",
+   "source": "apt"
+  },
+  {
+   "name": "base-files",
+   "version": "10.1ubuntu2.11",
+   "source": "base-files"
+  },
+  {
+   "name": "base-passwd",
+   "version": "3.5.44",
+   "source": "base-passwd"
+  },
+  {
+   "name": "bash",
+   "version": "4.4.18-2ubuntu1.3",
+   "source": "bash"
+  },
+  {
+   "name": "bsdutils",
+   "version": "1:2.31.1-0.4ubuntu3.7",
+   "source": "util-linux"
+  },
+  {
+   "name": "bzip2",
+   "version": "1.0.6-8.1ubuntu0.2",
+   "source": "bzip2"
+  },
+  {
+   "name": "coreutils",
+   "version": "8.28-1ubuntu1",
+   "source": "coreutils"
+  },
+  {
+   "name": "dash",
+   "version": "0.5.8-2.10",
+   "source": "dash"
+  },
+  {
+   "name": "debconf",
+   "version": "1.5.66ubuntu1",
+   "source": "debconf"
+  },
+  {
+   "name": "debianutils",
+   "version": "4.8.4",
+   "source": "debianutils"
+  },
+  {
+   "name": "diffutils",
+   "version": "1:3.6-1",
+   "source": "diffutils"
+  },
+  {
+   "name": "dpkg",
+   "version": "1.19.0.5ubuntu2.4",
+   "source": "dpkg"
+  },
+  {
+   "name": "e2fsprogs",
+   "version": "1.44.1-1ubuntu1.4",
+   "source": "e2fsprogs"
+  },
+  {
+   "name": "fdisk",
+   "version": "2.31.1-0.4ubuntu3.7",
+   "source": "util-linux"
+  },
+  {
+   "name": "findutils",
+   "version": "4.6.0+git+20170828-2",
+   "source": "findutils"
+  },
+  {
+   "name": "gcc-8-base",
+   "version": "8.4.0-1ubuntu1~18.04",
+   "source": "gcc-8"
+  },
+  {
+   "name": "gpgv",
+   "version": "2.2.4-1ubuntu1.6",
+   "source": "gnupg2"
+  },
+  {
+   "name": "grep",
+   "version": "3.1-2build1",
+   "source": "grep"
+  },
+  {
+   "name": "gzip",
+   "version": "1.6-5ubuntu1.2",
+   "source": "gzip"
+  },
+  {
+   "name": "hostname",
+   "version": "3.20",
+   "source": "hostname"
+  },
+  {
+   "name": "init-system-helpers",
+   "version": "1.51",
+   "source": "init-system-helpers"
+  },
+  {
+   "name": "libacl1",
+   "version": "2.2.52-3build1",
+   "source": "acl"
+  },
+  {
+   "name": "libaio1",
+   "version": "0.3.110-5ubuntu0.1",
+   "source": "libaio"
+  },
+  {
+   "name": "libapache2-mod-php7.2",
+   "version": "7.2.24-0ubuntu0.18.04.17",
+   "source": "php7.2"
+  },
+  {
+   "name": "libapr1",
+   "version": "1.6.3-2",
+   "source": "apr"
+  },
+  {
+   "name": "libaprutil1",
+   "version": "1.6.1-2ubuntu0.1",
+   "source": "apr-util"
+  },
+  {
+   "name": "libaprutil1-dbd-sqlite3",
+   "version": "1.6.1-2ubuntu0.1",
+   "source": "apr-util"
+  },
+  {
+   "name": "libaprutil1-ldap",
+   "version": "1.6.1-2ubuntu0.1",
+   "source": "apr-util"
+  },
+  {
+   "name": "libapt-pkg5.0",
+   "version": "1.6.17",
+   "source": "apt"
+  },
+  {
+   "name": "libargon2-0",
+   "version": "0~20161029-1.1",
+   "source": "argon2"
+  },
+  {
+   "name": "libasn1-8-heimdal",
+   "version": "7.5.0+dfsg-1ubuntu0.4",
+   "source": "heimdal"
+  },
+  {
+   "name": "libattr1",
+   "version": "1:2.4.47-2build1",
+   "source": "attr"
+  },
+  {
+   "name": "libaudit-common",
+   "version": "1:2.8.2-1ubuntu1.1",
+   "source": "audit"
+  },
+  {
+   "name": "libaudit1",
+   "version": "1:2.8.2-1ubuntu1.1",
+   "source": "audit"
+  },
+  {
+   "name": "libblkid1",
+   "version": "2.31.1-0.4ubuntu3.7",
+   "source": "util-linux"
+  },
+  {
+   "name": "libbz2-1.0",
+   "version": "1.0.6-8.1ubuntu0.2",
+   "source": "bzip2"
+  },
+  {
+   "name": "libc-bin",
+   "version": "2.27-3ubuntu1.6",
+   "source": "glibc"
+  },
+  {
+   "name": "libc6",
+   "version": "2.27-3ubuntu1.6",
+   "source": "glibc"
+  },
+  {
+   "name": "libcap-ng0",
+   "version": "0.7.7-3.1",
+   "source": "libcap-ng"
+  },
+  {
+   "name": "libcom-err2",
+   "version": "1.44.1-1ubuntu1.4",
+   "source": "e2fsprogs"
+  },
+  {
+   "name": "libdb5.3",
+   "version": "5.3.28-13.1ubuntu1.1",
+   "source": "db5.3"
+  },
+  {
+   "name": "libdebconfclient0",
+   "version": "0.213ubuntu1",
+   "source": "cdebconf"
+  },
+  {
+   "name": "libedit2",
+   "version": "3.1-20170329-1",
+   "source": "libedit"
+  },
+  {
+   "name": "libevent-core-2.1-6",
+   "version": "2.1.8-stable-4build1",
+   "source": "libevent"
+  },
+  {
+   "name": "libexpat1",
+   "version": "2.2.5-3ubuntu0.9",
+   "source": "expat"
+  },
+  {
+   "name": "libext2fs2",
+   "version": "1.44.1-1ubuntu1.4",
+   "source": "e2fsprogs"
+  },
+  {
+   "name": "libfdisk1",
+   "version": "2.31.1-0.4ubuntu3.7",
+   "source": "util-linux"
+  },
+  {
+   "name": "libffi6",
+   "version": "3.2.1-8",
+   "source": "libffi"
+  },
+  {
+   "name": "libgcc1",
+   "version": "1:8.4.0-1ubuntu1~18.04",
+   "source": "gcc-8"
+  },
+  {
+   "name": "libgcrypt20",
+   "version": "1.8.1-4ubuntu1.3",
+   "source": "libgcrypt20"
+  },
+  {
+   "name": "libgdbm-compat4",
+   "version": "1.14.1-6",
+   "source": "gdbm"
+  },
+  {
+   "name": "libgdbm5",
+   "version": "1.14.1-6",
+   "source": "gdbm"
+  },
+  {
+   "name": "libgmp10",
+   "version": "2:6.1.2+dfsg-2ubuntu0.1",
+   "source": "gmp"
+  },
+  {
+   "name": "libgnutls30",
+   "version": "3.5.18-1ubuntu1.6",
+   "source": "gnutls28"
+  },
+  {
+   "name": "libgpg-error0",
+   "version": "1.27-6",
+   "source": "libgpg-error"
+  },
+  {
+   "name": "libgssapi3-heimdal",
+   "version": "7.5.0+dfsg-1ubuntu0.4",
+   "source": "heimdal"
+  },
+  {
+   "name": "libhcrypto4-heimdal",
+   "version": "7.5.0+dfsg-1ubuntu0.4",
+   "source": "heimdal"
+  },
+  {
+   "name": "libheimbase1-heimdal",
+   "version": "7.5.0+dfsg-1ubuntu0.4",
+   "source": "heimdal"
+  },
+  {
+   "name": "libheimntlm0-heimdal",
+   "version": "7.5.0+dfsg-1ubuntu0.4",
+   "source": "heimdal"
+  },
+  {
+   "name": "libhogweed4",
+   "version": "3.4.1-0ubuntu0.18.04.1",
+   "source": "nettle"
+  },
+  {
+   "name": "libhx509-5-heimdal",
+   "version": "7.5.0+dfsg-1ubuntu0.4",
+   "source": "heimdal"
+  },
+  {
+   "name": "libicu60",
+   "version": "60.2-3ubuntu3.2",
+   "source": "icu"
+  },
+  {
+   "name": "libidn2-0",
+   "version": "2.0.4-1.1ubuntu0.2",
+   "source": "libidn2"
+  },
+  {
+   "name": "libkrb5-26-heimdal",
+   "version": "7.5.0+dfsg-1ubuntu0.4",
+   "source": "heimdal"
+  },
+  {
+   "name": "libldap-2.4-2",
+   "version": "2.4.45+dfsg-1ubuntu1.11",
+   "source": "openldap"
+  },
+  {
+   "name": "libldap-common",
+   "version": "2.4.45+dfsg-1ubuntu1.11",
+   "source": "openldap"
+  },
+  {
+   "name": "liblua5.2-0",
+   "version": "5.2.4-1.1build1",
+   "source": "lua5.2"
+  },
+  {
+   "name": "liblz4-1",
+   "version": "0.0~r131-2ubuntu3.1",
+   "source": "lz4"
+  },
+  {
+   "name": "liblzma5",
+   "version": "5.2.2-1.3ubuntu0.1",
+   "source": "xz-utils"
+  },
+  {
+   "name": "libmagic-mgc",
+   "version": "1:5.32-2ubuntu0.4",
+   "source": "file"
+  },
+  {
+   "name": "libmagic1",
+   "version": "1:5.32-2ubuntu0.4",
+   "source": "file"
+  },
+  {
+   "name": "libmount1",
+   "version": "2.31.1-0.4ubuntu3.7",
+   "source": "util-linux"
+  },
+  {
+   "name": "libncurses5",
+   "version": "6.1-1ubuntu1.18.04.1",
+   "source": "ncurses"
+  },
+  {
+   "name": "libncursesw5",
+   "version": "6.1-1ubuntu1.18.04.1",
+   "source": "ncurses"
+  },
+  {
+   "name": "libnettle6",
+   "version": "3.4.1-0ubuntu0.18.04.1",
+   "source": "nettle"
+  },
+  {
+   "name": "libnghttp2-14",
+   "version": "1.30.0-1ubuntu1",
+   "source": "nghttp2"
+  },
+  {
+   "name": "libnuma1",
+   "version": "2.0.11-2.1ubuntu0.1",
+   "source": "numactl"
+  },
+  {
+   "name": "libp11-kit0",
+   "version": "0.23.9-2ubuntu0.1",
+   "source": "p11-kit"
+  },
+  {
+   "name": "libpam-modules",
+   "version": "1.1.8-3.6ubuntu2.18.04.6",
+   "source": "pam"
+  },
+  {
+   "name": "libpam-modules-bin",
+   "version": "1.1.8-3.6ubuntu2.18.04.6",
+   "source": "pam"
+  },
+  {
+   "name": "libpam-runtime",
+   "version": "1.1.8-3.6ubuntu2.18.04.6",
+   "source": "pam"
+  },
+  {
+   "name": "libpam0g",
+   "version": "1.1.8-3.6ubuntu2.18.04.6",
+   "source": "pam"
+  },
+  {
+   "name": "libpcre3",
+   "version": "2:8.39-9ubuntu0.1",
+   "source": "pcre3"
+  },
+  {
+   "name": "libperl5.26",
+   "version": "5.26.1-6ubuntu0.7",
+   "source": "perl"
+  },
+  {
+   "name": "libprocps6",
+   "version": "2:3.3.12-3ubuntu1.2",
+   "source": "procps"
+  },
+  {
+   "name": "libroken18-heimdal",
+   "version": "7.5.0+dfsg-1ubuntu0.4",
+   "source": "heimdal"
+  },
+  {
+   "name": "libsasl2-2",
+   "version": "2.1.27~101-g0780600+dfsg-3ubuntu2.4",
+   "source": "cyrus-sasl2"
+  },
+  {
+   "name": "libsasl2-modules-db",
+   "version": "2.1.27~101-g0780600+dfsg-3ubuntu2.4",
+   "source": "cyrus-sasl2"
+  },
+  {
+   "name": "libseccomp2",
+   "version": "2.5.1-1ubuntu1~18.04.2",
+   "source": "libseccomp"
+  },
+  {
+   "name": "libselinux1",
+   "version": "2.7-2build2",
+   "source": "libselinux"
+  },
+  {
+   "name": "libsemanage-common",
+   "version": "2.7-2build2",
+   "source": "libsemanage"
+  },
+  {
+   "name": "libsemanage1",
+   "version": "2.7-2build2",
+   "source": "libsemanage"
+  },
+  {
+   "name": "libsepol1",
+   "version": "2.7-1ubuntu0.1",
+   "source": "libsepol"
+  },
+  {
+   "name": "libsmartcols1",
+   "version": "2.31.1-0.4ubuntu3.7",
+   "source": "util-linux"
+  },
+  {
+   "name": "libsodium23",
+   "version": "1.0.16-2",
+   "source": "libsodium"
+  },
+  {
+   "name": "libsqlite3-0",
+   "version": "3.22.0-1ubuntu0.7",
+   "source": "sqlite3"
+  },
+  {
+   "name": "libss2",
+   "version": "1.44.1-1ubuntu1.4",
+   "source": "e2fsprogs"
+  },
+  {
+   "name": "libssl1.1",
+   "version": "1.1.1-1ubuntu2.1~18.04.23",
+   "source": "openssl"
+  },
+  {
+   "name": "libstdc++6",
+   "version": "8.4.0-1ubuntu1~18.04",
+   "source": "gcc-8"
+  },
+  {
+   "name": "libsystemd0",
+   "version": "237-3ubuntu10.57",
+   "source": "systemd"
+  },
+  {
+   "name": "libtasn1-6",
+   "version": "4.13-2",
+   "source": "libtasn1-6"
+  },
+  {
+   "name": "libtinfo5",
+   "version": "6.1-1ubuntu1.18.04.1",
+   "source": "ncurses"
+  },
+  {
+   "name": "libudev1",
+   "version": "237-3ubuntu10.57",
+   "source": "systemd"
+  },
+  {
+   "name": "libunistring2",
+   "version": "0.9.9-0ubuntu2",
+   "source": "libunistring"
+  },
+  {
+   "name": "libuuid1",
+   "version": "2.31.1-0.4ubuntu3.7",
+   "source": "util-linux"
+  },
+  {
+   "name": "libwind0-heimdal",
+   "version": "7.5.0+dfsg-1ubuntu0.4",
+   "source": "heimdal"
+  },
+  {
+   "name": "libwrap0",
+   "version": "7.6.q-27",
+   "source": "tcp-wrappers"
+  },
+  {
+   "name": "libxml2",
+   "version": "2.9.4+dfsg1-6.1ubuntu1.9",
+   "source": "libxml2"
+  },
+  {
+   "name": "libzstd1",
+   "version": "1.3.3+dfsg-2ubuntu1.2",
+   "source": "libzstd"
+  },
+  {
+   "name": "login",
+   "version": "1:4.5-1ubuntu2.5",
+   "source": "shadow"
+  },
+  {
+   "name": "lsb-base",
+   "version": "9.20170808ubuntu1",
+   "source": "lsb"
+  },
+  {
+   "name": "mawk",
+   "version": "1.3.3-17ubuntu3",
+   "source": "mawk"
+  },
+  {
+   "name": "mime-support",
+   "version": "3.60ubuntu1",
+   "source": "mime-support"
+  },
+  {
+   "name": "mount",
+   "version": "2.31.1-0.4ubuntu3.7",
+   "source": "util-linux"
+  },
+  {
+   "name": "mysql-client-5.7",
+   "version": "5.7.42-0ubuntu0.18.04.1",
+   "source": "mysql-5.7"
+  },
+  {
+   "name": "mysql-client-core-5.7",
+   "version": "5.7.42-0ubuntu0.18.04.1",
+   "source": "mysql-5.7"
+  },
+  {
+   "name": "mysql-common",
+   "version": "5.8+1.0.4",
+   "source": "mysql-defaults"
+  },
+  {
+   "name": "mysql-server",
+   "version": "5.7.42-0ubuntu0.18.04.1",
+   "source": "mysql-5.7"
+  },
+  {
+   "name": "mysql-server-5.7",
+   "version": "5.7.42-0ubuntu0.18.04.1",
+   "source": "mysql-5.7"
+  },
+  {
+   "name": "mysql-server-core-5.7",
+   "version": "5.7.42-0ubuntu0.18.04.1",
+   "source": "mysql-5.7"
+  },
+  {
+   "name": "ncurses-base",
+   "version": "6.1-1ubuntu1.18.04.1",
+   "source": "ncurses"
+  },
+  {
+   "name": "ncurses-bin",
+   "version": "6.1-1ubuntu1.18.04.1",
+   "source": "ncurses"
+  },
+  {
+   "name": "passwd",
+   "version": "1:4.5-1ubuntu2.5",
+   "source": "shadow"
+  },
+  {
+   "name": "perl",
+   "version": "5.26.1-6ubuntu0.7",
+   "source": "perl"
+  },
+  {
+   "name": "perl-base",
+   "version": "5.26.1-6ubuntu0.7",
+   "source": "perl"
+  },
+  {
+   "name": "perl-modules-5.26",
+   "version": "5.26.1-6ubuntu0.7",
+   "source": "perl"
+  },
+  {
+   "name": "php",
+   "version": "1:7.2+60ubuntu1",
+   "source": "php-defaults"
+  },
+  {
+   "name": "php-common",
+   "version": "1:60ubuntu1",
+   "source": "php-defaults"
+  },
+  {
+   "name": "php-mysql",
+   "version": "1:7.2+60ubuntu1",
+   "source": "php-defaults"
+  },
+  {
+   "name": "php7.2",
+   "version": "7.2.24-0ubuntu0.18.04.17",
+   "source": "php7.2"
+  },
+  {
+   "name": "php7.2-cli",
+   "version": "7.2.24-0ubuntu0.18.04.17",
+   "source": "php7.2"
+  },
+  {
+   "name": "php7.2-common",
+   "version": "7.2.24-0ubuntu0.18.04.17",
+   "source": "php7.2"
+  },
+  {
+   "name": "php7.2-json",
+   "version": "7.2.24-0ubuntu0.18.04.17",
+   "source": "php7.2"
+  },
+  {
+   "name": "php7.2-mysql",
+   "version": "7.2.24-0ubuntu0.18.04.17",
+   "source": "php7.2"
+  },
+  {
+   "name": "php7.2-opcache",
+   "version": "7.2.24-0ubuntu0.18.04.17",
+   "source": "php7.2"
+  },
+  {
+   "name": "php7.2-readline",
+   "version": "7.2.24-0ubuntu0.18.04.17",
+   "source": "php7.2"
+  },
+  {
+   "name": "procps",
+   "version": "2:3.3.12-3ubuntu1.2",
+   "source": "procps"
+  },
+  {
+   "name": "psmisc",
+   "version": "23.1-1ubuntu0.1",
+   "source": "psmisc"
+  },
+  {
+   "name": "sed",
+   "version": "4.4-2",
+   "source": "sed"
+  },
+  {
+   "name": "sensible-utils",
+   "version": "0.0.12",
+   "source": "sensible-utils"
+  },
+  {
+   "name": "sysvinit-utils",
+   "version": "2.88dsf-59.10ubuntu1",
+   "source": "sysvinit"
+  },
+  {
+   "name": "tar",
+   "version": "1.29b-2ubuntu0.4",
+   "source": "tar"
+  },
+  {
+   "name": "tzdata",
+   "version": "2023c-0ubuntu0.18.04",
+   "source": "tzdata"
+  },
+  {
+   "name": "ubuntu-keyring",
+   "version": "2018.09.18.1~18.04.2",
+   "source": "ubuntu-keyring"
+  },
+  {
+   "name": "ucf",
+   "version": "3.0038",
+   "source": "ucf"
+  },
+  {
+   "name": "util-linux",
+   "version": "2.31.1-0.4ubuntu3.7",
+   "source": "util-linux"
+  },
+  {
+   "name": "zlib1g",
+   "version": "1:1.2.11.dfsg-0ubuntu2.2",
+   "source": "zlib"
+  },
+  {
+   "name": "commons-logging:commons-logging",
+   "version": "1.1"
+  },
+  {
+   "name": "org.apache.ws.commons.util:ws-commons-util",
+   "version": "1.0.2"
+  },
+  {
+   "name": "org.apache.xmlrpc:xmlrpc-client",
+   "version": "3.1"
+  },
+  {
+   "name": "org.apache.xmlrpc:xmlrpc-common",
+   "version": "3.1"
+  },
+  {
+   "name": "DataTables",
+   "version": "1.10.4"
+  },
+  {
+   "name": "chosen-js",
+   "version": "1.6.3"
+  }
+ ],
+ "PackagesListed": true
+}

@@ -1,0 +1,5755 @@
+{
+ "Result": {
+  "Vulnerabilities": [
+   {
+    "ID": "CVE-2020-11080",
+    "Package": "libnghttp2-14",
+    "InstalledVersion": "1.40.0-1build1",
+    "FixedVersion": "1.40.0-1ubuntu0.1",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2020-16156",
+    "Package": "libperl5.30",
+    "InstalledVersion": "5.30.0-9ubuntu0.2",
+    "FixedVersion": "5.30.0-9ubuntu0.3",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2020-16156",
+    "Package": "perl",
+    "InstalledVersion": "5.30.0-9ubuntu0.2",
+    "FixedVersion": "5.30.0-9ubuntu0.3",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2020-16156",
+    "Package": "perl-base",
+    "InstalledVersion": "5.30.0-9ubuntu0.2",
+    "FixedVersion": "5.30.0-9ubuntu0.3",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2020-16156",
+    "Package": "perl-modules-5.30",
+    "InstalledVersion": "5.30.0-9ubuntu0.2",
+    "FixedVersion": "5.30.0-9ubuntu0.3",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2020-35525",
+    "Package": "libsqlite3-0",
+    "InstalledVersion": "3.31.1-4ubuntu0.3",
+    "FixedVersion": "3.31.1-4ubuntu0.4",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2020-35527",
+    "Package": "libsqlite3-0",
+    "InstalledVersion": "3.31.1-4ubuntu0.3",
+    "FixedVersion": "3.31.1-4ubuntu0.4",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2021-24112",
+    "Package": "System.Drawing.Common",
+    "InstalledVersion": "4.7.0",
+    "FixedVersion": "4.7.2, 5.0.3",
+    "Severity": 4
+   },
+   {
+    "ID": "CVE-2021-36222",
+    "Package": "libgssapi-krb5-2",
+    "InstalledVersion": "1.17-6ubuntu4.1",
+    "FixedVersion": "1.17-6ubuntu4.3",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2021-36222",
+    "Package": "libk5crypto3",
+    "InstalledVersion": "1.17-6ubuntu4.1",
+    "FixedVersion": "1.17-6ubuntu4.3",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2021-36222",
+    "Package": "libkrb5-3",
+    "InstalledVersion": "1.17-6ubuntu4.1",
+    "FixedVersion": "1.17-6ubuntu4.3",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2021-36222",
+    "Package": "libkrb5support0",
+    "InstalledVersion": "1.17-6ubuntu4.1",
+    "FixedVersion": "1.17-6ubuntu4.3",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2021-3671",
+    "Package": "libasn1-8-heimdal",
+    "InstalledVersion": "7.7.0+dfsg-1ubuntu1",
+    "FixedVersion": "7.7.0+dfsg-1ubuntu1.1",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2021-3671",
+    "Package": "libgssapi3-heimdal",
+    "InstalledVersion": "7.7.0+dfsg-1ubuntu1",
+    "FixedVersion": "7.7.0+dfsg-1ubuntu1.1",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2021-3671",
+    "Package": "libhcrypto4-heimdal",
+    "InstalledVersion": "7.7.0+dfsg-1ubuntu1",
+    "FixedVersion": "7.7.0+dfsg-1ubuntu1.1",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2021-3671",
+    "Package": "libheimbase1-heimdal",
+    "InstalledVersion": "7.7.0+dfsg-1ubuntu1",
+    "FixedVersion": "7.7.0+dfsg-1ubuntu1.1",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2021-3671",
+    "Package": "libheimntlm0-heimdal",
+    "InstalledVersion": "7.7.0+dfsg-1ubuntu1",
+    "FixedVersion": "7.7.0+dfsg-1ubuntu1.1",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2021-3671",
+    "Package": "libhx509-5-heimdal",
+    "InstalledVersion": "7.7.0+dfsg-1ubuntu1",
+    "FixedVersion": "7.7.0+dfsg-1ubuntu1.1",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2021-3671",
+    "Package": "libkrb5-26-heimdal",
+    "InstalledVersion": "7.7.0+dfsg-1ubuntu1",
+    "FixedVersion": "7.7.0+dfsg-1ubuntu1.1",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2021-3671",
+    "Package": "libroken18-heimdal",
+    "InstalledVersion": "7.7.0+dfsg-1ubuntu1",
+    "FixedVersion": "7.7.0+dfsg-1ubuntu1.1",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2021-3671",
+    "Package": "libwind0-heimdal",
+    "InstalledVersion": "7.7.0+dfsg-1ubuntu1",
+    "FixedVersion": "7.7.0+dfsg-1ubuntu1.1",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2021-37750",
+    "Package": "libgssapi-krb5-2",
+    "InstalledVersion": "1.17-6ubuntu4.1",
+    "FixedVersion": "1.17-6ubuntu4.3",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2021-37750",
+    "Package": "libk5crypto3",
+    "InstalledVersion": "1.17-6ubuntu4.1",
+    "FixedVersion": "1.17-6ubuntu4.3",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2021-37750",
+    "Package": "libkrb5-3",
+    "InstalledVersion": "1.17-6ubuntu4.1",
+    "FixedVersion": "1.17-6ubuntu4.3",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2021-37750",
+    "Package": "libkrb5support0",
+    "InstalledVersion": "1.17-6ubuntu4.1",
+    "FixedVersion": "1.17-6ubuntu4.3",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2021-39537",
+    "Package": "libncurses6",
+    "InstalledVersion": "6.2-0ubuntu2",
+    "FixedVersion": "6.2-0ubuntu2.1",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2021-39537",
+    "Package": "libncursesw6",
+    "InstalledVersion": "6.2-0ubuntu2",
+    "FixedVersion": "6.2-0ubuntu2.1",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2021-39537",
+    "Package": "libtinfo6",
+    "InstalledVersion": "6.2-0ubuntu2",
+    "FixedVersion": "6.2-0ubuntu2.1",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2021-39537",
+    "Package": "ncurses-base",
+    "InstalledVersion": "6.2-0ubuntu2",
+    "FixedVersion": "6.2-0ubuntu2.1",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2021-39537",
+    "Package": "ncurses-bin",
+    "InstalledVersion": "6.2-0ubuntu2",
+    "FixedVersion": "6.2-0ubuntu2.1",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2021-4209",
+    "Package": "libgnutls30",
+    "InstalledVersion": "3.6.13-2ubuntu1.6",
+    "FixedVersion": "3.6.13-2ubuntu1.7",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2021-43618",
+    "Package": "libgmp10",
+    "InstalledVersion": "2:6.2.0+dfsg-4",
+    "FixedVersion": "2:6.2.0+dfsg-4ubuntu0.1",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2021-44758",
+    "Package": "libasn1-8-heimdal",
+    "InstalledVersion": "7.7.0+dfsg-1ubuntu1",
+    "FixedVersion": "7.7.0+dfsg-1ubuntu1.3",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2021-44758",
+    "Package": "libgssapi3-heimdal",
+    "InstalledVersion": "7.7.0+dfsg-1ubuntu1",
+    "FixedVersion": "7.7.0+dfsg-1ubuntu1.3",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2021-44758",
+    "Package": "libhcrypto4-heimdal",
+    "InstalledVersion": "7.7.0+dfsg-1ubuntu1",
+    "FixedVersion": "7.7.0+dfsg-1ubuntu1.3",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2021-44758",
+    "Package": "libheimbase1-heimdal",
+    "InstalledVersion": "7.7.0+dfsg-1ubuntu1",
+    "FixedVersion": "7.7.0+dfsg-1ubuntu1.3",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2021-44758",
+    "Package": "libheimntlm0-heimdal",
+    "InstalledVersion": "7.7.0+dfsg-1ubuntu1",
+    "FixedVersion": "7.7.0+dfsg-1ubuntu1.3",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2021-44758",
+    "Package": "libhx509-5-heimdal",
+    "InstalledVersion": "7.7.0+dfsg-1ubuntu1",
+    "FixedVersion": "7.7.0+dfsg-1ubuntu1.3",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2021-44758",
+    "Package": "libkrb5-26-heimdal",
+    "InstalledVersion": "7.7.0+dfsg-1ubuntu1",
+    "FixedVersion": "7.7.0+dfsg-1ubuntu1.3",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2021-44758",
+    "Package": "libroken18-heimdal",
+    "InstalledVersion": "7.7.0+dfsg-1ubuntu1",
+    "FixedVersion": "7.7.0+dfsg-1ubuntu1.3",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2021-44758",
+    "Package": "libwind0-heimdal",
+    "InstalledVersion": "7.7.0+dfsg-1ubuntu1",
+    "FixedVersion": "7.7.0+dfsg-1ubuntu1.3",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2022-1304",
+    "Package": "e2fsprogs",
+    "InstalledVersion": "1.45.5-2ubuntu1",
+    "FixedVersion": "1.45.5-2ubuntu1.1",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2022-1304",
+    "Package": "libcom-err2",
+    "InstalledVersion": "1.45.5-2ubuntu1",
+    "FixedVersion": "1.45.5-2ubuntu1.1",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2022-1304",
+    "Package": "libext2fs2",
+    "InstalledVersion": "1.45.5-2ubuntu1",
+    "FixedVersion": "1.45.5-2ubuntu1.1",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2022-1304",
+    "Package": "libss2",
+    "InstalledVersion": "1.45.5-2ubuntu1",
+    "FixedVersion": "1.45.5-2ubuntu1.1",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2022-1304",
+    "Package": "logsave",
+    "InstalledVersion": "1.45.5-2ubuntu1",
+    "FixedVersion": "1.45.5-2ubuntu1.1",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2022-1586",
+    "Package": "libpcre2-8-0",
+    "InstalledVersion": "10.34-7",
+    "FixedVersion": "10.34-7ubuntu0.1",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2022-1587",
+    "Package": "libpcre2-8-0",
+    "InstalledVersion": "10.34-7",
+    "FixedVersion": "10.34-7ubuntu0.1",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2022-2068",
+    "Package": "libssl1.1",
+    "InstalledVersion": "1.1.1f-1ubuntu2.13",
+    "FixedVersion": "1.1.1f-1ubuntu2.15",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2022-2068",
+    "Package": "openssl",
+    "InstalledVersion": "1.1.1f-1ubuntu2.13",
+    "FixedVersion": "1.1.1f-1ubuntu2.15",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2022-2097",
+    "Package": "libssl1.1",
+    "InstalledVersion": "1.1.1f-1ubuntu2.13",
+    "FixedVersion": "1.1.1f-1ubuntu2.16",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2022-2097",
+    "Package": "openssl",
+    "InstalledVersion": "1.1.1f-1ubuntu2.13",
+    "FixedVersion": "1.1.1f-1ubuntu2.16",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2022-23491",
+    "Package": "ca-certificates",
+    "InstalledVersion": "20210119~20.04.2",
+    "FixedVersion": "20211016ubuntu0.20.04.1",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2022-23521",
+    "Package": "git",
+    "InstalledVersion": "1:2.25.1-1ubuntu3.4",
+    "FixedVersion": "1:2.25.1-1ubuntu3.8",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2022-23521",
+    "Package": "git-man",
+    "InstalledVersion": "1:2.25.1-1ubuntu3.4",
+    "FixedVersion": "1:2.25.1-1ubuntu3.8",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2022-2509",
+    "Package": "libgnutls30",
+    "InstalledVersion": "3.6.13-2ubuntu1.6",
+    "FixedVersion": "3.6.13-2ubuntu1.7",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2022-26788",
+    "Package": "Microsoft.PowerShell.SDK",
+    "InstalledVersion": "7.1.6",
+    "FixedVersion": "7.0.10, 7.1.7, 7.2.3",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2022-28321",
+    "Package": "libpam-modules",
+    "InstalledVersion": "1.3.1-5ubuntu4.3",
+    "FixedVersion": "1.3.1-5ubuntu4.4",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2022-28321",
+    "Package": "libpam-modules-bin",
+    "InstalledVersion": "1.3.1-5ubuntu4.3",
+    "FixedVersion": "1.3.1-5ubuntu4.4",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2022-28321",
+    "Package": "libpam-runtime",
+    "InstalledVersion": "1.3.1-5ubuntu4.3",
+    "FixedVersion": "1.3.1-5ubuntu4.4",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2022-28321",
+    "Package": "libpam0g",
+    "InstalledVersion": "1.3.1-5ubuntu4.3",
+    "FixedVersion": "1.3.1-5ubuntu4.4",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2022-29187",
+    "Package": "git",
+    "InstalledVersion": "1:2.25.1-1ubuntu3.4",
+    "FixedVersion": "1:2.25.1-1ubuntu3.5",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2022-29187",
+    "Package": "git-man",
+    "InstalledVersion": "1:2.25.1-1ubuntu3.4",
+    "FixedVersion": "1:2.25.1-1ubuntu3.5",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2022-29458",
+    "Package": "libncurses6",
+    "InstalledVersion": "6.2-0ubuntu2",
+    "FixedVersion": "6.2-0ubuntu2.1",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2022-29458",
+    "Package": "libncursesw6",
+    "InstalledVersion": "6.2-0ubuntu2",
+    "FixedVersion": "6.2-0ubuntu2.1",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2022-29458",
+    "Package": "libtinfo6",
+    "InstalledVersion": "6.2-0ubuntu2",
+    "FixedVersion": "6.2-0ubuntu2.1",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2022-29458",
+    "Package": "ncurses-base",
+    "InstalledVersion": "6.2-0ubuntu2",
+    "FixedVersion": "6.2-0ubuntu2.1",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2022-29458",
+    "Package": "ncurses-bin",
+    "InstalledVersion": "6.2-0ubuntu2",
+    "FixedVersion": "6.2-0ubuntu2.1",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2022-30184",
+    "Package": "NuGet.CommandLine.XPlat",
+    "InstalledVersion": "5.11.1-rc.5",
+    "FixedVersion": "4.9.5, 5.2.1, 5.7.2, 5.9.2, 5.11.2, 6.0.2, 6.2.1",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2022-30184",
+    "Package": "NuGet.Commands",
+    "InstalledVersion": "5.11.1-rc.5",
+    "FixedVersion": "4.9.5, 5.2.1, 5.7.2, 5.9.2, 5.11.2, 6.0.2, 6.2.1",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2022-3116",
+    "Package": "libasn1-8-heimdal",
+    "InstalledVersion": "7.7.0+dfsg-1ubuntu1",
+    "FixedVersion": "7.7.0+dfsg-1ubuntu1.1",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2022-3116",
+    "Package": "libgssapi3-heimdal",
+    "InstalledVersion": "7.7.0+dfsg-1ubuntu1",
+    "FixedVersion": "7.7.0+dfsg-1ubuntu1.1",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2022-3116",
+    "Package": "libhcrypto4-heimdal",
+    "InstalledVersion": "7.7.0+dfsg-1ubuntu1",
+    "FixedVersion": "7.7.0+dfsg-1ubuntu1.1",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2022-3116",
+    "Package": "libheimbase1-heimdal",
+    "InstalledVersion": "7.7.0+dfsg-1ubuntu1",
+    "FixedVersion": "7.7.0+dfsg-1ubuntu1.1",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2022-3116",
+    "Package": "libheimntlm0-heimdal",
+    "InstalledVersion": "7.7.0+dfsg-1ubuntu1",
+    "FixedVersion": "7.7.0+dfsg-1ubuntu1.1",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2022-3116",
+    "Package": "libhx509-5-heimdal",
+    "InstalledVersion": "7.7.0+dfsg-1ubuntu1",
+    "FixedVersion": "7.7.0+dfsg-1ubuntu1.1",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2022-3116",
+    "Package": "libkrb5-26-heimdal",
+    "InstalledVersion": "7.7.0+dfsg-1ubuntu1",
+    "FixedVersion": "7.7.0+dfsg-1ubuntu1.1",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2022-3116",
+    "Package": "libroken18-heimdal",
+    "InstalledVersion": "7.7.0+dfsg-1ubuntu1",
+    "FixedVersion": "7.7.0+dfsg-1ubuntu1.1",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2022-3116",
+    "Package": "libwind0-heimdal",
+    "InstalledVersion": "7.7.0+dfsg-1ubuntu1",
+    "FixedVersion": "7.7.0+dfsg-1ubuntu1.1",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2022-32206",
+    "Package": "curl",
+    "InstalledVersion": "7.68.0-1ubuntu2.11",
+    "FixedVersion": "7.68.0-1ubuntu2.12",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2022-32206",
+    "Package": "libcurl3-gnutls",
+    "InstalledVersion": "7.68.0-1ubuntu2.11",
+    "FixedVersion": "7.68.0-1ubuntu2.12",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2022-32206",
+    "Package": "libcurl4",
+    "InstalledVersion": "7.68.0-1ubuntu2.11",
+    "FixedVersion": "7.68.0-1ubuntu2.12",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2022-32208",
+    "Package": "curl",
+    "InstalledVersion": "7.68.0-1ubuntu2.11",
+    "FixedVersion": "7.68.0-1ubuntu2.12",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2022-32208",
+    "Package": "libcurl3-gnutls",
+    "InstalledVersion": "7.68.0-1ubuntu2.11",
+    "FixedVersion": "7.68.0-1ubuntu2.12",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2022-32208",
+    "Package": "libcurl4",
+    "InstalledVersion": "7.68.0-1ubuntu2.11",
+    "FixedVersion": "7.68.0-1ubuntu2.12",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2022-32221",
+    "Package": "curl",
+    "InstalledVersion": "7.68.0-1ubuntu2.11",
+    "FixedVersion": "7.68.0-1ubuntu2.14",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2022-32221",
+    "Package": "libcurl3-gnutls",
+    "InstalledVersion": "7.68.0-1ubuntu2.11",
+    "FixedVersion": "7.68.0-1ubuntu2.14",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2022-32221",
+    "Package": "libcurl4",
+    "InstalledVersion": "7.68.0-1ubuntu2.11",
+    "FixedVersion": "7.68.0-1ubuntu2.14",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2022-3437",
+    "Package": "libasn1-8-heimdal",
+    "InstalledVersion": "7.7.0+dfsg-1ubuntu1",
+    "FixedVersion": "7.7.0+dfsg-1ubuntu1.3",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2022-3437",
+    "Package": "libgssapi3-heimdal",
+    "InstalledVersion": "7.7.0+dfsg-1ubuntu1",
+    "FixedVersion": "7.7.0+dfsg-1ubuntu1.3",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2022-3437",
+    "Package": "libhcrypto4-heimdal",
+    "InstalledVersion": "7.7.0+dfsg-1ubuntu1",
+    "FixedVersion": "7.7.0+dfsg-1ubuntu1.3",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2022-3437",
+    "Package": "libheimbase1-heimdal",
+    "InstalledVersion": "7.7.0+dfsg-1ubuntu1",
+    "FixedVersion": "7.7.0+dfsg-1ubuntu1.3",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2022-3437",
+    "Package": "libheimntlm0-heimdal",
+    "InstalledVersion": "7.7.0+dfsg-1ubuntu1",
+    "FixedVersion": "7.7.0+dfsg-1ubuntu1.3",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2022-3437",
+    "Package": "libhx509-5-heimdal",
+    "InstalledVersion": "7.7.0+dfsg-1ubuntu1",
+    "FixedVersion": "7.7.0+dfsg-1ubuntu1.3",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2022-3437",
+    "Package": "libkrb5-26-heimdal",
+    "InstalledVersion": "7.7.0+dfsg-1ubuntu1",
+    "FixedVersion": "7.7.0+dfsg-1ubuntu1.3",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2022-3437",
+    "Package": "libroken18-heimdal",
+    "InstalledVersion": "7.7.0+dfsg-1ubuntu1",
+    "FixedVersion": "7.7.0+dfsg-1ubuntu1.3",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2022-3437",
+    "Package": "libwind0-heimdal",
+    "InstalledVersion": "7.7.0+dfsg-1ubuntu1",
+    "FixedVersion": "7.7.0+dfsg-1ubuntu1.3",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2022-34716",
+    "Package": "System.Security.Cryptography.Xml",
+    "InstalledVersion": "4.7.0",
+    "FixedVersion": "4.7.1, 6.0.1",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2022-34903",
+    "Package": "gpgv",
+    "InstalledVersion": "2.2.19-3ubuntu2.1",
+    "FixedVersion": "2.2.19-3ubuntu2.2",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2022-35252",
+    "Package": "curl",
+    "InstalledVersion": "7.68.0-1ubuntu2.11",
+    "FixedVersion": "7.68.0-1ubuntu2.13",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2022-35252",
+    "Package": "libcurl3-gnutls",
+    "InstalledVersion": "7.68.0-1ubuntu2.11",
+    "FixedVersion": "7.68.0-1ubuntu2.13",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2022-35252",
+    "Package": "libcurl4",
+    "InstalledVersion": "7.68.0-1ubuntu2.11",
+    "FixedVersion": "7.68.0-1ubuntu2.13",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2022-35737",
+    "Package": "libsqlite3-0",
+    "InstalledVersion": "3.31.1-4ubuntu0.3",
+    "FixedVersion": "3.31.1-4ubuntu0.5",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2022-37434",
+    "Package": "zlib1g",
+    "InstalledVersion": "1:1.2.11.dfsg-2ubuntu1.3",
+    "FixedVersion": "1:1.2.11.dfsg-2ubuntu1.5",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2022-38013",
+    "Package": "Microsoft.AspNetCore.App.Runtime.linux-x64",
+    "InstalledVersion": "5.0.17",
+    "FixedVersion": "3.1.29, 6.0.9",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2022-3821",
+    "Package": "libsystemd0",
+    "InstalledVersion": "245.4-4ubuntu3.17",
+    "FixedVersion": "245.4-4ubuntu3.20",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2022-3821",
+    "Package": "libudev1",
+    "InstalledVersion": "245.4-4ubuntu3.17",
+    "FixedVersion": "245.4-4ubuntu3.20",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2022-39253",
+    "Package": "git",
+    "InstalledVersion": "1:2.25.1-1ubuntu3.4",
+    "FixedVersion": "1:2.25.1-1ubuntu3.6",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2022-39253",
+    "Package": "git-man",
+    "InstalledVersion": "1:2.25.1-1ubuntu3.4",
+    "FixedVersion": "1:2.25.1-1ubuntu3.6",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2022-39260",
+    "Package": "git",
+    "InstalledVersion": "1:2.25.1-1ubuntu3.4",
+    "FixedVersion": "1:2.25.1-1ubuntu3.6",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2022-39260",
+    "Package": "git-man",
+    "InstalledVersion": "1:2.25.1-1ubuntu3.4",
+    "FixedVersion": "1:2.25.1-1ubuntu3.6",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2022-40674",
+    "Package": "libexpat1",
+    "InstalledVersion": "2.2.9-1ubuntu0.4",
+    "FixedVersion": "2.2.9-1ubuntu0.5",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2022-41032",
+    "Package": "NuGet.Commands",
+    "InstalledVersion": "5.11.1-rc.5",
+    "FixedVersion": "4.9.6, 5.7.3, 5.9.3, 5.11.3, 6.0.3, 6.2.2, 6.3.1",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2022-41032",
+    "Package": "NuGet.Protocol",
+    "InstalledVersion": "5.11.1-rc.5",
+    "FixedVersion": "4.9.6, 5.7.3, 5.9.3, 5.11.3, 6.0.3, 6.2.2, 6.3.1",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2022-41064",
+    "Package": "System.Data.SqlClient",
+    "InstalledVersion": "4.8.3",
+    "FixedVersion": "4.8.5",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2022-41903",
+    "Package": "git",
+    "InstalledVersion": "1:2.25.1-1ubuntu3.4",
+    "FixedVersion": "1:2.25.1-1ubuntu3.8",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2022-41903",
+    "Package": "git-man",
+    "InstalledVersion": "1:2.25.1-1ubuntu3.4",
+    "FixedVersion": "1:2.25.1-1ubuntu3.8",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2022-41916",
+    "Package": "libasn1-8-heimdal",
+    "InstalledVersion": "7.7.0+dfsg-1ubuntu1",
+    "FixedVersion": "7.7.0+dfsg-1ubuntu1.2",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2022-41916",
+    "Package": "libgssapi3-heimdal",
+    "InstalledVersion": "7.7.0+dfsg-1ubuntu1",
+    "FixedVersion": "7.7.0+dfsg-1ubuntu1.2",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2022-41916",
+    "Package": "libhcrypto4-heimdal",
+    "InstalledVersion": "7.7.0+dfsg-1ubuntu1",
+    "FixedVersion": "7.7.0+dfsg-1ubuntu1.2",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2022-41916",
+    "Package": "libheimbase1-heimdal",
+    "InstalledVersion": "7.7.0+dfsg-1ubuntu1",
+    "FixedVersion": "7.7.0+dfsg-1ubuntu1.2",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2022-41916",
+    "Package": "libheimntlm0-heimdal",
+    "InstalledVersion": "7.7.0+dfsg-1ubuntu1",
+    "FixedVersion": "7.7.0+dfsg-1ubuntu1.2",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2022-41916",
+    "Package": "libhx509-5-heimdal",
+    "InstalledVersion": "7.7.0+dfsg-1ubuntu1",
+    "FixedVersion": "7.7.0+dfsg-1ubuntu1.2",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2022-41916",
+    "Package": "libkrb5-26-heimdal",
+    "InstalledVersion": "7.7.0+dfsg-1ubuntu1",
+    "FixedVersion": "7.7.0+dfsg-1ubuntu1.2",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2022-41916",
+    "Package": "libroken18-heimdal",
+    "InstalledVersion": "7.7.0+dfsg-1ubuntu1",
+    "FixedVersion": "7.7.0+dfsg-1ubuntu1.2",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2022-41916",
+    "Package": "libwind0-heimdal",
+    "InstalledVersion": "7.7.0+dfsg-1ubuntu1",
+    "FixedVersion": "7.7.0+dfsg-1ubuntu1.2",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2022-42898",
+    "Package": "libasn1-8-heimdal",
+    "InstalledVersion": "7.7.0+dfsg-1ubuntu1",
+    "FixedVersion": "7.7.0+dfsg-1ubuntu1.3",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2022-42898",
+    "Package": "libgssapi-krb5-2",
+    "InstalledVersion": "1.17-6ubuntu4.1",
+    "FixedVersion": "1.17-6ubuntu4.2",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2022-42898",
+    "Package": "libgssapi3-heimdal",
+    "InstalledVersion": "7.7.0+dfsg-1ubuntu1",
+    "FixedVersion": "7.7.0+dfsg-1ubuntu1.3",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2022-42898",
+    "Package": "libhcrypto4-heimdal",
+    "InstalledVersion": "7.7.0+dfsg-1ubuntu1",
+    "FixedVersion": "7.7.0+dfsg-1ubuntu1.3",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2022-42898",
+    "Package": "libheimbase1-heimdal",
+    "InstalledVersion": "7.7.0+dfsg-1ubuntu1",
+    "FixedVersion": "7.7.0+dfsg-1ubuntu1.3",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2022-42898",
+    "Package": "libheimntlm0-heimdal",
+    "InstalledVersion": "7.7.0+dfsg-1ubuntu1",
+    "FixedVersion": "7.7.0+dfsg-1ubuntu1.3",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2022-42898",
+    "Package": "libhx509-5-heimdal",
+    "InstalledVersion": "7.7.0+dfsg-1ubuntu1",
+    "FixedVersion": "7.7.0+dfsg-1ubuntu1.3",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2022-42898",
+    "Package": "libk5crypto3",
+    "InstalledVersion": "1.17-6ubuntu4.1",
+    "FixedVersion": "1.17-6ubuntu4.2",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2022-42898",
+    "Package": "libkrb5-26-heimdal",
+    "InstalledVersion": "7.7.0+dfsg-1ubuntu1",
+    "FixedVersion": "7.7.0+dfsg-1ubuntu1.3",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2022-42898",
+    "Package": "libkrb5-3",
+    "InstalledVersion": "1.17-6ubuntu4.1",
+    "FixedVersion": "1.17-6ubuntu4.2",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2022-42898",
+    "Package": "libkrb5support0",
+    "InstalledVersion": "1.17-6ubuntu4.1",
+    "FixedVersion": "1.17-6ubuntu4.2",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2022-42898",
+    "Package": "libroken18-heimdal",
+    "InstalledVersion": "7.7.0+dfsg-1ubuntu1",
+    "FixedVersion": "7.7.0+dfsg-1ubuntu1.3",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2022-42898",
+    "Package": "libwind0-heimdal",
+    "InstalledVersion": "7.7.0+dfsg-1ubuntu1",
+    "FixedVersion": "7.7.0+dfsg-1ubuntu1.3",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2022-4304",
+    "Package": "libssl1.1",
+    "InstalledVersion": "1.1.1f-1ubuntu2.13",
+    "FixedVersion": "1.1.1f-1ubuntu2.17",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2022-4304",
+    "Package": "openssl",
+    "InstalledVersion": "1.1.1f-1ubuntu2.13",
+    "FixedVersion": "1.1.1f-1ubuntu2.17",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2022-43552",
+    "Package": "curl",
+    "InstalledVersion": "7.68.0-1ubuntu2.11",
+    "FixedVersion": "7.68.0-1ubuntu2.15",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2022-43552",
+    "Package": "libcurl3-gnutls",
+    "InstalledVersion": "7.68.0-1ubuntu2.11",
+    "FixedVersion": "7.68.0-1ubuntu2.15",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2022-43552",
+    "Package": "libcurl4",
+    "InstalledVersion": "7.68.0-1ubuntu2.11",
+    "FixedVersion": "7.68.0-1ubuntu2.15",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2022-43680",
+    "Package": "libexpat1",
+    "InstalledVersion": "2.2.9-1ubuntu0.4",
+    "FixedVersion": "2.2.9-1ubuntu0.6",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2022-4415",
+    "Package": "libsystemd0",
+    "InstalledVersion": "245.4-4ubuntu3.17",
+    "FixedVersion": "245.4-4ubuntu3.20",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2022-4415",
+    "Package": "libudev1",
+    "InstalledVersion": "245.4-4ubuntu3.17",
+    "FixedVersion": "245.4-4ubuntu3.20",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2022-4450",
+    "Package": "libssl1.1",
+    "InstalledVersion": "1.1.1f-1ubuntu2.13",
+    "FixedVersion": "1.1.1f-1ubuntu2.17",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2022-4450",
+    "Package": "openssl",
+    "InstalledVersion": "1.1.1f-1ubuntu2.13",
+    "FixedVersion": "1.1.1f-1ubuntu2.17",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2022-44640",
+    "Package": "libasn1-8-heimdal",
+    "InstalledVersion": "7.7.0+dfsg-1ubuntu1",
+    "FixedVersion": "7.7.0+dfsg-1ubuntu1.3",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2022-44640",
+    "Package": "libgssapi3-heimdal",
+    "InstalledVersion": "7.7.0+dfsg-1ubuntu1",
+    "FixedVersion": "7.7.0+dfsg-1ubuntu1.3",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2022-44640",
+    "Package": "libhcrypto4-heimdal",
+    "InstalledVersion": "7.7.0+dfsg-1ubuntu1",
+    "FixedVersion": "7.7.0+dfsg-1ubuntu1.3",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2022-44640",
+    "Package": "libheimbase1-heimdal",
+    "InstalledVersion": "7.7.0+dfsg-1ubuntu1",
+    "FixedVersion": "7.7.0+dfsg-1ubuntu1.3",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2022-44640",
+    "Package": "libheimntlm0-heimdal",
+    "InstalledVersion": "7.7.0+dfsg-1ubuntu1",
+    "FixedVersion": "7.7.0+dfsg-1ubuntu1.3",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2022-44640",
+    "Package": "libhx509-5-heimdal",
+    "InstalledVersion": "7.7.0+dfsg-1ubuntu1",
+    "FixedVersion": "7.7.0+dfsg-1ubuntu1.3",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2022-44640",
+    "Package": "libkrb5-26-heimdal",
+    "InstalledVersion": "7.7.0+dfsg-1ubuntu1",
+    "FixedVersion": "7.7.0+dfsg-1ubuntu1.3",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2022-44640",
+    "Package": "libroken18-heimdal",
+    "InstalledVersion": "7.7.0+dfsg-1ubuntu1",
+    "FixedVersion": "7.7.0+dfsg-1ubuntu1.3",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2022-44640",
+    "Package": "libwind0-heimdal",
+    "InstalledVersion": "7.7.0+dfsg-1ubuntu1",
+    "FixedVersion": "7.7.0+dfsg-1ubuntu1.3",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2022-45142",
+    "Package": "libasn1-8-heimdal",
+    "InstalledVersion": "7.7.0+dfsg-1ubuntu1",
+    "FixedVersion": "7.7.0+dfsg-1ubuntu1.4",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2022-45142",
+    "Package": "libgssapi3-heimdal",
+    "InstalledVersion": "7.7.0+dfsg-1ubuntu1",
+    "FixedVersion": "7.7.0+dfsg-1ubuntu1.4",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2022-45142",
+    "Package": "libhcrypto4-heimdal",
+    "InstalledVersion": "7.7.0+dfsg-1ubuntu1",
+    "FixedVersion": "7.7.0+dfsg-1ubuntu1.4",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2022-45142",
+    "Package": "libheimbase1-heimdal",
+    "InstalledVersion": "7.7.0+dfsg-1ubuntu1",
+    "FixedVersion": "7.7.0+dfsg-1ubuntu1.4",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2022-45142",
+    "Package": "libheimntlm0-heimdal",
+    "InstalledVersion": "7.7.0+dfsg-1ubuntu1",
+    "FixedVersion": "7.7.0+dfsg-1ubuntu1.4",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2022-45142",
+    "Package": "libhx509-5-heimdal",
+    "InstalledVersion": "7.7.0+dfsg-1ubuntu1",
+    "FixedVersion": "7.7.0+dfsg-1ubuntu1.4",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2022-45142",
+    "Package": "libkrb5-26-heimdal",
+    "InstalledVersion": "7.7.0+dfsg-1ubuntu1",
+    "FixedVersion": "7.7.0+dfsg-1ubuntu1.4",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2022-45142",
+    "Package": "libroken18-heimdal",
+    "InstalledVersion": "7.7.0+dfsg-1ubuntu1",
+    "FixedVersion": "7.7.0+dfsg-1ubuntu1.4",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2022-45142",
+    "Package": "libwind0-heimdal",
+    "InstalledVersion": "7.7.0+dfsg-1ubuntu1",
+    "FixedVersion": "7.7.0+dfsg-1ubuntu1.4",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2022-48303",
+    "Package": "tar",
+    "InstalledVersion": "1.30+dfsg-7ubuntu0.20.04.2",
+    "FixedVersion": "1.30+dfsg-7ubuntu0.20.04.3",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2023-0215",
+    "Package": "libssl1.1",
+    "InstalledVersion": "1.1.1f-1ubuntu2.13",
+    "FixedVersion": "1.1.1f-1ubuntu2.17",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2023-0215",
+    "Package": "openssl",
+    "InstalledVersion": "1.1.1f-1ubuntu2.13",
+    "FixedVersion": "1.1.1f-1ubuntu2.17",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2023-0286",
+    "Package": "libssl1.1",
+    "InstalledVersion": "1.1.1f-1ubuntu2.13",
+    "FixedVersion": "1.1.1f-1ubuntu2.17",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2023-0286",
+    "Package": "openssl",
+    "InstalledVersion": "1.1.1f-1ubuntu2.13",
+    "FixedVersion": "1.1.1f-1ubuntu2.17",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2023-0361",
+    "Package": "libgnutls30",
+    "InstalledVersion": "3.6.13-2ubuntu1.6",
+    "FixedVersion": "3.6.13-2ubuntu1.8",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2023-0464",
+    "Package": "libssl1.1",
+    "InstalledVersion": "1.1.1f-1ubuntu2.13",
+    "FixedVersion": "1.1.1f-1ubuntu2.18",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2023-0464",
+    "Package": "openssl",
+    "InstalledVersion": "1.1.1f-1ubuntu2.13",
+    "FixedVersion": "1.1.1f-1ubuntu2.18",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2023-0465",
+    "Package": "libssl1.1",
+    "InstalledVersion": "1.1.1f-1ubuntu2.13",
+    "FixedVersion": "1.1.1f-1ubuntu2.18",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2023-0465",
+    "Package": "openssl",
+    "InstalledVersion": "1.1.1f-1ubuntu2.13",
+    "FixedVersion": "1.1.1f-1ubuntu2.18",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2023-0466",
+    "Package": "libssl1.1",
+    "InstalledVersion": "1.1.1f-1ubuntu2.13",
+    "FixedVersion": "1.1.1f-1ubuntu2.18",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2023-0466",
+    "Package": "openssl",
+    "InstalledVersion": "1.1.1f-1ubuntu2.13",
+    "FixedVersion": "1.1.1f-1ubuntu2.18",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2023-1667",
+    "Package": "libssh-4",
+    "InstalledVersion": "0.9.3-2ubuntu2.2",
+    "FixedVersion": "0.9.3-2ubuntu2.3",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2023-22490",
+    "Package": "git",
+    "InstalledVersion": "1:2.25.1-1ubuntu3.4",
+    "FixedVersion": "1:2.25.1-1ubuntu3.10",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2023-22490",
+    "Package": "git-man",
+    "InstalledVersion": "1:2.25.1-1ubuntu3.4",
+    "FixedVersion": "1:2.25.1-1ubuntu3.10",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2023-2283",
+    "Package": "libssh-4",
+    "InstalledVersion": "0.9.3-2ubuntu2.2",
+    "FixedVersion": "0.9.3-2ubuntu2.3",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2023-23916",
+    "Package": "curl",
+    "InstalledVersion": "7.68.0-1ubuntu2.11",
+    "FixedVersion": "7.68.0-1ubuntu2.16",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2023-23916",
+    "Package": "libcurl3-gnutls",
+    "InstalledVersion": "7.68.0-1ubuntu2.11",
+    "FixedVersion": "7.68.0-1ubuntu2.16",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2023-23916",
+    "Package": "libcurl4",
+    "InstalledVersion": "7.68.0-1ubuntu2.11",
+    "FixedVersion": "7.68.0-1ubuntu2.16",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2023-23946",
+    "Package": "git",
+    "InstalledVersion": "1:2.25.1-1ubuntu3.4",
+    "FixedVersion": "1:2.25.1-1ubuntu3.10",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2023-23946",
+    "Package": "git-man",
+    "InstalledVersion": "1:2.25.1-1ubuntu3.4",
+    "FixedVersion": "1:2.25.1-1ubuntu3.10",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2023-25652",
+    "Package": "git",
+    "InstalledVersion": "1:2.25.1-1ubuntu3.4",
+    "FixedVersion": "1:2.25.1-1ubuntu3.11",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2023-25652",
+    "Package": "git-man",
+    "InstalledVersion": "1:2.25.1-1ubuntu3.4",
+    "FixedVersion": "1:2.25.1-1ubuntu3.11",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2023-25815",
+    "Package": "git",
+    "InstalledVersion": "1:2.25.1-1ubuntu3.4",
+    "FixedVersion": "1:2.25.1-1ubuntu3.11",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2023-25815",
+    "Package": "git-man",
+    "InstalledVersion": "1:2.25.1-1ubuntu3.4",
+    "FixedVersion": "1:2.25.1-1ubuntu3.11",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2023-2650",
+    "Package": "libssl1.1",
+    "InstalledVersion": "1.1.1f-1ubuntu2.13",
+    "FixedVersion": "1.1.1f-1ubuntu2.19",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2023-2650",
+    "Package": "openssl",
+    "InstalledVersion": "1.1.1f-1ubuntu2.13",
+    "FixedVersion": "1.1.1f-1ubuntu2.19",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2023-27533",
+    "Package": "curl",
+    "InstalledVersion": "7.68.0-1ubuntu2.11",
+    "FixedVersion": "7.68.0-1ubuntu2.18",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2023-27533",
+    "Package": "libcurl3-gnutls",
+    "InstalledVersion": "7.68.0-1ubuntu2.11",
+    "FixedVersion": "7.68.0-1ubuntu2.18",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2023-27533",
+    "Package": "libcurl4",
+    "InstalledVersion": "7.68.0-1ubuntu2.11",
+    "FixedVersion": "7.68.0-1ubuntu2.18",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2023-27534",
+    "Package": "curl",
+    "InstalledVersion": "7.68.0-1ubuntu2.11",
+    "FixedVersion": "7.68.0-1ubuntu2.18",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2023-27534",
+    "Package": "libcurl3-gnutls",
+    "InstalledVersion": "7.68.0-1ubuntu2.11",
+    "FixedVersion": "7.68.0-1ubuntu2.18",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2023-27534",
+    "Package": "libcurl4",
+    "InstalledVersion": "7.68.0-1ubuntu2.11",
+    "FixedVersion": "7.68.0-1ubuntu2.18",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2023-27535",
+    "Package": "curl",
+    "InstalledVersion": "7.68.0-1ubuntu2.11",
+    "FixedVersion": "7.68.0-1ubuntu2.18",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2023-27535",
+    "Package": "libcurl3-gnutls",
+    "InstalledVersion": "7.68.0-1ubuntu2.11",
+    "FixedVersion": "7.68.0-1ubuntu2.18",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2023-27535",
+    "Package": "libcurl4",
+    "InstalledVersion": "7.68.0-1ubuntu2.11",
+    "FixedVersion": "7.68.0-1ubuntu2.18",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2023-27536",
+    "Package": "curl",
+    "InstalledVersion": "7.68.0-1ubuntu2.11",
+    "FixedVersion": "7.68.0-1ubuntu2.18",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2023-27536",
+    "Package": "libcurl3-gnutls",
+    "InstalledVersion": "7.68.0-1ubuntu2.11",
+    "FixedVersion": "7.68.0-1ubuntu2.18",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2023-27536",
+    "Package": "libcurl4",
+    "InstalledVersion": "7.68.0-1ubuntu2.11",
+    "FixedVersion": "7.68.0-1ubuntu2.18",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2023-27538",
+    "Package": "curl",
+    "InstalledVersion": "7.68.0-1ubuntu2.11",
+    "FixedVersion": "7.68.0-1ubuntu2.18",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2023-27538",
+    "Package": "libcurl3-gnutls",
+    "InstalledVersion": "7.68.0-1ubuntu2.11",
+    "FixedVersion": "7.68.0-1ubuntu2.18",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2023-27538",
+    "Package": "libcurl4",
+    "InstalledVersion": "7.68.0-1ubuntu2.11",
+    "FixedVersion": "7.68.0-1ubuntu2.18",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2023-28321",
+    "Package": "curl",
+    "InstalledVersion": "7.68.0-1ubuntu2.11",
+    "FixedVersion": "7.68.0-1ubuntu2.19",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2023-28321",
+    "Package": "libcurl3-gnutls",
+    "InstalledVersion": "7.68.0-1ubuntu2.11",
+    "FixedVersion": "7.68.0-1ubuntu2.19",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2023-28321",
+    "Package": "libcurl4",
+    "InstalledVersion": "7.68.0-1ubuntu2.11",
+    "FixedVersion": "7.68.0-1ubuntu2.19",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2023-28322",
+    "Package": "curl",
+    "InstalledVersion": "7.68.0-1ubuntu2.11",
+    "FixedVersion": "7.68.0-1ubuntu2.19",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2023-28322",
+    "Package": "libcurl3-gnutls",
+    "InstalledVersion": "7.68.0-1ubuntu2.11",
+    "FixedVersion": "7.68.0-1ubuntu2.19",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2023-28322",
+    "Package": "libcurl4",
+    "InstalledVersion": "7.68.0-1ubuntu2.11",
+    "FixedVersion": "7.68.0-1ubuntu2.19",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2023-29007",
+    "Package": "git",
+    "InstalledVersion": "1:2.25.1-1ubuntu3.4",
+    "FixedVersion": "1:2.25.1-1ubuntu3.11",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2023-29007",
+    "Package": "git-man",
+    "InstalledVersion": "1:2.25.1-1ubuntu3.4",
+    "FixedVersion": "1:2.25.1-1ubuntu3.11",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2023-29337",
+    "Package": "NuGet.Commands",
+    "InstalledVersion": "5.11.1-rc.5",
+    "FixedVersion": "6.0.5, 6.2.4, 6.3.3, 6.4.2, 6.5.1, 6.6.1, 5.11.5",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2023-29337",
+    "Package": "NuGet.Common",
+    "InstalledVersion": "5.11.1-rc.5",
+    "FixedVersion": "6.0.5, 6.2.4, 6.3.3, 6.4.2, 6.5.1, 6.6.1, 5.11.5",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2023-29337",
+    "Package": "NuGet.Protocol",
+    "InstalledVersion": "5.11.1-rc.5",
+    "FixedVersion": "6.0.5, 6.2.4, 6.3.3, 6.4.2, 6.5.1, 6.6.1, 5.11.5",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2023-29491",
+    "Package": "libncurses6",
+    "InstalledVersion": "6.2-0ubuntu2",
+    "FixedVersion": "6.2-0ubuntu2.1",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2023-29491",
+    "Package": "libncursesw6",
+    "InstalledVersion": "6.2-0ubuntu2",
+    "FixedVersion": "6.2-0ubuntu2.1",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2023-29491",
+    "Package": "libtinfo6",
+    "InstalledVersion": "6.2-0ubuntu2",
+    "FixedVersion": "6.2-0ubuntu2.1",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2023-29491",
+    "Package": "ncurses-base",
+    "InstalledVersion": "6.2-0ubuntu2",
+    "FixedVersion": "6.2-0ubuntu2.1",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2023-29491",
+    "Package": "ncurses-bin",
+    "InstalledVersion": "6.2-0ubuntu2",
+    "FixedVersion": "6.2-0ubuntu2.1",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2023-2953",
+    "Package": "libldap-2.4-2",
+    "InstalledVersion": "2.4.49+dfsg-2ubuntu1.9",
+    "FixedVersion": "2.4.49+dfsg-2ubuntu1.10",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2023-2953",
+    "Package": "libldap-common",
+    "InstalledVersion": "2.4.49+dfsg-2ubuntu1.9",
+    "FixedVersion": "2.4.49+dfsg-2ubuntu1.10",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2023-31484",
+    "Package": "libperl5.30",
+    "InstalledVersion": "5.30.0-9ubuntu0.2",
+    "FixedVersion": "5.30.0-9ubuntu0.4",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2023-31484",
+    "Package": "perl",
+    "InstalledVersion": "5.30.0-9ubuntu0.2",
+    "FixedVersion": "5.30.0-9ubuntu0.4",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2023-31484",
+    "Package": "perl-base",
+    "InstalledVersion": "5.30.0-9ubuntu0.2",
+    "FixedVersion": "5.30.0-9ubuntu0.4",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2023-31484",
+    "Package": "perl-modules-5.30",
+    "InstalledVersion": "5.30.0-9ubuntu0.2",
+    "FixedVersion": "5.30.0-9ubuntu0.4",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2023-33170",
+    "Package": "Microsoft.AspNetCore.App.Runtime.linux-x64",
+    "InstalledVersion": "5.0.17",
+    "FixedVersion": "6.0.20, 7.0.9",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2023-3446",
+    "Package": "libssl1.1",
+    "InstalledVersion": "1.1.1f-1ubuntu2.13",
+    "FixedVersion": "1.1.1f-1ubuntu2.20",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2023-3446",
+    "Package": "openssl",
+    "InstalledVersion": "1.1.1f-1ubuntu2.13",
+    "FixedVersion": "1.1.1f-1ubuntu2.20",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2023-36054",
+    "Package": "libgssapi-krb5-2",
+    "InstalledVersion": "1.17-6ubuntu4.1",
+    "FixedVersion": "1.17-6ubuntu4.4",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2023-36054",
+    "Package": "libk5crypto3",
+    "InstalledVersion": "1.17-6ubuntu4.1",
+    "FixedVersion": "1.17-6ubuntu4.4",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2023-36054",
+    "Package": "libkrb5-3",
+    "InstalledVersion": "1.17-6ubuntu4.1",
+    "FixedVersion": "1.17-6ubuntu4.4",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2023-36054",
+    "Package": "libkrb5support0",
+    "InstalledVersion": "1.17-6ubuntu4.1",
+    "FixedVersion": "1.17-6ubuntu4.4",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2023-3817",
+    "Package": "libssl1.1",
+    "InstalledVersion": "1.1.1f-1ubuntu2.13",
+    "FixedVersion": "1.1.1f-1ubuntu2.20",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2023-3817",
+    "Package": "openssl",
+    "InstalledVersion": "1.1.1f-1ubuntu2.13",
+    "FixedVersion": "1.1.1f-1ubuntu2.20",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2023-38546",
+    "Package": "curl",
+    "InstalledVersion": "7.68.0-1ubuntu2.11",
+    "FixedVersion": "7.68.0-1ubuntu2.20",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2023-38546",
+    "Package": "libcurl3-gnutls",
+    "InstalledVersion": "7.68.0-1ubuntu2.11",
+    "FixedVersion": "7.68.0-1ubuntu2.20",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2023-38546",
+    "Package": "libcurl4",
+    "InstalledVersion": "7.68.0-1ubuntu2.11",
+    "FixedVersion": "7.68.0-1ubuntu2.20",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2023-39804",
+    "Package": "tar",
+    "InstalledVersion": "1.30+dfsg-7ubuntu0.20.04.2",
+    "FixedVersion": "1.30+dfsg-7ubuntu0.20.04.4",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2023-4016",
+    "Package": "libprocps8",
+    "InstalledVersion": "2:3.3.16-1ubuntu2.3",
+    "FixedVersion": "2:3.3.16-1ubuntu2.4",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2023-4016",
+    "Package": "procps",
+    "InstalledVersion": "2:3.3.16-1ubuntu2.3",
+    "FixedVersion": "2:3.3.16-1ubuntu2.4",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2023-44487",
+    "Package": "libnghttp2-14",
+    "InstalledVersion": "1.40.0-1build1",
+    "FixedVersion": "1.40.0-1ubuntu0.2",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2023-46218",
+    "Package": "curl",
+    "InstalledVersion": "7.68.0-1ubuntu2.11",
+    "FixedVersion": "7.68.0-1ubuntu2.21",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2023-46218",
+    "Package": "libcurl3-gnutls",
+    "InstalledVersion": "7.68.0-1ubuntu2.11",
+    "FixedVersion": "7.68.0-1ubuntu2.21",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2023-46218",
+    "Package": "libcurl4",
+    "InstalledVersion": "7.68.0-1ubuntu2.11",
+    "FixedVersion": "7.68.0-1ubuntu2.21",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2023-4641",
+    "Package": "login",
+    "InstalledVersion": "1:4.8.1-1ubuntu5.20.04.2",
+    "FixedVersion": "1:4.8.1-1ubuntu5.20.04.5",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2023-4641",
+    "Package": "passwd",
+    "InstalledVersion": "1:4.8.1-1ubuntu5.20.04.2",
+    "FixedVersion": "1:4.8.1-1ubuntu5.20.04.5",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2023-47038",
+    "Package": "libperl5.30",
+    "InstalledVersion": "5.30.0-9ubuntu0.2",
+    "FixedVersion": "5.30.0-9ubuntu0.5",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2023-47038",
+    "Package": "perl",
+    "InstalledVersion": "5.30.0-9ubuntu0.2",
+    "FixedVersion": "5.30.0-9ubuntu0.5",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2023-47038",
+    "Package": "perl-base",
+    "InstalledVersion": "5.30.0-9ubuntu0.2",
+    "FixedVersion": "5.30.0-9ubuntu0.5",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2023-47038",
+    "Package": "perl-modules-5.30",
+    "InstalledVersion": "5.30.0-9ubuntu0.2",
+    "FixedVersion": "5.30.0-9ubuntu0.5",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2023-4806",
+    "Package": "libc-bin",
+    "InstalledVersion": "2.31-0ubuntu9.9",
+    "FixedVersion": "2.31-0ubuntu9.14",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2023-4806",
+    "Package": "libc6",
+    "InstalledVersion": "2.31-0ubuntu9.9",
+    "FixedVersion": "2.31-0ubuntu9.14",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2023-4813",
+    "Package": "libc-bin",
+    "InstalledVersion": "2.31-0ubuntu9.9",
+    "FixedVersion": "2.31-0ubuntu9.14",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2023-4813",
+    "Package": "libc6",
+    "InstalledVersion": "2.31-0ubuntu9.9",
+    "FixedVersion": "2.31-0ubuntu9.14",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2023-48795",
+    "Package": "libssh-4",
+    "InstalledVersion": "0.9.3-2ubuntu2.2",
+    "FixedVersion": "0.9.3-2ubuntu2.4",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2023-5678",
+    "Package": "libssl1.1",
+    "InstalledVersion": "1.1.1f-1ubuntu2.13",
+    "FixedVersion": "1.1.1f-1ubuntu2.21",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2023-5678",
+    "Package": "openssl",
+    "InstalledVersion": "1.1.1f-1ubuntu2.13",
+    "FixedVersion": "1.1.1f-1ubuntu2.21",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2023-5981",
+    "Package": "libgnutls30",
+    "InstalledVersion": "3.6.13-2ubuntu1.6",
+    "FixedVersion": "3.6.13-2ubuntu1.9",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2023-6004",
+    "Package": "libssh-4",
+    "InstalledVersion": "0.9.3-2ubuntu2.2",
+    "FixedVersion": "0.9.3-2ubuntu2.5",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2023-6918",
+    "Package": "libssh-4",
+    "InstalledVersion": "0.9.3-2ubuntu2.2",
+    "FixedVersion": "0.9.3-2ubuntu2.5",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2023-7104",
+    "Package": "libsqlite3-0",
+    "InstalledVersion": "3.31.1-4ubuntu0.3",
+    "FixedVersion": "3.31.1-4ubuntu0.6",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2024-0056",
+    "Package": "System.Data.SqlClient",
+    "InstalledVersion": "4.8.3",
+    "FixedVersion": "4.8.6",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2024-0057",
+    "Package": "NuGet.Packaging",
+    "InstalledVersion": "5.11.1-rc.5",
+    "FixedVersion": "5.11.6, 6.0.6, 6.3.4, 6.4.3, 6.6.2, 6.7.1, 6.8.1",
+    "Severity": 4
+   },
+   {
+    "ID": "CVE-2024-0553",
+    "Package": "libgnutls30",
+    "InstalledVersion": "3.6.13-2ubuntu1.6",
+    "FixedVersion": "3.6.13-2ubuntu1.10",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2024-0727",
+    "Package": "libssl1.1",
+    "InstalledVersion": "1.1.1f-1ubuntu2.13",
+    "FixedVersion": "1.1.1f-1ubuntu2.21",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2024-0727",
+    "Package": "openssl",
+    "InstalledVersion": "1.1.1f-1ubuntu2.13",
+    "FixedVersion": "1.1.1f-1ubuntu2.21",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2024-11053",
+    "Package": "curl",
+    "InstalledVersion": "7.68.0-1ubuntu2.11",
+    "FixedVersion": "7.68.0-1ubuntu2.25",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2024-11053",
+    "Package": "libcurl3-gnutls",
+    "InstalledVersion": "7.68.0-1ubuntu2.11",
+    "FixedVersion": "7.68.0-1ubuntu2.25",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2024-11053",
+    "Package": "libcurl4",
+    "InstalledVersion": "7.68.0-1ubuntu2.11",
+    "FixedVersion": "7.68.0-1ubuntu2.25",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2024-12133",
+    "Package": "libtasn1-6",
+    "InstalledVersion": "4.16.0-2",
+    "FixedVersion": "4.16.0-2ubuntu0.1",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2024-12243",
+    "Package": "libgnutls30",
+    "InstalledVersion": "3.6.13-2ubuntu1.6",
+    "FixedVersion": "3.6.13-2ubuntu1.12",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2024-13176",
+    "Package": "libssl1.1",
+    "InstalledVersion": "1.1.1f-1ubuntu2.13",
+    "FixedVersion": "1.1.1f-1ubuntu2.24",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2024-13176",
+    "Package": "openssl",
+    "InstalledVersion": "1.1.1f-1ubuntu2.13",
+    "FixedVersion": "1.1.1f-1ubuntu2.24",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2024-21386",
+    "Package": "Microsoft.AspNetCore.App.Runtime.linux-x64",
+    "InstalledVersion": "5.0.17",
+    "FixedVersion": "6.0.27, 7.0.16, 8.0.2",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2024-21907",
+    "Package": "Newtonsoft.Json",
+    "InstalledVersion": "12.0.3",
+    "FixedVersion": "13.0.1",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2024-22365",
+    "Package": "libpam-modules",
+    "InstalledVersion": "1.3.1-5ubuntu4.3",
+    "FixedVersion": "1.3.1-5ubuntu4.7",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2024-22365",
+    "Package": "libpam-modules-bin",
+    "InstalledVersion": "1.3.1-5ubuntu4.3",
+    "FixedVersion": "1.3.1-5ubuntu4.7",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2024-22365",
+    "Package": "libpam-runtime",
+    "InstalledVersion": "1.3.1-5ubuntu4.3",
+    "FixedVersion": "1.3.1-5ubuntu4.7",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2024-22365",
+    "Package": "libpam0g",
+    "InstalledVersion": "1.3.1-5ubuntu4.3",
+    "FixedVersion": "1.3.1-5ubuntu4.7",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2024-2398",
+    "Package": "curl",
+    "InstalledVersion": "7.68.0-1ubuntu2.11",
+    "FixedVersion": "7.68.0-1ubuntu2.22",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2024-2398",
+    "Package": "libcurl3-gnutls",
+    "InstalledVersion": "7.68.0-1ubuntu2.11",
+    "FixedVersion": "7.68.0-1ubuntu2.22",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2024-2398",
+    "Package": "libcurl4",
+    "InstalledVersion": "7.68.0-1ubuntu2.11",
+    "FixedVersion": "7.68.0-1ubuntu2.22",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2024-2511",
+    "Package": "libssl1.1",
+    "InstalledVersion": "1.1.1f-1ubuntu2.13",
+    "FixedVersion": "1.1.1f-1ubuntu2.23",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2024-2511",
+    "Package": "openssl",
+    "InstalledVersion": "1.1.1f-1ubuntu2.13",
+    "FixedVersion": "1.1.1f-1ubuntu2.23",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2024-26458",
+    "Package": "libgssapi-krb5-2",
+    "InstalledVersion": "1.17-6ubuntu4.1",
+    "FixedVersion": "1.17-6ubuntu4.9",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2024-26458",
+    "Package": "libk5crypto3",
+    "InstalledVersion": "1.17-6ubuntu4.1",
+    "FixedVersion": "1.17-6ubuntu4.9",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2024-26458",
+    "Package": "libkrb5-3",
+    "InstalledVersion": "1.17-6ubuntu4.1",
+    "FixedVersion": "1.17-6ubuntu4.9",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2024-26458",
+    "Package": "libkrb5support0",
+    "InstalledVersion": "1.17-6ubuntu4.1",
+    "FixedVersion": "1.17-6ubuntu4.9",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2024-26461",
+    "Package": "libgssapi-krb5-2",
+    "InstalledVersion": "1.17-6ubuntu4.1",
+    "FixedVersion": "1.17-6ubuntu4.9",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2024-26461",
+    "Package": "libk5crypto3",
+    "InstalledVersion": "1.17-6ubuntu4.1",
+    "FixedVersion": "1.17-6ubuntu4.9",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2024-26461",
+    "Package": "libkrb5-3",
+    "InstalledVersion": "1.17-6ubuntu4.1",
+    "FixedVersion": "1.17-6ubuntu4.9",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2024-26461",
+    "Package": "libkrb5support0",
+    "InstalledVersion": "1.17-6ubuntu4.1",
+    "FixedVersion": "1.17-6ubuntu4.9",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2024-28085",
+    "Package": "bsdutils",
+    "InstalledVersion": "1:2.34-0.1ubuntu9.3",
+    "FixedVersion": "2.34-0.1ubuntu9.6",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2024-28085",
+    "Package": "fdisk",
+    "InstalledVersion": "2.34-0.1ubuntu9.3",
+    "FixedVersion": "2.34-0.1ubuntu9.6",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2024-28085",
+    "Package": "libblkid1",
+    "InstalledVersion": "2.34-0.1ubuntu9.3",
+    "FixedVersion": "2.34-0.1ubuntu9.6",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2024-28085",
+    "Package": "libfdisk1",
+    "InstalledVersion": "2.34-0.1ubuntu9.3",
+    "FixedVersion": "2.34-0.1ubuntu9.6",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2024-28085",
+    "Package": "libmount1",
+    "InstalledVersion": "2.34-0.1ubuntu9.3",
+    "FixedVersion": "2.34-0.1ubuntu9.6",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2024-28085",
+    "Package": "libsmartcols1",
+    "InstalledVersion": "2.34-0.1ubuntu9.3",
+    "FixedVersion": "2.34-0.1ubuntu9.6",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2024-28085",
+    "Package": "libuuid1",
+    "InstalledVersion": "2.34-0.1ubuntu9.3",
+    "FixedVersion": "2.34-0.1ubuntu9.6",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2024-28085",
+    "Package": "mount",
+    "InstalledVersion": "2.34-0.1ubuntu9.3",
+    "FixedVersion": "2.34-0.1ubuntu9.6",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2024-28085",
+    "Package": "util-linux",
+    "InstalledVersion": "2.34-0.1ubuntu9.3",
+    "FixedVersion": "2.34-0.1ubuntu9.6",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2024-28182",
+    "Package": "libnghttp2-14",
+    "InstalledVersion": "1.40.0-1build1",
+    "FixedVersion": "1.40.0-1ubuntu0.3",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2024-28834",
+    "Package": "libgnutls30",
+    "InstalledVersion": "3.6.13-2ubuntu1.6",
+    "FixedVersion": "3.6.13-2ubuntu1.11",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2024-2961",
+    "Package": "libc-bin",
+    "InstalledVersion": "2.31-0ubuntu9.9",
+    "FixedVersion": "2.31-0ubuntu9.15",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2024-2961",
+    "Package": "libc6",
+    "InstalledVersion": "2.31-0ubuntu9.9",
+    "FixedVersion": "2.31-0ubuntu9.15",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2024-32002",
+    "Package": "git",
+    "InstalledVersion": "1:2.25.1-1ubuntu3.4",
+    "FixedVersion": "1:2.25.1-1ubuntu3.13",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2024-32002",
+    "Package": "git-man",
+    "InstalledVersion": "1:2.25.1-1ubuntu3.4",
+    "FixedVersion": "1:2.25.1-1ubuntu3.13",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2024-32004",
+    "Package": "git",
+    "InstalledVersion": "1:2.25.1-1ubuntu3.4",
+    "FixedVersion": "1:2.25.1-1ubuntu3.12",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2024-32004",
+    "Package": "git-man",
+    "InstalledVersion": "1:2.25.1-1ubuntu3.4",
+    "FixedVersion": "1:2.25.1-1ubuntu3.12",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2024-32020",
+    "Package": "git",
+    "InstalledVersion": "1:2.25.1-1ubuntu3.4",
+    "FixedVersion": "1:2.25.1-1ubuntu3.12",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2024-32020",
+    "Package": "git-man",
+    "InstalledVersion": "1:2.25.1-1ubuntu3.4",
+    "FixedVersion": "1:2.25.1-1ubuntu3.12",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2024-32021",
+    "Package": "git",
+    "InstalledVersion": "1:2.25.1-1ubuntu3.4",
+    "FixedVersion": "1:2.25.1-1ubuntu3.12",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2024-32021",
+    "Package": "git-man",
+    "InstalledVersion": "1:2.25.1-1ubuntu3.4",
+    "FixedVersion": "1:2.25.1-1ubuntu3.12",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2024-32465",
+    "Package": "git",
+    "InstalledVersion": "1:2.25.1-1ubuntu3.4",
+    "FixedVersion": "1:2.25.1-1ubuntu3.12",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2024-32465",
+    "Package": "git-man",
+    "InstalledVersion": "1:2.25.1-1ubuntu3.4",
+    "FixedVersion": "1:2.25.1-1ubuntu3.12",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2024-33599",
+    "Package": "libc-bin",
+    "InstalledVersion": "2.31-0ubuntu9.9",
+    "FixedVersion": "2.31-0ubuntu9.16",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2024-33599",
+    "Package": "libc6",
+    "InstalledVersion": "2.31-0ubuntu9.9",
+    "FixedVersion": "2.31-0ubuntu9.16",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2024-33600",
+    "Package": "libc-bin",
+    "InstalledVersion": "2.31-0ubuntu9.9",
+    "FixedVersion": "2.31-0ubuntu9.16",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2024-33600",
+    "Package": "libc6",
+    "InstalledVersion": "2.31-0ubuntu9.9",
+    "FixedVersion": "2.31-0ubuntu9.16",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2024-33601",
+    "Package": "libc-bin",
+    "InstalledVersion": "2.31-0ubuntu9.9",
+    "FixedVersion": "2.31-0ubuntu9.16",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2024-33601",
+    "Package": "libc6",
+    "InstalledVersion": "2.31-0ubuntu9.9",
+    "FixedVersion": "2.31-0ubuntu9.16",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2024-33602",
+    "Package": "libc-bin",
+    "InstalledVersion": "2.31-0ubuntu9.9",
+    "FixedVersion": "2.31-0ubuntu9.16",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2024-33602",
+    "Package": "libc6",
+    "InstalledVersion": "2.31-0ubuntu9.9",
+    "FixedVersion": "2.31-0ubuntu9.16",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2024-3596",
+    "Package": "libgssapi-krb5-2",
+    "InstalledVersion": "1.17-6ubuntu4.1",
+    "FixedVersion": "1.17-6ubuntu4.8",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2024-3596",
+    "Package": "libk5crypto3",
+    "InstalledVersion": "1.17-6ubuntu4.1",
+    "FixedVersion": "1.17-6ubuntu4.8",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2024-3596",
+    "Package": "libkrb5-3",
+    "InstalledVersion": "1.17-6ubuntu4.1",
+    "FixedVersion": "1.17-6ubuntu4.8",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2024-3596",
+    "Package": "libkrb5support0",
+    "InstalledVersion": "1.17-6ubuntu4.1",
+    "FixedVersion": "1.17-6ubuntu4.8",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2024-37370",
+    "Package": "libgssapi-krb5-2",
+    "InstalledVersion": "1.17-6ubuntu4.1",
+    "FixedVersion": "1.17-6ubuntu4.6",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2024-37370",
+    "Package": "libk5crypto3",
+    "InstalledVersion": "1.17-6ubuntu4.1",
+    "FixedVersion": "1.17-6ubuntu4.6",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2024-37370",
+    "Package": "libkrb5-3",
+    "InstalledVersion": "1.17-6ubuntu4.1",
+    "FixedVersion": "1.17-6ubuntu4.6",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2024-37370",
+    "Package": "libkrb5support0",
+    "InstalledVersion": "1.17-6ubuntu4.1",
+    "FixedVersion": "1.17-6ubuntu4.6",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2024-37371",
+    "Package": "libgssapi-krb5-2",
+    "InstalledVersion": "1.17-6ubuntu4.1",
+    "FixedVersion": "1.17-6ubuntu4.6",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2024-37371",
+    "Package": "libk5crypto3",
+    "InstalledVersion": "1.17-6ubuntu4.1",
+    "FixedVersion": "1.17-6ubuntu4.6",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2024-37371",
+    "Package": "libkrb5-3",
+    "InstalledVersion": "1.17-6ubuntu4.1",
+    "FixedVersion": "1.17-6ubuntu4.6",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2024-37371",
+    "Package": "libkrb5support0",
+    "InstalledVersion": "1.17-6ubuntu4.1",
+    "FixedVersion": "1.17-6ubuntu4.6",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2024-38428",
+    "Package": "wget",
+    "InstalledVersion": "1.20.3-1ubuntu2",
+    "FixedVersion": "1.20.3-1ubuntu2.1",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2024-45490",
+    "Package": "libexpat1",
+    "InstalledVersion": "2.2.9-1ubuntu0.4",
+    "FixedVersion": "2.2.9-1ubuntu0.7",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2024-45491",
+    "Package": "libexpat1",
+    "InstalledVersion": "2.2.9-1ubuntu0.4",
+    "FixedVersion": "2.2.9-1ubuntu0.7",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2024-45492",
+    "Package": "libexpat1",
+    "InstalledVersion": "2.2.9-1ubuntu0.4",
+    "FixedVersion": "2.2.9-1ubuntu0.7",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2024-4741",
+    "Package": "libssl1.1",
+    "InstalledVersion": "1.1.1f-1ubuntu2.13",
+    "FixedVersion": "1.1.1f-1ubuntu2.23",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2024-4741",
+    "Package": "openssl",
+    "InstalledVersion": "1.1.1f-1ubuntu2.13",
+    "FixedVersion": "1.1.1f-1ubuntu2.23",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2024-50349",
+    "Package": "git",
+    "InstalledVersion": "1:2.25.1-1ubuntu3.4",
+    "FixedVersion": "1:2.25.1-1ubuntu3.14",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2024-50349",
+    "Package": "git-man",
+    "InstalledVersion": "1:2.25.1-1ubuntu3.4",
+    "FixedVersion": "1:2.25.1-1ubuntu3.14",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2024-50602",
+    "Package": "libexpat1",
+    "InstalledVersion": "2.2.9-1ubuntu0.4",
+    "FixedVersion": "2.2.9-1ubuntu0.8",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2024-52006",
+    "Package": "git",
+    "InstalledVersion": "1:2.25.1-1ubuntu3.4",
+    "FixedVersion": "1:2.25.1-1ubuntu3.14",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2024-52006",
+    "Package": "git-man",
+    "InstalledVersion": "1:2.25.1-1ubuntu3.4",
+    "FixedVersion": "1:2.25.1-1ubuntu3.14",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2024-5535",
+    "Package": "libssl1.1",
+    "InstalledVersion": "1.1.1f-1ubuntu2.13",
+    "FixedVersion": "1.1.1f-1ubuntu2.23",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2024-5535",
+    "Package": "openssl",
+    "InstalledVersion": "1.1.1f-1ubuntu2.13",
+    "FixedVersion": "1.1.1f-1ubuntu2.23",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2024-7264",
+    "Package": "curl",
+    "InstalledVersion": "7.68.0-1ubuntu2.11",
+    "FixedVersion": "7.68.0-1ubuntu2.23",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2024-7264",
+    "Package": "libcurl3-gnutls",
+    "InstalledVersion": "7.68.0-1ubuntu2.11",
+    "FixedVersion": "7.68.0-1ubuntu2.23",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2024-7264",
+    "Package": "libcurl4",
+    "InstalledVersion": "7.68.0-1ubuntu2.11",
+    "FixedVersion": "7.68.0-1ubuntu2.23",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2024-8096",
+    "Package": "curl",
+    "InstalledVersion": "7.68.0-1ubuntu2.11",
+    "FixedVersion": "7.68.0-1ubuntu2.24",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2024-8096",
+    "Package": "libcurl3-gnutls",
+    "InstalledVersion": "7.68.0-1ubuntu2.11",
+    "FixedVersion": "7.68.0-1ubuntu2.24",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2024-8096",
+    "Package": "libcurl4",
+    "InstalledVersion": "7.68.0-1ubuntu2.11",
+    "FixedVersion": "7.68.0-1ubuntu2.24",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2024-9143",
+    "Package": "libssl1.1",
+    "InstalledVersion": "1.1.1f-1ubuntu2.13",
+    "FixedVersion": "1.1.1f-1ubuntu2.24",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2024-9143",
+    "Package": "openssl",
+    "InstalledVersion": "1.1.1f-1ubuntu2.13",
+    "FixedVersion": "1.1.1f-1ubuntu2.24",
+    "Severity": 1
+   },
+   {
+    "ID": "CVE-2025-0395",
+    "Package": "libc-bin",
+    "InstalledVersion": "2.31-0ubuntu9.9",
+    "FixedVersion": "2.31-0ubuntu9.17",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2025-0395",
+    "Package": "libc6",
+    "InstalledVersion": "2.31-0ubuntu9.9",
+    "FixedVersion": "2.31-0ubuntu9.17",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2025-24528",
+    "Package": "libgssapi-krb5-2",
+    "InstalledVersion": "1.17-6ubuntu4.1",
+    "FixedVersion": "1.17-6ubuntu4.9",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2025-24528",
+    "Package": "libk5crypto3",
+    "InstalledVersion": "1.17-6ubuntu4.1",
+    "FixedVersion": "1.17-6ubuntu4.9",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2025-24528",
+    "Package": "libkrb5-3",
+    "InstalledVersion": "1.17-6ubuntu4.1",
+    "FixedVersion": "1.17-6ubuntu4.9",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2025-24528",
+    "Package": "libkrb5support0",
+    "InstalledVersion": "1.17-6ubuntu4.1",
+    "FixedVersion": "1.17-6ubuntu4.9",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2025-26646",
+    "Package": "Microsoft.Build.Tasks.Core",
+    "InstalledVersion": "16.6.0",
+    "FixedVersion": "15.9.30, 16.11.6, 17.8.29, 17.10.29, 17.12.36, 17.13.26, 17.14.8",
+    "Severity": 3
+   },
+   {
+    "ID": "CVE-2025-29088",
+    "Package": "libsqlite3-0",
+    "InstalledVersion": "3.31.1-4ubuntu0.3",
+    "FixedVersion": "3.31.1-4ubuntu0.7",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2025-30258",
+    "Package": "gpgv",
+    "InstalledVersion": "2.2.19-3ubuntu2.1",
+    "FixedVersion": "2.2.19-3ubuntu2.4",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2025-3576",
+    "Package": "libgssapi-krb5-2",
+    "InstalledVersion": "1.17-6ubuntu4.1",
+    "FixedVersion": "1.17-6ubuntu4.11",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2025-3576",
+    "Package": "libk5crypto3",
+    "InstalledVersion": "1.17-6ubuntu4.1",
+    "FixedVersion": "1.17-6ubuntu4.11",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2025-3576",
+    "Package": "libkrb5-3",
+    "InstalledVersion": "1.17-6ubuntu4.1",
+    "FixedVersion": "1.17-6ubuntu4.11",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2025-3576",
+    "Package": "libkrb5support0",
+    "InstalledVersion": "1.17-6ubuntu4.1",
+    "FixedVersion": "1.17-6ubuntu4.11",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2025-4802",
+    "Package": "libc-bin",
+    "InstalledVersion": "2.31-0ubuntu9.9",
+    "FixedVersion": "2.31-0ubuntu9.18",
+    "Severity": 2
+   },
+   {
+    "ID": "CVE-2025-4802",
+    "Package": "libc6",
+    "InstalledVersion": "2.31-0ubuntu9.9",
+    "FixedVersion": "2.31-0ubuntu9.18",
+    "Severity": 2
+   },
+   {
+    "ID": "GHSA-g4vj-cjjj-v7hg",
+    "Package": "NuGet.Packaging",
+    "InstalledVersion": "5.11.1-rc.5",
+    "FixedVersion": "4.9.7, 5.11.7, 6.8.2, 6.11.2, 6.12.5, 6.14.3, 7.0.3, 7.3.1",
+    "Severity": 1
+   },
+   {
+    "ID": "GHSA-g4vj-cjjj-v7hg",
+    "Package": "NuGet.Protocol",
+    "InstalledVersion": "5.11.1-rc.5",
+    "FixedVersion": "4.9.7, 5.11.7, 6.8.2, 6.11.2, 6.12.5, 6.14.3, 7.0.3, 7.3.1",
+    "Severity": 1
+   }
+  ]
+ },
+ "OS": "ubuntu 20.04",
+ "EOSL": true,
+ "Packages": [
+  {
+   "name": "adduser",
+   "version": "3.118ubuntu2",
+   "source": "adduser"
+  },
+  {
+   "name": "apt",
+   "version": "2.0.8",
+   "source": "apt"
+  },
+  {
+   "name": "base-files",
+   "version": "11ubuntu5.5",
+   "source": "base-files"
+  },
+  {
+   "name": "base-passwd",
+   "version": "3.5.47",
+   "source": "base-passwd"
+  },
+  {
+   "name": "bash",
+   "version": "5.0-6ubuntu1.2",
+   "source": "bash"
+  },
+  {
+   "name": "bsdutils",
+   "version": "1:2.34-0.1ubuntu9.3",
+   "source": "util-linux"
+  },
+  {
+   "name": "bzip2",
+   "version": "1.0.8-2",
+   "source": "bzip2"
+  },
+  {
+   "name": "ca-certificates",
+   "version": "20210119~20.04.2",
+   "source": "ca-certificates"
+  },
+  {
+   "name": "coreutils",
+   "version": "8.30-3ubuntu2",
+   "source": "coreutils"
+  },
+  {
+   "name": "curl",
+   "version": "7.68.0-1ubuntu2.11",
+   "source": "curl"
+  },
+  {
+   "name": "dash",
+   "version": "0.5.10.2-6",
+   "source": "dash"
+  },
+  {
+   "name": "debconf",
+   "version": "1.5.73",
+   "source": "debconf"
+  },
+  {
+   "name": "debianutils",
+   "version": "4.9.1",
+   "source": "debianutils"
+  },
+  {
+   "name": "diffutils",
+   "version": "1:3.7-3",
+   "source": "diffutils"
+  },
+  {
+   "name": "dpkg",
+   "version": "1.19.7ubuntu3.2",
+   "source": "dpkg"
+  },
+  {
+   "name": "e2fsprogs",
+   "version": "1.45.5-2ubuntu1",
+   "source": "e2fsprogs"
+  },
+  {
+   "name": "fdisk",
+   "version": "2.34-0.1ubuntu9.3",
+   "source": "util-linux"
+  },
+  {
+   "name": "findutils",
+   "version": "4.7.0-1ubuntu1",
+   "source": "findutils"
+  },
+  {
+   "name": "gcc-10-base",
+   "version": "10.3.0-1ubuntu1~20.04",
+   "source": "gcc-10"
+  },
+  {
+   "name": "git",
+   "version": "1:2.25.1-1ubuntu3.4",
+   "source": "git"
+  },
+  {
+   "name": "git-man",
+   "version": "1:2.25.1-1ubuntu3.4",
+   "source": "git"
+  },
+  {
+   "name": "gpgv",
+   "version": "2.2.19-3ubuntu2.1",
+   "source": "gnupg2"
+  },
+  {
+   "name": "grep",
+   "version": "3.4-1",
+   "source": "grep"
+  },
+  {
+   "name": "gzip",
+   "version": "1.10-0ubuntu4.1",
+   "source": "gzip"
+  },
+  {
+   "name": "hostname",
+   "version": "3.23",
+   "source": "hostname"
+  },
+  {
+   "name": "init-system-helpers",
+   "version": "1.57",
+   "source": "init-system-helpers"
+  },
+  {
+   "name": "libacl1",
+   "version": "2.2.53-6",
+   "source": "acl"
+  },
+  {
+   "name": "libapt-pkg6.0",
+   "version": "2.0.8",
+   "source": "apt"
+  },
+  {
+   "name": "libasn1-8-heimdal",
+   "version": "7.7.0+dfsg-1ubuntu1",
+   "source": "heimdal"
+  },
+  {
+   "name": "libattr1",
+   "version": "1:2.4.48-5",
+   "source": "attr"
+  },
+  {
+   "name": "libaudit-common",
+   "version": "1:2.8.5-2ubuntu6",
+   "source": "audit"
+  },
+  {
+   "name": "libaudit1",
+   "version": "1:2.8.5-2ubuntu6",
+   "source": "audit"
+  },
+  {
+   "name": "libblkid1",
+   "version": "2.34-0.1ubuntu9.3",
+   "source": "util-linux"
+  },
+  {
+   "name": "libbrotli1",
+   "version": "1.0.7-6ubuntu0.1",
+   "source": "brotli"
+  },
+  {
+   "name": "libbz2-1.0",
+   "version": "1.0.8-2",
+   "source": "bzip2"
+  },
+  {
+   "name": "libc-bin",
+   "version": "2.31-0ubuntu9.9",
+   "source": "glibc"
+  },
+  {
+   "name": "libc6",
+   "version": "2.31-0ubuntu9.9",
+   "source": "glibc"
+  },
+  {
+   "name": "libcap-ng0",
+   "version": "0.7.9-2.1build1",
+   "source": "libcap-ng"
+  },
+  {
+   "name": "libcom-err2",
+   "version": "1.45.5-2ubuntu1",
+   "source": "e2fsprogs"
+  },
+  {
+   "name": "libcrypt1",
+   "version": "1:4.4.10-10ubuntu4",
+   "source": "libxcrypt"
+  },
+  {
+   "name": "libcurl3-gnutls",
+   "version": "7.68.0-1ubuntu2.11",
+   "source": "curl"
+  },
+  {
+   "name": "libcurl4",
+   "version": "7.68.0-1ubuntu2.11",
+   "source": "curl"
+  },
+  {
+   "name": "libdb5.3",
+   "version": "5.3.28+dfsg1-0.6ubuntu2",
+   "source": "db5.3"
+  },
+  {
+   "name": "libdebconfclient0",
+   "version": "0.251ubuntu1",
+   "source": "cdebconf"
+  },
+  {
+   "name": "liberror-perl",
+   "version": "0.17029-1",
+   "source": "liberror-perl"
+  },
+  {
+   "name": "libexpat1",
+   "version": "2.2.9-1ubuntu0.4",
+   "source": "expat"
+  },
+  {
+   "name": "libext2fs2",
+   "version": "1.45.5-2ubuntu1",
+   "source": "e2fsprogs"
+  },
+  {
+   "name": "libfdisk1",
+   "version": "2.34-0.1ubuntu9.3",
+   "source": "util-linux"
+  },
+  {
+   "name": "libffi7",
+   "version": "3.3-4",
+   "source": "libffi"
+  },
+  {
+   "name": "libgcc-s1",
+   "version": "10.3.0-1ubuntu1~20.04",
+   "source": "gcc-10"
+  },
+  {
+   "name": "libgcc1",
+   "version": "1:10.3.0-1ubuntu1~20.04",
+   "source": "gcc-10"
+  },
+  {
+   "name": "libgcrypt20",
+   "version": "1.8.5-5ubuntu1.1",
+   "source": "libgcrypt20"
+  },
+  {
+   "name": "libgdbm-compat4",
+   "version": "1.18.1-5",
+   "source": "gdbm"
+  },
+  {
+   "name": "libgdbm6",
+   "version": "1.18.1-5",
+   "source": "gdbm"
+  },
+  {
+   "name": "libgmp10",
+   "version": "2:6.2.0+dfsg-4",
+   "source": "gmp"
+  },
+  {
+   "name": "libgnutls30",
+   "version": "3.6.13-2ubuntu1.6",
+   "source": "gnutls28"
+  },
+  {
+   "name": "libgpg-error0",
+   "version": "1.37-1",
+   "source": "libgpg-error"
+  },
+  {
+   "name": "libgssapi-krb5-2",
+   "version": "1.17-6ubuntu4.1",
+   "source": "krb5"
+  },
+  {
+   "name": "libgssapi3-heimdal",
+   "version": "7.7.0+dfsg-1ubuntu1",
+   "source": "heimdal"
+  },
+  {
+   "name": "libhcrypto4-heimdal",
+   "version": "7.7.0+dfsg-1ubuntu1",
+   "source": "heimdal"
+  },
+  {
+   "name": "libheimbase1-heimdal",
+   "version": "7.7.0+dfsg-1ubuntu1",
+   "source": "heimdal"
+  },
+  {
+   "name": "libheimntlm0-heimdal",
+   "version": "7.7.0+dfsg-1ubuntu1",
+   "source": "heimdal"
+  },
+  {
+   "name": "libhogweed5",
+   "version": "3.5.1+really3.5.1-2ubuntu0.2",
+   "source": "nettle"
+  },
+  {
+   "name": "libhx509-5-heimdal",
+   "version": "7.7.0+dfsg-1ubuntu1",
+   "source": "heimdal"
+  },
+  {
+   "name": "libicu66",
+   "version": "66.1-2ubuntu2.1",
+   "source": "icu"
+  },
+  {
+   "name": "libidn2-0",
+   "version": "2.2.0-2",
+   "source": "libidn2"
+  },
+  {
+   "name": "libk5crypto3",
+   "version": "1.17-6ubuntu4.1",
+   "source": "krb5"
+  },
+  {
+   "name": "libkeyutils1",
+   "version": "1.6-6ubuntu1.1",
+   "source": "keyutils"
+  },
+  {
+   "name": "libkrb5-26-heimdal",
+   "version": "7.7.0+dfsg-1ubuntu1",
+   "source": "heimdal"
+  },
+  {
+   "name": "libkrb5-3",
+   "version": "1.17-6ubuntu4.1",
+   "source": "krb5"
+  },
+  {
+   "name": "libkrb5support0",
+   "version": "1.17-6ubuntu4.1",
+   "source": "krb5"
+  },
+  {
+   "name": "libldap-2.4-2",
+   "version": "2.4.49+dfsg-2ubuntu1.9",
+   "source": "openldap"
+  },
+  {
+   "name": "libldap-common",
+   "version": "2.4.49+dfsg-2ubuntu1.9",
+   "source": "openldap"
+  },
+  {
+   "name": "liblz4-1",
+   "version": "1.9.2-2ubuntu0.20.04.1",
+   "source": "lz4"
+  },
+  {
+   "name": "liblzma5",
+   "version": "5.2.4-1ubuntu1.1",
+   "source": "xz-utils"
+  },
+  {
+   "name": "libmount1",
+   "version": "2.34-0.1ubuntu9.3",
+   "source": "util-linux"
+  },
+  {
+   "name": "libncurses6",
+   "version": "6.2-0ubuntu2",
+   "source": "ncurses"
+  },
+  {
+   "name": "libncursesw6",
+   "version": "6.2-0ubuntu2",
+   "source": "ncurses"
+  },
+  {
+   "name": "libnettle7",
+   "version": "3.5.1+really3.5.1-2ubuntu0.2",
+   "source": "nettle"
+  },
+  {
+   "name": "libnghttp2-14",
+   "version": "1.40.0-1build1",
+   "source": "nghttp2"
+  },
+  {
+   "name": "libp11-kit0",
+   "version": "0.23.20-1ubuntu0.1",
+   "source": "p11-kit"
+  },
+  {
+   "name": "libpam-modules",
+   "version": "1.3.1-5ubuntu4.3",
+   "source": "pam"
+  },
+  {
+   "name": "libpam-modules-bin",
+   "version": "1.3.1-5ubuntu4.3",
+   "source": "pam"
+  },
+  {
+   "name": "libpam-runtime",
+   "version": "1.3.1-5ubuntu4.3",
+   "source": "pam"
+  },
+  {
+   "name": "libpam0g",
+   "version": "1.3.1-5ubuntu4.3",
+   "source": "pam"
+  },
+  {
+   "name": "libpcre2-8-0",
+   "version": "10.34-7",
+   "source": "pcre2"
+  },
+  {
+   "name": "libpcre3",
+   "version": "2:8.39-12ubuntu0.1",
+   "source": "pcre3"
+  },
+  {
+   "name": "libperl5.30",
+   "version": "5.30.0-9ubuntu0.2",
+   "source": "perl"
+  },
+  {
+   "name": "libprocps8",
+   "version": "2:3.3.16-1ubuntu2.3",
+   "source": "procps"
+  },
+  {
+   "name": "libpsl5",
+   "version": "0.21.0-1ubuntu1",
+   "source": "libpsl"
+  },
+  {
+   "name": "libroken18-heimdal",
+   "version": "7.7.0+dfsg-1ubuntu1",
+   "source": "heimdal"
+  },
+  {
+   "name": "librtmp1",
+   "version": "2.4+20151223.gitfa8646d.1-2build1",
+   "source": "rtmpdump"
+  },
+  {
+   "name": "libsasl2-2",
+   "version": "2.1.27+dfsg-2ubuntu0.1",
+   "source": "cyrus-sasl2"
+  },
+  {
+   "name": "libsasl2-modules-db",
+   "version": "2.1.27+dfsg-2ubuntu0.1",
+   "source": "cyrus-sasl2"
+  },
+  {
+   "name": "libseccomp2",
+   "version": "2.5.1-1ubuntu1~20.04.2",
+   "source": "libseccomp"
+  },
+  {
+   "name": "libselinux1",
+   "version": "3.0-1build2",
+   "source": "libselinux"
+  },
+  {
+   "name": "libsemanage-common",
+   "version": "3.0-1build2",
+   "source": "libsemanage"
+  },
+  {
+   "name": "libsemanage1",
+   "version": "3.0-1build2",
+   "source": "libsemanage"
+  },
+  {
+   "name": "libsepol1",
+   "version": "3.0-1ubuntu0.1",
+   "source": "libsepol"
+  },
+  {
+   "name": "libsmartcols1",
+   "version": "2.34-0.1ubuntu9.3",
+   "source": "util-linux"
+  },
+  {
+   "name": "libsqlite3-0",
+   "version": "3.31.1-4ubuntu0.3",
+   "source": "sqlite3"
+  },
+  {
+   "name": "libss2",
+   "version": "1.45.5-2ubuntu1",
+   "source": "e2fsprogs"
+  },
+  {
+   "name": "libssh-4",
+   "version": "0.9.3-2ubuntu2.2",
+   "source": "libssh"
+  },
+  {
+   "name": "libssl1.1",
+   "version": "1.1.1f-1ubuntu2.13",
+   "source": "openssl"
+  },
+  {
+   "name": "libstdc++6",
+   "version": "10.3.0-1ubuntu1~20.04",
+   "source": "gcc-10"
+  },
+  {
+   "name": "libsystemd0",
+   "version": "245.4-4ubuntu3.17",
+   "source": "systemd"
+  },
+  {
+   "name": "libtasn1-6",
+   "version": "4.16.0-2",
+   "source": "libtasn1-6"
+  },
+  {
+   "name": "libtinfo6",
+   "version": "6.2-0ubuntu2",
+   "source": "ncurses"
+  },
+  {
+   "name": "libudev1",
+   "version": "245.4-4ubuntu3.17",
+   "source": "systemd"
+  },
+  {
+   "name": "libunistring2",
+   "version": "0.9.10-2",
+   "source": "libunistring"
+  },
+  {
+   "name": "libuuid1",
+   "version": "2.34-0.1ubuntu9.3",
+   "source": "util-linux"
+  },
+  {
+   "name": "libwind0-heimdal",
+   "version": "7.7.0+dfsg-1ubuntu1",
+   "source": "heimdal"
+  },
+  {
+   "name": "libzstd1",
+   "version": "1.4.4+dfsg-3ubuntu0.1",
+   "source": "libzstd"
+  },
+  {
+   "name": "login",
+   "version": "1:4.8.1-1ubuntu5.20.04.2",
+   "source": "shadow"
+  },
+  {
+   "name": "logsave",
+   "version": "1.45.5-2ubuntu1",
+   "source": "e2fsprogs"
+  },
+  {
+   "name": "lsb-base",
+   "version": "11.1.0ubuntu2",
+   "source": "lsb"
+  },
+  {
+   "name": "mawk",
+   "version": "1.3.4.20200120-2",
+   "source": "mawk"
+  },
+  {
+   "name": "mount",
+   "version": "2.34-0.1ubuntu9.3",
+   "source": "util-linux"
+  },
+  {
+   "name": "ncurses-base",
+   "version": "6.2-0ubuntu2",
+   "source": "ncurses"
+  },
+  {
+   "name": "ncurses-bin",
+   "version": "6.2-0ubuntu2",
+   "source": "ncurses"
+  },
+  {
+   "name": "openssl",
+   "version": "1.1.1f-1ubuntu2.13",
+   "source": "openssl"
+  },
+  {
+   "name": "passwd",
+   "version": "1:4.8.1-1ubuntu5.20.04.2",
+   "source": "shadow"
+  },
+  {
+   "name": "perl",
+   "version": "5.30.0-9ubuntu0.2",
+   "source": "perl"
+  },
+  {
+   "name": "perl-base",
+   "version": "5.30.0-9ubuntu0.2",
+   "source": "perl"
+  },
+  {
+   "name": "perl-modules-5.30",
+   "version": "5.30.0-9ubuntu0.2",
+   "source": "perl"
+  },
+  {
+   "name": "procps",
+   "version": "2:3.3.16-1ubuntu2.3",
+   "source": "procps"
+  },
+  {
+   "name": "sed",
+   "version": "4.7-1",
+   "source": "sed"
+  },
+  {
+   "name": "sensible-utils",
+   "version": "0.0.12+nmu1",
+   "source": "sensible-utils"
+  },
+  {
+   "name": "sysvinit-utils",
+   "version": "2.96-2.1ubuntu1",
+   "source": "sysvinit"
+  },
+  {
+   "name": "tar",
+   "version": "1.30+dfsg-7ubuntu0.20.04.2",
+   "source": "tar"
+  },
+  {
+   "name": "tzdata",
+   "version": "2022a-0ubuntu0.20.04",
+   "source": "tzdata"
+  },
+  {
+   "name": "ubuntu-keyring",
+   "version": "2020.02.11.4",
+   "source": "ubuntu-keyring"
+  },
+  {
+   "name": "util-linux",
+   "version": "2.34-0.1ubuntu9.3",
+   "source": "util-linux"
+  },
+  {
+   "name": "wget",
+   "version": "1.20.3-1ubuntu2",
+   "source": "wget"
+  },
+  {
+   "name": "zlib1g",
+   "version": "1:1.2.11.dfsg-2ubuntu1.3",
+   "source": "zlib"
+  },
+  {
+   "name": "Binaron.Serializer.Benchmark",
+   "version": "1.0.0"
+  },
+  {
+   "name": "Binaron.Serializer",
+   "version": "3.0.0"
+  },
+  {
+   "name": "BenchmarkDotNet",
+   "version": "0.12.1"
+  },
+  {
+   "name": "Newtonsoft.Json",
+   "version": "12.0.3"
+  },
+  {
+   "name": "BenchmarkDotNet.Annotations",
+   "version": "0.12.1"
+  },
+  {
+   "name": "CommandLineParser",
+   "version": "2.4.3"
+  },
+  {
+   "name": "Iced",
+   "version": "1.4.0"
+  },
+  {
+   "name": "Microsoft.CodeAnalysis.CSharp",
+   "version": "2.10.0"
+  },
+  {
+   "name": "Microsoft.CodeAnalysis.Common",
+   "version": "2.10.0"
+  },
+  {
+   "name": "Microsoft.Diagnostics.NETCore.Client",
+   "version": "0.2.61701"
+  },
+  {
+   "name": "Microsoft.Diagnostics.Runtime",
+   "version": "1.1.57604"
+  },
+  {
+   "name": "Microsoft.Diagnostics.Tracing.TraceEvent",
+   "version": "2.0.49"
+  },
+  {
+   "name": "Microsoft.DotNet.PlatformAbstractions",
+   "version": "2.1.0"
+  },
+  {
+   "name": "Perfolizer",
+   "version": "0.2.1"
+  },
+  {
+   "name": "System.CodeDom",
+   "version": "4.5.0"
+  },
+  {
+   "name": "System.Management",
+   "version": "4.5.0"
+  },
+  {
+   "name": "Binaron.Serializer.Benchmark",
+   "version": "1.0.0"
+  },
+  {
+   "name": "Binaron.Serializer",
+   "version": "3.0.0"
+  },
+  {
+   "name": "BenchmarkDotNet",
+   "version": "0.12.1"
+  },
+  {
+   "name": "Newtonsoft.Json",
+   "version": "12.0.3"
+  },
+  {
+   "name": "BenchmarkDotNet.Annotations",
+   "version": "0.12.1"
+  },
+  {
+   "name": "CommandLineParser",
+   "version": "2.4.3"
+  },
+  {
+   "name": "Iced",
+   "version": "1.4.0"
+  },
+  {
+   "name": "Microsoft.CodeAnalysis.CSharp",
+   "version": "2.10.0"
+  },
+  {
+   "name": "Microsoft.CodeAnalysis.Common",
+   "version": "2.10.0"
+  },
+  {
+   "name": "Microsoft.Diagnostics.NETCore.Client",
+   "version": "0.2.61701"
+  },
+  {
+   "name": "Microsoft.Diagnostics.Runtime",
+   "version": "1.1.57604"
+  },
+  {
+   "name": "Microsoft.Diagnostics.Tracing.TraceEvent",
+   "version": "2.0.49"
+  },
+  {
+   "name": "Microsoft.DotNet.PlatformAbstractions",
+   "version": "2.1.0"
+  },
+  {
+   "name": "Perfolizer",
+   "version": "0.2.1"
+  },
+  {
+   "name": "System.CodeDom",
+   "version": "4.5.0"
+  },
+  {
+   "name": "System.Management",
+   "version": "4.5.0"
+  },
+  {
+   "name": "Binaron.Serializer.Tests",
+   "version": "1.0.0"
+  },
+  {
+   "name": "Binaron.Serializer",
+   "version": "3.0.0"
+  },
+  {
+   "name": "Microsoft.Extensions.DependencyInjection",
+   "version": "5.0.0"
+  },
+  {
+   "name": "NUnit",
+   "version": "3.12.0"
+  },
+  {
+   "name": "Microsoft.CodeCoverage",
+   "version": "16.8.0"
+  },
+  {
+   "name": "Microsoft.DotNet.InternalAbstractions",
+   "version": "1.0.0"
+  },
+  {
+   "name": "Microsoft.Extensions.DependencyInjection.Abstractions",
+   "version": "5.0.0"
+  },
+  {
+   "name": "Microsoft.TestPlatform.ObjectModel",
+   "version": "16.8.0"
+  },
+  {
+   "name": "Microsoft.TestPlatform.TestHost",
+   "version": "16.8.0"
+  },
+  {
+   "name": "Newtonsoft.Json",
+   "version": "9.0.1"
+  },
+  {
+   "name": "NuGet.Frameworks",
+   "version": "5.0.0"
+  },
+  {
+   "name": "System.Xml.XPath.XmlDocument",
+   "version": "4.3.0"
+  },
+  {
+   "name": "Binaron.Serializer.Tests",
+   "version": "1.0.0"
+  },
+  {
+   "name": "Binaron.Serializer",
+   "version": "3.0.0"
+  },
+  {
+   "name": "Microsoft.Extensions.DependencyInjection",
+   "version": "5.0.0"
+  },
+  {
+   "name": "NUnit",
+   "version": "3.12.0"
+  },
+  {
+   "name": "Microsoft.CodeCoverage",
+   "version": "16.8.0"
+  },
+  {
+   "name": "Microsoft.DotNet.InternalAbstractions",
+   "version": "1.0.0"
+  },
+  {
+   "name": "Microsoft.Extensions.DependencyInjection.Abstractions",
+   "version": "5.0.0"
+  },
+  {
+   "name": "Microsoft.TestPlatform.ObjectModel",
+   "version": "16.8.0"
+  },
+  {
+   "name": "Microsoft.TestPlatform.TestHost",
+   "version": "16.8.0"
+  },
+  {
+   "name": "Newtonsoft.Json",
+   "version": "9.0.1"
+  },
+  {
+   "name": "NuGet.Frameworks",
+   "version": "5.0.0"
+  },
+  {
+   "name": "System.Xml.XPath.XmlDocument",
+   "version": "4.3.0"
+  },
+  {
+   "name": "Binaron.Serializer",
+   "version": "3.0.0"
+  },
+  {
+   "name": "Binaron.Serializer",
+   "version": "3.0.0"
+  },
+  {
+   "name": "Binaron.Serializer",
+   "version": "3.0.0"
+  },
+  {
+   "name": "JetBrains.Annotations",
+   "version": "2019.1.1"
+  },
+  {
+   "name": "JetBrains.Annotations",
+   "version": "2019.1.1"
+  },
+  {
+   "name": "testhost",
+   "version": "16.8.0"
+  },
+  {
+   "name": "Microsoft.TestPlatform.CommunicationUtilities",
+   "version": "16.8.0"
+  },
+  {
+   "name": "Microsoft.TestPlatform.CoreUtilities",
+   "version": "16.8.0"
+  },
+  {
+   "name": "Microsoft.TestPlatform.CrossPlatEngine",
+   "version": "16.8.0"
+  },
+  {
+   "name": "Microsoft.TestPlatform.ObjectModel",
+   "version": "16.8.0"
+  },
+  {
+   "name": "Microsoft.TestPlatform.PlatformAbstractions",
+   "version": "16.8.0"
+  },
+  {
+   "name": "Microsoft.TestPlatform.Utilities",
+   "version": "16.8.0"
+  },
+  {
+   "name": "Microsoft.VisualStudio.TestPlatform.Common",
+   "version": "16.8.0"
+  },
+  {
+   "name": "Newtonsoft.Json",
+   "version": "9.0.1"
+  },
+  {
+   "name": "NuGet.Frameworks",
+   "version": "5.0.0"
+  },
+  {
+   "name": "dotnet-dev-certs",
+   "version": "5.0.17-servicing.22215.7"
+  },
+  {
+   "name": "dotnet-user-secrets",
+   "version": "5.0.17-servicing.22215.7"
+  },
+  {
+   "name": "Microsoft.Extensions.Configuration.UserSecrets",
+   "version": "5.0.0"
+  },
+  {
+   "name": "Newtonsoft.Json",
+   "version": "12.0.2"
+  },
+  {
+   "name": "Microsoft.Extensions.Configuration",
+   "version": "5.0.0"
+  },
+  {
+   "name": "Microsoft.Extensions.Configuration.Abstractions",
+   "version": "5.0.0"
+  },
+  {
+   "name": "Microsoft.Extensions.Configuration.FileExtensions",
+   "version": "5.0.0"
+  },
+  {
+   "name": "Microsoft.Extensions.Configuration.Json",
+   "version": "5.0.0"
+  },
+  {
+   "name": "Microsoft.Extensions.FileProviders.Abstractions",
+   "version": "5.0.0"
+  },
+  {
+   "name": "Microsoft.Extensions.FileProviders.Physical",
+   "version": "5.0.0"
+  },
+  {
+   "name": "Microsoft.Extensions.FileSystemGlobbing",
+   "version": "5.0.0"
+  },
+  {
+   "name": "Microsoft.Extensions.Primitives",
+   "version": "5.0.0"
+  },
+  {
+   "name": "dotnet-watch",
+   "version": "5.0.408-servicing.22219.17"
+  },
+  {
+   "name": "Microsoft.DotNet.Cli.Utils",
+   "version": "5.0.408-servicing.22219.17"
+  },
+  {
+   "name": "System.CommandLine",
+   "version": "2.0.0-beta1.20574.7"
+  },
+  {
+   "name": "Microsoft.Build",
+   "version": "16.11.2"
+  },
+  {
+   "name": "Microsoft.Build.Framework",
+   "version": "16.11.2"
+  },
+  {
+   "name": "Microsoft.Build.Utilities.Core",
+   "version": "16.11.2"
+  },
+  {
+   "name": "Microsoft.Extensions.DependencyModel",
+   "version": "5.0.0"
+  },
+  {
+   "name": "Microsoft.NET.StringTools",
+   "version": "1.0.0"
+  },
+  {
+   "name": "Newtonsoft.Json",
+   "version": "9.0.1"
+  },
+  {
+   "name": "NuGet.Common",
+   "version": "5.11.1-rc.5"
+  },
+  {
+   "name": "NuGet.Configuration",
+   "version": "5.11.1-rc.5"
+  },
+  {
+   "name": "NuGet.DependencyResolver.Core",
+   "version": "5.11.1-rc.5"
+  },
+  {
+   "name": "NuGet.Frameworks",
+   "version": "5.11.1-rc.5"
+  },
+  {
+   "name": "NuGet.LibraryModel",
+   "version": "5.11.1-rc.5"
+  },
+  {
+   "name": "NuGet.Packaging",
+   "version": "5.11.1-rc.5"
+  },
+  {
+   "name": "NuGet.Packaging.Core",
+   "version": "5.11.1-rc.5"
+  },
+  {
+   "name": "NuGet.ProjectModel",
+   "version": "5.11.1-rc.5"
+  },
+  {
+   "name": "NuGet.Protocol",
+   "version": "5.11.1-rc.5"
+  },
+  {
+   "name": "NuGet.Versioning",
+   "version": "5.11.1-rc.5"
+  },
+  {
+   "name": "System.Configuration.ConfigurationManager",
+   "version": "4.7.0"
+  },
+  {
+   "name": "System.Security.Cryptography.ProtectedData",
+   "version": "4.7.0"
+  },
+  {
+   "name": "tool_fsc",
+   "version": "5.0.408-servicing.22219.17"
+  },
+  {
+   "name": "Microsoft.Build.Framework",
+   "version": "16.6.0"
+  },
+  {
+   "name": "Microsoft.Build.Tasks.Core",
+   "version": "16.6.0"
+  },
+  {
+   "name": "Microsoft.Build.Utilities.Core",
+   "version": "16.6.0"
+  },
+  {
+   "name": "Microsoft.FSharp.Compiler",
+   "version": "11.4.2-beta.21514.6"
+  },
+  {
+   "name": "Microsoft.Win32.SystemEvents",
+   "version": "4.7.0"
+  },
+  {
+   "name": "System.CodeDom",
+   "version": "4.4.0"
+  },
+  {
+   "name": "System.Drawing.Common",
+   "version": "4.7.0"
+  },
+  {
+   "name": "System.Resources.Extensions",
+   "version": "4.6.0"
+  },
+  {
+   "name": "System.Security.Permissions",
+   "version": "4.7.0"
+  },
+  {
+   "name": "System.Windows.Extensions",
+   "version": "4.7.0"
+  },
+  {
+   "name": "tool_fsc",
+   "version": "5.0.408-servicing.22219.17"
+  },
+  {
+   "name": "Microsoft.Build.Framework",
+   "version": "16.6.0"
+  },
+  {
+   "name": "Microsoft.Build.Tasks.Core",
+   "version": "16.6.0"
+  },
+  {
+   "name": "Microsoft.Build.Utilities.Core",
+   "version": "16.6.0"
+  },
+  {
+   "name": "Microsoft.FSharp.Compiler",
+   "version": "11.4.2-beta.21514.6"
+  },
+  {
+   "name": "Microsoft.Win32.SystemEvents",
+   "version": "4.7.0"
+  },
+  {
+   "name": "System.CodeDom",
+   "version": "4.4.0"
+  },
+  {
+   "name": "System.Drawing.Common",
+   "version": "4.7.0"
+  },
+  {
+   "name": "System.Resources.Extensions",
+   "version": "4.6.0"
+  },
+  {
+   "name": "System.Security.Permissions",
+   "version": "4.7.0"
+  },
+  {
+   "name": "System.Windows.Extensions",
+   "version": "4.7.0"
+  },
+  {
+   "name": "MSBuild.deps.json",
+   "version": "5.0.408-servicing.22219.17"
+  },
+  {
+   "name": "Microsoft.DotNet.Cli",
+   "version": "5.0.408-servicing.22219.17"
+  },
+  {
+   "name": "Microsoft.DotNet.Cli.Sln.Internal",
+   "version": "5.0.408-servicing.22219.17"
+  },
+  {
+   "name": "Microsoft.DotNet.Cli.Utils",
+   "version": "5.0.408-servicing.22219.17"
+  },
+  {
+   "name": "Microsoft.DotNet.Configurer",
+   "version": "5.0.408-servicing.22219.17"
+  },
+  {
+   "name": "Microsoft.DotNet.InternalAbstractions",
+   "version": "5.0.408-servicing.22219.17"
+  },
+  {
+   "name": "Microsoft.NET.Sdk.WorkloadMSBuildSdkResolver",
+   "version": "5.0.408-servicing.22219.17"
+  },
+  {
+   "name": "Microsoft.NET.Sdk.WorkloadManifestReader",
+   "version": "5.0.408-servicing.22219.17"
+  },
+  {
+   "name": "microsoft.dotnet.templateLocator",
+   "version": "5.0.408-servicing.22219.17"
+  },
+  {
+   "name": "tool_msbuild",
+   "version": "5.0.408-servicing.22219.17"
+  },
+  {
+   "name": "tool_nuget",
+   "version": "5.0.408-servicing.22219.17"
+  },
+  {
+   "name": "Microsoft.Build.NuGetSdkResolver",
+   "version": "5.11.1-rc.5"
+  },
+  {
+   "name": "Microsoft.TestPlatform.Build",
+   "version": "16.11.0"
+  },
+  {
+   "name": "NuGet.Build.Tasks",
+   "version": "5.11.1-rc.5"
+  },
+  {
+   "name": "NuGet.Build.Tasks.Console",
+   "version": "5.11.1-rc.5"
+  },
+  {
+   "name": "NuGet.ProjectModel",
+   "version": "5.11.1-rc.5"
+  },
+  {
+   "name": "System.CodeDom",
+   "version": "5.0.0"
+  },
+  {
+   "name": "System.Resources.Extensions",
+   "version": "5.0.0"
+  },
+  {
+   "name": "System.Security.Cryptography.ProtectedData",
+   "version": "5.0.0-preview.7.20307.4"
+  },
+  {
+   "name": "Microsoft.ApplicationInsights",
+   "version": "2.0.0"
+  },
+  {
+   "name": "Microsoft.AspNetCore.DeveloperCertificates.XPlat",
+   "version": "5.0.17-servicing.22215.7"
+  },
+  {
+   "name": "Microsoft.Build",
+   "version": "16.11.2"
+  },
+  {
+   "name": "Microsoft.Build.Framework",
+   "version": "16.11.2"
+  },
+  {
+   "name": "Microsoft.Build.Tasks.Core",
+   "version": "16.11.2"
+  },
+  {
+   "name": "Microsoft.Build.Utilities.Core",
+   "version": "16.11.2"
+  },
+  {
+   "name": "Microsoft.DotNet.Cli.CommandLine",
+   "version": "1.0.0-preview.19208.1"
+  },
+  {
+   "name": "Microsoft.Extensions.CommandLineUtils",
+   "version": "1.0.1"
+  },
+  {
+   "name": "Microsoft.Extensions.DependencyModel",
+   "version": "5.0.0"
+  },
+  {
+   "name": "Microsoft.NET.HostModel",
+   "version": "5.0.17-servicing.22213.14"
+  },
+  {
+   "name": "Microsoft.NET.StringTools",
+   "version": "1.0.0"
+  },
+  {
+   "name": "Microsoft.TemplateEngine.Abstractions",
+   "version": "5.0.403"
+  },
+  {
+   "name": "Microsoft.TemplateEngine.Cli",
+   "version": "5.0.403-servicing.21505.5"
+  },
+  {
+   "name": "Microsoft.TemplateEngine.Core",
+   "version": "5.0.403"
+  },
+  {
+   "name": "Microsoft.TemplateEngine.Core.Contracts",
+   "version": "5.0.403"
+  },
+  {
+   "name": "Microsoft.TemplateEngine.Edge",
+   "version": "5.0.403"
+  },
+  {
+   "name": "Microsoft.TemplateEngine.Orchestrator.RunnableProjects",
+   "version": "5.0.403"
+  },
+  {
+   "name": "Microsoft.TemplateEngine.Utils",
+   "version": "5.0.403"
+  },
+  {
+   "name": "Microsoft.TemplateSearch.Common",
+   "version": "5.0.403"
+  },
+  {
+   "name": "Microsoft.Win32.SystemEvents",
+   "version": "4.7.0"
+  },
+  {
+   "name": "Newtonsoft.Json",
+   "version": "11.0.1"
+  },
+  {
+   "name": "NuGet.CommandLine.XPlat",
+   "version": "5.11.1-rc.5"
+  },
+  {
+   "name": "NuGet.Commands",
+   "version": "5.11.1-rc.5"
+  },
+  {
+   "name": "NuGet.Common",
+   "version": "5.11.1-rc.5"
+  },
+  {
+   "name": "NuGet.Configuration",
+   "version": "5.11.1-rc.5"
+  },
+  {
+   "name": "NuGet.Credentials",
+   "version": "5.11.1-rc.5"
+  },
+  {
+   "name": "NuGet.DependencyResolver.Core",
+   "version": "5.11.1-rc.5"
+  },
+  {
+   "name": "NuGet.Frameworks",
+   "version": "5.11.1-rc.5"
+  },
+  {
+   "name": "NuGet.LibraryModel",
+   "version": "5.11.1-rc.5"
+  },
+  {
+   "name": "NuGet.Packaging",
+   "version": "5.11.1-rc.5"
+  },
+  {
+   "name": "NuGet.Packaging.Core",
+   "version": "5.11.1-rc.5"
+  },
+  {
+   "name": "NuGet.Protocol",
+   "version": "5.11.1-rc.5"
+  },
+  {
+   "name": "NuGet.Versioning",
+   "version": "5.11.1-rc.5"
+  },
+  {
+   "name": "System.Configuration.ConfigurationManager",
+   "version": "4.7.0"
+  },
+  {
+   "name": "System.Drawing.Common",
+   "version": "4.7.0"
+  },
+  {
+   "name": "System.Security.Cryptography.Pkcs",
+   "version": "5.0.0"
+  },
+  {
+   "name": "System.Security.Cryptography.Xml",
+   "version": "4.7.0"
+  },
+  {
+   "name": "System.Security.Permissions",
+   "version": "4.7.0"
+  },
+  {
+   "name": "System.Windows.Extensions",
+   "version": "4.7.0"
+  },
+  {
+   "name": "Microsoft.TestPlatform.PlatformAbstractions",
+   "version": "16.11.0"
+  },
+  {
+   "name": "Microsoft.VisualStudio.TestPlatform.ObjectModel",
+   "version": "16.11.0"
+  },
+  {
+   "name": "Microsoft.TestPlatform.CoreUtilities",
+   "version": "16.11.0"
+  },
+  {
+   "name": "Microsoft.TestPlatform.PlatformAbstractions",
+   "version": "16.11.0"
+  },
+  {
+   "name": "NuGet.Frameworks",
+   "version": "5.0.0"
+  },
+  {
+   "name": "NuGet.CommandLine.XPlat.deps.json",
+   "version": "5.0.408-servicing.22219.17"
+  },
+  {
+   "name": "Microsoft.DotNet.Cli",
+   "version": "5.0.408-servicing.22219.17"
+  },
+  {
+   "name": "Microsoft.DotNet.Cli.Sln.Internal",
+   "version": "5.0.408-servicing.22219.17"
+  },
+  {
+   "name": "Microsoft.DotNet.Cli.Utils",
+   "version": "5.0.408-servicing.22219.17"
+  },
+  {
+   "name": "Microsoft.DotNet.Configurer",
+   "version": "5.0.408-servicing.22219.17"
+  },
+  {
+   "name": "Microsoft.DotNet.InternalAbstractions",
+   "version": "5.0.408-servicing.22219.17"
+  },
+  {
+   "name": "Microsoft.NET.Sdk.WorkloadMSBuildSdkResolver",
+   "version": "5.0.408-servicing.22219.17"
+  },
+  {
+   "name": "Microsoft.NET.Sdk.WorkloadManifestReader",
+   "version": "5.0.408-servicing.22219.17"
+  },
+  {
+   "name": "microsoft.dotnet.templateLocator",
+   "version": "5.0.408-servicing.22219.17"
+  },
+  {
+   "name": "tool_msbuild",
+   "version": "5.0.408-servicing.22219.17"
+  },
+  {
+   "name": "tool_nuget",
+   "version": "5.0.408-servicing.22219.17"
+  },
+  {
+   "name": "Microsoft.Build.NuGetSdkResolver",
+   "version": "5.11.1-rc.5"
+  },
+  {
+   "name": "Microsoft.TestPlatform.Build",
+   "version": "16.11.0"
+  },
+  {
+   "name": "NuGet.Build.Tasks",
+   "version": "5.11.1-rc.5"
+  },
+  {
+   "name": "NuGet.Build.Tasks.Console",
+   "version": "5.11.1-rc.5"
+  },
+  {
+   "name": "NuGet.ProjectModel",
+   "version": "5.11.1-rc.5"
+  },
+  {
+   "name": "System.CodeDom",
+   "version": "5.0.0"
+  },
+  {
+   "name": "System.Resources.Extensions",
+   "version": "5.0.0"
+  },
+  {
+   "name": "System.Security.Cryptography.ProtectedData",
+   "version": "5.0.0-preview.7.20307.4"
+  },
+  {
+   "name": "Microsoft.ApplicationInsights",
+   "version": "2.0.0"
+  },
+  {
+   "name": "Microsoft.AspNetCore.DeveloperCertificates.XPlat",
+   "version": "5.0.17-servicing.22215.7"
+  },
+  {
+   "name": "Microsoft.Build",
+   "version": "16.11.2"
+  },
+  {
+   "name": "Microsoft.Build.Framework",
+   "version": "16.11.2"
+  },
+  {
+   "name": "Microsoft.Build.Tasks.Core",
+   "version": "16.11.2"
+  },
+  {
+   "name": "Microsoft.Build.Utilities.Core",
+   "version": "16.11.2"
+  },
+  {
+   "name": "Microsoft.DotNet.Cli.CommandLine",
+   "version": "1.0.0-preview.19208.1"
+  },
+  {
+   "name": "Microsoft.Extensions.CommandLineUtils",
+   "version": "1.0.1"
+  },
+  {
+   "name": "Microsoft.Extensions.DependencyModel",
+   "version": "5.0.0"
+  },
+  {
+   "name": "Microsoft.NET.HostModel",
+   "version": "5.0.17-servicing.22213.14"
+  },
+  {
+   "name": "Microsoft.NET.StringTools",
+   "version": "1.0.0"
+  },
+  {
+   "name": "Microsoft.TemplateEngine.Abstractions",
+   "version": "5.0.403"
+  },
+  {
+   "name": "Microsoft.TemplateEngine.Cli",
+   "version": "5.0.403-servicing.21505.5"
+  },
+  {
+   "name": "Microsoft.TemplateEngine.Core",
+   "version": "5.0.403"
+  },
+  {
+   "name": "Microsoft.TemplateEngine.Core.Contracts",
+   "version": "5.0.403"
+  },
+  {
+   "name": "Microsoft.TemplateEngine.Edge",
+   "version": "5.0.403"
+  },
+  {
+   "name": "Microsoft.TemplateEngine.Orchestrator.RunnableProjects",
+   "version": "5.0.403"
+  },
+  {
+   "name": "Microsoft.TemplateEngine.Utils",
+   "version": "5.0.403"
+  },
+  {
+   "name": "Microsoft.TemplateSearch.Common",
+   "version": "5.0.403"
+  },
+  {
+   "name": "Microsoft.Win32.SystemEvents",
+   "version": "4.7.0"
+  },
+  {
+   "name": "Newtonsoft.Json",
+   "version": "11.0.1"
+  },
+  {
+   "name": "NuGet.CommandLine.XPlat",
+   "version": "5.11.1-rc.5"
+  },
+  {
+   "name": "NuGet.Commands",
+   "version": "5.11.1-rc.5"
+  },
+  {
+   "name": "NuGet.Common",
+   "version": "5.11.1-rc.5"
+  },
+  {
+   "name": "NuGet.Configuration",
+   "version": "5.11.1-rc.5"
+  },
+  {
+   "name": "NuGet.Credentials",
+   "version": "5.11.1-rc.5"
+  },
+  {
+   "name": "NuGet.DependencyResolver.Core",
+   "version": "5.11.1-rc.5"
+  },
+  {
+   "name": "NuGet.Frameworks",
+   "version": "5.11.1-rc.5"
+  },
+  {
+   "name": "NuGet.LibraryModel",
+   "version": "5.11.1-rc.5"
+  },
+  {
+   "name": "NuGet.Packaging",
+   "version": "5.11.1-rc.5"
+  },
+  {
+   "name": "NuGet.Packaging.Core",
+   "version": "5.11.1-rc.5"
+  },
+  {
+   "name": "NuGet.Protocol",
+   "version": "5.11.1-rc.5"
+  },
+  {
+   "name": "NuGet.Versioning",
+   "version": "5.11.1-rc.5"
+  },
+  {
+   "name": "System.Configuration.ConfigurationManager",
+   "version": "4.7.0"
+  },
+  {
+   "name": "System.Drawing.Common",
+   "version": "4.7.0"
+  },
+  {
+   "name": "System.Security.Cryptography.Pkcs",
+   "version": "5.0.0"
+  },
+  {
+   "name": "System.Security.Cryptography.Xml",
+   "version": "4.7.0"
+  },
+  {
+   "name": "System.Security.Permissions",
+   "version": "4.7.0"
+  },
+  {
+   "name": "System.Windows.Extensions",
+   "version": "4.7.0"
+  },
+  {
+   "name": "VBCSCompiler",
+   "version": "3.11.0-4.22157.17"
+  },
+  {
+   "name": "Microsoft.CodeAnalysis.CSharp",
+   "version": "3.11.0-4.22157.17"
+  },
+  {
+   "name": "Microsoft.CodeAnalysis.Common",
+   "version": "3.11.0-4.22157.17"
+  },
+  {
+   "name": "Microsoft.CodeAnalysis.VisualBasic",
+   "version": "3.11.0-4.22157.17"
+  },
+  {
+   "name": "System.Collections.Immutable",
+   "version": "5.0.0"
+  },
+  {
+   "name": "System.Reflection.Metadata",
+   "version": "5.0.0"
+  },
+  {
+   "name": "System.Runtime.CompilerServices.Unsafe",
+   "version": "5.0.0"
+  },
+  {
+   "name": "csc",
+   "version": "3.11.0-4.22157.17"
+  },
+  {
+   "name": "Microsoft.CodeAnalysis.CSharp",
+   "version": "3.11.0-4.22157.17"
+  },
+  {
+   "name": "Microsoft.CodeAnalysis.Common",
+   "version": "3.11.0-4.22157.17"
+  },
+  {
+   "name": "System.Collections.Immutable",
+   "version": "5.0.0"
+  },
+  {
+   "name": "System.Reflection.Metadata",
+   "version": "5.0.0"
+  },
+  {
+   "name": "System.Runtime.CompilerServices.Unsafe",
+   "version": "5.0.0"
+  },
+  {
+   "name": "vbc",
+   "version": "3.11.0-4.22157.17"
+  },
+  {
+   "name": "Microsoft.CodeAnalysis.Common",
+   "version": "3.11.0-4.22157.17"
+  },
+  {
+   "name": "Microsoft.CodeAnalysis.VisualBasic",
+   "version": "3.11.0-4.22157.17"
+  },
+  {
+   "name": "System.Collections.Immutable",
+   "version": "5.0.0"
+  },
+  {
+   "name": "System.Reflection.Metadata",
+   "version": "5.0.0"
+  },
+  {
+   "name": "System.Runtime.CompilerServices.Unsafe",
+   "version": "5.0.0"
+  },
+  {
+   "name": "ILLink.Tasks",
+   "version": "5.0.0-rtm.21519.5"
+  },
+  {
+   "name": "Microsoft.NET.ILLink",
+   "version": "5.0.0-rtm.21519.5"
+  },
+  {
+   "name": "Mono.Cecil",
+   "version": "0.11.2"
+  },
+  {
+   "name": "Mono.Cecil.Pdb",
+   "version": "0.11.2"
+  },
+  {
+   "name": "illink",
+   "version": "5.0.0-rtm.21519.5"
+  },
+  {
+   "name": "Mono.Cecil",
+   "version": "0.11.2"
+  },
+  {
+   "name": "Mono.Cecil.Pdb",
+   "version": "0.11.2"
+  },
+  {
+   "name": "Microsoft.NET.Sdk.BlazorWebAssembly.Tools",
+   "version": "5.0.17-servicing.22215.7"
+  },
+  {
+   "name": "Microsoft.NET.Sdk.BlazorWebAssembly.Tools",
+   "version": "5.0.17-servicing.22215.7"
+  },
+  {
+   "name": "Microsoft.NET.Sdk.BlazorWebAssembly",
+   "version": "5.0.17-servicing.22215.7"
+  },
+  {
+   "name": "Microsoft.Build.Framework",
+   "version": "15.8.166"
+  },
+  {
+   "name": "Microsoft.Build.Utilities.Core",
+   "version": "15.8.166"
+  },
+  {
+   "name": "Microsoft.NET.Sdk.BlazorWebAssembly.Tools",
+   "version": "5.0.17-servicing.22215.7"
+  },
+  {
+   "name": "rzc",
+   "version": "5.0.17-servicing.22215.7"
+  },
+  {
+   "name": "Microsoft.AspNetCore.Razor.Language",
+   "version": "5.0.17"
+  },
+  {
+   "name": "Microsoft.CodeAnalysis.Razor",
+   "version": "5.0.17"
+  },
+  {
+   "name": "Microsoft.Css.Parser",
+   "version": "1.0.0-20200708.1"
+  },
+  {
+   "name": "Newtonsoft.Json",
+   "version": "12.0.2"
+  },
+  {
+   "name": "Microsoft.CodeAnalysis.CSharp",
+   "version": "3.8.0"
+  },
+  {
+   "name": "Microsoft.CodeAnalysis.Common",
+   "version": "3.8.0"
+  },
+  {
+   "name": "datacollector",
+   "version": "16.11.0"
+  },
+  {
+   "name": "Microsoft.TestPlatform.CommunicationUtilities",
+   "version": "16.11.0"
+  },
+  {
+   "name": "Microsoft.TestPlatform.CoreUtilities",
+   "version": "16.11.0"
+  },
+  {
+   "name": "Microsoft.TestPlatform.CrossPlatEngine",
+   "version": "16.11.0"
+  },
+  {
+   "name": "Microsoft.TestPlatform.ObjectModel",
+   "version": "16.11.0"
+  },
+  {
+   "name": "Microsoft.TestPlatform.PlatformAbstractions",
+   "version": "16.11.0"
+  },
+  {
+   "name": "Microsoft.TestPlatform.Utilities",
+   "version": "16.11.0"
+  },
+  {
+   "name": "Microsoft.VisualStudio.TestPlatform.Common",
+   "version": "16.11.0"
+  },
+  {
+   "name": "Newtonsoft.Json",
+   "version": "9.0.1"
+  },
+  {
+   "name": "NuGet.Frameworks",
+   "version": "5.0.0"
+  },
+  {
+   "name": "dotnet-watch",
+   "version": "5.0.408-servicing.22219.17"
+  },
+  {
+   "name": "Microsoft.DotNet.Cli.Utils",
+   "version": "5.0.408-servicing.22219.17"
+  },
+  {
+   "name": "System.CommandLine",
+   "version": "2.0.0-beta1.20574.7"
+  },
+  {
+   "name": "Microsoft.Build",
+   "version": "16.11.2"
+  },
+  {
+   "name": "Microsoft.Build.Framework",
+   "version": "16.11.2"
+  },
+  {
+   "name": "Microsoft.Build.Utilities.Core",
+   "version": "16.11.2"
+  },
+  {
+   "name": "Microsoft.Extensions.DependencyModel",
+   "version": "5.0.0"
+  },
+  {
+   "name": "Microsoft.NET.StringTools",
+   "version": "1.0.0"
+  },
+  {
+   "name": "Newtonsoft.Json",
+   "version": "9.0.1"
+  },
+  {
+   "name": "NuGet.Common",
+   "version": "5.11.1-rc.5"
+  },
+  {
+   "name": "NuGet.Configuration",
+   "version": "5.11.1-rc.5"
+  },
+  {
+   "name": "NuGet.DependencyResolver.Core",
+   "version": "5.11.1-rc.5"
+  },
+  {
+   "name": "NuGet.Frameworks",
+   "version": "5.11.1-rc.5"
+  },
+  {
+   "name": "NuGet.LibraryModel",
+   "version": "5.11.1-rc.5"
+  },
+  {
+   "name": "NuGet.Packaging",
+   "version": "5.11.1-rc.5"
+  },
+  {
+   "name": "NuGet.Packaging.Core",
+   "version": "5.11.1-rc.5"
+  },
+  {
+   "name": "NuGet.ProjectModel",
+   "version": "5.11.1-rc.5"
+  },
+  {
+   "name": "NuGet.Protocol",
+   "version": "5.11.1-rc.5"
+  },
+  {
+   "name": "NuGet.Versioning",
+   "version": "5.11.1-rc.5"
+  },
+  {
+   "name": "System.Configuration.ConfigurationManager",
+   "version": "4.7.0"
+  },
+  {
+   "name": "System.Security.Cryptography.ProtectedData",
+   "version": "4.7.0"
+  },
+  {
+   "name": "dotnet.deps.json",
+   "version": "5.0.408-servicing.22219.17"
+  },
+  {
+   "name": "Microsoft.DotNet.Cli",
+   "version": "5.0.408-servicing.22219.17"
+  },
+  {
+   "name": "Microsoft.DotNet.Cli.Sln.Internal",
+   "version": "5.0.408-servicing.22219.17"
+  },
+  {
+   "name": "Microsoft.DotNet.Cli.Utils",
+   "version": "5.0.408-servicing.22219.17"
+  },
+  {
+   "name": "Microsoft.DotNet.Configurer",
+   "version": "5.0.408-servicing.22219.17"
+  },
+  {
+   "name": "Microsoft.DotNet.InternalAbstractions",
+   "version": "5.0.408-servicing.22219.17"
+  },
+  {
+   "name": "Microsoft.NET.Sdk.WorkloadMSBuildSdkResolver",
+   "version": "5.0.408-servicing.22219.17"
+  },
+  {
+   "name": "Microsoft.NET.Sdk.WorkloadManifestReader",
+   "version": "5.0.408-servicing.22219.17"
+  },
+  {
+   "name": "microsoft.dotnet.templateLocator",
+   "version": "5.0.408-servicing.22219.17"
+  },
+  {
+   "name": "tool_msbuild",
+   "version": "5.0.408-servicing.22219.17"
+  },
+  {
+   "name": "tool_nuget",
+   "version": "5.0.408-servicing.22219.17"
+  },
+  {
+   "name": "Microsoft.Build.NuGetSdkResolver",
+   "version": "5.11.1-rc.5"
+  },
+  {
+   "name": "Microsoft.TestPlatform.Build",
+   "version": "16.11.0"
+  },
+  {
+   "name": "NuGet.Build.Tasks",
+   "version": "5.11.1-rc.5"
+  },
+  {
+   "name": "NuGet.Build.Tasks.Console",
+   "version": "5.11.1-rc.5"
+  },
+  {
+   "name": "NuGet.ProjectModel",
+   "version": "5.11.1-rc.5"
+  },
+  {
+   "name": "System.CodeDom",
+   "version": "5.0.0"
+  },
+  {
+   "name": "System.Resources.Extensions",
+   "version": "5.0.0"
+  },
+  {
+   "name": "System.Security.Cryptography.ProtectedData",
+   "version": "5.0.0-preview.7.20307.4"
+  },
+  {
+   "name": "Microsoft.ApplicationInsights",
+   "version": "2.0.0"
+  },
+  {
+   "name": "Microsoft.AspNetCore.DeveloperCertificates.XPlat",
+   "version": "5.0.17-servicing.22215.7"
+  },
+  {
+   "name": "Microsoft.Build",
+   "version": "16.11.2"
+  },
+  {
+   "name": "Microsoft.Build.Framework",
+   "version": "16.11.2"
+  },
+  {
+   "name": "Microsoft.Build.Tasks.Core",
+   "version": "16.11.2"
+  },
+  {
+   "name": "Microsoft.Build.Utilities.Core",
+   "version": "16.11.2"
+  },
+  {
+   "name": "Microsoft.DotNet.Cli.CommandLine",
+   "version": "1.0.0-preview.19208.1"
+  },
+  {
+   "name": "Microsoft.Extensions.CommandLineUtils",
+   "version": "1.0.1"
+  },
+  {
+   "name": "Microsoft.Extensions.DependencyModel",
+   "version": "5.0.0"
+  },
+  {
+   "name": "Microsoft.NET.HostModel",
+   "version": "5.0.17-servicing.22213.14"
+  },
+  {
+   "name": "Microsoft.NET.StringTools",
+   "version": "1.0.0"
+  },
+  {
+   "name": "Microsoft.TemplateEngine.Abstractions",
+   "version": "5.0.403"
+  },
+  {
+   "name": "Microsoft.TemplateEngine.Cli",
+   "version": "5.0.403-servicing.21505.5"
+  },
+  {
+   "name": "Microsoft.TemplateEngine.Core",
+   "version": "5.0.403"
+  },
+  {
+   "name": "Microsoft.TemplateEngine.Core.Contracts",
+   "version": "5.0.403"
+  },
+  {
+   "name": "Microsoft.TemplateEngine.Edge",
+   "version": "5.0.403"
+  },
+  {
+   "name": "Microsoft.TemplateEngine.Orchestrator.RunnableProjects",
+   "version": "5.0.403"
+  },
+  {
+   "name": "Microsoft.TemplateEngine.Utils",
+   "version": "5.0.403"
+  },
+  {
+   "name": "Microsoft.TemplateSearch.Common",
+   "version": "5.0.403"
+  },
+  {
+   "name": "Microsoft.Win32.SystemEvents",
+   "version": "4.7.0"
+  },
+  {
+   "name": "Newtonsoft.Json",
+   "version": "11.0.1"
+  },
+  {
+   "name": "NuGet.CommandLine.XPlat",
+   "version": "5.11.1-rc.5"
+  },
+  {
+   "name": "NuGet.Commands",
+   "version": "5.11.1-rc.5"
+  },
+  {
+   "name": "NuGet.Common",
+   "version": "5.11.1-rc.5"
+  },
+  {
+   "name": "NuGet.Configuration",
+   "version": "5.11.1-rc.5"
+  },
+  {
+   "name": "NuGet.Credentials",
+   "version": "5.11.1-rc.5"
+  },
+  {
+   "name": "NuGet.DependencyResolver.Core",
+   "version": "5.11.1-rc.5"
+  },
+  {
+   "name": "NuGet.Frameworks",
+   "version": "5.11.1-rc.5"
+  },
+  {
+   "name": "NuGet.LibraryModel",
+   "version": "5.11.1-rc.5"
+  },
+  {
+   "name": "NuGet.Packaging",
+   "version": "5.11.1-rc.5"
+  },
+  {
+   "name": "NuGet.Packaging.Core",
+   "version": "5.11.1-rc.5"
+  },
+  {
+   "name": "NuGet.Protocol",
+   "version": "5.11.1-rc.5"
+  },
+  {
+   "name": "NuGet.Versioning",
+   "version": "5.11.1-rc.5"
+  },
+  {
+   "name": "System.Configuration.ConfigurationManager",
+   "version": "4.7.0"
+  },
+  {
+   "name": "System.Drawing.Common",
+   "version": "4.7.0"
+  },
+  {
+   "name": "System.Security.Cryptography.Pkcs",
+   "version": "5.0.0"
+  },
+  {
+   "name": "System.Security.Cryptography.Xml",
+   "version": "4.7.0"
+  },
+  {
+   "name": "System.Security.Permissions",
+   "version": "4.7.0"
+  },
+  {
+   "name": "System.Windows.Extensions",
+   "version": "4.7.0"
+  },
+  {
+   "name": "package",
+   "version": "16.11.0"
+  },
+  {
+   "name": "Microsoft.TestPlatform.CommunicationUtilities",
+   "version": "16.11.0"
+  },
+  {
+   "name": "Microsoft.TestPlatform.CoreUtilities",
+   "version": "16.11.0"
+  },
+  {
+   "name": "Microsoft.TestPlatform.CrossPlatEngine",
+   "version": "16.11.0"
+  },
+  {
+   "name": "Microsoft.TestPlatform.ObjectModel",
+   "version": "16.11.0"
+  },
+  {
+   "name": "Microsoft.TestPlatform.PlatformAbstractions",
+   "version": "16.11.0"
+  },
+  {
+   "name": "Microsoft.TestPlatform.TestHostRuntimeProvider",
+   "version": "16.11.0"
+  },
+  {
+   "name": "Microsoft.TestPlatform.Utilities",
+   "version": "16.11.0"
+  },
+  {
+   "name": "Microsoft.TestPlatform.VsTestConsole.TranslationLayer",
+   "version": "16.11.0"
+  },
+  {
+   "name": "Microsoft.VisualStudio.TestPlatform.Client",
+   "version": "16.11.0"
+  },
+  {
+   "name": "Microsoft.VisualStudio.TestPlatform.Common",
+   "version": "16.11.0"
+  },
+  {
+   "name": "Microsoft.VisualStudio.TestPlatform.Extensions.Html.TestLogger",
+   "version": "16.11.0"
+  },
+  {
+   "name": "Microsoft.VisualStudio.TestPlatform.Extensions.Trx.TestLogger",
+   "version": "16.11.0"
+  },
+  {
+   "name": "vstest.console",
+   "version": "16.11.0"
+  },
+  {
+   "name": "Microsoft.Extensions.DependencyModel",
+   "version": "3.0.0-preview4-27615-11"
+  },
+  {
+   "name": "Microsoft.Extensions.FileSystemGlobbing",
+   "version": "1.1.1"
+  },
+  {
+   "name": "Newtonsoft.Json",
+   "version": "9.0.1"
+  },
+  {
+   "name": "NuGet.Frameworks",
+   "version": "5.0.0"
+  },
+  {
+   "name": "System.Runtime.CompilerServices.Unsafe",
+   "version": "4.5.2"
+  },
+  {
+   "name": "vstest.console",
+   "version": "16.11.0"
+  },
+  {
+   "name": "Microsoft.TestPlatform.CommunicationUtilities",
+   "version": "16.11.0"
+  },
+  {
+   "name": "Microsoft.TestPlatform.CoreUtilities",
+   "version": "16.11.0"
+  },
+  {
+   "name": "Microsoft.TestPlatform.CrossPlatEngine",
+   "version": "16.11.0"
+  },
+  {
+   "name": "Microsoft.TestPlatform.ObjectModel",
+   "version": "16.11.0"
+  },
+  {
+   "name": "Microsoft.TestPlatform.PlatformAbstractions",
+   "version": "16.11.0"
+  },
+  {
+   "name": "Microsoft.TestPlatform.Utilities",
+   "version": "16.11.0"
+  },
+  {
+   "name": "Microsoft.VisualStudio.TestPlatform.Client",
+   "version": "16.11.0"
+  },
+  {
+   "name": "Microsoft.VisualStudio.TestPlatform.Common",
+   "version": "16.11.0"
+  },
+  {
+   "name": "Microsoft.Extensions.FileSystemGlobbing",
+   "version": "1.1.1"
+  },
+  {
+   "name": "Newtonsoft.Json",
+   "version": "9.0.1"
+  },
+  {
+   "name": "NuGet.Frameworks",
+   "version": "5.0.0"
+  },
+  {
+   "name": "Microsoft.AspNetCore.App.Runtime.linux-x64",
+   "version": "5.0.17"
+  },
+  {
+   "name": "runtime.linux-x64.Microsoft.NETCore.App",
+   "version": "5.0.17-servicing.22213.14"
+  },
+  {
+   "name": "runtime.linux-x64.Microsoft.NETCore.DotNetHostPolicy",
+   "version": "5.0.17"
+  },
+  {
+   "name": "Markdig.Signed",
+   "version": ""
+  },
+  {
+   "name": "Microsoft.ApplicationInsights",
+   "version": ""
+  },
+  {
+   "name": "Microsoft.CSharp",
+   "version": ""
+  },
+  {
+   "name": "Microsoft.CodeAnalysis.Analyzers",
+   "version": ""
+  },
+  {
+   "name": "Microsoft.CodeAnalysis.CSharp",
+   "version": ""
+  },
+  {
+   "name": "Microsoft.CodeAnalysis.Common",
+   "version": ""
+  },
+  {
+   "name": "Microsoft.Management.Infrastructure",
+   "version": ""
+  },
+  {
+   "name": "Microsoft.Management.Infrastructure.Runtime.Unix",
+   "version": ""
+  },
+  {
+   "name": "Microsoft.Management.Infrastructure.Runtime.Win",
+   "version": ""
+  },
+  {
+   "name": "Microsoft.NETCore.Platforms",
+   "version": ""
+  },
+  {
+   "name": "Microsoft.NETCore.Targets",
+   "version": ""
+  },
+  {
+   "name": "Microsoft.NETCore.Windows.ApiSets",
+   "version": ""
+  },
+  {
+   "name": "Microsoft.PowerShell.Native",
+   "version": ""
+  },
+  {
+   "name": "Microsoft.Win32.Registry",
+   "version": ""
+  },
+  {
+   "name": "Microsoft.Win32.Registry.AccessControl",
+   "version": ""
+  },
+  {
+   "name": "Microsoft.Win32.SystemEvents",
+   "version": ""
+  },
+  {
+   "name": "Microsoft.Windows.Compatibility",
+   "version": ""
+  },
+  {
+   "name": "NJsonSchema",
+   "version": ""
+  },
+  {
+   "name": "Namotion.Reflection",
+   "version": ""
+  },
+  {
+   "name": "Newtonsoft.Json",
+   "version": ""
+  },
+  {
+   "name": "System.CodeDom",
+   "version": ""
+  },
+  {
+   "name": "System.Collections",
+   "version": ""
+  },
+  {
+   "name": "System.Collections.Immutable",
+   "version": ""
+  },
+  {
+   "name": "System.ComponentModel.Composition",
+   "version": ""
+  },
+  {
+   "name": "System.ComponentModel.Composition.Registration",
+   "version": ""
+  },
+  {
+   "name": "System.Configuration.ConfigurationManager",
+   "version": ""
+  },
+  {
+   "name": "System.Data.DataSetExtensions",
+   "version": ""
+  },
+  {
+   "name": "System.Data.Odbc",
+   "version": ""
+  },
+  {
+   "name": "System.Data.OleDb",
+   "version": ""
+  },
+  {
+   "name": "System.Data.SqlClient",
+   "version": ""
+  },
+  {
+   "name": "System.Diagnostics.Debug",
+   "version": ""
+  },
+  {
+   "name": "System.Diagnostics.DiagnosticSource",
+   "version": ""
+  },
+  {
+   "name": "System.Diagnostics.EventLog",
+   "version": ""
+  },
+  {
+   "name": "System.Diagnostics.PerformanceCounter",
+   "version": ""
+  },
+  {
+   "name": "System.DirectoryServices",
+   "version": ""
+  },
+  {
+   "name": "System.DirectoryServices.AccountManagement",
+   "version": ""
+  },
+  {
+   "name": "System.DirectoryServices.Protocols",
+   "version": ""
+  },
+  {
+   "name": "System.Drawing.Common",
+   "version": ""
+  },
+  {
+   "name": "System.Dynamic.Runtime",
+   "version": ""
+  },
+  {
+   "name": "System.Formats.Asn1",
+   "version": ""
+  },
+  {
+   "name": "System.Globalization",
+   "version": ""
+  },
+  {
+   "name": "System.IO",
+   "version": ""
+  },
+  {
+   "name": "System.IO.FileSystem.AccessControl",
+   "version": ""
+  },
+  {
+   "name": "System.IO.Packaging",
+   "version": ""
+  },
+  {
+   "name": "System.IO.Pipes.AccessControl",
+   "version": ""
+  },
+  {
+   "name": "System.IO.Ports",
+   "version": ""
+  },
+  {
+   "name": "System.Linq",
+   "version": ""
+  },
+  {
+   "name": "System.Linq.Expressions",
+   "version": ""
+  },
+  {
+   "name": "System.Management",
+   "version": ""
+  },
+  {
+   "name": "System.Memory",
+   "version": ""
+  },
+  {
+   "name": "System.Net.Http.WinHttpHandler",
+   "version": ""
+  },
+  {
+   "name": "System.ObjectModel",
+   "version": ""
+  },
+  {
+   "name": "System.Private.ServiceModel",
+   "version": ""
+  },
+  {
+   "name": "System.Private.Uri",
+   "version": ""
+  },
+  {
+   "name": "System.Reflection",
+   "version": ""
+  },
+  {
+   "name": "System.Reflection.Context",
+   "version": ""
+  },
+  {
+   "name": "System.Reflection.DispatchProxy",
+   "version": ""
+  },
+  {
+   "name": "System.Reflection.Emit",
+   "version": ""
+  },
+  {
+   "name": "System.Reflection.Emit.ILGeneration",
+   "version": ""
+  },
+  {
+   "name": "System.Reflection.Emit.Lightweight",
+   "version": ""
+  },
+  {
+   "name": "System.Reflection.Extensions",
+   "version": ""
+  },
+  {
+   "name": "System.Reflection.Metadata",
+   "version": ""
+  },
+  {
+   "name": "System.Reflection.Primitives",
+   "version": ""
+  },
+  {
+   "name": "System.Reflection.TypeExtensions",
+   "version": ""
+  },
+  {
+   "name": "System.Resources.ResourceManager",
+   "version": ""
+  },
+  {
+   "name": "System.Runtime",
+   "version": ""
+  },
+  {
+   "name": "System.Runtime.Caching",
+   "version": ""
+  },
+  {
+   "name": "System.Runtime.CompilerServices.Unsafe",
+   "version": ""
+  },
+  {
+   "name": "System.Runtime.Extensions",
+   "version": ""
+  },
+  {
+   "name": "System.Runtime.Handles",
+   "version": ""
+  },
+  {
+   "name": "System.Runtime.InteropServices",
+   "version": ""
+  },
+  {
+   "name": "System.Security.AccessControl",
+   "version": ""
+  },
+  {
+   "name": "System.Security.Cryptography.Cng",
+   "version": ""
+  },
+  {
+   "name": "System.Security.Cryptography.Pkcs",
+   "version": ""
+  },
+  {
+   "name": "System.Security.Cryptography.ProtectedData",
+   "version": ""
+  },
+  {
+   "name": "System.Security.Cryptography.Xml",
+   "version": ""
+  },
+  {
+   "name": "System.Security.Permissions",
+   "version": ""
+  },
+  {
+   "name": "System.Security.Principal.Windows",
+   "version": ""
+  },
+  {
+   "name": "System.ServiceModel.Duplex",
+   "version": ""
+  },
+  {
+   "name": "System.ServiceModel.Http",
+   "version": ""
+  },
+  {
+   "name": "System.ServiceModel.NetTcp",
+   "version": ""
+  },
+  {
+   "name": "System.ServiceModel.Primitives",
+   "version": ""
+  },
+  {
+   "name": "System.ServiceModel.Security",
+   "version": ""
+  },
+  {
+   "name": "System.ServiceModel.Syndication",
+   "version": ""
+  },
+  {
+   "name": "System.ServiceProcess.ServiceController",
+   "version": ""
+  },
+  {
+   "name": "System.Text.Encoding",
+   "version": ""
+  },
+  {
+   "name": "System.Text.Encoding.CodePages",
+   "version": ""
+  },
+  {
+   "name": "System.Text.Encodings.Web",
+   "version": ""
+  },
+  {
+   "name": "System.Threading",
+   "version": ""
+  },
+  {
+   "name": "System.Threading.AccessControl",
+   "version": ""
+  },
+  {
+   "name": "System.Threading.Tasks",
+   "version": ""
+  },
+  {
+   "name": "System.Threading.Tasks.Extensions",
+   "version": ""
+  },
+  {
+   "name": "System.Windows.Extensions",
+   "version": ""
+  },
+  {
+   "name": "runtime.any.System.Collections",
+   "version": ""
+  },
+  {
+   "name": "runtime.any.System.Globalization",
+   "version": ""
+  },
+  {
+   "name": "runtime.any.System.IO",
+   "version": ""
+  },
+  {
+   "name": "runtime.any.System.Reflection",
+   "version": ""
+  },
+  {
+   "name": "runtime.any.System.Reflection.Extensions",
+   "version": ""
+  },
+  {
+   "name": "runtime.any.System.Reflection.Primitives",
+   "version": ""
+  },
+  {
+   "name": "runtime.any.System.Resources.ResourceManager",
+   "version": ""
+  },
+  {
+   "name": "runtime.any.System.Runtime",
+   "version": ""
+  },
+  {
+   "name": "runtime.any.System.Runtime.Handles",
+   "version": ""
+  },
+  {
+   "name": "runtime.any.System.Runtime.InteropServices",
+   "version": ""
+  },
+  {
+   "name": "runtime.any.System.Text.Encoding",
+   "version": ""
+  },
+  {
+   "name": "runtime.any.System.Threading.Tasks",
+   "version": ""
+  },
+  {
+   "name": "runtime.debian.8-x64.runtime.native.System.Security.Cryptography.OpenSsl",
+   "version": ""
+  },
+  {
+   "name": "runtime.fedora.23-x64.runtime.native.System.Security.Cryptography.OpenSsl",
+   "version": ""
+  },
+  {
+   "name": "runtime.fedora.24-x64.runtime.native.System.Security.Cryptography.OpenSsl",
+   "version": ""
+  },
+  {
+   "name": "runtime.linux-arm.runtime.native.System.IO.Ports",
+   "version": ""
+  },
+  {
+   "name": "runtime.linux-arm64.runtime.native.System.IO.Ports",
+   "version": ""
+  },
+  {
+   "name": "runtime.linux-x64.runtime.native.System.IO.Ports",
+   "version": ""
+  },
+  {
+   "name": "runtime.native.System",
+   "version": ""
+  },
+  {
+   "name": "runtime.native.System.Data.SqlClient.sni",
+   "version": ""
+  },
+  {
+   "name": "runtime.native.System.IO.Ports",
+   "version": ""
+  },
+  {
+   "name": "runtime.native.System.Security.Cryptography.OpenSsl",
+   "version": ""
+  },
+  {
+   "name": "runtime.opensuse.13.2-x64.runtime.native.System.Security.Cryptography.OpenSsl",
+   "version": ""
+  },
+  {
+   "name": "runtime.opensuse.42.1-x64.runtime.native.System.Security.Cryptography.OpenSsl",
+   "version": ""
+  },
+  {
+   "name": "runtime.osx-x64.runtime.native.System.IO.Ports",
+   "version": ""
+  },
+  {
+   "name": "runtime.osx.10.10-x64.runtime.native.System.Security.Cryptography.OpenSsl",
+   "version": ""
+  },
+  {
+   "name": "runtime.rhel.7-x64.runtime.native.System.Security.Cryptography.OpenSsl",
+   "version": ""
+  },
+  {
+   "name": "runtime.ubuntu.14.04-x64.runtime.native.System.Security.Cryptography.OpenSsl",
+   "version": ""
+  },
+  {
+   "name": "runtime.ubuntu.16.04-x64.runtime.native.System.Security.Cryptography.OpenSsl",
+   "version": ""
+  },
+  {
+   "name": "runtime.ubuntu.16.10-x64.runtime.native.System.Security.Cryptography.OpenSsl",
+   "version": ""
+  },
+  {
+   "name": "runtime.unix.System.Diagnostics.Debug",
+   "version": ""
+  },
+  {
+   "name": "runtime.unix.System.Private.Uri",
+   "version": ""
+  },
+  {
+   "name": "runtime.unix.System.Runtime.Extensions",
+   "version": ""
+  },
+  {
+   "name": "runtime.win-arm64.runtime.native.System.Data.SqlClient.sni",
+   "version": ""
+  },
+  {
+   "name": "runtime.win-x64.runtime.native.System.Data.SqlClient.sni",
+   "version": ""
+  },
+  {
+   "name": "runtime.win-x86.runtime.native.System.Data.SqlClient.sni",
+   "version": ""
+  },
+  {
+   "name": "runtime.win.System.Diagnostics.Debug",
+   "version": ""
+  },
+  {
+   "name": "runtime.win.System.Runtime.Extensions",
+   "version": ""
+  },
+  {
+   "name": "runtime.win7-x64.Microsoft.NETCore.Windows.ApiSets",
+   "version": ""
+  },
+  {
+   "name": "runtime.win7-x86.Microsoft.NETCore.Windows.ApiSets",
+   "version": ""
+  },
+  {
+   "name": "runtime.win7.System.Private.Uri",
+   "version": ""
+  },
+  {
+   "name": "pwsh",
+   "version": "7.1.7"
+  },
+  {
+   "name": "Microsoft.PowerShell.Commands.Management",
+   "version": "7.1.6"
+  },
+  {
+   "name": "Microsoft.PowerShell.Commands.Utility",
+   "version": "7.1.6"
+  },
+  {
+   "name": "Microsoft.PowerShell.ConsoleHost",
+   "version": "7.1.6"
+  },
+  {
+   "name": "Microsoft.PowerShell.MarkdownRender",
+   "version": "7.1.6"
+  },
+  {
+   "name": "Microsoft.PowerShell.SDK",
+   "version": "7.1.6"
+  },
+  {
+   "name": "Microsoft.PowerShell.Security",
+   "version": "7.1.6"
+  },
+  {
+   "name": "System.Management.Automation",
+   "version": "7.1.6"
+  },
+  {
+   "name": "Markdig.Signed",
+   "version": "0.21.1"
+  },
+  {
+   "name": "Microsoft.ApplicationInsights",
+   "version": "2.15.0"
+  },
+  {
+   "name": "Microsoft.CodeAnalysis.CSharp",
+   "version": "3.7.0"
+  },
+  {
+   "name": "Microsoft.CodeAnalysis.Common",
+   "version": "3.7.0"
+  },
+  {
+   "name": "Microsoft.Management.Infrastructure.Runtime.Unix",
+   "version": "2.0.0"
+  },
+  {
+   "name": "Microsoft.Management.Infrastructure.Runtime.Win",
+   "version": "2.0.0"
+  },
+  {
+   "name": "Microsoft.PowerShell.Native",
+   "version": "7.1.0"
+  },
+  {
+   "name": "Microsoft.Win32.Registry.AccessControl",
+   "version": "5.0.0"
+  },
+  {
+   "name": "Microsoft.Win32.SystemEvents",
+   "version": "5.0.0"
+  },
+  {
+   "name": "NJsonSchema",
+   "version": "10.2.2"
+  },
+  {
+   "name": "Namotion.Reflection",
+   "version": "1.0.14"
+  },
+  {
+   "name": "Newtonsoft.Json",
+   "version": "12.0.3"
+  },
+  {
+   "name": "System.CodeDom",
+   "version": "5.0.0"
+  },
+  {
+   "name": "System.ComponentModel.Composition",
+   "version": "5.0.0"
+  },
+  {
+   "name": "System.ComponentModel.Composition.Registration",
+   "version": "5.0.0"
+  },
+  {
+   "name": "System.Configuration.ConfigurationManager",
+   "version": "5.0.0"
+  },
+  {
+   "name": "System.Data.Odbc",
+   "version": "5.0.0"
+  },
+  {
+   "name": "System.Data.OleDb",
+   "version": "5.0.0"
+  },
+  {
+   "name": "System.Data.SqlClient",
+   "version": "4.8.3"
+  },
+  {
+   "name": "System.Diagnostics.EventLog",
+   "version": "5.0.1"
+  },
+  {
+   "name": "System.Diagnostics.PerformanceCounter",
+   "version": "5.0.1"
+  },
+  {
+   "name": "System.DirectoryServices",
+   "version": "5.0.0"
+  },
+  {
+   "name": "System.DirectoryServices.AccountManagement",
+   "version": "5.0.0"
+  },
+  {
+   "name": "System.DirectoryServices.Protocols",
+   "version": "5.0.1"
+  },
+  {
+   "name": "System.Drawing.Common",
+   "version": "5.0.3"
+  },
+  {
+   "name": "System.IO.Packaging",
+   "version": "5.0.0"
+  },
+  {
+   "name": "System.IO.Ports",
+   "version": "5.0.0"
+  },
+  {
+   "name": "System.Management",
+   "version": "5.0.0"
+  },
+  {
+   "name": "System.Net.Http.WinHttpHandler",
+   "version": "5.0.0"
+  },
+  {
+   "name": "System.Private.ServiceModel",
+   "version": "4.7.0"
+  },
+  {
+   "name": "System.Reflection.Context",
+   "version": "5.0.0"
+  },
+  {
+   "name": "System.Runtime.Caching",
+   "version": "5.0.0"
+  },
+  {
+   "name": "System.Security.Cryptography.Pkcs",
+   "version": "5.0.1"
+  },
+  {
+   "name": "System.Security.Cryptography.ProtectedData",
+   "version": "5.0.0"
+  },
+  {
+   "name": "System.Security.Cryptography.Xml",
+   "version": "5.0.0"
+  },
+  {
+   "name": "System.Security.Permissions",
+   "version": "5.0.0"
+  },
+  {
+   "name": "System.ServiceModel.Duplex",
+   "version": "4.7.0"
+  },
+  {
+   "name": "System.ServiceModel.Http",
+   "version": "4.7.0"
+  },
+  {
+   "name": "System.ServiceModel.NetTcp",
+   "version": "4.7.0"
+  },
+  {
+   "name": "System.ServiceModel.Primitives",
+   "version": "4.7.0"
+  },
+  {
+   "name": "System.ServiceModel.Security",
+   "version": "4.7.0"
+  },
+  {
+   "name": "System.ServiceModel.Syndication",
+   "version": "5.0.0"
+  },
+  {
+   "name": "System.ServiceProcess.ServiceController",
+   "version": "5.0.0"
+  },
+  {
+   "name": "System.Text.Encodings.Web",
+   "version": "5.0.1"
+  },
+  {
+   "name": "System.Threading.AccessControl",
+   "version": "5.0.0"
+  },
+  {
+   "name": "System.Windows.Extensions",
+   "version": "5.0.0"
+  },
+  {
+   "name": "runtime.linux-arm.runtime.native.System.IO.Ports",
+   "version": "5.0.0-rtm.20519.4"
+  },
+  {
+   "name": "runtime.linux-arm64.runtime.native.System.IO.Ports",
+   "version": "5.0.0-rtm.20519.4"
+  },
+  {
+   "name": "runtime.linux-x64.runtime.native.System.IO.Ports",
+   "version": "5.0.0-rtm.20519.4"
+  },
+  {
+   "name": "runtime.osx-x64.runtime.native.System.IO.Ports",
+   "version": "5.0.0-rtm.20519.4"
+  },
+  {
+   "name": "runtime.win-arm64.runtime.native.System.Data.SqlClient.sni",
+   "version": "4.4.0"
+  },
+  {
+   "name": "runtime.win-x64.runtime.native.System.Data.SqlClient.sni",
+   "version": "4.4.0"
+  },
+  {
+   "name": "runtime.win-x86.runtime.native.System.Data.SqlClient.sni",
+   "version": "4.4.0"
+  }
+ ],
+ "PackagesListed": true
+}
