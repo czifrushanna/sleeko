@@ -27,7 +27,8 @@ RESULTS_DIR:
   and hybrid-b.jsonl, and the rule alone, Rebase and Rebase-EOL, from
   rule.jsonl and rule-eol.jsonl in the same directory. The rule arms are
   drawn as the baseline is, after the model arms and in ink, and the gate
-  figure's G6 is the refined G6 that success uses.
+  figure's G6 is the refined G6 that success uses. This layout has a fifth
+  figure: the projects solved with G6 and with every gate but G6.
 
  The records hold G1–G6; the gate figure also
 shows G7 when RESULTS_DIR/lint-gates.jsonl exists, written by
@@ -91,7 +92,8 @@ LAYOUT = "v1"
 TEXT_WIDTH = 150 / 25.4  # inches
 WIDTH = {"fig1-success": 0.72, "fig2-components": 0.95, "fig3-gates": 0.92, "fig4-eol": 0.72}
 # Six columns need the whole text width.
-FINAL_WIDTH = {"fig1-success": 1.0, "fig2-components": 1.0, "fig3-gates": 1.0, "fig4-eol": 1.0}
+FINAL_WIDTH = {"fig1-success": 1.0, "fig2-components": 1.0, "fig3-gates": 1.0, "fig4-eol": 1.0,
+               "fig5-without-g6": 1.0}
 
 
 def figsize(name, height):
@@ -382,6 +384,72 @@ def fig_eol(data, out):
     save(fig, out, "fig4-eol")
 
 
+# Fig. 5's groups, with G6 (the refined one, as in success) and without: an
+# ordinal ramp of one hue, the dataviz reference palette's sequential blue at
+# steps 550 and 250, validated as ordinal on white (the lighter at 2.06:1).
+G6_LEVELS = [("passes G6", "#1b64be"), ("passes all gates except G6", "#84b9f3")]
+# The size tolerance of the success rule, score.DefaultSizeTolerance.
+SIZE_TOLERANCE = 0.10
+
+
+def g6_level(r):
+    """0 when an attempt succeeds (with the refined G6), 1 when it succeeds
+    only without G6 (G1–G5 and the ΔV/ΔS rule), and None when it fails
+    without G6 too. Success as in score.Success: G3 may be not checked, any
+    other gate must pass."""
+    c = r.get("components")
+    if r["status"] != "measured" or not c:
+        return None
+    dv, ds = c["delta_v"], c["delta_s"]
+    if dv < 0 or ds < -SIZE_TOLERANCE or not (dv > 0 or ds > SIZE_TOLERANCE):
+        return None
+    status = {g["id"]: g["status"] for g in r.get("gates") or []}
+
+    def passed(gid):
+        return status.get(gid) == "pass" or (gid == "G3_versions_exist" and status.get(gid) == "not_checked")
+    if not all(passed(gid) for gid, _ in GATES[:5]):
+        return None
+    return 0 if passed("G6_new_packages") else 1
+
+
+def fig_without_g6(data, out):
+    """Fig. 5 (final layout): projects solved with G6 (Fig. 1's count) and
+    with every gate but G6, stacked: the total above each bar includes the
+    projects solved with G6."""
+    cols = columns(data)
+    fig, ax = plt.subplots(figsize=figsize("fig5-without-g6", 3.3), layout="constrained")
+    top = 0
+    for i, (key, _) in enumerate(cols):
+        best = {}  # project -> its best level over the repetitions
+        for r in data[key]:
+            lv = g6_level(r)
+            if lv is not None:
+                best[r["item"]] = min(lv, best.get(r["item"], lv))
+        counts = [sum(1 for lv in best.values() if lv <= level) for level in range(len(G6_LEVELS))]
+        lo = 0
+        for level, (_, colour) in enumerate(G6_LEVELS):
+            h = counts[level] - lo
+            ax.bar(i, h, bottom=lo, width=0.56, color=colour, edgecolor="white", linewidth=1.2, zorder=3)
+            # The last group's count is the total, written above the bar.
+            if level < len(G6_LEVELS) - 1 and h >= 3:
+                ax.text(i, lo + h / 2, str(counts[level]), ha="center", va="center", fontsize=9,
+                        color="white", zorder=4)
+            lo = counts[level]
+        ax.text(i, lo + 0.8, str(lo), ha="center", va="bottom", fontsize=9.5, color=INK, fontweight="bold")
+        top = max(top, lo)
+    separate(ax, data)
+    ax.set_xticks(range(len(cols)), [name for _, name in cols], fontsize=9)
+    n = max(len({r["item"] for r in data[key]}) for key, _ in cols)
+    ax.set_ylabel(f"solved projects (of {n})")
+    ax.set_ylim(0, math.ceil((top + 4) / 10) * 10)
+    ax.grid(axis="x", visible=False)
+    ax.set_axisbelow(True)
+    handles = [matplotlib.patches.Patch(color=colour, label=label) for label, colour in G6_LEVELS]
+    fig.legend(handles=handles, loc="outside upper center", ncol=len(G6_LEVELS), fontsize=8.5,
+               handlelength=1.2, columnspacing=1.5)
+    save(fig, out, "fig5-without-g6")
+
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("results", metavar="RESULTS_DIR")
@@ -408,6 +476,8 @@ def main():
     fig_components(data, out)
     fig_gates(data, out, lint)
     fig_eol(data, out)
+    if LAYOUT == "final":
+        fig_without_g6(data, out)
     print(f"figures written to {out}")
 
 
